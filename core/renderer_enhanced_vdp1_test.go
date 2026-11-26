@@ -140,9 +140,16 @@ func spriteVDP2() *VDP2 {
 // the walk's pair does.
 func enhancedVDP1Drive(t *testing.T, s benchVDP1Scene, shift uint32) (*enhancedRenderer, *VDP1) {
 	t.Helper()
+	return enhancedVDP1DriveConfig(t, s, enhanceConfig{shift: shift})
+}
+
+// enhancedVDP1DriveConfig is enhancedVDP1Drive at the enhancement
+// configuration cfg.
+func enhancedVDP1DriveConfig(t *testing.T, s benchVDP1Scene, cfg enhanceConfig) (*enhancedRenderer, *VDP1) {
+	t.Helper()
 	v1 := s.build()
 	v2 := spriteVDP2()
-	v2.setEnhance(enhanceConfig{shift: shift})
+	v2.setEnhance(cfg)
 	e := newEnhancedRenderer(v2, v1)
 	d := &vdp1FrameDrive{v1: v1, v2: v2, g: e}
 	d.frames(t)

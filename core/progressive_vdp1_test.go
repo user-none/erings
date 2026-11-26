@@ -93,7 +93,7 @@ func TestDeriveOpDoubledHalf(t *testing.T) {
 							draw.Generate(&b, &dev, 0, 1)
 						}
 					}
-					deriveOp(&dev, src, shift, fbHalfLayout{doubled: true, dil: dil})
+					deriveOp(&dev, src, shift, fbHalfLayout{doubled: true, dil: dil}, false)
 					if dev.Kind != draw.OpErase && dev.Pixel.DIE != 0 {
 						t.Fatalf("entry %d keeps the parity gate into a doubled half", i)
 					}
@@ -139,7 +139,7 @@ func TestDeriveOpNativeHalf(t *testing.T) {
 		for shift := uint32(0); shift <= 2; shift++ {
 			for i := range v.ops {
 				scaleOp(&want, &v.ops[i], shift)
-				deriveOp(&got, &v.ops[i], shift, fbHalfLayout{dil: 1})
+				deriveOp(&got, &v.ops[i], shift, fbHalfLayout{dil: 1}, false)
 				if got != want {
 					t.Fatalf("%s shift %d entry %d: %+v, want %+v", s.name, shift, i, got, want)
 				}

@@ -74,6 +74,7 @@ func main() {
 	renderer := flag.String("renderer", core.RendererNames()[0], "Renderer, in any case: one of "+strings.Join(core.RendererNames(), ", ")+". A graphics API that cannot initialize exits.")
 	upscale := flag.String("upscale", "1x", "Internal resolution: 1x (native), 2x, 4x, 8x, or 16x.")
 	deinterlace := flag.Bool("deinterlace", false, "Deinterlace: remove comb artifacts in interlaced games.")
+	meshTransparency := flag.Bool("mesh-transparency", false, "Mesh transparency: show checkerboard shadows and effects, on sprites and backgrounds, as 50% transparency.")
 	flag.Parse()
 
 	if *record != "" && *replayPath != "" {
@@ -123,6 +124,9 @@ func main() {
 	}
 	if err := emu.SetDeinterlace(*deinterlace); err != nil {
 		log.Fatalf("deinterlace: %v", err)
+	}
+	if err := emu.SetMeshTransparency(*meshTransparency); err != nil {
+		log.Fatalf("mesh transparency: %v", err)
 	}
 	rendererValue, ok := rendererOption(*renderer)
 	if !ok {

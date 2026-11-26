@@ -179,6 +179,11 @@ func (v *VDP2) compositeSpanSetupInto(cp *screen.CompositeParams, lw *lineWindow
 // never read.
 var noSpriteFB = make(compute.VDP1FB, compute.VDP1FBSize)
 
+// noSideBuild is the checker buffers a renderer passes renderRecord
+// with mesh transparency off. No record turns checker detection on
+// then, so no checker entry runs and they are never read or written.
+var noSideBuild screen.SideBuildInputs
+
 // reductionDisablesCompanion returns true when NBG0's reduction (ZMHF/ZMQT)
 // + color count (CHCN value) suppresses the companion NBG2 layer per PDF
 // Sec 5.2 Table 5.2. The same rule with NBG1 inputs governs NBG3. zmBits is

@@ -101,7 +101,7 @@ func growFramebuffer(f compute.Framebuffer, words int) compute.Framebuffer {
 // color buffers hold only the rows in flight, so nothing is copied. It
 // returns the frame buffer and the sizes.
 func growRenderBuffers(v *VDP2, slots int, in *screen.CompositeInputs, f compute.Framebuffer) (compute.Framebuffer, renderSizes) {
-	s := bufferSizes(v.enhance.cfg.shift, slots, v.frame.width, v.DisplayHeight(), 0, v.rowFactor())
+	s := bufferSizes(v.enhance.cfg.shift, slots, v.frame.width, v.DisplayHeight(), 0, v.rowFactor(), v.sampleFactor())
 	for i := range in.Layers {
 		if len(in.Layers[i]) < s.layerWords {
 			in.Layers[i] = make(compute.Layer, s.layerWords)
@@ -172,6 +172,21 @@ func (e *Emulator) SetDeinterlace(on bool) error {
 		return nil
 	}
 	e.enhance.deinterlace = on
+	return e.openRenderer(e.rendererMode, e.renderer.backend())
+}
+
+// SetMeshTransparency turns mesh transparency on or off, both its VDP1
+// and VDP2 parts (enhanceConfig). With it on, the enhanced renderers
+// show a VDP1 mesh draw or a VDP2 50% checker as a 50% blend instead of
+// a checkerboard. A request for the active state does nothing. A change
+// reopens the renderer, which at 1x switches between the accurate and
+// enhanced renderers. A GPU failure on the reopen falls back to
+// software and returns the reason.
+func (e *Emulator) SetMeshTransparency(on bool) error {
+	if on == e.enhance.meshVDP1 && on == e.enhance.meshVDP2 {
+		return nil
+	}
+	e.enhance.meshVDP1, e.enhance.meshVDP2 = on, on
 	return e.openRenderer(e.rendererMode, e.renderer.backend())
 }
 

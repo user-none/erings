@@ -22,14 +22,21 @@ import (
 // to its frame. A host without the device skips.
 func enhancedGPUVDP1Matches(t *testing.T, s benchVDP1Scene, shift uint32, open func(v2 *VDP2, v1 *VDP1) (*enhancedGPURenderer, error)) {
 	t.Helper()
+	enhancedGPUVDP1MatchesConfig(t, s, enhanceConfig{shift: shift}, open)
+}
+
+// enhancedGPUVDP1MatchesConfig is enhancedGPUVDP1Matches at the
+// enhancement configuration cfg.
+func enhancedGPUVDP1MatchesConfig(t *testing.T, s benchVDP1Scene, cfg enhanceConfig, open func(v2 *VDP2, v1 *VDP1) (*enhancedGPURenderer, error)) {
+	t.Helper()
 	v1, v2 := s.build(), spriteVDP2()
-	v2.setEnhance(enhanceConfig{shift: shift})
+	v2.setEnhance(cfg)
 	g, err := open(v2, v1)
 	if err != nil {
 		t.Skip(err)
 	}
 	defer g.close()
-	e, _ := enhancedVDP1Drive(t, s, shift)
+	e, _ := enhancedVDP1DriveConfig(t, s, cfg)
 	defer e.close()
 	d := &vdp1FrameDrive{v1: v1, v2: v2, g: g}
 	d.frames(t)

@@ -83,7 +83,7 @@ func BitmapDot32(vram *compute.VDP2VRAM, base, dot uint32) (rgb uint32, opaque b
 // the palette number's upper bits, wider dots index CRAM directly;
 // the screen's CRAM offset adds 256 entries per step.
 func PaletteDot(pal *compute.Palette, cramMode uint32, dot, palette, cramOffset, colorMode uint32, transpOff bool) (rgb uint32, transp bool, cc bool) {
-	if dot == 0 && !transpOff {
+	if paletteDotTransparent(dot, transpOff) {
 		return 0, true, false
 	}
 	var addr uint32

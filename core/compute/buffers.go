@@ -77,6 +77,15 @@ type MaskStore [MaskStoreWords]uint32
 // PageTable holds the destination page number of each staged slot.
 type PageTable [PageTableWords]uint32
 
+// MeshOpsWords is the words of a MeshOps: one bit per op ordinal of a
+// frame's list, which the frame's cycle budget bounds under 2^16.
+const MeshOpsWords = 1 << 16 / 32
+
+// MeshOps holds a bit per op ordinal of a frame's list, set for an op
+// drawn with side samples that is a mesh (mesh transparency): bit
+// o&31 of word o>>5 for ordinal o.
+type MeshOps [MeshOpsWords]uint32
+
 // LineRecords holds host-generated VDP1 line records. The host owns
 // its capacity; compute functions receive a view and cannot resize it.
 //
@@ -90,6 +99,29 @@ type LineRecords []uint32
 // Layer is one layer buffer of packed pixels, the rows the host has
 // in flight, each the row's width long.
 type Layer []uint32
+
+// RowFlags holds a word per record of the row slots for mesh
+// transparency's second composite, at the row slot shifted right by the
+// scale shift, taking values, not bits: 0, the record's rows take one
+// composite; 1, the second composite; 2, the second composite of a
+// record with a VDP2 checker, whose layer rows the builder turns into
+// their complement first.
+type RowFlags []uint32
+
+// SideCells holds a word per cell, screen.CellDots native dots, of each
+// record row of the row slots for mesh transparency's second composite:
+// nonzero when the cell's dots take it, because the row's sprite read
+// can reach side samples that differ from the main ones there or a dot
+// of the cell is a VDP2 checker dot. A record row is the row slot
+// shifted right by the scale shift, and holds screen.SideCellCols of
+// the native width words.
+type SideCells []uint32
+
+// LayerFlags holds a layer's VDP2 checker flags for mesh transparency,
+// a byte per native dot, one row per record of the layer's row slots:
+// 1 for an opaque pattern dot of a 50% checker, 2 for a transparent
+// hole of one, 0 otherwise (screen.CheckerPattern, CheckerHole).
+type LayerFlags []byte
 
 // Framebuffer is the output frame buffer, one word per pixel of the
 // frame: the decoded color (bits 23:16 blue, 15:8 green, 7:0 red) with

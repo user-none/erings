@@ -124,6 +124,14 @@ type gpuVDP1Line struct {
 	band   gpuPageSet   // the VDP1 pages of the VRAM band taken at the line
 	pages  gpuPageSet   // the pages the record's ops read (addOpPages)
 	chunks [2]gpuChunks // by class, the chunks of the record's ops, an erase record's in the large class
+	// side is set when the record's ops are drawn with side samples
+	// (mesh transparency), which every op taken after the activation is
+	// and none before, and meshStamps when one of them is a mesh
+	// replace-class op, which raises the mesh stamps. resolve is the
+	// frame buffer geometry of the record's ops, which its round's
+	// resolve reads.
+	side, meshStamps bool
+	resolve          draw.SideResolveParams
 }
 
 // gpuChunks is the chunks of a set of ops (draw.OpChunks): the largest
@@ -151,10 +159,18 @@ func (r *gpuVDP1Line) hasOps() bool {
 }
 
 // addOp gathers into the record the pages and the chunks of op, put in
-// the class's array.
+// the class's array, whether it is drawn with side samples and raises
+// the mesh stamps, and for the record's first such op the frame buffer
+// geometry its resolve reads (draw.SideResolveParams).
 func (r *gpuVDP1Line) addOp(op *draw.DrawOp, class int) {
 	r.pages.addOpPages(op)
 	r.chunks[class].add(draw.OpChunks(op))
+	p := &op.Pixel
+	if p.Side != 0 && !r.side {
+		r.side = true
+		r.resolve = draw.SideResolveParams{FBWidth: p.FBWidth, ScaleShift: p.ScaleShift, DIE: p.DIE, DILOdd: p.DILOdd}
+	}
+	r.meshStamps = r.meshStamps || p.SideMesh != 0 && !draw.ReadsDestination(p)
 }
 
 // gpuPageSet is a set of VDP1 VRAM pages.
@@ -231,6 +247,13 @@ type gpuVDP1Round struct {
 	pages  gpuPageSet
 	frags  uint32
 	chunks [2]gpuChunks
+	// side, meshStamps, and resolve are the records' (gpuVDP1Line): a
+	// round holds records of one side, which selects its resolve, and
+	// takes the geometry of its first record, whose index first is the
+	// round's side resolve params row.
+	side, meshStamps bool
+	resolve          draw.SideResolveParams
+	first            int
 }
 
 // growVDP1 gives region s op arrays of at least ops slots per class
@@ -326,6 +349,19 @@ func (g *gpuRenderer) takeVDP1(all bool) {
 	}
 	var scaled draw.DrawOp
 	for op, ok := take.next(&scaled); ok; op, ok = take.next(&scaled) {
+		if take.activated {
+			// The line's pages and the entries before this one go in
+			// the submission ahead of the activation, against the
+			// pair they were taken for.
+			take.activated = false
+			g.pushVDP1Line(s, &rec)
+			if err := g.activateMesh(); err != nil {
+				g.failure = err
+				return
+			}
+			s = &g.staging[g.cur]
+			rec = g.newVDP1Line(s)
+		}
 		// A frame buffer holds at most one pixel per byte, which bounds
 		// the op's pixels whatever its params hold.
 		if px := min(int(op.Pixel.FBWidth)*int(op.Pixel.FBHeight), compute.VDP1FBSize); px > g.fbPixels {
@@ -370,6 +406,57 @@ func (g *gpuRenderer) takeVDP1(all bool) {
 		g.putPieces(s, &rec, op, dev, class)
 	}
 	g.pushVDP1Line(s, &rec)
+}
+
+// activateMesh doubles the pair and the stamps at mesh transparency's
+// activation, before the activating entry is put, without waiting on
+// the device. The region being filled is submitted first, so every
+// record taken so far draws into the pair it was taken for. The
+// doubled halves replace the pair, and the next submission copies each
+// old half into both halves of its replacement ahead of everything
+// else (submitBatch), so every pixel's main and side samples start
+// equal and the composite's bound half carries over (spriteBind). The
+// doubled stamps replace the stamps and are cleared before the next
+// round (stampsStale): every key drawn later in the frame is above
+// every key drawn earlier, so cleared stamps order the rest of the
+// frame as the old ones would. The old buffers are retired to the
+// region whose submission holds the copy, the last to bind them, and
+// released after the wait on it (advanceStaging).
+func (g *gpuRenderer) activateMesh() error {
+	g.submitBatch()
+	if g.failure != nil {
+		return g.failure
+	}
+	v := g.vdp2
+	sz := bufferSizes(g.shift, gpuStagingRegions*g.batchRows*g.maxRowSlots, v.frame.width, v.DisplayHeight(), g.fbPixels, v.rowFactor(), v.sampleFactor())
+	var pair [2]hostgpu.Buffer
+	for h := range pair {
+		b, err := g.prog.Device.NewBuffer(sz.pairBytes, hostgpu.BufferWorking)
+		if err != nil {
+			return err
+		}
+		g.all = append(g.all, b)
+		pair[h] = b
+	}
+	stamps, err := g.prog.Device.NewBuffer(sz.stamps*4, hostgpu.BufferWorking)
+	if err != nil {
+		return err
+	}
+	g.all = append(g.all, stamps)
+	s := &g.staging[g.cur]
+	s.retired = append(s.retired, g.vdp1FB[0], g.vdp1FB[1], g.stamps)
+	for h := range pair {
+		if g.spriteBind == g.vdp1FB[h] {
+			g.spriteBind = pair[h]
+		}
+	}
+	g.pairFrom = g.vdp1FB
+	g.vdp1FB = pair
+	g.stamps = stamps
+	g.stampsStale = true
+	g.stampsDoubled = true
+	g.meshStampsClean = false
+	return nil
 }
 
 // syncPair brings the CPU pair up to date with the device pair
@@ -468,7 +555,7 @@ func (g *gpuRenderer) putPieces(s *gpuStaging, rec *gpuVDP1Line, op, dev *draw.D
 		if !g.enhanced {
 			return p
 		}
-		deriveOp(&scaled, p, g.shift, g.vdp2.enhance.half[p.Buffer&1])
+		deriveOp(&scaled, p, g.shift, g.vdp2.enhance.half[p.Buffer&1], g.vdp2.enhance.meshActive)
 		return &scaled
 	}
 	if perLine := gpuLineFragments(dev, g.shift); perLine <= g.fragmentCap {
@@ -588,6 +675,12 @@ func (g *gpuRenderer) putOp(s *gpuStaging, op *draw.DrawOp, class int) int {
 	}
 	s.opSlots[class]++
 	*(*draw.DrawOp)(unsafe.Pointer(&s.ops[class].Bytes()[slot*int(gpuOpSize)])) = *op
+	if op.Pixel.SideMesh != 0 {
+		// The mesh-op table, at the op's ordinal as the fragment keys
+		// carry it (draw.LineKey), masked as the resolve masks it.
+		s.meshOpsView[op.Seq>>5&(compute.MeshOpsWords-1)] |= 1 << (op.Seq & 31)
+		s.meshOpsSet = true
+	}
 	return slot
 }
 
@@ -608,6 +701,16 @@ func (g *gpuRenderer) encodeVDP1(cmds hostgpu.Commands, s *gpuStaging) {
 		g.releaseBuffer(s.vdp1Copy)
 		s.vdp1Copy, s.copyRows = b, rows
 		g.all = append(g.all, b)
+		if s.resolve != nil {
+			b, err := g.prog.Device.NewBuffer(len(s.lines)*int(unsafe.Sizeof(draw.SideResolveParams{})), hostgpu.BufferUpload)
+			if err != nil {
+				g.failure = err
+				return
+			}
+			g.releaseBuffer(s.resolve)
+			s.resolve = b
+			g.all = append(g.all, b)
+		}
 	}
 	var round gpuVDP1Round
 	for i := range s.lines {
@@ -638,19 +741,20 @@ func (g *gpuRenderer) encodeVDP1(cmds hostgpu.Commands, s *gpuStaging) {
 		if !r.hasOps() {
 			continue
 		}
-		if round.open && round.buffer != r.buffer {
+		if round.open && (round.buffer != r.buffer || round.side != r.side) {
 			g.flushVDP1(cmds, s, &round)
 		}
 		if round.open && round.frags+r.frags > g.fragmentCap {
 			g.flushVDP1(cmds, s, &round)
 		}
 		if !round.open {
-			round = gpuVDP1Round{open: true, ops: r.ops, buffer: r.buffer}
+			round = gpuVDP1Round{open: true, ops: r.ops, buffer: r.buffer, side: r.side, resolve: r.resolve, first: i}
 		} else {
 			for c := range r.ops {
 				round.ops[c][1] = r.ops[c][1]
 			}
 		}
+		round.meshStamps = round.meshStamps || r.meshStamps
 		round.frags += r.frags
 		round.pages.union(&r.pages)
 		for c := range r.chunks {
@@ -671,7 +775,15 @@ func (g *gpuRenderer) flushVDP1(cmds hostgpu.Commands, s *gpuStaging, round *gpu
 	}
 	cleared := false
 	if g.stampsStale {
-		g.dispatchIndex(cmds, entryClearStamps, g.bind(g.stamps, g.heads, g.pool), g.stamps.Size()/4, 0, 0)
+		// The mesh stamps, the upper half of doubled stamps, are still
+		// zero when no round has raised them since they were last
+		// cleared, and then only the order stamps are cleared.
+		n := g.stamps.Size() / 4
+		if g.meshStampsClean {
+			n /= 2
+		}
+		g.dispatchIndex(cmds, entryClearStamps, g.bind(g.stamps, g.heads, g.pool), n, 0, 0)
+		g.meshStampsClean = g.stampsDoubled
 		g.stampsStale = false
 		cleared = true
 	}
@@ -687,8 +799,18 @@ func (g *gpuRenderer) flushVDP1(cmds hostgpu.Commands, s *gpuStaging, round *gpu
 		g.dispatchGenerate(cmds, s, 1, pass, round.ops[1][0], round.ops[1][1], round.buffer, round.chunks[1])
 		cmds.Barrier()
 	}
+	if round.meshStamps {
+		g.meshStampsClean = false
+	}
 	if round.frags > 0 {
-		g.dispatchIndex(cmds, entryResolve, g.bind(g.vdp1FB[round.buffer&1], g.stamps, g.heads, g.pool), g.heads.Size()/4, 0, 0)
+		fb := g.vdp1FB[round.buffer&1]
+		if round.side {
+			rows := unsafe.Slice((*draw.SideResolveParams)(unsafe.Pointer(&s.resolve.Bytes()[0])), s.resolve.Size()/int(unsafe.Sizeof(draw.SideResolveParams{})))
+			rows[round.first] = round.resolve
+			g.dispatchIndex(cmds, entryResolveSide, g.bind(fb, g.stamps, g.heads, g.pool, s.meshOps, s.resolve), g.heads.Size()/4, uintptr(round.first), unsafe.Sizeof(round.resolve))
+		} else {
+			g.dispatchIndex(cmds, entryResolve, g.bind(fb, g.stamps, g.heads, g.pool), g.heads.Size()/4, 0, 0)
+		}
 		cmds.Barrier()
 	}
 	round.open = false

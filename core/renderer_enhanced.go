@@ -31,10 +31,15 @@ type enhancedRenderer struct {
 	shift             uint32
 	in                screen.CompositeInputs // its layer and line color buffers, the VDP2's palette and VRAM
 	outputFramebuffer compute.Framebuffer
-	rows              []lineRecord      // the current row's sub-row records
-	vdp1FB            [2]compute.VDP1FB // the pair, by physical index
-	fbWrites          draw.FBWrites     // a take's CPU frame buffer write pages
-	pages             []uint32          // a take's pages, reused
+	rows              []lineRecord           // the current row's sub-row records
+	vdp1FB            [2]compute.VDP1FB      // the pair, by physical index
+	fbWrites          draw.FBWrites          // a take's CPU frame buffer write pages
+	pages             []uint32               // a take's pages, reused
+	rowFlags          compute.RowFlags       // the records' second composite values, with mesh transparency on
+	cells             compute.SideCells      // the cells of the row's records that take the second composite, with mesh transparency on
+	side              screen.CompositeParams // a slot's second composite params (sideParams), reused
+	build             screen.SideBuildInputs // the builder's buffers: the layer rows, the layers' checker flags, the row flags
+	buildParams       screen.SideBuildParams // a slot's builder params (sideBuildParams), reused
 }
 
 // newEnhancedRenderer opens the enhanced renderer at the VDP2's
@@ -82,6 +87,22 @@ func (e *enhancedRenderer) grow() renderSizes {
 	}
 	var s renderSizes
 	e.outputFramebuffer, s = growRenderBuffers(e.vdp2, len(e.rows), &e.in, e.outputFramebuffer)
+	if cfg := e.vdp2.enhance.cfg; cfg.mesh() {
+		if records := pow2(len(e.rows) >> e.shift); len(e.rowFlags) < records {
+			e.rowFlags = make(compute.RowFlags, records)
+		}
+		if cells := pow2(len(e.rows) >> e.shift * int(screen.SideCellCols(int32(e.vdp2.frame.width)))); len(e.cells) < cells {
+			e.cells = make(compute.SideCells, cells)
+		}
+		flags := pow2(len(e.rows) >> e.shift * e.vdp2.frame.width)
+		for i := range e.build.Flags {
+			if cfg.meshVDP2 && len(e.build.Flags[i]) < flags {
+				e.build.Flags[i] = make(compute.LayerFlags, flags)
+			}
+		}
+		e.build.Layers = e.in.Layers
+		e.build.RowFlags = e.rowFlags
+	}
 	return s
 }
 
@@ -122,19 +143,55 @@ func (e *enhancedRenderer) beginLine(y int) {
 
 // renderLine renders the row's derived records, the sprite layer read
 // from the half of the pair the row's VDP1 frame buffer view names by
-// physical index, or noSpriteFB when the row has none.
+// physical index, or noSpriteFB when the row has none. With mesh
+// transparency on, each record's row of the side cells and its row
+// flag take its VDP1 decision (VDP2.sideCells), checker detection adds
+// to them, and each slot with a composite runs the second composite
+// (screen.CompositeSideSpan), which does nothing for a slot whose
+// record's flag is 0 or a cell not marked; a slot whose record can reach
+// the VDP1's side samples reads them (sideParams).
 func (e *enhancedRenderer) renderLine(int) {
 	v := e.vdp2
 	if !v.lineActive {
 		return
 	}
 	e.in.Sprite = noSpriteFB
+	h := uint32(0)
 	if v.lineFB.data != nil {
-		e.in.Sprite = e.vdp1FB[e.vdp1.physicalBuffer(v.lineFB.data)]
+		h = e.vdp1.physicalBuffer(v.lineFB.data)
+		e.in.Sprite = e.vdp1FB[h]
 	}
 	width := int32(v.frame.width) << e.shift
+	if !v.enhance.cfg.mesh() {
+		for k := range v.rowSlots() {
+			v.renderRecord(&e.rows[k], &e.in, &noSideBuild, nil, e.outputFramebuffer, width)
+		}
+		return
+	}
+	n := 1 << e.shift
+	half := uint32(len(e.in.Sprite)) / 2
+	reach := false
+	first := 0
 	for k := range v.rowSlots() {
-		v.renderRecord(&e.rows[k], &e.in, e.outputFramebuffer, width)
+		if k&(n-1) == 0 {
+			first = k
+			reach = v.sideCells(e.cells, e.rowFlags, k>>e.shift, e.rows[k:k+n], h, v.lineFB.data != nil)
+		}
+		r := &e.rows[k]
+		v.renderRecord(r, &e.in, &e.build, e.cells, e.outputFramebuffer, width)
+		if !hasComposite(r) {
+			continue
+		}
+		if sideBuildParams(&e.buildParams, &e.rows[first], int32(k), e.shift, int32(v.frame.width)) {
+			var st screen.SideBuildState
+			screen.BuildSideSpan(&e.build, &e.buildParams, &st, 0, width)
+		}
+		p := &r.Comp
+		if reach {
+			sideParams(&e.side, r, half, int32(k))
+			p = &e.side
+		}
+		screen.CompositeSideSpan(&e.in, e.outputFramebuffer, e.rowFlags, e.cells, p, 0, width)
 	}
 }
 
@@ -159,6 +216,10 @@ func (e *enhancedRenderer) takeOps(all bool) {
 	var op draw.DrawOp
 	take := v2.beginOps(v, true, all)
 	for _, ok := take.next(&op); ok; _, ok = take.next(&op) {
+		if take.activated {
+			take.activated = false
+			e.activateMesh()
+		}
 		b.FB = e.vdp1FB[op.Buffer&1]
 		if op.Kind == draw.OpErase {
 			draw.EraseRows(b.FB, &op, 0, draw.OpLines(&op))
@@ -174,11 +235,24 @@ func (e *enhancedRenderer) takeOps(all bool) {
 // the field's first take fills the new halves from the CPU pair
 // through the layout mapping.
 func (e *enhancedRenderer) growPair() {
-	s := bufferSizes(e.shift, len(e.rows), e.vdp2.frame.width, e.vdp2.DisplayHeight(), 0, e.vdp2.rowFactor())
+	s := bufferSizes(e.shift, len(e.rows), e.vdp2.frame.width, e.vdp2.DisplayHeight(), 0, e.vdp2.rowFactor(), e.vdp2.sampleFactor())
 	for i := range e.vdp1FB {
 		if len(e.vdp1FB[i]) < s.pairBytes {
 			e.vdp1FB[i] = make(compute.VDP1FB, s.pairBytes)
 		}
+	}
+}
+
+// activateMesh doubles the pair at mesh transparency's activation,
+// before the activating entry is drawn: each half is replaced by one
+// of twice its size whose lower and upper halves both hold the half's
+// pixels, so every pixel's main and side samples start equal.
+func (e *enhancedRenderer) activateMesh() {
+	for i, old := range e.vdp1FB {
+		doubled := make(compute.VDP1FB, 2*len(old))
+		copy(doubled, old)
+		copy(doubled[len(old):], old)
+		e.vdp1FB[i] = doubled
 	}
 }
 
@@ -240,12 +314,12 @@ func (e *enhancedRenderer) displayHeight() int {
 // (ResolveNBGLine). A rotation screen's row steps its parameters to
 // the sub-row (scaleRBGRow). The gradation blurs the sub-row with its
 // neighbors N sub-dots apart, one native dot. The composite's output
-// frame row, width, window runs, and field bootstrap mask scale; its
-// register-derived fields are the native row's. The layer buffer row
-// each span writes and the composite reads is the row slot, which
-// placeRow sets on the derived record. It reads the rotation state as
-// the row's setup left it, so it runs at the row's setup point. The
-// shift is the configuration's.
+// frame row, width, window runs, and field bootstrap mask scale, and it
+// takes the shift; its register-derived fields are the native row's.
+// The layer buffer row each span writes and the composite reads is the
+// row slot, which placeRow sets on the derived record. It reads the
+// rotation state as the row's setup left it, so it runs at the row's
+// setup point. The shift is the configuration's.
 func (v *VDP2) scaleRow(dst, native *lineRecord, k int32) {
 	shift := v.enhance.cfg.shift
 	*dst = *native
@@ -269,6 +343,7 @@ func (v *VDP2) scaleRow(dst, native *lineRecord, k int32) {
 		case entryComposite:
 			c := &dst.Comp
 			c.Width *= n
+			c.ScaleShift = shift
 			c.FBRow = c.FBRow*n + k
 			if c.FieldBootstrap != 0 {
 				c.FieldBootstrap = uint32(n)
@@ -373,12 +448,21 @@ func scaleOp(dst, src *draw.DrawOp, shift uint32) {
 // every row at full Y. An erase op has physical rows and no DIE, so
 // its rectangle is doubled instead, row r covering doubled rows 2r
 // and 2r + 1. FBHeight doubles for both, since it bounds the rows.
-func deriveOp(dst, src *draw.DrawOp, shift uint32, l fbHalfLayout) {
+// With side set, once mesh transparency has activated, every entry,
+// erases included, is drawn with side samples (Side), and a mesh's
+// Mesh moves to SideMesh, since its dots of odd mesh parity are drawn
+// into the side samples instead of skipped (draw.PixelParams).
+func deriveOp(dst, src *draw.DrawOp, shift uint32, l fbHalfLayout, side bool) {
 	scaleOp(dst, src, shift)
+	p := &dst.Pixel
+	if side {
+		p.Side = 1
+		p.SideMesh = p.Mesh
+		p.Mesh = 0
+	}
 	if !l.doubled {
 		return
 	}
-	p := &dst.Pixel
 	if src.Kind == draw.OpErase {
 		dst.Y[0] *= 2
 		dst.Y[2] = 2*(dst.Y[2]+1) - 1

@@ -26,8 +26,12 @@ const gpuBatchLines = 64
 // through: a batch's pages stay in their region until the device has
 // read them, so the walker fills the next region while the batch
 // runs and waits only when it comes back to a region whose batch is
-// still in flight.
-const gpuStagingRegions = 2
+// still in flight. With four, the batch it comes back to was submitted
+// three batches earlier, which absorbs batches whose device time runs
+// long (uneven work, a device clocked down between bursts, submission
+// latency); a walker waiting on the device holds the CPUs at their
+// line barriers.
+const gpuStagingRegions = 4
 
 // gpuStoreVRAMPages and gpuStoreCRAMPages are the slots of a region's
 // page stores. A region takes a row's pages only while it can still
@@ -108,6 +112,20 @@ type gpuStaging struct {
 	vdp1Copy        hostgpu.Buffer
 	copyRows        int
 	lines           []gpuVDP1Line
+
+	// retired is the shared buffers the renderer replaced while the
+	// region's submission still binds them (activateMesh), released
+	// after the wait on that submission (advanceStaging).
+	retired []hostgpu.Buffer
+
+	// The enhanced core's side resolve inputs (mesh transparency): the
+	// mesh-op table of the region's ops, with whether a bit of it is
+	// set, and the side resolve params, a row per line record, the row
+	// of a round's first record (draw.SideResolveParams).
+	meshOps     hostgpu.Buffer
+	meshOpsView *compute.MeshOps
+	meshOpsSet  bool
+	resolve     hostgpu.Buffer
 }
 
 // gpuRenderer renders the frame on the host GPU in batches of rows
@@ -149,6 +167,52 @@ type gpuRenderer struct {
 	pool        hostgpu.Buffer
 	fragmentCap uint32
 	stampsStale bool
+
+	// stampsDoubled is set when the stamps hold the mesh stamps in
+	// their upper half, which mesh transparency's activation allocates
+	// (sampleFactor). meshStampsClean is set when the mesh stamps are
+	// known to be zero: cleared and not raised since, so the clear of
+	// a stale round covers the order stamps alone.
+	stampsDoubled   bool
+	meshStampsClean bool
+
+	// pairFrom is the pair halves mesh transparency's activation
+	// replaced (activateMesh), which the next submission copies into
+	// both halves of their replacements ahead of everything else; nil
+	// when no copy is pending.
+	pairFrom [2]hostgpu.Buffer
+
+	// The second composite, allocated by the enhanced core when it opens
+	// with mesh transparency on: rowFlags holds the records' values
+	// (compute.RowFlags), and rowFlagStage the host's copy of them, which
+	// a batch copies in ahead of its layer spans, rowFlagView its view;
+	// sideRecs holds the second composite's params of the slots whose
+	// record can reach the VDP1's side samples (sideParams), sideView its
+	// view; and sideSlot is whether each slot's record can
+	// (VDP2.sideCells), which splits the second composite's runs. cells
+	// holds the records' side cells (compute.SideCells), which a batch
+	// copies in from cellStage, the host's copy holding each record's
+	// VDP1 cells, ahead of its layer spans, cellView its view.
+	rowFlags     hostgpu.Buffer
+	rowFlagStage hostgpu.Buffer
+	rowFlagView  []uint32
+	sideRecs     hostgpu.Buffer
+	sideView     []screen.CompositeParams
+	sideSlot     []bool
+	cells        hostgpu.Buffer
+	cellStage    hostgpu.Buffer
+	cellView     []uint32
+
+	// The builder (screen.BuildSideSpan): layerFlags holds each layer's
+	// checker flags (compute.LayerFlags), buildRecs the builder params by
+	// row slot (sideBuildParams), buildView its view, and checkSlot is
+	// whether each slot's record checked a layer, which decides whether
+	// a segment dispatches the builder and which slots without the VDP1
+	// decision take the second composite's runs.
+	layerFlags [layerCount]hostgpu.Buffer
+	buildRecs  hostgpu.Buffer
+	buildView  []screen.SideBuildParams
+	checkSlot  []bool
 
 	// vram and cram are the device copies of VDP2 VRAM and CRAM, kept
 	// across frames and advanced by the bands' page copies; rows the
@@ -215,11 +279,21 @@ type gpuRenderer struct {
 	// maxRowSlots + k. fbPixels is the native pixels of the largest
 	// VDP1 frame buffer mode an op has drawn in, at their finest
 	// addressing, which with the shift sizes the order stamps.
+	// meshSide and meshChecker are mesh transparency as the renderer
+	// opened with it, on the enhanced core alone: meshSide with either
+	// part on, when the second composite's buffers are allocated (the
+	// row flags, the side cells, and the side and builder params) and
+	// its inputs staged and encoded; meshChecker with the VDP2 part on,
+	// when the layer flags are allocated and the checker entries and
+	// the builder are dispatched. grow allocates by them and every use
+	// of those buffers tests them.
 	batchRows   int
 	shift       uint32
 	maxRowSlots int
 	rowSlots    int
 	enhanced    bool
+	meshSide    bool
+	meshChecker bool
 	subRows     []lineRecord
 	fbPixels    int
 
@@ -297,6 +371,8 @@ func newGPURenderer(v *VDP2, v1 *VDP1, prog *hostgpu.Program, batchRows int, enh
 		batchRows:   min(max(batchRows, 1), rowRecordMax),
 		shift:       v.enhance.cfg.shift,
 		enhanced:    enhanced,
+		meshSide:    enhanced && v.enhance.cfg.mesh(),
+		meshChecker: enhanced && v.enhance.cfg.meshVDP2,
 		maxRowSlots: v.maxRowSlots(),
 		rowSlots:    v.rowSlots(),
 		fbPixels:    v1.fbWidth() * v1.fbHeight(),
@@ -338,6 +414,10 @@ func newGPURenderer(v *VDP2, v1 *VDP1, prog *hostgpu.Program, batchRows int, enh
 		buffer(&s.fbMasks, compute.MaskStoreWords*4, hostgpu.BufferUpload)
 		buffer(&s.fbTable, compute.PageTableWords*4, hostgpu.BufferUpload)
 		buffer(&s.vdp1Copy, gpuVDP1CopyKinds*gpuVDP1Records*int(unsafe.Sizeof(draw.PageCopyParams{})), hostgpu.BufferUpload)
+		if enhanced {
+			buffer(&s.meshOps, compute.MeshOpsWords*4, hostgpu.BufferUpload)
+			buffer(&s.resolve, gpuVDP1Records*int(unsafe.Sizeof(draw.SideResolveParams{})), hostgpu.BufferUpload)
+		}
 	}
 	if err == nil {
 		err = g.grow()
@@ -363,6 +443,9 @@ func newGPURenderer(v *VDP2, v1 *VDP1, prog *hostgpu.Program, batchRows int, enh
 		s.fbPages = unsafe.Slice((*uint32)(unsafe.Pointer(&s.fbTable.Bytes()[0])), compute.PageTableWords)
 		s.copyRows = gpuVDP1CopyKinds * gpuVDP1Records
 		s.lines = make([]gpuVDP1Line, 0, gpuVDP1Records)
+		if enhanced {
+			s.meshOpsView = (*compute.MeshOps)(unsafe.Pointer(&s.meshOps.Bytes()[0]))
+		}
 		s.recLo, s.recHi = ^uint32(0), 0
 		if err := g.growVDP1(s, vdp1OpCapacity, len(v1.lineRecords)); err != nil {
 			g.close()
@@ -453,7 +536,7 @@ type gpuGrowth struct {
 // rebuilt.
 func (g *gpuRenderer) grow() error {
 	v := g.vdp2
-	s := bufferSizes(g.shift, gpuStagingRegions*g.batchRows*g.maxRowSlots, v.frame.width, v.DisplayHeight(), g.fbPixels, v.rowFactor())
+	s := bufferSizes(g.shift, gpuStagingRegions*g.batchRows*g.maxRowSlots, v.frame.width, v.DisplayHeight(), g.fbPixels, v.rowFactor(), v.sampleFactor())
 	var record lineRecord
 	want := []gpuGrowth{
 		{&g.rows, s.rowRecords * int(unsafe.Sizeof(record)), hostgpu.BufferUpload},
@@ -472,6 +555,28 @@ func (g *gpuRenderer) grow() error {
 	}
 	for i := range g.vdp1FB {
 		want = append(want, gpuGrowth{&g.vdp1FB[i], s.pairBytes, hostgpu.BufferWorking})
+	}
+	if g.meshSide {
+		// The second composite's buffers serve both parts. The builder
+		// params are written for every slot (sideRows), but only the
+		// VDP2 part dispatches the builder and the checker entries, the
+		// only users of the layer flags.
+		rowFlags := pow2(s.rowRecords>>g.shift) * 4
+		cells := pow2(s.rowRecords>>g.shift*int(screen.SideCellCols(int32(v.frame.width)))) * 4
+		want = append(want,
+			gpuGrowth{&g.rowFlags, rowFlags, hostgpu.BufferWorking},
+			gpuGrowth{&g.rowFlagStage, rowFlags, hostgpu.BufferUpload},
+			gpuGrowth{&g.cells, cells, hostgpu.BufferWorking},
+			gpuGrowth{&g.cellStage, cells, hostgpu.BufferUpload},
+			gpuGrowth{&g.sideRecs, s.rowRecords * int(unsafe.Sizeof(screen.CompositeParams{})), hostgpu.BufferUpload},
+			gpuGrowth{&g.buildRecs, s.rowRecords * int(unsafe.Sizeof(screen.SideBuildParams{})), hostgpu.BufferUpload},
+		)
+		if g.meshChecker {
+			flags := max(pow2(s.rowRecords>>g.shift*v.frame.width), 4)
+			for i := range g.layerFlags {
+				want = append(want, gpuGrowth{&g.layerFlags[i], flags, hostgpu.BufferWorking})
+			}
+		}
 	}
 	waited := false
 	for _, w := range want {
@@ -499,12 +604,24 @@ func (g *gpuRenderer) grow() error {
 			g.blankWords = s.framebufferWords
 		case &g.stamps:
 			g.stampsStale = true
+			g.stampsDoubled = v.sampleFactor() == 2
+			g.meshStampsClean = false
 		}
 	}
 	g.fragmentCap = draw.FragmentCap(uint32(g.pool.Size() / 4))
 	g.rowView = unsafe.Slice((*lineRecord)(unsafe.Pointer(&g.rows.Bytes()[0])), len(g.rows.Bytes())/int(unsafe.Sizeof(record)))
 	g.extView = compute.Layer(unsafe.Slice((*uint32)(unsafe.Pointer(&g.extStage.Bytes()[0])), len(g.extStage.Bytes())/4))
 	g.copyView = unsafe.Slice((*screen.CopyParams)(unsafe.Pointer(&g.copyParams.Bytes()[0])), len(g.copyParams.Bytes())/int(unsafe.Sizeof(screen.CopyParams{})))
+	if g.meshSide {
+		g.rowFlagView = unsafe.Slice((*uint32)(unsafe.Pointer(&g.rowFlagStage.Bytes()[0])), len(g.rowFlagStage.Bytes())/4)
+		g.cellView = unsafe.Slice((*uint32)(unsafe.Pointer(&g.cellStage.Bytes()[0])), len(g.cellStage.Bytes())/4)
+		g.sideView = unsafe.Slice((*screen.CompositeParams)(unsafe.Pointer(&g.sideRecs.Bytes()[0])), len(g.sideRecs.Bytes())/int(unsafe.Sizeof(screen.CompositeParams{})))
+		g.buildView = unsafe.Slice((*screen.SideBuildParams)(unsafe.Pointer(&g.buildRecs.Bytes()[0])), len(g.buildRecs.Bytes())/int(unsafe.Sizeof(screen.SideBuildParams{})))
+		if len(g.sideSlot) < len(g.sideView) {
+			g.sideSlot = make([]bool, len(g.sideView))
+			g.checkSlot = make([]bool, len(g.sideView))
+		}
+	}
 	return nil
 }
 
@@ -604,6 +721,10 @@ func (g *gpuRenderer) resetStaging(i int) {
 	s.vdp1Slots, s.opSlots, s.lines = 0, [2]int{}, s.lines[:0]
 	s.fbSlots = 0
 	s.recLo, s.recHi = ^uint32(0), 0
+	if s.meshOpsSet {
+		clear(s.meshOpsView[:])
+		s.meshOpsSet = false
+	}
 	s.extRows = s.extRows[:0]
 	for rbg := range s.lineColorSlots {
 		s.lineColorSlots[rbg] = s.lineColorSlots[rbg][:0]
@@ -749,7 +870,7 @@ func (g *gpuRenderer) submitBatch() {
 	}
 	lines := v.rows.lines
 	mode, active := gpuModeFrom(lines, a, b)
-	if !active && len(s.bands) == 0 && len(s.lines) == 0 {
+	if !active && len(s.bands) == 0 && len(s.lines) == 0 && g.pairFrom[0] == nil {
 		return
 	}
 	if s.recHi > s.recLo {
@@ -762,6 +883,16 @@ func (g *gpuRenderer) submitBatch() {
 	// region's fixed range, so a run's rows are consecutive slots.
 	base := g.cur * g.batchRows
 	region := base * g.maxRowSlots
+	// The half the frame's composite binds, whose side samples a row's
+	// record can reach (VDP2.sideCells).
+	sideHalf, half := -1, uint32(0)
+	if g.meshSide {
+		for h, fb := range g.vdp1FB {
+			if fb == g.spriteBind {
+				sideHalf, half = h, uint32(fb.Size()/2)
+			}
+		}
+	}
 	for y := a; y < b; y++ {
 		src := lines[y : y+1]
 		if g.enhanced {
@@ -773,6 +904,10 @@ func (g *gpuRenderer) submitBatch() {
 			g.rowView[slot+k] = src[k]
 			placeRowFrom(&g.rowView[slot+k], &src[k], int32(slot+k))
 			g.gpuRowInputs(s, &lines[y], slot+k, y, k&(1<<g.shift-1))
+		}
+		if g.meshSide {
+			// A line BeginLine found inactive has no spans.
+			g.sideRows(src, slot, sideHalf, half, lines[y].NSpans != 0)
 		}
 	}
 	if g.failure != nil {
@@ -786,7 +921,28 @@ func (g *gpuRenderer) submitBatch() {
 		g.advanceStaging()
 		return
 	}
-	if g.encodeInputs(cmds, s) {
+	if g.pairFrom[0] != nil {
+		for h, old := range g.pairFrom {
+			n := old.Size()
+			cmds.Copy(g.vdp1FB[h], 0, old, 0, n)
+			cmds.Copy(g.vdp1FB[h], n, old, 0, n)
+		}
+		g.pairFrom = [2]hostgpu.Buffer{}
+		cmds.Barrier()
+	}
+	inputs := g.encodeInputs(cmds, s)
+	if g.meshSide && b > a {
+		// The batch's row flags and side cells as the host staged them,
+		// ahead of the layer spans and their checker entries, which
+		// raise them for the records and cells with a checker, a word
+		// per record for the row flags and a record row for the cells.
+		first, n := region>>g.shift, (b-a)*g.rowSlots>>g.shift
+		cmds.Copy(g.rowFlags, first*4, g.rowFlagStage, first*4, n*4)
+		cols := int(screen.SideCellCols(int32(v.frame.width)))
+		cmds.Copy(g.cells, first*cols*4, g.cellStage, first*cols*4, n*cols*4)
+		inputs = true
+	}
+	if inputs {
 		cmds.Barrier()
 	}
 	g.encodeVDP1(cmds, s)
@@ -826,6 +982,38 @@ func (g *gpuRenderer) submitBatch() {
 	s.sub = cmds.Commit()
 	g.sub = s.sub
 	g.advanceStaging()
+}
+
+// sideRows stages the second composite inputs of a row's records src,
+// placed at the slots from slot: each record's side cells and value,
+// the union of its N sub-rows' VDP1 decisions (VDP2.sideCells) against
+// half sideHalf of the pair (-1 for none), whose side samples start
+// half bytes into its buffer, into the side cells' and the row flags'
+// host copies; for a record that can reach them the second composite's
+// params of each of its slots (sideParams) and sideSlot, which splits
+// the runs; and each slot's builder params from the record's first
+// sub-row (sideBuildParams) and checkSlot. The records of an inactive
+// line (active false) are left from an earlier line, since only an
+// active line derives its records, so each record's cells and row flag
+// are cleared and none of its slots takes the second composite or the
+// builder.
+func (g *gpuRenderer) sideRows(src []lineRecord, slot, sideHalf int, half uint32, active bool) {
+	n := 1 << g.shift
+	width := int32(g.vdp2.frame.width)
+	for k0 := 0; k0 < len(src); k0 += n {
+		k1 := min(k0+n, len(src))
+		reach := g.vdp2.sideCells(g.cellView, g.rowFlagView, (slot+k0)>>g.shift, src[k0:k1], uint32(max(sideHalf, 0)), active && sideHalf >= 0)
+		for k := k0; k < k1; k++ {
+			g.sideSlot[slot+k] = reach
+			if reach {
+				sideParams(&g.sideView[slot+k], &src[k], half, int32(slot+k))
+			}
+			// Every slot's builder params are written, since the builder's
+			// dispatch covers the segment's every slot.
+			checked := sideBuildParams(&g.buildView[slot+k], &src[k0], int32(slot+k), g.shift, width)
+			g.checkSlot[slot+k] = active && checked && hasComposite(&src[k])
+		}
+	}
 }
 
 // gpuRowInputs stages the inputs row y's chain names that no span
@@ -906,13 +1094,22 @@ func (g *gpuRenderer) encodeInputs(cmds hostgpu.Commands, s *gpuStaging) bool {
 }
 
 // advanceStaging moves filling to the next region, waiting for the
-// submission that last read it, and empties it.
+// submission that last read it, and empties it. The buffers retired to
+// the region are released once that wait has returned: every
+// submission that bound them was committed at or before the region's,
+// and submissions complete in order. Without a submission or after a
+// failed wait they stay held, and close releases them.
 func (g *gpuRenderer) advanceStaging() {
 	g.cur = (g.cur + 1) % gpuStagingRegions
 	s := &g.staging[g.cur]
 	if s.sub != 0 {
 		if err := g.prog.Device.Wait(s.sub); err != nil {
 			g.failure = err
+		} else {
+			for _, b := range s.retired {
+				g.releaseBuffer(b)
+			}
+			s.retired = s.retired[:0]
 		}
 	}
 	g.resetStaging(g.cur)
@@ -1049,13 +1246,91 @@ func (g *gpuRenderer) encodeRows(cmds hostgpu.Commands, lines []lineRecord, a, b
 		cmds.Barrier()
 	}
 	stage(gpuStageComposite)
+	if g.meshSide {
+		g.encodeSide(cmds, slot, (b-a)*g.rowSlots)
+	}
+}
+
+// encodeSide encodes the second composite of the n row slots from
+// first after the first composites the caller encoded. A slot can take
+// it only when its record can reach the VDP1's side samples (sideSlot)
+// or checked a layer for checkers (checkSlot), so a segment with
+// neither encodes nothing. Otherwise: a barrier; with a checked slot
+// the builder over every slot, which does nothing for a slot whose
+// record's row flag is not 2, a whole row per thread, and a barrier;
+// then screen.CompositeSideSpan over each run of consecutive slots of
+// either kind, a slot's params its sideRecs row when it has the VDP1
+// decision and its own record's composite params otherwise.
+func (g *gpuRenderer) encodeSide(cmds hostgpu.Commands, first, n int) {
+	build, side := false, false
+	for s := first; s < first+n; s++ {
+		build = build || g.checkSlot[s]
+		side = side || g.sideSlot[s] || g.checkSlot[s]
+	}
+	if !side {
+		return
+	}
+	cmds.Barrier()
+	width := uint32(g.width)
+	if build && g.meshChecker {
+		stride := uint32(unsafe.Sizeof(screen.SideBuildParams{}))
+		buffers := g.bind(
+			g.layers[0], g.layers[1], g.layers[2], g.layers[3], g.layers[4], g.layers[5],
+			g.layerFlags[0], g.layerFlags[1], g.layerFlags[2], g.layerFlags[3], g.layerFlags[4], g.layerFlags[5],
+			g.rowFlags, g.buildRecs,
+		)
+		rec := hostgpu.Dispatch{
+			BoundX:       width,
+			BoundY:       uint32(n),
+			ParamsOffset: uint32(first) * stride,
+			ParamsStride: stride,
+			Segment:      width,
+		}
+		g.dispatch(cmds, entryBuildSide, buffers, rec, [2]int{1, n})
+		cmds.Barrier()
+	}
+	sprite := g.spriteBind
+	if sprite == nil {
+		sprite = g.vdp1FB[0]
+	}
+	var record lineRecord
+	for s := first; s < first+n; {
+		if !g.sideSlot[s] && !g.checkSlot[s] {
+			s++
+			continue
+		}
+		vdp1 := g.sideSlot[s]
+		e := s + 1
+		for e < first+n && g.sideSlot[e] == vdp1 && (vdp1 || g.checkSlot[e]) {
+			e++
+		}
+		params, stride, offset := g.sideRecs, uint32(unsafe.Sizeof(screen.CompositeParams{})), uint32(0)
+		if !vdp1 {
+			params, stride, offset = g.rows, uint32(unsafe.Sizeof(record)), uint32(unsafe.Offsetof(record.Comp))
+		}
+		buffers := g.bind(
+			g.layers[0], g.layers[1], g.layers[2], g.layers[3], g.layers[4], g.layers[5],
+			g.lineColor[0], g.lineColor[1], sprite, g.palette, g.vram, g.deviceFramebuffer, g.rowFlags, g.cells, params,
+		)
+		rec := hostgpu.Dispatch{
+			BoundX:       width,
+			BoundY:       uint32(e - s),
+			ParamsOffset: uint32(s)*stride + offset,
+			ParamsStride: stride,
+			Segment:      screen.SideChunk,
+		}
+		g.dispatch(cmds, entryCompositeSide, buffers, rec, [2]int{(int(width) + screen.SideChunk - 1) / screen.SideChunk, e - s})
+		s = e
+	}
 }
 
 // encodeRun dispatches one run of rows whose records start at row slot
 // first + run.first * rowSlots, first being the slot of the rows'
 // first row, the run's derived records one dispatch row each. The
 // segment is the run's unit: a cell at the scale for a cell span, the
-// whole row for the gradation, one dot otherwise.
+// whole row for the gradation, one dot otherwise. A layer span's run
+// with a row that has checker detection on also dispatches the layer's
+// checker entry (encodeChecker).
 func (g *gpuRenderer) encodeRun(cmds hostgpu.Commands, run gpuRun, first int, width, stride uint32) {
 	var record lineRecord
 	rows := run.n * g.rowSlots
@@ -1098,6 +1373,58 @@ func (g *gpuRenderer) encodeRun(cmds hostgpu.Commands, run gpuRun, first int, wi
 	rec.ParamsOffset = uint32(offset) + uint32(first+run.first*g.rowSlots)*stride
 	seg := int(rec.Segment)
 	g.dispatch(cmds, run.entry, buffers, rec, [2]int{(int(width) + seg - 1) / seg, rows})
+	g.encodeChecker(cmds, run, first+run.first*g.rowSlots, rows, rec)
+}
+
+// checkerEntry is the checker entry of layer span entry entry, and
+// false for any other entry, by name, so the entries' order does not
+// matter.
+func checkerEntry(entry int) (int, bool) {
+	switch entry {
+	case entryNBGCell:
+		return entryCheckerNBGCell, true
+	case entryNBGBitmap:
+		return entryCheckerNBGBitmap, true
+	case entryRBGCell:
+		return entryCheckerRBGCell, true
+	case entryRBGBitmap:
+		return entryCheckerRBGBitmap, true
+	}
+	return 0, false
+}
+
+// encodeChecker dispatches the checker entry of a layer span's run of
+// rows rows from row slot slot, dispatched as span (its params offset
+// and stride), when the layer flags are allocated (meshChecker) and
+// some row of the run has detection on, a thread per word of
+// screen.CheckerWordDots native dots.
+func (g *gpuRenderer) encodeChecker(cmds hostgpu.Commands, run gpuRun, slot, rows int, span hostgpu.Dispatch) {
+	entry, ok := checkerEntry(run.entry)
+	if !g.meshChecker || !ok {
+		return
+	}
+	layer := run.layer
+	on := false
+	for s := slot; s < slot+rows && !on; s++ {
+		if layer < screen.LayerRBG0 {
+			on = g.rowView[s].NBG[layer].Screen.Checker
+		} else {
+			on = g.rowView[s].RBG[layer-screen.LayerRBG0].Screen.Checker
+		}
+	}
+	if !on {
+		return
+	}
+	var buffers []hostgpu.Buffer
+	if layer < screen.LayerRBG0 {
+		buffers = g.bind(g.vram, g.layerFlags[layer], g.rowFlags, g.cells, g.rows)
+	} else {
+		buffers = g.bind(g.vram, g.cram, g.lineColor[layer-screen.LayerRBG0], g.layerFlags[layer], g.rowFlags, g.cells, g.rows)
+	}
+	rec := span
+	rec.Segment = screen.CheckerWordDots << g.shift
+	seg := int(rec.Segment)
+	g.dispatch(cmds, entry, buffers, rec, [2]int{(int(rec.BoundX) + seg - 1) / seg, rows})
 }
 
 // dispatch encodes one entry point's pipeline.
@@ -1161,12 +1488,23 @@ func (g *gpuRenderer) endFrame() {
 	if g.sub == 0 {
 		return
 	}
-	if err := g.prog.Device.Wait(g.sub); err != nil {
+	err := g.prog.Device.Wait(g.sub)
+	if err != nil {
 		g.failure = err
 	}
 	g.sub = 0
 	for i := range g.staging {
-		g.staging[i].sub = 0
+		s := &g.staging[i]
+		s.sub = 0
+		// Every submission has completed, so the retired buffers are
+		// bound by none, unless they are the source of a pair copy
+		// not yet submitted.
+		if err == nil && g.pairFrom[0] == nil {
+			for _, b := range s.retired {
+				g.releaseBuffer(b)
+			}
+			s.retired = s.retired[:0]
+		}
 	}
 }
 

@@ -20,6 +20,14 @@ const (
 	PassWrite = 2
 )
 
+// The passes of an op drawn with side samples (mesh transparency,
+// PixelParams.Side): generate runs such an op in the side pass of the
+// pass it runs, each side pass PassStoreSide above its pass, so the
+// store pass's is PassStoreSide itself. Such an op's pass is never
+// PassStore, so the walk's store path, which tests for it, is not
+// entered.
+const PassStoreSide = 3
+
 // PixelParams is the per-command state of the pixel write: the color
 // calculation mode and draw mode bits, the clip rectangles, the
 // frame buffer geometry, and the pass. The caller resolves the frame
@@ -43,7 +51,9 @@ type PixelParams struct {
 	FBWidth    int32
 	FBHeight   int32  // rows of the frame buffer the op draws into
 	ScaleShift uint32 // log2 of the render scale N (N = 1 << ScaleShift), 0 at native: positions are in scaled dots, and the parities and the DIE row are taken on the native dot
-	Pass       uint32 // PassStore, PassTag, or PassWrite
+	Pass       uint32 // PassStore, PassTag, or PassWrite, or for an op drawn with side samples its side pass, the pass plus PassStoreSide
+	Side       uint32 // 1 for an op drawn with side samples (mesh transparency), whose frame buffer holds them in its upper half
+	SideMesh   uint32 // 1 for an op drawn with side samples that is a mesh, whose Mesh is then clear (putDotSide)
 }
 
 // YieldChunk is the dots a span function draws between checks of its
@@ -64,12 +74,13 @@ const UnboundedCycles = 0x7FFFFFFF
 // mesh, and on the drawn field's parity under double interlace. The
 // mesh and the parity are taken on the native dot, the position
 // shifted right by ScaleShift, so a sub-dot takes its block's
-// decision. The answer depends on the position and the params alone,
-// so a pixel's dots all share it. The checks are written to inline
-// into the per-dot store: the clip compares unsigned, so a negative
-// coordinate fails as a large one (the clip bounds are never
-// negative); mesh and the parity are masks, Mesh, DIE, and DILOdd
-// being 0 or 1.
+// decision. An op drawn with side samples has Mesh clear, so a mesh
+// draws every dot there (PixelParams.SideMesh). The answer depends on the
+// position and the params alone, so a pixel's dots all share it. The
+// checks are written to inline into the per-dot store: the clip
+// compares unsigned, so a negative coordinate fails as a large one
+// (the clip bounds are never negative); mesh and the parity are
+// masks, Mesh, DIE, and DILOdd being 0 or 1.
 func Admits(p *PixelParams, x, y int32) bool {
 	return uint32(x) <= uint32(p.ClipX) && uint32(y) <= uint32(p.ClipY) &&
 		(p.UserClip < 2 || userClipAdmits(p, x, y)) &&
@@ -158,7 +169,9 @@ func Combine(p *PixelParams, dst, pixel, gouraud uint32) uint32 {
 // and the store is a byte in an 8-bit frame buffer and a word
 // otherwise. The tag and write passes go through putDotKeyed with
 // the dot's draw order key (LineKey); the store pass reads neither
-// the key nor the round state.
+// the key nor the round state. An op drawn with side samples runs in
+// a side pass, so its dots go through putDotKeyed too, which hands
+// them to putDotSide.
 //
 // Under DIE=1 the game submits y in 0..2*height-1 (VDP1 manual Table
 // 1.2): the DIL parity filter discards the opposite parity and the
@@ -194,8 +207,13 @@ func PutDot(fb compute.VDP1FB, rs *compute.RoundState, p *PixelParams, x, y int3
 // in the write pass. For a replace-class dot the tag pass raises
 // the pixel's order stamp to the dot's key, and the write pass
 // stores the dot as the store pass would when the stamp holds its
-// key.
+// key. A dot of an op drawn with side samples, in any pass, goes to
+// putDotSide.
 func putDotKeyed(fb compute.VDP1FB, rs *compute.RoundState, p *PixelParams, x, y int32, pixel, gouraud, key uint32) {
+	if p.Pass >= PassStoreSide {
+		putDotSide(fb, rs, p, x, y, pixel, gouraud, key)
+		return
+	}
 	if !Admits(p, x, y) {
 		return
 	}

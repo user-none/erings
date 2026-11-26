@@ -9,6 +9,40 @@ import (
 	"github.com/user-none/erings/core/compute"
 )
 
+// TestNBGPatternAddr holds the pattern name address the cell span and
+// the checker detection share to the map's layout: planes A to D left to
+// right then top to bottom, each from its own map register, pages in a
+// plane, cells in a page, the map of 2 by 2 planes repeating. It covers
+// 1x1 and 2x2 characters, one- and two-word pattern names, one and two
+// pages each way, and cells past the map.
+func TestNBGPatternAddr(t *testing.T) {
+	vram := new(compute.VDP2VRAM)
+	for _, big := range []bool{false, true} {
+		for _, word1 := range []bool{false, true} {
+			for pages := range 4 {
+				p := NBGParams{Width: 320, PlanePagesH: int32(1 + pages&1), PlanePagesV: int32(1 + pages>>1), MapOffset: 1, MapRegs: [4]uint32{5, 9, 17, 33}}
+				p.Screen.Char2x2, p.Screen.PNWord1 = big, word1
+				ResolveNBGLine(vram, &p)
+				s := &p.Screen
+				mapH, mapV := 2*p.PlaneCellsH, 2*p.PlaneCellsV
+				for cy := range 2 * mapV {
+					for cx := range 2 * mapH {
+						x, y := cx%mapH, cy%mapV
+						plane := (y/p.PlaneCellsV)*2 + x/p.PlaneCellsH
+						inX, inY := x%p.PlaneCellsH, y%p.PlaneCellsV
+						page := (inY/s.MapDim)*p.PlanePagesH + inX/s.MapDim
+						cell := (inY%s.MapDim)*s.MapDim + inX%s.MapDim
+						want := (p.MapRegs[plane]&0x3F|p.MapOffset<<6)*s.PageBoundary + uint32(page)*s.PageBoundary + uint32(cell)*s.EntrySize
+						if got := nbgPatternAddr(&p, cx, cy); got != want {
+							t.Fatalf("2x2 %v one word %v pages %dx%d cell (%d, %d): %#x, want %#x", big, word1, p.PlanePagesH, p.PlanePagesV, cx, cy, got, want)
+						}
+					}
+				}
+			}
+		}
+	}
+}
+
 // TestResolveNBGLineScaled checks the row values at scale: the row's
 // scroll X and source Y are the native values carried at the scale
 // shift more fraction bits, and sub-row k of the native row advances

@@ -258,9 +258,7 @@ func rbgDot(vram *compute.VDP2VRAM, cram *compute.CRAM, lcb compute.LineColor, p
 // rotation scroll screen into the layer buffer, writing coefficient
 // line color data into lcb. Entry point.
 func RBGCellSpan(vram *compute.VDP2VRAM, cram *compute.CRAM, pal *compute.Palette, out compute.Layer, lcb compute.LineColor, p *RBGParams, x0, x1 int32) {
-	entrySize := p.Screen.EntrySize
-	charPx, mapDim := p.Screen.CharPx, p.Screen.MapDim
-	pageBoundary := p.Screen.PageBoundary
+	charPx := p.Screen.CharPx
 	row := uint32(p.Y * p.Width)
 	cramMode, cramOffset, transpOff := p.Screen.CRAMMode, p.Screen.CRAMOffset, p.Screen.TranspOff
 	plain, plainBase := p.Screen.Plain, p.Screen.PlainBase
@@ -281,7 +279,6 @@ func RBGCellSpan(vram *compute.VDP2VRAM, cram *compute.CRAM, pal *compute.Palett
 		// The selected parameter set's fields, read once per dot.
 		rp := sel & 1
 		totalPixH, totalPixV := p.Param[rp].TotalPixH, p.Param[rp].TotalPixV
-		planeCellsH, planeCellsV := p.Param[rp].PlaneCellsH, p.Param[rp].PlaneCellsV
 		// Screen-over (Plane Size Register RxOVR): mode 3 sets the
 		// display area to screenOverArea dots on each axis regardless
 		// of the plane size, transparent past it; the other modes act
@@ -316,6 +313,8 @@ func RBGCellSpan(vram *compute.VDP2VRAM, cram *compute.CRAM, pal *compute.Palett
 			charNum, palette, hflip, vflip, specialPri, specialCC = patternName1(&p.Screen, p.Param[pages].OVPNR)
 			dotX, dotY = (x>>p.Screen.ScaleShift)%charPx, p.DispY%charPx
 		} else {
+			planeCellsH, planeCellsV := p.Param[rp].PlaneCellsH, p.Param[rp].PlaneCellsV
+			mapDim := p.Screen.MapDim
 			cellX := mapX / charPx
 			cellY := mapY / charPx
 			dotX = mapX & (charPx - 1)
@@ -331,7 +330,7 @@ func RBGCellSpan(vram *compute.VDP2VRAM, cram *compute.CRAM, pal *compute.Palett
 			pageCellY := localCellY % mapDim
 			combined := p.Param[rp].MapRegs[planeIdx&15]&0x3F | p.Param[rp].MapOffset<<6
 			pagesH := p.Param[pages].PlanePagesH
-			addr := combined*pageBoundary + uint32(pageY*pagesH+pageX)*pageBoundary + uint32(pageCellY*mapDim+pageCellX)*entrySize
+			addr := combined*p.Screen.PageBoundary + uint32(pageY*pagesH+pageX)*p.Screen.PageBoundary + uint32(pageCellY*mapDim+pageCellX)*p.Screen.EntrySize
 			if p.Screen.PNWord1 {
 				charNum, palette, hflip, vflip, specialPri, specialCC = patternName1(&p.Screen, uint32(vram.U16BE(addr)))
 			} else {
@@ -355,7 +354,7 @@ func RBGCellSpan(vram *compute.VDP2VRAM, cram *compute.CRAM, pal *compute.Palett
 			rgb, transp, cramCC = PaletteDot(pal, cramMode, idx, 0, cramOffset, 2, transpOff)
 		case 3:
 			raw := CellDot16(vram, cellAddr, dx, dy)
-			if raw&0x8000 == 0 && !transpOff {
+			if rgb15Transparent(raw, transpOff) {
 				transp = true
 			} else {
 				rgb = RGB555To888(raw)
@@ -363,7 +362,7 @@ func RBGCellSpan(vram *compute.VDP2VRAM, cram *compute.CRAM, pal *compute.Palett
 		case 4:
 			var opaque bool
 			rgb, opaque = CellDot32(vram, cellAddr, dx, dy)
-			transp = !opaque && !transpOff
+			transp = rgb24Transparent(opaque, transpOff)
 		}
 		if plain {
 			out[row+uint32(x)] = plainPixel(plainBase, rgb, transp)
@@ -428,7 +427,7 @@ func RBGBitmapSpan(vram *compute.VDP2VRAM, cram *compute.CRAM, pal *compute.Pale
 			rgb, transp, cramCC = PaletteDot(pal, cramMode, idx, 0, cramOffset, 2, transpOff)
 		case 3:
 			raw := BitmapDot16(vram, base, dot)
-			if raw&0x8000 == 0 && !transpOff {
+			if rgb15Transparent(raw, transpOff) {
 				transp = true
 			} else {
 				rgb = RGB555To888(raw)
@@ -436,7 +435,7 @@ func RBGBitmapSpan(vram *compute.VDP2VRAM, cram *compute.CRAM, pal *compute.Pale
 		case 4:
 			var opaque bool
 			rgb, opaque = BitmapDot32(vram, base, dot)
-			transp = !opaque && !transpOff
+			transp = rgb24Transparent(opaque, transpOff)
 		}
 		if plain {
 			out[row+uint32(x)] = plainPixel(plainBase, rgb, transp)

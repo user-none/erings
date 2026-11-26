@@ -37,11 +37,18 @@ const (
 	entryPalette
 	entryCopyVRAM
 	entryCopyCRAM
+	entryCompositeSide
+	entryBuildSide
+	entryCheckerNBGCell
+	entryCheckerNBGBitmap
+	entryCheckerRBGCell
+	entryCheckerRBGBitmap
 	entryGenerateTag
 	entryGenerateWrite
 	entryClearStamps
 	entryClearLists
 	entryResolve
+	entryResolveSide
 	entryCopyVDP1
 	entryCopyFB
 	entryCount
@@ -64,22 +71,29 @@ const (
 // ordering. TestEntryNames holds each row against its function and
 // the whole set against what the compute packages declare.
 var entryNames = [entryCount]string{
-	entryNBGCell:       "NBGCellSpan",
-	entryNBGBitmap:     "NBGBitmapSpan",
-	entryRBGCell:       "RBGCellSpan",
-	entryRBGBitmap:     "RBGBitmapSpan",
-	entryGradation:     "GradationSpan",
-	entryComposite:     "CompositeSpan",
-	entryPalette:       "BuildPalette",
-	entryCopyVRAM:      "CopyVRAMPages",
-	entryCopyCRAM:      "CopyCRAMPages",
-	entryGenerateTag:   "GenerateTag",
-	entryGenerateWrite: "GenerateWrite",
-	entryClearStamps:   "ClearStamps",
-	entryClearLists:    "ClearLists",
-	entryResolve:       "Resolve",
-	entryCopyVDP1:      "CopyVDP1Pages",
-	entryCopyFB:        "CopyFBPages",
+	entryNBGCell:          "NBGCellSpan",
+	entryNBGBitmap:        "NBGBitmapSpan",
+	entryRBGCell:          "RBGCellSpan",
+	entryRBGBitmap:        "RBGBitmapSpan",
+	entryGradation:        "GradationSpan",
+	entryComposite:        "CompositeSpan",
+	entryPalette:          "BuildPalette",
+	entryCopyVRAM:         "CopyVRAMPages",
+	entryCopyCRAM:         "CopyCRAMPages",
+	entryCompositeSide:    "CompositeSideSpan",
+	entryBuildSide:        "BuildSideSpan",
+	entryCheckerNBGCell:   "CheckerNBGCell",
+	entryCheckerNBGBitmap: "CheckerNBGBitmap",
+	entryCheckerRBGCell:   "CheckerRBGCell",
+	entryCheckerRBGBitmap: "CheckerRBGBitmap",
+	entryGenerateTag:      "GenerateTag",
+	entryGenerateWrite:    "GenerateWrite",
+	entryClearStamps:      "ClearStamps",
+	entryClearLists:       "ClearLists",
+	entryResolve:          "Resolve",
+	entryResolveSide:      "ResolveSide",
+	entryCopyVDP1:         "CopyVDP1Pages",
+	entryCopyFB:           "CopyFBPages",
 }
 
 // layerCount is the layer buffers a chain's spans write and the

@@ -20,7 +20,7 @@ import (
 // the draw, at the sizes bufferSizes gives for the frame buffer mode
 // with the most pixels at their finest addressing, one per byte.
 func newRoundState() *compute.RoundState {
-	s := bufferSizes(0, 0, 0, 0, compute.VDP1FBSize, 1)
+	s := bufferSizes(0, 0, 0, 0, compute.VDP1FBSize, 1, 1)
 	return &compute.RoundState{
 		Stamps: make(compute.OrderStamps, s.stamps),
 		Heads:  make(compute.FragmentHeads, s.heads),
@@ -48,6 +48,8 @@ type execDevice struct {
 	threads   int            // a fixed group width, or zero
 	widths    map[uint32]int // the op draws run at each group width
 	composite hostgpu.Buffer // the sprite input the last composite bound
+	clears    []uint32       // the words each ClearStamps dispatch cleared, in run order
+	runs      map[string]int // the dispatches run, by entry point
 }
 
 // execCall is one encoded command: a dispatch of pipe over bufs with
@@ -71,9 +73,13 @@ type execCommands struct {
 	calls []execCall
 }
 
+// execBuffer is an execDevice buffer. A released buffer keeps its
+// memory, and a command that runs over it panics, so a buffer
+// released while a submission still binds it shows as a failure.
 type execBuffer struct {
-	data []byte
-	kind hostgpu.BufferKind
+	data     []byte
+	kind     hostgpu.BufferKind
+	released bool
 }
 
 func (b *execBuffer) Bytes() []byte {
@@ -84,7 +90,7 @@ func (b *execBuffer) Bytes() []byte {
 }
 func (b *execBuffer) Size() int                { return len(b.data) }
 func (b *execBuffer) Kind() hostgpu.BufferKind { return b.kind }
-func (b *execBuffer) Release()                 {}
+func (b *execBuffer) Release()                 { b.released = true }
 
 // execPoison is the byte an execDevice working buffer starts filled
 // with, the word 0xA5A5A5A5.
@@ -189,6 +195,11 @@ func (c *execCommands) Commit() hostgpu.Submission {
 // thread over its segment of each row, the params row of a span
 // entry's row at the params offset plus the row times the stride.
 func (d *execDevice) run(c execCall) {
+	for _, b := range c.bufs {
+		if b.(*execBuffer).released {
+			panic("execDevice: a command runs over a released buffer")
+		}
+	}
 	if c.copy {
 		copy(execData(c.bufs[0])[c.dstOff:c.dstOff+c.n], execData(c.bufs[1])[c.srcOff:c.srcOff+c.n])
 		return
@@ -200,6 +211,10 @@ func (d *execDevice) run(c execCall) {
 		}
 		return
 	}
+	if d.runs == nil {
+		d.runs = make(map[string]int)
+	}
+	d.runs[d.pipes[c.pipe]]++
 	words := func(b hostgpu.Buffer) []uint32 {
 		data := execData(b)
 		return unsafe.Slice((*uint32)(unsafe.Pointer(&data[0])), len(data)/4)
@@ -238,6 +253,7 @@ func (d *execDevice) run(c execCall) {
 		for i := uint32(0); i < c.rec.BoundX; i++ {
 			draw.ClearStamps(rs, i)
 		}
+		d.clears = append(d.clears, c.rec.BoundX)
 	case "ClearLists":
 		rs := roundState(0)
 		for i := uint32(0); i < c.rec.BoundX; i++ {
@@ -248,6 +264,14 @@ func (d *execDevice) run(c execCall) {
 		rs := roundState(1)
 		for i := uint32(0); i < c.rec.BoundX; i++ {
 			draw.Resolve(fb, rs, i)
+		}
+	case "ResolveSide":
+		fb := compute.VDP1FB(execData(c.bufs[0]))
+		rs := roundState(1)
+		meshOps := (*compute.MeshOps)(words(c.bufs[4]))
+		p := (*draw.SideResolveParams)(unsafe.Pointer(&execData(c.bufs[5])[c.rec.ParamsOffset]))
+		for i := uint32(0); i < c.rec.BoundX; i++ {
+			draw.ResolveSide(fb, rs, meshOps, p, i)
 		}
 	case "CopyVDP1Pages":
 		vram := (*compute.VDP1VRAM)(execData(c.bufs[0]))
@@ -287,7 +311,8 @@ func (d *execDevice) run(c execCall) {
 		for i := range c.rec.BoundX {
 			screen.CopyCRAMPages((*compute.CRAM)(execData(c.bufs[0])), &pages, p, i)
 		}
-	case "NBGCellSpan", "NBGBitmapSpan", "RBGCellSpan", "RBGBitmapSpan", "GradationSpan", "CompositeSpan":
+	case "NBGCellSpan", "NBGBitmapSpan", "RBGCellSpan", "RBGBitmapSpan", "GradationSpan", "CompositeSpan", "CompositeSideSpan", "BuildSideSpan",
+		"CheckerNBGCell", "CheckerNBGBitmap", "CheckerRBGCell", "CheckerRBGBitmap":
 		d.runSpans(c, words)
 	}
 }
@@ -318,6 +343,14 @@ func (d *execDevice) runSpans(c execCall, words func(hostgpu.Buffer) []uint32) {
 				screen.RBGCellSpan(vram(0), (*compute.CRAM)(execData(c.bufs[1])), pal(2), words(c.bufs[3]), execData(c.bufs[4]), (*screen.RBGParams)(params), x0, x1)
 			case "RBGBitmapSpan":
 				screen.RBGBitmapSpan(vram(0), (*compute.CRAM)(execData(c.bufs[1])), pal(2), words(c.bufs[3]), execData(c.bufs[4]), (*screen.RBGParams)(params), x0, x1)
+			case "CheckerNBGCell":
+				screen.CheckerNBGCell(vram(0), execData(c.bufs[1]), words(c.bufs[2]), words(c.bufs[3]), (*screen.NBGParams)(params), x0, x1)
+			case "CheckerNBGBitmap":
+				screen.CheckerNBGBitmap(vram(0), execData(c.bufs[1]), words(c.bufs[2]), words(c.bufs[3]), (*screen.NBGParams)(params), x0, x1)
+			case "CheckerRBGCell":
+				screen.CheckerRBGCell(vram(0), (*compute.CRAM)(execData(c.bufs[1])), execData(c.bufs[2]), execData(c.bufs[3]), words(c.bufs[4]), words(c.bufs[5]), (*screen.RBGParams)(params), x0, x1)
+			case "CheckerRBGBitmap":
+				screen.CheckerRBGBitmap(vram(0), (*compute.CRAM)(execData(c.bufs[1])), execData(c.bufs[2]), execData(c.bufs[3]), words(c.bufs[4]), words(c.bufs[5]), (*screen.RBGParams)(params), x0, x1)
 			case "GradationSpan":
 				var st screen.GradationState
 				screen.GradationSpan(words(c.bufs[0]), (*screen.GradationParams)(params), &st, x0, x1)
@@ -332,6 +365,26 @@ func (d *execDevice) runSpans(c execCall, words func(hostgpu.Buffer) []uint32) {
 				}
 				in.LineColors[0], in.LineColors[1] = execData(c.bufs[6]), execData(c.bufs[7])
 				screen.CompositeSpan(&in, words(c.bufs[11]), (*screen.CompositeParams)(params), x0, x1)
+			case "CompositeSideSpan":
+				in := screen.CompositeInputs{
+					Sprite:  execData(c.bufs[8]),
+					Palette: pal(9),
+					VRAM:    vram(10),
+				}
+				for i := range in.Layers {
+					in.Layers[i] = words(c.bufs[i])
+				}
+				in.LineColors[0], in.LineColors[1] = execData(c.bufs[6]), execData(c.bufs[7])
+				screen.CompositeSideSpan(&in, words(c.bufs[11]), words(c.bufs[12]), words(c.bufs[13]), (*screen.CompositeParams)(params), x0, x1)
+			case "BuildSideSpan":
+				var in screen.SideBuildInputs
+				for i := range in.Layers {
+					in.Layers[i] = words(c.bufs[i])
+					in.Flags[i] = execData(c.bufs[6+i])
+				}
+				in.RowFlags = words(c.bufs[12])
+				var st screen.SideBuildState
+				screen.BuildSideSpan(&in, (*screen.SideBuildParams)(params), &st, x0, x1)
 			}
 		}
 	}
@@ -954,7 +1007,7 @@ func TestGPUVDP1FrameNoAllocs(t *testing.T) {
 func TestRoundStateSizes(t *testing.T) {
 	for shift := uint32(0); shift <= 3; shift++ {
 		for _, px := range []int{512 * 256, 1024 * 256, 512 * 512} {
-			s := bufferSizes(shift, 0, 0, 0, px, 1)
+			s := bufferSizes(shift, 0, 0, 0, px, 1, 1)
 			for name, n := range map[string]int{"stamps": s.stamps, "heads": s.heads, "pool": s.pool} {
 				if n <= 0 || n&(n-1) != 0 {
 					t.Errorf("shift %d pixels %d: %s length %d is not a power of two", shift, px, name, n)
@@ -965,7 +1018,7 @@ func TestRoundStateSizes(t *testing.T) {
 			}
 		}
 	}
-	s := bufferSizes(0, 0, 0, 0, compute.VDP1FBSize, 1)
+	s := bufferSizes(0, 0, 0, 0, compute.VDP1FBSize, 1, 1)
 	if got, want := draw.FragmentCap(uint32(s.pool)), uint32(s.pool/draw.FragmentWords-1); got != want {
 		t.Errorf("fragment cap %d, want %d", got, want)
 	}

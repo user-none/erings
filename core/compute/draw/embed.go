@@ -14,11 +14,12 @@ import "embed"
 //
 //go:embed clip.go dda.go draw.go drawop.go erase.go generate.go
 //go:embed gouraud.go pixel.go quad.go records.go segment.go setup.go
-//go:embed sprite.go square.go texel.go
+//go:embed side.go sprite.go square.go texel.go
 var Source embed.FS
 
 // Entries names the package's entry points: the op draw's two
 // passes, the order stamp clear, the fragment list clear, the
-// fragment resolve, the VDP1 VRAM page copy, and the frame buffer
-// write copy. A renderer indexes them by name.
-var Entries = [...]string{"GenerateTag", "GenerateWrite", "ClearStamps", "ClearLists", "Resolve", "CopyVDP1Pages", "CopyFBPages"}
+// fragment resolve and its form for side samples, the VDP1 VRAM page
+// copy, and the frame buffer write copy. A renderer indexes them by
+// name.
+var Entries = [...]string{"GenerateTag", "GenerateWrite", "ClearStamps", "ClearLists", "Resolve", "ResolveSide", "CopyVDP1Pages", "CopyFBPages"}

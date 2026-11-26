@@ -35,6 +35,7 @@ type CompositeParams struct {
 	FBRow          int32  // output frame row
 	FieldBootstrap uint32 // row xor mask of the other field's row, also written (first LSMD3 frame): 0 off, 1 native, N at scale N
 	BackRGB        uint32 // back screen decoded color
+	ScaleShift     uint32 // log2 of the render scale N, 0 at native: the second composite's record row is Y >> ScaleShift (compute.SideCells)
 
 	// Enabled scroll layers in candidate order: the buffer index, the
 	// layer ID for windows and registers (0-3 NBG, 4 RBG0; RBG1 takes

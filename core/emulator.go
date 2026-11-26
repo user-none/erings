@@ -38,8 +38,9 @@ type Emulator struct {
 
 	// enhance is the enhancement configuration (enhance.go): the scale
 	// shift (SetUpscale), log2 of the scale N the frame renders at, 1
-	// to 4 for 2x, 4x, 8x, or 16x on both axes, and whether
-	// deinterlacing is on (SetDeinterlace). With every enhancement off
+	// to 4 for 2x, 4x, 8x, or 16x on both axes, whether deinterlacing
+	// is on (SetDeinterlace), and whether mesh transparency is on
+	// (SetMeshTransparency). With every enhancement off
 	// the accurate renderers render at the native resolution; with any
 	// on the enhanced renderers render.
 	enhance enhanceConfig
@@ -451,6 +452,8 @@ func (e *Emulator) SetOption(key string, value string) {
 		e.SetUpscale(value)
 	case "deinterlace":
 		e.SetDeinterlace(value == "true")
+	case "mesh_transparency":
+		e.SetMeshTransparency(value == "true")
 	case "renderer":
 		// Software, or a backend the GPU renderer runs on. An unknown
 		// value leaves the requested renderer as it is.

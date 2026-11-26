@@ -80,7 +80,7 @@ func (r *softwareRenderer) renderLine(int) {
 	}
 	r.row = *v.rowRecord(v.lineY)
 	placeRow(&r.row, 0)
-	v.renderRecord(&r.row, &r.in, r.outputFramebuffer, int32(v.frame.width))
+	v.renderRecord(&r.row, &r.in, &noSideBuild, nil, r.outputFramebuffer, int32(v.frame.width))
 }
 
 func (r *softwareRenderer) vdp1Line(int) {}
@@ -112,8 +112,12 @@ func (r *softwareRenderer) displayHeight() int { return r.vdp2.DisplayHeight() }
 // in. The chain decided the entry and the layer; this loop only calls
 // the entry with that layer's buffers. The row state an entry carries
 // (the cell cache, the gradation carries) starts at zero for the row,
-// as it does on the device.
-func (v *VDP2) renderRecord(r *lineRecord, in *screen.CompositeInputs, out compute.Framebuffer, width int32) {
+// as it does on the device. After a layer span whose row has checker
+// detection on (mesh transparency), the layer's checker entry marks
+// side's flags and row flags and the side cells cells; the accurate
+// renderer, whose records never turn detection on, passes noSideBuild
+// and no cells.
+func (v *VDP2) renderRecord(r *lineRecord, in *screen.CompositeInputs, side *screen.SideBuildInputs, cells compute.SideCells, out compute.Framebuffer, width int32) {
 	cram := (*compute.CRAM)(v.cram)
 	for i := 0; i < int(r.NSpans); i++ {
 		entry, layer := spanKind(r.Spans[i])
@@ -121,12 +125,26 @@ func (v *VDP2) renderRecord(r *lineRecord, in *screen.CompositeInputs, out compu
 		case entryNBGCell:
 			var cache screen.NBGCellState
 			screen.NBGCellSpan(in.VRAM, in.Palette, in.Layers[layer], &r.NBG[layer], &cache, 0, width)
+			if r.NBG[layer].Screen.Checker {
+				screen.CheckerNBGCell(in.VRAM, side.Flags[layer], side.RowFlags, cells, &r.NBG[layer], 0, width)
+			}
 		case entryNBGBitmap:
 			screen.NBGBitmapSpan(in.VRAM, in.Palette, in.Layers[layer], &r.NBG[layer], 0, width)
+			if r.NBG[layer].Screen.Checker {
+				screen.CheckerNBGBitmap(in.VRAM, side.Flags[layer], side.RowFlags, cells, &r.NBG[layer], 0, width)
+			}
 		case entryRBGCell:
-			screen.RBGCellSpan(in.VRAM, cram, in.Palette, in.Layers[layer], in.LineColors[layer-screen.LayerRBG0], &r.RBG[layer-screen.LayerRBG0], 0, width)
+			rbg := layer - screen.LayerRBG0
+			screen.RBGCellSpan(in.VRAM, cram, in.Palette, in.Layers[layer], in.LineColors[rbg], &r.RBG[rbg], 0, width)
+			if r.RBG[rbg].Screen.Checker {
+				screen.CheckerRBGCell(in.VRAM, cram, in.LineColors[rbg], side.Flags[layer], side.RowFlags, cells, &r.RBG[rbg], 0, width)
+			}
 		case entryRBGBitmap:
-			screen.RBGBitmapSpan(in.VRAM, cram, in.Palette, in.Layers[layer], in.LineColors[layer-screen.LayerRBG0], &r.RBG[layer-screen.LayerRBG0], 0, width)
+			rbg := layer - screen.LayerRBG0
+			screen.RBGBitmapSpan(in.VRAM, cram, in.Palette, in.Layers[layer], in.LineColors[rbg], &r.RBG[rbg], 0, width)
+			if r.RBG[rbg].Screen.Checker {
+				screen.CheckerRBGBitmap(in.VRAM, cram, in.LineColors[rbg], side.Flags[layer], side.RowFlags, cells, &r.RBG[rbg], 0, width)
+			}
 		case entryGradation:
 			var carries screen.GradationState
 			screen.GradationSpan(in.Layers[layer], &r.Grad, &carries, 0, width)

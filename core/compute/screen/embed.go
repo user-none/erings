@@ -13,13 +13,17 @@ import "embed"
 // it. TestEmbeddedSource holds the list against the directory.
 //
 //go:embed cell.go color.go composite.go gradation.go nbg.go pages.go
-//go:embed palette.go rbg.go screen.go sprite.go window.go
+//go:embed palette.go rbg.go screen.go sprite.go twosample.go
+//go:embed twosample_checker.go window.go
 var Source embed.FS
 
 // Entries names the package's entry points: the span entries a row's
-// chain names, then the frame-level ones dispatched between rows. The
-// order is this list's own. A renderer indexes them by name.
+// chain names, then the frame-level ones dispatched between rows, and
+// mesh transparency's second composite, its builder, and the checker
+// entries of the four layer spans. The order is this list's own. A
+// renderer indexes them by name.
 var Entries = [...]string{
 	"NBGCellSpan", "NBGBitmapSpan", "RBGCellSpan", "RBGBitmapSpan", "GradationSpan", "CompositeSpan",
-	"BuildPalette", "CopyVRAMPages", "CopyCRAMPages",
+	"BuildPalette", "CopyVRAMPages", "CopyCRAMPages", "CompositeSideSpan", "BuildSideSpan",
+	"CheckerNBGCell", "CheckerNBGBitmap", "CheckerRBGCell", "CheckerRBGBitmap",
 }

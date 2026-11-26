@@ -23,6 +23,7 @@ type ScreenParams struct {
 	SFCCMD     uint32 // special color calculation mode
 	SFCode     uint32 // the screen's special function code
 	ScreenCC   bool   // CCCTL enable for the screen
+	Checker    bool   // mesh transparency: the layer's checker entry detects 50% checkers on this row (twosample_checker.go)
 
 	// ScaleShift is log2 of the render scale N (N = 1 << ScaleShift),
 	// 0 at native: a source position is the native fixed-point value
@@ -120,6 +121,16 @@ func cellOrigin(s *ScreenParams, charNum uint32, hflip, vflip bool, dotX, dotY i
 	}
 	charNum += uint32((dy/8)*2+dx/8) * s.SubCellScale
 	return charNum * 0x20, dx & 7, dy & 7
+}
+
+// sizeLog2 is the base-2 logarithm of n, a map or character size that
+// is a power of two from 1 to 2^30.
+func sizeLog2(n int32) uint32 {
+	s := uint32(0)
+	for s < 30 && int32(1)<<s < n {
+		s++
+	}
+	return s
 }
 
 // A span packs a resolved dot as the layer pixel through plainPixel

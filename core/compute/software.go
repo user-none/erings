@@ -116,6 +116,31 @@ func (b LineColor) PutU8(a uint32, v uint8) {
 	b[int(a)&m] = v
 }
 
+func (b LayerFlags) U8(a uint32) uint8 {
+	m := len(b) - 1
+	if m < 0 {
+		return 0
+	}
+	return b[int(a)&m]
+}
+
+func (b LayerFlags) PutU8(a uint32, v uint8) {
+	m := len(b) - 1
+	if m < 0 {
+		return
+	}
+	b[int(a)&m] = v
+}
+
+func (b LayerFlags) PutU32BE(a uint32, v uint32) {
+	m := len(b) - 1
+	if m < 0 {
+		return
+	}
+	b[int(a)&m], b[int(a+1)&m] = uint8(v>>24), uint8(v>>16)
+	b[int(a+2)&m], b[int(a+3)&m] = uint8(v>>8), uint8(v)
+}
+
 func (b *PageStore) U32BE(a uint32) uint32 {
 	return uint32(b[a&(PageStoreBytes-1)])<<24 | uint32(b[(a+1)&(PageStoreBytes-1)])<<16 |
 		uint32(b[(a+2)&(PageStoreBytes-1)])<<8 | uint32(b[(a+3)&(PageStoreBytes-1)])

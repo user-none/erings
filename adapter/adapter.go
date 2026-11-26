@@ -93,6 +93,15 @@ func (f *Factory) SystemInfo() coreif.SystemInfo {
 				PerGame:     true,
 			},
 			{
+				Key:         "mesh_transparency",
+				Label:       "Mesh Transparency",
+				Description: "Show checkerboard shadows and effects, on sprites and backgrounds, as 50% transparency",
+				Type:        coreif.CoreOptionBool,
+				Default:     "false",
+				Category:    coreif.CoreOptionCategoryVideo,
+				PerGame:     true,
+			},
+			{
 				Key:         "renderer",
 				Label:       "Renderer",
 				Description: "Render on the GPU through a graphics API, or in software",

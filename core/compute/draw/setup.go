@@ -35,7 +35,8 @@ func QuadSteps(op *DrawOp) int32 {
 // replace gated by the system clip alone: no color calculation, MSB
 // set, mesh, user clip, double interlace, or 8-bit frame buffer, in
 // the walk's store pass. A rasterizer may then store the pixel
-// directly.
+// directly. An op drawn with side samples runs in a side pass, so it
+// is not a simple write.
 func SimpleWrite(p *PixelParams) bool {
 	return p.DIE == 0 && p.CC == 0 && p.MSBOn == 0 && p.Mesh == 0 && p.UserClip == 0 && !p.Is8bpp && p.Pass == PassStore
 }

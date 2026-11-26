@@ -146,12 +146,15 @@ func Resolve(fb compute.VDP1FB, rs *compute.RoundState, i uint32) {
 // which place a staged byte's pixel in the scaled buffer, and the
 // buffer's layout: Doubled is 1 when the buffer holds every row of
 // the doubled Y range under double interlace, where native row r is
-// doubled rows 2r and 2r + 1, both of which take the byte.
+// doubled rows 2r and 2r + 1, both of which take the byte. Side is 1
+// when the buffer holds the side samples in its upper half (mesh
+// transparency), which take the byte too.
 type PageCopyParams struct {
 	Base       uint32
 	ScaleShift uint32
 	FBWidth    uint32
 	Doubled    uint32
+	Side       uint32
 	Is8bpp     bool
 }
 
@@ -191,7 +194,9 @@ func CopyVDP1Pages(vram *compute.VDP1VRAM, pages *VRAMPages, p *PageCopyParams, 
 // buffer the pixel's rows are 2r and 2r + 1, both written, since a
 // CPU write under double interlace is the game's picture for both
 // fields. A native buffer at native scale takes the byte at its
-// address. Entry point: one thread per byte.
+// address. With Side set each byte written is written again at the
+// same offset in the upper half, so a CPU write leaves a pixel's main
+// and side samples equal. Entry point: one thread per byte.
 func CopyFBPages(fb compute.VDP1FB, writes *FBWrites, p *PageCopyParams, i uint32) {
 	slot := p.Base + i/compute.PageBytes
 	b := i % compute.PageBytes
@@ -200,9 +205,16 @@ func CopyFBPages(fb compute.VDP1FB, writes *FBWrites, p *PageCopyParams, i uint3
 	}
 	addr := writes.Table[slot]*compute.PageBytes + b
 	v := writes.Store.U8(slot*compute.PageBytes + b)
+	side := uint32(0)
+	if p.Side != 0 {
+		side = uint32(len(fb)) / 2
+	}
 	shift := p.ScaleShift
 	if shift == 0 && p.Doubled == 0 {
 		fb.PutU8(addr, v)
+		if side != 0 {
+			fb.PutU8(side+addr, v)
+		}
 		return
 	}
 	if p.FBWidth == 0 {
@@ -221,6 +233,9 @@ func CopyFBPages(fb compute.VDP1FB, writes *FBWrites, p *PageCopyParams, i uint3
 			row := (y + dy) * width
 			for dx := range n {
 				fb.PutU8((row+x+dx)*size+lane, v)
+				if side != 0 {
+					fb.PutU8(side+(row+x+dx)*size+lane, v)
+				}
 			}
 		}
 	}
@@ -307,9 +322,13 @@ func entryLineEnd(op *DrawOp, boundLine, lastLine int32) int32 {
 }
 
 // generate is the body of the two passes: thread t of n draws its
-// chunks of the entry in the pass.
+// chunks of the entry in the pass, or in its side pass for an entry
+// drawn with side samples (PixelParams.Side).
 func generate(b *Buffers, entry *DrawOp, pass, t, n uint32) {
 	op := *entry
+	if op.Pixel.Side != 0 {
+		pass += PassStoreSide
+	}
 	op.Pixel.Pass = pass
 	lines := OpLines(&op)
 	if lines == 0 {

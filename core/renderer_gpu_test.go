@@ -20,6 +20,23 @@ import (
 	"github.com/user-none/erings/internal/hostgpu/backend"
 )
 
+// TestCheckerEntry holds each entry to its checker entry by name: a
+// layer span entry has the checker entry named for it, and every other
+// entry has none, whatever the entries' order.
+func TestCheckerEntry(t *testing.T) {
+	for e := range entryCount {
+		name := entryNames[e]
+		layerSpan := e == entryNBGCell || e == entryNBGBitmap || e == entryRBGCell || e == entryRBGBitmap
+		got, ok := checkerEntry(e)
+		if ok != layerSpan {
+			t.Fatalf("%s: checker entry %v, want %v", name, ok, layerSpan)
+		}
+		if want := "Checker" + strings.TrimSuffix(name, "Span"); ok && entryNames[got] != want {
+			t.Fatalf("%s: checker entry %s, want %s", name, entryNames[got], want)
+		}
+	}
+}
+
 // TestEntryNames holds every entry constant against the compute
 // function it names. The GPU renderer resolves a constant's
 // pipeline through entryNames while the software renderer calls the
@@ -30,22 +47,29 @@ import (
 // there fails here too.
 func TestEntryNames(t *testing.T) {
 	fns := [entryCount]any{
-		entryNBGCell:       screen.NBGCellSpan,
-		entryNBGBitmap:     screen.NBGBitmapSpan,
-		entryRBGCell:       screen.RBGCellSpan,
-		entryRBGBitmap:     screen.RBGBitmapSpan,
-		entryGradation:     screen.GradationSpan,
-		entryComposite:     screen.CompositeSpan,
-		entryPalette:       screen.BuildPalette,
-		entryCopyVRAM:      screen.CopyVRAMPages,
-		entryCopyCRAM:      screen.CopyCRAMPages,
-		entryGenerateTag:   draw.GenerateTag,
-		entryGenerateWrite: draw.GenerateWrite,
-		entryClearStamps:   draw.ClearStamps,
-		entryClearLists:    draw.ClearLists,
-		entryResolve:       draw.Resolve,
-		entryCopyVDP1:      draw.CopyVDP1Pages,
-		entryCopyFB:        draw.CopyFBPages,
+		entryNBGCell:          screen.NBGCellSpan,
+		entryNBGBitmap:        screen.NBGBitmapSpan,
+		entryRBGCell:          screen.RBGCellSpan,
+		entryRBGBitmap:        screen.RBGBitmapSpan,
+		entryGradation:        screen.GradationSpan,
+		entryComposite:        screen.CompositeSpan,
+		entryPalette:          screen.BuildPalette,
+		entryCopyVRAM:         screen.CopyVRAMPages,
+		entryCopyCRAM:         screen.CopyCRAMPages,
+		entryCompositeSide:    screen.CompositeSideSpan,
+		entryBuildSide:        screen.BuildSideSpan,
+		entryCheckerNBGCell:   screen.CheckerNBGCell,
+		entryCheckerNBGBitmap: screen.CheckerNBGBitmap,
+		entryCheckerRBGCell:   screen.CheckerRBGCell,
+		entryCheckerRBGBitmap: screen.CheckerRBGBitmap,
+		entryGenerateTag:      draw.GenerateTag,
+		entryGenerateWrite:    draw.GenerateWrite,
+		entryClearStamps:      draw.ClearStamps,
+		entryClearLists:       draw.ClearLists,
+		entryResolve:          draw.Resolve,
+		entryResolveSide:      draw.ResolveSide,
+		entryCopyVDP1:         draw.CopyVDP1Pages,
+		entryCopyFB:           draw.CopyFBPages,
 	}
 	for i, fn := range fns {
 		if fn == nil {
@@ -263,7 +287,7 @@ func TestNewGPURenderer(t *testing.T) {
 			t.Errorf("entry %s has no pipeline", entryNames[i])
 		}
 	}
-	sizes := bufferSizes(0, gpuStagingRegions*g.batchRows, e.vdp2.frame.width, e.vdp2.DisplayHeight(), g.fbPixels, 1)
+	sizes := bufferSizes(0, gpuStagingRegions*g.batchRows, e.vdp2.frame.width, e.vdp2.DisplayHeight(), g.fbPixels, 1, 1)
 	if len(g.all) == 0 || g.deviceFramebuffer == nil || g.deviceFramebuffer.Size() != sizes.framebufferWords*4 {
 		t.Error("the buffers were not allocated")
 	}

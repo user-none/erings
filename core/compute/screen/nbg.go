@@ -51,6 +51,14 @@ type NBGParams struct {
 	PlaneCellsV int32
 	PlaneSizeH  int32 // plane size in dots
 	PlaneSizeV  int32
+
+	// The sizes as shifts, all powers of two, for the pattern name
+	// address (nbgPatternAddr): log2 of the character's dots, of a
+	// page's cells, and of a plane's cells on each axis.
+	CharShift   uint32
+	MapShift    uint32
+	CellsHShift uint32
+	CellsVShift uint32
 }
 
 // ResolveNBGLine derives the row constants and reads the row's line
@@ -80,6 +88,8 @@ func ResolveNBGLine(vram *compute.VDP2VRAM, p *NBGParams) {
 	p.PlaneCellsV = p.Screen.MapDim * p.PlanePagesV
 	p.PlaneSizeH = p.PlaneCellsH * p.Screen.CharPx
 	p.PlaneSizeV = p.PlaneCellsV * p.Screen.CharPx
+	p.CharShift, p.MapShift = sizeLog2(p.Screen.CharPx), sizeLog2(p.Screen.MapDim)
+	p.CellsHShift, p.CellsVShift = sizeLog2(p.PlaneCellsH), sizeLog2(p.PlaneCellsV)
 
 	hasLineScroll := p.LineScrollX || p.LineScrollY || p.LineZoomX
 	lsxDelta := int32(0)
@@ -150,6 +160,26 @@ func ResolveNBGLine(vram *compute.VDP2VRAM, p *NBGParams) {
 	p.BmpSy = sy
 }
 
+// nbgPatternAddr is the byte address of the pattern name of cell
+// (cx, cy) of a cell-mode normal scroll screen's map, cx and cy not
+// negative and taken around the map of 2 by 2 planes: the map's plane,
+// the plane's page, and the page's cell, by the row's shifts and masks,
+// the sizes all powers of two. The cell span calls it when the cell
+// changes, the checker detection per cell it loads.
+func nbgPatternAddr(p *NBGParams, cx, cy int32) uint32 {
+	planeH := (cx >> p.CellsHShift) & 1
+	planeV := (cy >> p.CellsVShift) & 1
+	planeCellX := cx & (p.PlaneCellsH - 1)
+	planeCellY := cy & (p.PlaneCellsV - 1)
+	pageX := planeCellX >> p.MapShift
+	pageY := planeCellY >> p.MapShift
+	localCellX := planeCellX & (p.Screen.MapDim - 1)
+	localCellY := planeCellY & (p.Screen.MapDim - 1)
+	planeIdx := planeV*2 + planeH
+	combined := p.MapRegs[planeIdx&3]&0x3F | p.MapOffset<<6
+	return combined*p.Screen.PageBoundary + uint32(pageY*p.PlanePagesH+pageX)*p.Screen.PageBoundary + uint32(localCellY*p.Screen.MapDim+localCellX)*p.Screen.EntrySize
+}
+
 // NBGCellState is the cell span's row state: the last cell whose
 // pattern name was fetched and its decode, kept across the software
 // schedule's span calls on a row so a run of dots in one cell decodes
@@ -169,20 +199,12 @@ type NBGCellState struct {
 // renderer calls it per span, the GPU per segment of whole cells at
 // the scale.
 func NBGCellSpan(vram *compute.VDP2VRAM, pal *compute.Palette, out compute.Layer, p *NBGParams, st *NBGCellState, x0, x1 int32) {
-	entrySize := p.Screen.EntrySize
-	charPx, mapDim := p.Screen.CharPx, p.Screen.MapDim
+	charPx := p.Screen.CharPx
 	charMask := charPx - 1
-	mapMask := mapDim - 1
-	pageBoundary := p.Screen.PageBoundary
-	planeCellsH, planeCellsV := p.PlaneCellsH, p.PlaneCellsV
-	planeSizeH, planeSizeV := p.PlaneSizeH, p.PlaneSizeV
 	row := uint32(p.Y * p.Width)
 	cramMode, cramOffset, transpOff := p.Screen.CRAMMode, p.Screen.CRAMOffset, p.Screen.TranspOff
 	plain, plainBase := p.Screen.Plain, p.Screen.PlainBase
-	// A source position's integer part is above its 8 fraction bits
-	// and the scale shift's; a native column is 1 << ScaleShift dots.
-	shift := p.Screen.ScaleShift
-	fracBits := 8 + shift
+	shift, fracBits := p.Screen.ScaleShift, nbgFracBits(p)
 
 	// The plane and page addressing and the pattern name decode
 	// depend only on the cell, so they run when the cell changes.
@@ -198,28 +220,17 @@ func NBGCellSpan(vram *compute.VDP2VRAM, pal *compute.Palette, out compute.Layer
 		}
 		syFP := p.BaseSyFP
 		if p.VCSCEnabled {
-			vcOff := p.VCSCTableAddr + uint32(ex>>(3+shift))*p.VCSCStride
-			syFP += (int32(vram.U16BE(vcOff)&0x07FF)<<8 | int32(vram.U16BE(vcOff+2)>>8)) << shift
+			syFP += nbgCellScrollY(vram, p, ex, shift)
 		}
 		sy := syFP >> fracBits
 		dotY := sy & charMask
-		sx := (p.LineScrollXFP + ex*p.LineIncXFP) >> fracBits
+		sx := nbgSourceX(p, ex, fracBits)
 		dotX := sx & charMask
 		sxCell := sx / charPx
 		syCell := sy / charPx
 
 		if !haveCell || sxCell != pSxCell || syCell != pSyCell {
-			planeV := (sy / planeSizeV) & 1
-			planeCellY := (sy / charPx) % planeCellsV
-			planeH := (sx / planeSizeH) & 1
-			planeCellX := (sx / charPx) % planeCellsH
-			pageX := planeCellX / mapDim
-			pageY := planeCellY / mapDim
-			localCellX := planeCellX & mapMask
-			localCellY := planeCellY & mapMask
-			planeIdx := planeV*2 + planeH
-			combined := p.MapRegs[planeIdx&3]&0x3F | p.MapOffset<<6
-			addr := combined*pageBoundary + uint32(pageY*p.PlanePagesH+pageX)*pageBoundary + uint32(localCellY*mapDim+localCellX)*entrySize
+			addr := nbgPatternAddr(p, sxCell, syCell)
 			var hf, vf, sp, sc bool
 			if p.Screen.PNWord1 {
 				cCharNum, cPalette, hf, vf, sp, sc = patternName1(&p.Screen, uint32(vram.U16BE(addr)))
@@ -259,7 +270,7 @@ func NBGCellSpan(vram *compute.VDP2VRAM, pal *compute.Palette, out compute.Layer
 			rgb, transp, cramCC = PaletteDot(pal, cramMode, idx, 0, cramOffset, 2, transpOff)
 		case 3:
 			raw := CellDot16(vram, cellAddr, dx, dy)
-			if raw&0x8000 == 0 && !transpOff {
+			if rgb15Transparent(raw, transpOff) {
 				transp = true
 			} else {
 				rgb = RGB555To888(raw)
@@ -267,7 +278,7 @@ func NBGCellSpan(vram *compute.VDP2VRAM, pal *compute.Palette, out compute.Layer
 		case 4:
 			var opaque bool
 			rgb, opaque = CellDot32(vram, cellAddr, dx, dy)
-			transp = !opaque && !transpOff
+			transp = rgb24Transparent(opaque, transpOff)
 		}
 		if plain {
 			out[row+uint32(x)] = plainPixel(plainBase, rgb, transp)
@@ -294,13 +305,13 @@ func NBGBitmapSpan(vram *compute.VDP2VRAM, pal *compute.Palette, out compute.Lay
 	palette := p.Screen.BmpPalette
 	specialPri, specialCC := p.Screen.BmpSpecialPri, p.Screen.BmpSpecialCC
 	plain, plainBase := p.Screen.Plain, p.Screen.PlainBase
-	fracBits := 8 + p.Screen.ScaleShift
+	fracBits := nbgFracBits(p)
 	for x := x0; x < x1; x++ {
 		ex := x
 		if p.MosaicH > 0 {
 			ex = (x / p.MosaicH) * p.MosaicH
 		}
-		sx := (p.LineScrollXFP + ex*p.LineIncXFP) >> fracBits
+		sx := nbgSourceX(p, ex, fracBits)
 		if p.Screen.ColorMode != 4 {
 			sx %= bmpW
 			if sx < 0 {
@@ -323,7 +334,7 @@ func NBGBitmapSpan(vram *compute.VDP2VRAM, pal *compute.Palette, out compute.Lay
 			rgb, transp, cramCC = PaletteDot(pal, cramMode, idx, 0, cramOffset, 2, transpOff)
 		case 3:
 			raw := BitmapDot16(vram, base, dot)
-			if raw&0x8000 == 0 && !transpOff {
+			if rgb15Transparent(raw, transpOff) {
 				transp = true
 			} else {
 				rgb = RGB555To888(raw)
@@ -331,7 +342,7 @@ func NBGBitmapSpan(vram *compute.VDP2VRAM, pal *compute.Palette, out compute.Lay
 		case 4:
 			var opaque bool
 			rgb, opaque = BitmapDot32(vram, base, dot)
-			transp = !opaque && !transpOff
+			transp = rgb24Transparent(opaque, transpOff)
 		}
 		if plain {
 			out[row+uint32(x)] = plainPixel(plainBase, rgb, transp)
