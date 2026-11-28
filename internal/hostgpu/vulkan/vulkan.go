@@ -6,10 +6,13 @@
 package vulkan
 
 import (
+	"cmp"
 	"errors"
 	"fmt"
 	"runtime"
+	"slices"
 	"sync"
+	"sync/atomic"
 	"unsafe"
 
 	"github.com/user-none/erings/internal/hostgpu"
@@ -56,12 +59,6 @@ type device struct {
 	queueInfo  deviceQueueCreateInfo
 	devInfo    deviceCreateInfo
 	poolInfo   commandPoolCreateInfo
-	moduleInfo shaderModuleCreateInfo
-	bindings   [maxBindings]descriptorSetLayoutBinding
-	setInfo    descriptorSetLayoutCreateInfo
-	pushRange  pushConstantRange
-	layoutInfo pipelineLayoutCreateInfo
-	pipeInfo   computePipelineCreateInfo
 	bufInfo    bufferCreateInfo
 	reqs       memoryRequirements
 	allocInfo  memoryAllocateInfo
@@ -75,6 +72,22 @@ type device struct {
 	out        uint64         // a handle a create call returns
 	outPtr     uintptr        // a dispatchable handle a call returns
 	mapped     unsafe.Pointer // a mapping vkMapMemory returns
+}
+
+// buildScratch is one build worker's values the pipeline create calls
+// take by pointer, and the out parameter they write. Build allocates
+// one per worker in a slice whose length is known only at run time, so
+// the elements are on the heap and keep their addresses across the
+// calls, and no two workers share one.
+type buildScratch struct {
+	slots      [argSlots]uintptr
+	moduleInfo shaderModuleCreateInfo
+	bindings   [maxBindings]descriptorSetLayoutBinding
+	setInfo    descriptorSetLayoutCreateInfo
+	pushRange  pushConstantRange
+	layoutInfo pipelineLayoutCreateInfo
+	pipeInfo   computePipelineCreateInfo
+	out        uint64
 }
 
 // slot is a command buffer, reused once the submission that used it
@@ -385,35 +398,96 @@ func (d *device) GroupThreads(load hostgpu.GroupLoad) int {
 // order: the shader module, a push descriptor set layout with one
 // storage buffer binding per buffer, a pipeline layout with the push
 // block, and the compute pipeline. The binding count, the push size,
-// and the workgroup are held to the device's limits. The entries are
-// built one after another and reported to obs as worker 0.
+// and the workgroup are held to the device's limits.
+//
+// The entries are built on one worker goroutine per CPU Go runs on, at
+// most one per entry, so the driver compiles separate entries on
+// separate cores. The workers take the entries largest SPIR-V first,
+// so a large entry is not left to compile alone at the end. Each
+// worker reports its entries to obs under its own number. After an
+// entry fails no worker takes another, and the entries already
+// building finish. Every pipeline the build created, including one
+// left by a failed entry, is kept for Close, and the error returned is
+// that of the failed entry earliest in the module's entry order.
 func (d *device) Build(mod *compile.Module, obs hostgpu.BuildObserver) ([]hostgpu.Pipeline, error) {
 	out, err := spirv.Emit(mod)
 	if err != nil {
 		return nil, err
 	}
-	obs.Entries(len(out.Entries), 1)
-	pipes := make([]hostgpu.Pipeline, 0, len(out.Entries))
-	for i, en := range out.Entries {
-		p, err := d.buildEntry(obs, mod.Funcs[mod.Entries[i].Func].Name, en)
-		if err != nil {
-			return nil, err
-		}
-		pipes = append(pipes, p)
+	n := len(out.Entries)
+	workers := min(runtime.GOMAXPROCS(0), n)
+	order := make([]int, n)
+	for i := range order {
+		order[i] = i
 	}
-	return pipes, nil
+	slices.SortStableFunc(order, func(a, b int) int {
+		return cmp.Compare(len(out.Entries[b].Code), len(out.Entries[a].Code))
+	})
+	obs.Entries(n, workers)
+	// Each entry's pipeline and error are written only by the worker
+	// building it, and read after the wait.
+	pipes := make([]*pipeline, n)
+	errs := make([]error, n)
+	scratch := make([]buildScratch, workers)
+	var next atomic.Int64
+	var stop atomic.Bool
+	var wg sync.WaitGroup
+	for w := range workers {
+		wg.Go(func() {
+			for !stop.Load() {
+				k := int(next.Add(1) - 1)
+				if k >= n {
+					return
+				}
+				i := order[k]
+				errs[i] = d.buildEntry(obs, &scratch[w], w, mod.Funcs[mod.Entries[i].Func].Name, out.Entries[i], &pipes[i])
+				if errs[i] != nil {
+					stop.Store(true)
+				}
+			}
+		})
+	}
+	wg.Wait()
+	var first error
+	for i, p := range pipes {
+		if p != nil {
+			d.pipes = append(d.pipes, p)
+		}
+		if first == nil {
+			first = errs[i]
+		}
+	}
+	if first != nil {
+		return nil, first
+	}
+	built := make([]hostgpu.Pipeline, n)
+	for i, p := range pipes {
+		built[i] = p
+	}
+	return built, nil
 }
 
-// buildEntry builds one entry's pipeline between its EntryStarted and
-// EntryFinished reports.
-func (d *device) buildEntry(obs hostgpu.BuildObserver, name string, en spirv.EntryPoint) (*pipeline, error) {
-	obs.EntryStarted(0, name)
-	defer obs.EntryFinished(0)
-	return d.pipeline(name, en)
+// buildEntry builds one entry's pipeline into *slot on worker w's
+// scratch, between its EntryStarted and EntryFinished reports. A
+// runtime fault in the build is returned as the entry's error, in the
+// form hostgpu.Build gives one, since hostgpu.Build's own recovery
+// does not reach a worker goroutine.
+func (d *device) buildEntry(obs hostgpu.BuildObserver, s *buildScratch, w int, name string, en spirv.EntryPoint, slot **pipeline) (err error) {
+	obs.EntryStarted(w, name)
+	defer obs.EntryFinished(w)
+	defer func() {
+		if r := recover(); r != nil {
+			err = fmt.Errorf("build fault: %v", r)
+		}
+	}()
+	return d.pipeline(s, slot, name, en)
 }
 
-// pipeline creates one entry's pipeline and keeps it for Close.
-func (d *device) pipeline(name string, en spirv.EntryPoint) (*pipeline, error) {
+// pipeline creates one entry's pipeline on the scratch s. The pipeline
+// is stored in *slot as soon as its shader module exists, so a later
+// failure leaves what was created for Build to keep for Close. A limit
+// check that fails leaves *slot nil.
+func (d *device) pipeline(s *buildScratch, slot **pipeline, name string, en spirv.EntryPoint) error {
 	limits := &d.props.limits
 	bindings := len(en.Buffers)
 	if en.ParamsBinding >= 0 {
@@ -421,47 +495,44 @@ func (d *device) pipeline(name string, en spirv.EntryPoint) (*pipeline, error) {
 	}
 	switch {
 	case bindings > maxBindings:
-		return nil, fmt.Errorf("%s binds %d buffers, a push descriptor set holds %d", name, bindings, maxBindings)
+		return fmt.Errorf("%s binds %d buffers, a push descriptor set holds %d", name, bindings, maxBindings)
 	case uint32(bindings) > limits.maxPerStageDescriptorStorageBuffers:
-		return nil, fmt.Errorf("%s binds %d buffers, the device allows %d", name, bindings, limits.maxPerStageDescriptorStorageBuffers)
+		return fmt.Errorf("%s binds %d buffers, the device allows %d", name, bindings, limits.maxPerStageDescriptorStorageBuffers)
 	case uint32(en.PushSize) > limits.maxPushConstantsSize:
-		return nil, fmt.Errorf("%s pushes %d bytes, the device allows %d", name, en.PushSize, limits.maxPushConstantsSize)
+		return fmt.Errorf("%s pushes %d bytes, the device allows %d", name, en.PushSize, limits.maxPushConstantsSize)
 	case uint32(en.Workgroup[0]) > limits.maxComputeWorkGroupSize[0] || uint32(en.Workgroup[1]) > limits.maxComputeWorkGroupSize[1] ||
 		uint32(en.Workgroup[0]*en.Workgroup[1]) > limits.maxComputeWorkGroupInvocations:
-		return nil, fmt.Errorf("%s workgroup %v exceeds the device's size %v or its %d invocations", name, en.Workgroup, limits.maxComputeWorkGroupSize, limits.maxComputeWorkGroupInvocations)
+		return fmt.Errorf("%s workgroup %v exceeds the device's size %v or its %d invocations", name, en.Workgroup, limits.maxComputeWorkGroupSize, limits.maxComputeWorkGroupInvocations)
 	}
 	p := &pipeline{workgroup: [2]uint32{uint32(en.Workgroup[0]), uint32(en.Workgroup[1])}, bindings: bindings, pushSize: uint32(en.PushSize), bufferLengths: en.BufferLengths, group: en.Group, dynamic: compile.DynamicBindings(en.Buffers)}
-	d.moduleInfo = shaderModuleCreateInfo{sType: stShaderModuleCreateInfo, codeSize: uintptr(4 * len(en.Code)), pCode: uintptr(unsafe.Pointer(&en.Code[0]))}
-	r := call(&d.slots, d.fns.createShaderModule, d.dev, uintptr(unsafe.Pointer(&d.moduleInfo)), 0, uintptr(unsafe.Pointer(&p.module)))
+	s.moduleInfo = shaderModuleCreateInfo{sType: stShaderModuleCreateInfo, codeSize: uintptr(4 * len(en.Code)), pCode: uintptr(unsafe.Pointer(&en.Code[0]))}
+	r := call(&s.slots, d.fns.createShaderModule, d.dev, uintptr(unsafe.Pointer(&s.moduleInfo)), 0, uintptr(unsafe.Pointer(&p.module)))
 	runtime.KeepAlive(en.Code)
 	if err := vkerr(r, "shader module of "+name); err != nil {
-		return nil, err
+		return err
 	}
-	d.pipes = append(d.pipes, p)
+	*slot = p
 	for i := 0; i < bindings; i++ {
-		d.bindings[i] = descriptorSetLayoutBinding{binding: uint32(i), descriptorType: descriptorStorageBuffer, descriptorCount: 1, stageFlags: shaderStageCompute}
+		s.bindings[i] = descriptorSetLayoutBinding{binding: uint32(i), descriptorType: descriptorStorageBuffer, descriptorCount: 1, stageFlags: shaderStageCompute}
 	}
-	d.setInfo = descriptorSetLayoutCreateInfo{sType: stDescriptorSetLayoutCreate, flags: setLayoutPushDescriptorBit, bindingCount: uint32(bindings), pBindings: uintptr(unsafe.Pointer(&d.bindings[0]))}
-	d.out = 0
-	if err := vkerr(call(&d.slots, d.fns.createDescriptorSetLayout, d.dev, uintptr(unsafe.Pointer(&d.setInfo)), 0, uintptr(unsafe.Pointer(&d.out))), "set layout of "+name); err != nil {
-		return nil, err
+	s.setInfo = descriptorSetLayoutCreateInfo{sType: stDescriptorSetLayoutCreate, flags: setLayoutPushDescriptorBit, bindingCount: uint32(bindings), pBindings: uintptr(unsafe.Pointer(&s.bindings[0]))}
+	s.out = 0
+	if err := vkerr(call(&s.slots, d.fns.createDescriptorSetLayout, d.dev, uintptr(unsafe.Pointer(&s.setInfo)), 0, uintptr(unsafe.Pointer(&s.out))), "set layout of "+name); err != nil {
+		return err
 	}
-	p.setLayout = d.out
-	d.pushRange = pushConstantRange{stageFlags: shaderStageCompute, size: p.pushSize}
-	d.layoutInfo = pipelineLayoutCreateInfo{sType: stPipelineLayoutCreateInfo, setLayoutCount: 1, pSetLayouts: uintptr(unsafe.Pointer(&p.setLayout)),
-		pushConstantRangeCount: 1, pPushConstantRanges: uintptr(unsafe.Pointer(&d.pushRange))}
-	d.out = 0
-	if err := vkerr(call(&d.slots, d.fns.createPipelineLayout, d.dev, uintptr(unsafe.Pointer(&d.layoutInfo)), 0, uintptr(unsafe.Pointer(&d.out))), "pipeline layout of "+name); err != nil {
-		return nil, err
+	p.setLayout = s.out
+	s.pushRange = pushConstantRange{stageFlags: shaderStageCompute, size: p.pushSize}
+	s.layoutInfo = pipelineLayoutCreateInfo{sType: stPipelineLayoutCreateInfo, setLayoutCount: 1, pSetLayouts: uintptr(unsafe.Pointer(&p.setLayout)),
+		pushConstantRangeCount: 1, pPushConstantRanges: uintptr(unsafe.Pointer(&s.pushRange))}
+	s.out = 0
+	if err := vkerr(call(&s.slots, d.fns.createPipelineLayout, d.dev, uintptr(unsafe.Pointer(&s.layoutInfo)), 0, uintptr(unsafe.Pointer(&s.out))), "pipeline layout of "+name); err != nil {
+		return err
 	}
-	p.layout = d.out
-	d.pipeInfo = computePipelineCreateInfo{sType: stComputePipelineCreateInfo,
+	p.layout = s.out
+	s.pipeInfo = computePipelineCreateInfo{sType: stComputePipelineCreateInfo,
 		stage:  pipelineShaderStageCreateInfo{sType: stPipelineShaderStage, stage: shaderStageCompute, module: p.module, pName: cstr(cMain)},
 		layout: p.layout}
-	if err := vkerr(call(&d.slots, d.fns.createComputePipelines, d.dev, 0, 1, uintptr(unsafe.Pointer(&d.pipeInfo)), 0, uintptr(unsafe.Pointer(&p.pipe))), "pipeline of "+name); err != nil {
-		return nil, err
-	}
-	return p, nil
+	return vkerr(call(&s.slots, d.fns.createComputePipelines, d.dev, 0, 1, uintptr(unsafe.Pointer(&s.pipeInfo)), 0, uintptr(unsafe.Pointer(&p.pipe))), "pipeline of "+name)
 }
 
 // NewBuffer creates a storage buffer of size bytes in the memory type
