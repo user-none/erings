@@ -340,13 +340,15 @@ func ComputeSources() (parent hostgpu.Source, subs []hostgpu.Source) {
 }
 
 // openGPURenderer builds the compute sources on the named backend and
-// makes the GPU renderer on it.
-func openGPURenderer(v *VDP2, v1 *VDP1, name string) (*gpuRenderer, error) {
+// makes the GPU renderer on it, reporting the progress to sp, which
+// may be nil.
+func openGPURenderer(v *VDP2, v1 *VDP1, name string, sp *startProgress) (*gpuRenderer, error) {
 	parent, subs := ComputeSources()
-	prog, err := backend.Open(name, parent, subs...)
+	prog, err := backend.Open(name, sp.observer(), parent, subs...)
 	if err != nil {
 		return nil, err
 	}
+	sp.creatingRenderer()
 	g, err := newGPURenderer(v, v1, prog, gpuBatchLines, false)
 	if err != nil {
 		return nil, err

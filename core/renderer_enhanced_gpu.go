@@ -28,13 +28,15 @@ type enhancedGPURenderer struct {
 
 // openEnhancedGPURenderer builds the compute sources on the named
 // backend and makes the enhanced GPU renderer on it at the VDP2's
-// enhancement configuration.
-func openEnhancedGPURenderer(v *VDP2, v1 *VDP1, name string) (*enhancedGPURenderer, error) {
+// enhancement configuration, reporting the progress to sp, which may
+// be nil.
+func openEnhancedGPURenderer(v *VDP2, v1 *VDP1, name string, sp *startProgress) (*enhancedGPURenderer, error) {
 	parent, subs := ComputeSources()
-	prog, err := backend.Open(name, parent, subs...)
+	prog, err := backend.Open(name, sp.observer(), parent, subs...)
 	if err != nil {
 		return nil, err
 	}
+	sp.creatingRenderer()
 	r, err := newEnhancedGPURenderer(v, v1, prog, gpuBatchLines)
 	if err != nil {
 		return nil, err

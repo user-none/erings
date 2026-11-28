@@ -155,7 +155,7 @@ func (e *Emulator) SetUpscale(name string) error {
 		return nil
 	}
 	e.enhance.shift = uint32(shift)
-	return e.openRenderer(e.rendererMode, e.renderer.backend())
+	return e.openRenderer(e.rendererMode, e.renderer.backend(), nil)
 }
 
 // SetDeinterlace turns deinterlacing on or off. With it on, the
@@ -172,7 +172,7 @@ func (e *Emulator) SetDeinterlace(on bool) error {
 		return nil
 	}
 	e.enhance.deinterlace = on
-	return e.openRenderer(e.rendererMode, e.renderer.backend())
+	return e.openRenderer(e.rendererMode, e.renderer.backend(), nil)
 }
 
 // SetMeshTransparency turns mesh transparency on or off, both its VDP1
@@ -187,7 +187,7 @@ func (e *Emulator) SetMeshTransparency(on bool) error {
 		return nil
 	}
 	e.enhance.meshVDP1, e.enhance.meshVDP2 = on, on
-	return e.openRenderer(e.rendererMode, e.renderer.backend())
+	return e.openRenderer(e.rendererMode, e.renderer.backend(), nil)
 }
 
 // RendererNames lists the renderer option's values: the backends the
@@ -226,36 +226,44 @@ func rendererFor(value string) (mode Renderer, b string, ok bool) {
 // setRenderer selects the mode, and for GPU mode the backend, before
 // the first frame. A request for the active mode, on the active
 // backend for GPU mode, does nothing. Otherwise the mode's renderer
-// opens in place of the active one (openRenderer).
-func (e *Emulator) setRenderer(mode Renderer, b string) error {
+// opens in place of the active one (openRenderer), reporting a GPU
+// build's progress to sp when it is not nil.
+func (e *Emulator) setRenderer(mode Renderer, b string, sp *startProgress) error {
 	if mode == e.rendererMode && (mode != RendererGPU || b == e.renderer.backend()) {
 		return nil
 	}
-	return e.openRenderer(mode, b)
+	return e.openRenderer(mode, b, sp)
 }
 
 // openRenderer closes the active renderer and opens the mode's, GPU
 // mode on backend b, with the enhancement configuration, which the
 // VDP2 is given first so the renderer and the shared derivation code
-// read it. The active
-// renderer closes before the next opens, so its device and buffers
-// are released before another device is opened. GPU mode initializes
-// synchronously (device, pipeline build, buffers); on any failure
-// software becomes active and the reason is returned. With any
-// enhancement on, GPU mode opens the enhanced GPU renderer and
+// read it. The active renderer closes before the next opens, so its
+// device and buffers are released before another device is opened. GPU
+// mode initializes synchronously (device, pipeline build, buffers); on
+// any failure software becomes active and the reason is returned. With
+// any enhancement on, GPU mode opens the enhanced GPU renderer and
 // software mode the enhanced software renderer, which a GPU failure
 // falls back to; with every enhancement off, the accurate renderers.
-func (e *Emulator) openRenderer(mode Renderer, b string) error {
+// A GPU build's progress is reported to sp when it is not nil.
+func (e *Emulator) openRenderer(mode Renderer, b string, sp *startProgress) error {
 	e.renderer.close()
 	e.renderer = nil
 	e.vdp2.setEnhance(e.enhance)
 	var err error
 	if mode == RendererGPU {
+		// A platform with no backend gives an empty name, whose open
+		// fails at once; no progress is reported for it, since the
+		// stage texts would have no backend name.
+		if b == "" {
+			sp = nil
+		}
+		sp.setBackend(b)
 		var r frameRenderer
 		if !e.enhance.enabled() {
-			r, err = openGPURenderer(e.vdp2, e.vdp1, b)
+			r, err = openGPURenderer(e.vdp2, e.vdp1, b, sp)
 		} else {
-			r, err = openEnhancedGPURenderer(e.vdp2, e.vdp1, b)
+			r, err = openEnhancedGPURenderer(e.vdp2, e.vdp1, b, sp)
 		}
 		if err == nil {
 			e.renderer, e.rendererMode = r, RendererGPU

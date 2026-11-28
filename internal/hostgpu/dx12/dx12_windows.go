@@ -301,22 +301,32 @@ func (d *device) GroupThreads(load hostgpu.GroupLoad) int {
 // signature the blob carries and the entry's layout, which carries
 // its workgroup.
 // A blob the set lacks is ErrUnavailable: the build embeds no
-// shaders, or the set is older than the compute sources.
-func (d *device) Build(mod *compile.Module) ([]hostgpu.Pipeline, error) {
+// shaders, or the set is older than the compute sources. The entries
+// are built one after another and reported to obs as worker 0.
+func (d *device) Build(mod *compile.Module, obs hostgpu.BuildObserver) ([]hostgpu.Pipeline, error) {
+	obs.Entries(len(mod.Entries), 1)
 	pipes := make([]hostgpu.Pipeline, 0, len(mod.Entries))
-	for i, en := range mod.Entries {
-		name := mod.Funcs[en.Func].Name
-		blob, err := fs.ReadFile(d.shaders, name+".dxil")
-		if err != nil {
-			return nil, unavailable("%s: %v", name, err)
-		}
-		p, err := d.pipeline(name, blob, hlsl.EntryLayout(mod, i))
+	for i := range mod.Entries {
+		p, err := d.buildEntry(obs, mod, i)
 		if err != nil {
 			return nil, err
 		}
 		pipes = append(pipes, p)
 	}
 	return pipes, nil
+}
+
+// buildEntry reads entry i's blob and builds its pipeline between the
+// entry's EntryStarted and EntryFinished reports.
+func (d *device) buildEntry(obs hostgpu.BuildObserver, mod *compile.Module, i int) (*pipeline, error) {
+	name := mod.Funcs[mod.Entries[i].Func].Name
+	obs.EntryStarted(0, name)
+	defer obs.EntryFinished(0)
+	blob, err := fs.ReadFile(d.shaders, name+".dxil")
+	if err != nil {
+		return nil, unavailable("%s: %v", name, err)
+	}
+	return d.pipeline(name, blob, hlsl.EntryLayout(mod, i))
 }
 
 // pipeline creates the root signature the blob carries and the

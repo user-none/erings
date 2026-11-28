@@ -119,7 +119,7 @@ func (d *execDevice) GroupThreads(load hostgpu.GroupLoad) int {
 	return hostgpu.GroupWidth(load, 0, 128, 1<<31-128)
 }
 
-func (d *execDevice) Build(mod *hostgpu.Module) ([]hostgpu.Pipeline, error) {
+func (d *execDevice) Build(mod *hostgpu.Module, _ hostgpu.BuildObserver) ([]hostgpu.Pipeline, error) {
 	pipes := make([]hostgpu.Pipeline, len(mod.Entries))
 	d.pipes = make(map[int]string, len(pipes))
 	for i, e := range mod.Entries {
@@ -669,7 +669,7 @@ func TestGPUVDP1TransferOverMatchesWalk(t *testing.T) {
 	}
 	l.end()
 	v2, _ := benchVDP2Scenes()[0].build()
-	prog, err := hostgpu.Build(&execDevice{}, parent, subs...)
+	prog, err := hostgpu.Build(&execDevice{}, nil, parent, subs...)
 	if err != nil {
 		t.Fatal(err)
 	}
@@ -729,7 +729,7 @@ func TestGPUVDP1GroupWidths(t *testing.T) {
 // the composite's sprite input.
 func vdp1FrameOnDevice(t *testing.T, s benchVDP1Scene, dev *execDevice, v1 *VDP1, v2 *VDP2, parent hostgpu.Source, subs []hostgpu.Source) {
 	t.Helper()
-	prog, err := hostgpu.Build(dev, parent, subs...)
+	prog, err := hostgpu.Build(dev, nil, parent, subs...)
 	if err != nil {
 		t.Fatal(err)
 	}
@@ -789,7 +789,7 @@ func TestGPUVDP1PairSyncMatchesWalk(t *testing.T) {
 			v1 := s.build()
 			v1.setPairKept(false)
 			v2, _ := benchVDP2Scenes()[0].build()
-			prog, err := hostgpu.Build(&execDevice{}, parent, subs...)
+			prog, err := hostgpu.Build(&execDevice{}, nil, parent, subs...)
 			if err != nil {
 				t.Fatal(err)
 			}
@@ -826,7 +826,7 @@ func TestGPUVDP1FrameMatchesWalkDevice(t *testing.T) {
 		t.Run(s.name, func(t *testing.T) {
 			v1 := s.build()
 			v2, _ := benchVDP2Scenes()[0].build()
-			g, err := openGPURenderer(v2, v1, defaultBackend())
+			g, err := openGPURenderer(v2, v1, defaultBackend(), nil)
 			if err != nil {
 				t.Skip(err)
 			}
@@ -861,7 +861,7 @@ func TestGPUVDP1SplitOpGrowsRegion(t *testing.T) {
 	v1 := scene.build()
 	v2, _ := benchVDP2Scenes()[0].build()
 	dev := &execDevice{}
-	prog, err := hostgpu.Build(dev, parent, subs...)
+	prog, err := hostgpu.Build(dev, nil, parent, subs...)
 	if err != nil {
 		t.Fatal(err)
 	}
@@ -906,7 +906,7 @@ func TestGPUVDP1StateLoadMatchesWalk(t *testing.T) {
 	l.add(fullScreenPolygon(3, 0x8000|31<<10))
 	l.end()
 	parent, subs := ComputeSources()
-	prog, err := hostgpu.Build(&execDevice{}, parent, subs...)
+	prog, err := hostgpu.Build(&execDevice{}, nil, parent, subs...)
 	if err != nil {
 		t.Fatal(err)
 	}
@@ -971,7 +971,7 @@ func TestGPUVDP1FrameNoAllocs(t *testing.T) {
 		t.Run(o.name, func(t *testing.T) {
 			v1 := mixed.build()
 			v2, _ := benchVDP2Scenes()[0].build()
-			prog, err := hostgpu.Build(&testDevice{}, parent, subs...)
+			prog, err := hostgpu.Build(&testDevice{}, nil, parent, subs...)
 			if err != nil {
 				t.Fatal(err)
 			}

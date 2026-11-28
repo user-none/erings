@@ -246,30 +246,47 @@ func (d *device) GroupThreads(load hostgpu.GroupLoad) int {
 
 // Build emits the lowered module as MSL, compiles it, and builds one
 // pipeline per entry point in the module's entry order, each with
-// the entry's workgroup.
-func (d *device) Build(mod *compile.Module) ([]hostgpu.Pipeline, error) {
+// the entry's workgroup. The library compile is reported to obs as
+// StageLibrary, and the entries are built one after another and
+// reported as worker 0.
+func (d *device) Build(mod *compile.Module, obs hostgpu.BuildObserver) ([]hostgpu.Pipeline, error) {
 	out, err := msl.Emit(mod)
 	if err != nil {
 		return nil, err
 	}
 	pool := pushPool()
 	defer popPool(&d.args, pool)
+	obs.Stage(hostgpu.StageLibrary)
 	lib, err := d.compile(out.Source)
 	if err != nil {
 		return nil, err
 	}
 	defer lib.Send(selRelease)
+	obs.Entries(len(out.Entries), 1)
 	pipes := make([]hostgpu.Pipeline, 0, len(out.Entries))
-	for _, en := range out.Entries {
-		p, err := d.pipeline(lib, en.Name, en.Workgroup, en.DispatchBinding)
+	for i, en := range out.Entries {
+		p, err := d.buildEntry(obs, mod.Funcs[mod.Entries[i].Func].Name, lib, en)
 		if err != nil {
 			return nil, err
 		}
-		p.bufferLengths = en.BufferLengths
-		p.dynamic = compile.DynamicBindings(en.Buffers)
 		pipes = append(pipes, p)
 	}
 	return pipes, nil
+}
+
+// buildEntry builds one entry's pipeline from the library between its
+// EntryStarted and EntryFinished reports, which carry the entry's name
+// in the sources (name), not its MSL kernel name.
+func (d *device) buildEntry(obs hostgpu.BuildObserver, name string, lib objc.ID, en msl.EntryPoint) (*pipeline, error) {
+	obs.EntryStarted(0, name)
+	defer obs.EntryFinished(0)
+	p, err := d.pipeline(lib, en.Name, en.Workgroup, en.DispatchBinding)
+	if err != nil {
+		return nil, err
+	}
+	p.bufferLengths = en.BufferLengths
+	p.dynamic = compile.DynamicBindings(en.Buffers)
+	return p, nil
 }
 
 // compile compiles MSL source with fast math disabled and returns the

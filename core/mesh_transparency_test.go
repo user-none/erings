@@ -344,7 +344,7 @@ func TestExecMeshActivationGPUMatchesSoftware(t *testing.T) {
 				var g *enhancedGPURenderer
 				dev := &execDevice{}
 				enhancedGPUVDP1MatchesConfig(t, s, enhanceConfig{shift: shift, meshVDP1: true, meshVDP2: true}, func(v2 *VDP2, v1 *VDP1) (*enhancedGPURenderer, error) {
-					prog, err := hostgpu.Build(dev, parent, subs...)
+					prog, err := hostgpu.Build(dev, nil, parent, subs...)
 					if err != nil {
 						t.Fatal(err)
 					}
@@ -450,7 +450,7 @@ func TestExecMeshStampsClearAcrossFrames(t *testing.T) {
 		return v
 	}
 	dev := &execDevice{}
-	prog, err := hostgpu.Build(dev, parent, subs...)
+	prog, err := hostgpu.Build(dev, nil, parent, subs...)
 	if err != nil {
 		t.Fatal(err)
 	}
@@ -1039,7 +1039,7 @@ func TestCompositeSideSpanInPlace(t *testing.T) {
 // set.
 func TestMeshOpsTablePerRegion(t *testing.T) {
 	parent, subs := ComputeSources()
-	prog, err := hostgpu.Build(&execDevice{}, parent, subs...)
+	prog, err := hostgpu.Build(&execDevice{}, nil, parent, subs...)
 	if err != nil {
 		t.Fatal(err)
 	}
@@ -1086,7 +1086,7 @@ func TestMeshActiveRendererOpensDoubled(t *testing.T) {
 	e.close()
 
 	parent, subs := ComputeSources()
-	prog, err := hostgpu.Build(&execDevice{}, parent, subs...)
+	prog, err := hostgpu.Build(&execDevice{}, nil, parent, subs...)
 	if err != nil {
 		t.Fatal(err)
 	}

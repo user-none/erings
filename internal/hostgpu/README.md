@@ -767,7 +767,15 @@ shader text or words, making emitted output diffable across runs.
 A backend implements Device, Buffer, and Commands (hostgpu.go):
 
 - Build makes one pipeline per entry point, in the module's entry
-  order, from the emitted shaders.
+  order, from the emitted shaders. It reports its progress to the
+  BuildObserver it is given (observer.go): Entries before the
+  per-entry step, and EntryStarted and EntryFinished around each
+  entry on the worker building it, whether the entry built or failed.
+  A backend that compiles every entry in one call reports it as
+  StageLibrary first. hostgpu.Build reports StagePrepare before the
+  compile stage, and backend.Open reports StageDevice before opening
+  the device. A nil observer is replaced with one that discards the
+  reports, so a backend never checks for nil.
 - GroupThreads sizes a group entry's row for its load on the device
   (GroupLoad, GroupWidth; see Entry points).
 - NewBuffer allocates a buffer of a kind, which names the caller's

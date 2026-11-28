@@ -70,7 +70,9 @@ type Device interface {
 	// Name is the device's name. The backend is the backend
 	// package's Name, which a caller adds where it displays one.
 	Name() string
-	Build(mod *Module) ([]Pipeline, error)
+	// Build builds the module's pipelines and reports the per-entry
+	// step to obs, which is never nil.
+	Build(mod *Module, obs BuildObserver) ([]Pipeline, error)
 	// NewBuffer allocates a buffer of size bytes, placed in the memory
 	// the backend chooses for the kind.
 	NewBuffer(size int, kind BufferKind) (Buffer, error)

@@ -1,0 +1,99 @@
+// Copyright 2026 The erings Authors
+// SPDX-License-Identifier: GPL-3.0-or-later
+
+package devicetest
+
+import (
+	"sync"
+	"testing"
+
+	"github.com/user-none/erings/internal/hostgpu"
+	"github.com/user-none/erings/internal/hostgpu/conformance"
+)
+
+// buildRecorder is a BuildObserver that keeps what a build reported
+// and the contract violations it saw.
+type buildRecorder struct {
+	mu       sync.Mutex
+	stages   []hostgpu.BuildStage
+	entries  int // Entries calls
+	total    int
+	workers  int
+	running  []string       // the entry each worker is building
+	started  map[string]int // EntryStarted calls by entry name
+	finished int
+	faults   []string
+}
+
+func (r *buildRecorder) Stage(s hostgpu.BuildStage) {
+	r.mu.Lock()
+	defer r.mu.Unlock()
+	r.stages = append(r.stages, s)
+}
+
+func (r *buildRecorder) Entries(total, workers int) {
+	r.mu.Lock()
+	defer r.mu.Unlock()
+	r.entries++
+	r.total, r.workers = total, workers
+	r.running = make([]string, workers)
+}
+
+func (r *buildRecorder) EntryStarted(worker int, name string) {
+	r.mu.Lock()
+	defer r.mu.Unlock()
+	switch {
+	case worker < 0 || worker >= len(r.running):
+		r.faults = append(r.faults, "EntryStarted on worker out of range: "+name)
+	case r.running[worker] != "":
+		r.faults = append(r.faults, "EntryStarted "+name+" while the worker builds "+r.running[worker])
+	default:
+		r.running[worker] = name
+	}
+	r.started[name]++
+}
+
+func (r *buildRecorder) EntryFinished(worker int) {
+	r.mu.Lock()
+	defer r.mu.Unlock()
+	switch {
+	case worker < 0 || worker >= len(r.running):
+		r.faults = append(r.faults, "EntryFinished on worker out of range")
+	case r.running[worker] == "":
+		r.faults = append(r.faults, "EntryFinished on a worker building nothing")
+	default:
+		r.running[worker] = ""
+	}
+	r.finished++
+}
+
+// BuildReports builds the conformance sources on the device with an
+// observer and checks the per-entry reports: one Entries call with
+// the entry count and at least one worker, one EntryStarted per entry
+// on a worker in range that is not already building, and an
+// EntryFinished for each. It returns the stages the build reported,
+// in order, for the backend's own check.
+func BuildReports(t *testing.T, dev hostgpu.Device) []hostgpu.BuildStage {
+	t.Helper()
+	parent, sub := conformance.AllSources()
+	r := &buildRecorder{started: map[string]int{}}
+	if _, err := hostgpu.Build(dev, r, parent, sub); err != nil {
+		t.Fatal(err)
+	}
+	for _, f := range r.faults {
+		t.Error(f)
+	}
+	if r.entries != 1 || r.total != len(sub.Entries) || r.workers < 1 {
+		t.Errorf("Entries called %d times, last with total %d and %d workers; want once with total %d and at least one worker",
+			r.entries, r.total, r.workers, len(sub.Entries))
+	}
+	for _, name := range sub.Entries {
+		if n := r.started[name]; n != 1 {
+			t.Errorf("entry %s started %d times, want once", name, n)
+		}
+	}
+	if r.finished != len(sub.Entries) {
+		t.Errorf("%d entries finished, want %d", r.finished, len(sub.Entries))
+	}
+	return r.stages
+}

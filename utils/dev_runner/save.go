@@ -16,7 +16,7 @@ import (
 // path the emulator should read from on start and write to on close.
 // If the argument is empty, returns "" (save handling disabled). If
 // the argument names an existing directory, the file inside it is
-// <gameid>.srm — gameid extracted from the disc's IP header at user-
+// <gameid>.srm - gameid extracted from the disc's IP header at user-
 // offset $20 (10 ASCII bytes per Disc Format Standards ST-040). If
 // the argument names anything else (an existing file or a path that
 // doesn't yet exist), it is used verbatim.
@@ -35,7 +35,7 @@ func resolveSavePath(arg string, disc *romloader.Disc) string {
 }
 
 // loadSaveFile attempts to read the file at path and feed it to the
-// emulator via SetSRAM. A missing file is fine — the path is still
+// emulator via SetSRAM. A missing file is fine - the path is still
 // remembered so writeSaveFile can create it on close. Any other read
 // error or unexpected file size is logged and skipped (without
 // SetSRAM the emulator starts with a freshly-formatted backup).

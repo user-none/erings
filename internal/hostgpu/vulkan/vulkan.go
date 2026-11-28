@@ -385,21 +385,31 @@ func (d *device) GroupThreads(load hostgpu.GroupLoad) int {
 // order: the shader module, a push descriptor set layout with one
 // storage buffer binding per buffer, a pipeline layout with the push
 // block, and the compute pipeline. The binding count, the push size,
-// and the workgroup are held to the device's limits.
-func (d *device) Build(mod *compile.Module) ([]hostgpu.Pipeline, error) {
+// and the workgroup are held to the device's limits. The entries are
+// built one after another and reported to obs as worker 0.
+func (d *device) Build(mod *compile.Module, obs hostgpu.BuildObserver) ([]hostgpu.Pipeline, error) {
 	out, err := spirv.Emit(mod)
 	if err != nil {
 		return nil, err
 	}
+	obs.Entries(len(out.Entries), 1)
 	pipes := make([]hostgpu.Pipeline, 0, len(out.Entries))
 	for i, en := range out.Entries {
-		p, err := d.pipeline(mod.Funcs[mod.Entries[i].Func].Name, en)
+		p, err := d.buildEntry(obs, mod.Funcs[mod.Entries[i].Func].Name, en)
 		if err != nil {
 			return nil, err
 		}
 		pipes = append(pipes, p)
 	}
 	return pipes, nil
+}
+
+// buildEntry builds one entry's pipeline between its EntryStarted and
+// EntryFinished reports.
+func (d *device) buildEntry(obs hostgpu.BuildObserver, name string, en spirv.EntryPoint) (*pipeline, error) {
+	obs.EntryStarted(0, name)
+	defer obs.EntryFinished(0)
+	return d.pipeline(name, en)
 }
 
 // pipeline creates one entry's pipeline and keeps it for Close.

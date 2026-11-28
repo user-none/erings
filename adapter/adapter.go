@@ -238,6 +238,13 @@ func (e *emulator) RenderInfo() coreif.RenderInfo {
 // VDP1 frame buffer swaps, the frames the game has displayed.
 func (e *emulator) GameFrameCount() uint64 { return e.emu.VDP1SwapCount() }
 
+// StartProgress implements coreif.StatusProvider. Detail is passed
+// through without a copy, since neither side modifies it.
+func (e *emulator) StartProgress() coreif.Progress {
+	p := e.emu.StartProgress()
+	return coreif.Progress{Stage: p.Stage, Detail: p.Detail, Done: p.Done, Total: p.Total}
+}
+
 func (e *emulator) ReadMemory(addr uint32, buf []byte) uint32 {
 	return e.emu.ReadMemory(addr, buf)
 }

@@ -82,3 +82,13 @@ func TestHostErrorReported(t *testing.T) {
 func TestCommandsNoAllocs(t *testing.T) {
 	devicetest.CommandsNoAllocs(t, openDevice(t))
 }
+
+// TestBuildReports runs devicetest.BuildReports on the device and
+// checks the only stage reported is the prepare stage: Vulkan has no
+// whole-library compile.
+func TestBuildReports(t *testing.T) {
+	stages := devicetest.BuildReports(t, openDevice(t))
+	if len(stages) != 1 || stages[0] != hostgpu.StagePrepare {
+		t.Errorf("stages %v, want [StagePrepare]", stages)
+	}
+}

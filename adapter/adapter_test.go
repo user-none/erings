@@ -215,6 +215,21 @@ func TestBatterySaver(t *testing.T) {
 	}
 }
 
+// TestStartProgress checks the emulator is a coreif.StatusProvider and
+// reports the zero start progress before Start.
+func TestStartProgress(t *testing.T) {
+	e := (&Factory{}).CreateEmulator()
+	defer e.Close()
+
+	sp, ok := e.(coreif.StatusProvider)
+	if !ok {
+		t.Fatal("emulator does not implement coreif.StatusProvider")
+	}
+	if p := sp.StartProgress(); p.Stage != "" || p.Detail != nil || p.Done != 0 || p.Total != 0 {
+		t.Errorf("before Start: %+v, want the zero progress", p)
+	}
+}
+
 func TestGetTiming(t *testing.T) {
 	e := (&Factory{}).CreateEmulator()
 	defer e.Close()

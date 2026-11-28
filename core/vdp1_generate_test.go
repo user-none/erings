@@ -213,7 +213,7 @@ type vdp1Device struct {
 func openVDP1Device(tb testing.TB) *vdp1Device {
 	tb.Helper()
 	parent, subs := ComputeSources()
-	prog, err := backend.Open(defaultBackend(), parent, subs...)
+	prog, err := backend.Open(defaultBackend(), nil, parent, subs...)
 	if err != nil {
 		tb.Skip(err)
 	}

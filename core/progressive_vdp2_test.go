@@ -142,7 +142,7 @@ func TestExecEnhancedGPUProgressiveModeChange(t *testing.T) {
 	ref := newEnhancedRenderer(sw, NewVDP1(NewSCU()))
 	defer ref.close()
 	v, fb := progressiveScene(scene, shift, true)
-	prog, err := hostgpu.Build(&execDevice{}, parent, subs...)
+	prog, err := hostgpu.Build(&execDevice{}, nil, parent, subs...)
 	if err != nil {
 		t.Fatal(err)
 	}
@@ -201,7 +201,7 @@ func TestExecEnhancedGPUProgressiveFrameMatchesSoftware(t *testing.T) {
 				renderFrame(sw, ref, swFB, nil)
 
 				v, fb := progressiveScene(s, shift, true)
-				prog, err := hostgpu.Build(&execDevice{}, parent, subs...)
+				prog, err := hostgpu.Build(&execDevice{}, nil, parent, subs...)
 				if err != nil {
 					t.Fatal(err)
 				}

@@ -119,6 +119,7 @@ func main() {
 	}
 
 	emu := core.NewEmulator()
+	printStartStage("Applying settings")
 	if err := emu.SetUpscale(*upscale); err != nil {
 		log.Fatalf("upscale: %v", err)
 	}
@@ -135,6 +136,7 @@ func main() {
 	emu.SetOption("renderer", rendererValue)
 
 	if *biosPath != "" {
+		printStartStage("Loading BIOS")
 		biosData, err := os.ReadFile(*biosPath)
 		if err != nil {
 			log.Fatalf("failed to read BIOS: %v", err)
@@ -147,6 +149,7 @@ func main() {
 	var disc *romloader.Disc
 	var err error
 	if *discPath != "" {
+		printStartStage("Opening disc")
 		disc, err = romloader.OpenDisc(*discPath)
 		if err != nil {
 			log.Fatalf("failed to open disc: %v", err)
@@ -157,6 +160,7 @@ func main() {
 
 	var rumbleEngine *rumble.Engine
 	if *rumblePath != "" {
+		printStartStage("Loading rumble")
 		rumbleEngine, err = loadRumbleEngine(*rumblePath, emu)
 		if err != nil {
 			log.Fatalf("failed to load rumble file: %v", err)
@@ -166,6 +170,7 @@ func main() {
 
 	resolvedSavePath := resolveSavePath(*savePath, disc)
 	if resolvedSavePath != "" {
+		printStartStage("Loading save data")
 		loadSaveFile(emu, resolvedSavePath)
 	}
 
@@ -177,6 +182,7 @@ func main() {
 
 	var player *replay.Player
 	if *replayPath != "" {
+		printStartStage("Loading replay")
 		rf, err := replay.Load(*replayPath)
 		if err != nil {
 			log.Fatalf("failed to load replay file %q: %v", *replayPath, err)
@@ -194,7 +200,7 @@ func main() {
 	// SIGINT/SIGTERM handler. Flushes the save file (if -save was
 	// given), the replay file (if -record was given), and stops the CPU
 	// profile (if -cpuprofile was given) before exiting. Without this,
-	// CTRL-C would skip all three — the normal close-path only runs when
+	// CTRL-C would skip all three - the normal close-path only runs when
 	// ebiten exits cleanly.
 	sigCh := make(chan os.Signal, 1)
 	signal.Notify(sigCh, syscall.SIGINT, syscall.SIGTERM)
@@ -220,7 +226,11 @@ func main() {
 		emu.SetOption("fast_boot", "true")
 	}
 
-	if err := emu.Start(); err != nil {
+	printStartStage("Starting")
+	stopStartProgress := watchStartProgress(emu)
+	err = emu.Start()
+	stopStartProgress()
+	if err != nil {
 		log.Fatalf("emulator start failed: %v", err)
 	}
 	if got := emu.RenderInfo().Backend; got != rendererValue {
@@ -233,6 +243,7 @@ func main() {
 	// first RunFrame, satisfying Deserialize's frame-boundary
 	// constraint.
 	if *loadState != "" {
+		printStartStage("Loading save state")
 		stateData, err := os.ReadFile(*loadState)
 		if err != nil {
 			log.Fatalf("failed to read save state %q: %v", *loadState, err)
@@ -254,6 +265,7 @@ func main() {
 	// after Start so the audio sizing and pacing match the loaded game.
 	fps := emu.GetTiming().FPS
 
+	printStartStage("Opening audio device")
 	audioPlayer, err := newAudioPlayer(fps)
 	if err != nil {
 		log.Printf("Warning: audio initialization failed: %v", err)
@@ -298,7 +310,7 @@ func main() {
 	// Always run the close path on any clean exit (Cmd+Q, window-X,
 	// ebiten.Termination). On macOS Cmd+Q goes through AppKit and
 	// does NOT raise a Unix signal, so the SIGINT goroutine never
-	// fires for those paths — the save flush + pprof flush + disc
+	// fires for those paths - the save flush + pprof flush + disc
 	// release have to happen here.
 	g.close()
 	if resolvedSavePath != "" {
@@ -319,7 +331,7 @@ func main() {
 	}
 
 	// ebiten.Termination is the sentinel ebiten returns for a normal
-	// window close — not a fatal error. Only escalate other errors.
+	// window close - not a fatal error. Only escalate other errors.
 	if runErr != nil && !errors.Is(runErr, ebiten.Termination) {
 		log.Fatal(runErr)
 	}

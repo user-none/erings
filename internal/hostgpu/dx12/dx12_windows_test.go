@@ -81,13 +81,23 @@ func TestCommandsNoAllocs(t *testing.T) {
 	devicetest.CommandsNoAllocs(t, openDevice(t))
 }
 
+// TestBuildReports runs devicetest.BuildReports on the device and
+// checks the only stage reported is the prepare stage: Direct3D 12
+// has no whole-library compile.
+func TestBuildReports(t *testing.T) {
+	stages := devicetest.BuildReports(t, openDevice(t))
+	if len(stages) != 1 || stages[0] != hostgpu.StagePrepare {
+		t.Errorf("stages %v, want [StagePrepare]", stages)
+	}
+}
+
 // TestMissingBlob checks that a shader set without an entry's blob
 // fails Build with the entry's name and ErrUnavailable, the reason
 // the renderer logs when a build embeds no shaders.
 func TestMissingBlob(t *testing.T) {
 	dev := openWithShaders(t, fstest.MapFS{})
 	parent, sub := conformance.Sources()
-	if _, err := hostgpu.Build(dev, parent, sub); err == nil || !errors.Is(err, hostgpu.ErrUnavailable) {
+	if _, err := hostgpu.Build(dev, nil, parent, sub); err == nil || !errors.Is(err, hostgpu.ErrUnavailable) {
 		t.Fatalf("build without blobs: %v", err)
 	}
 	openWithShaders(t, missing{})
@@ -124,7 +134,7 @@ func TestBadBlob(t *testing.T) {
 	}
 	dev := openWithShaders(t, set)
 	parent, sub := conformance.Sources()
-	if _, err := hostgpu.Build(dev, parent, sub); err == nil {
+	if _, err := hostgpu.Build(dev, nil, parent, sub); err == nil {
 		t.Fatal("a truncated blob built")
 	}
 }

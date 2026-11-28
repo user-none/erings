@@ -303,7 +303,7 @@ func TestVDP1WaitPairHandshake(t *testing.T) {
 func TestSerializeSyncsDevicePair(t *testing.T) {
 	e := NewEmulator()
 	parent, subs := ComputeSources()
-	prog, err := hostgpu.Build(&execDevice{}, parent, subs...)
+	prog, err := hostgpu.Build(&execDevice{}, nil, parent, subs...)
 	if err != nil {
 		t.Fatal(err)
 	}

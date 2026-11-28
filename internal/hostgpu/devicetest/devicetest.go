@@ -34,7 +34,7 @@ func pipeline(tb testing.TB, dev hostgpu.Device, name string) hostgpu.Pipeline {
 	if !ok {
 		parent, sub := conformance.AllSources()
 		var err error
-		if prog, err = hostgpu.Build(dev, parent, sub); err != nil {
+		if prog, err = hostgpu.Build(dev, nil, parent, sub); err != nil {
 			tb.Fatal(err)
 		}
 		programs[dev] = prog

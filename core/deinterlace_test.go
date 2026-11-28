@@ -110,7 +110,7 @@ func TestExecEnhancedGPUScale1MatchesGPU(t *testing.T) {
 	for _, s := range scenes {
 		t.Run(s.name, func(t *testing.T) {
 			open := func() (*hostgpu.Program, *VDP1, *VDP2) {
-				prog, err := hostgpu.Build(&execDevice{}, parent, subs...)
+				prog, err := hostgpu.Build(&execDevice{}, nil, parent, subs...)
 				if err != nil {
 					t.Fatal(err)
 				}

@@ -26,14 +26,16 @@ const (
 func Names() []string { return names() }
 
 // Open opens the named backend (open) and builds the compute sources
-// on it. A name Names does not list is ErrUnavailable. A build failure
-// closes the device.
-func Open(name string, parent hostgpu.Source, subs ...hostgpu.Source) (*hostgpu.Program, error) {
+// on it, reporting the progress to obs, which may be nil. A name Names
+// does not list is ErrUnavailable. A build failure closes the device.
+func Open(name string, obs hostgpu.BuildObserver, parent hostgpu.Source, subs ...hostgpu.Source) (*hostgpu.Program, error) {
+	obs = hostgpu.Observed(obs)
+	obs.Stage(hostgpu.StageDevice)
 	dev, err := open(name)
 	if err != nil {
 		return nil, err
 	}
-	prog, err := hostgpu.Build(dev, parent, subs...)
+	prog, err := hostgpu.Build(dev, obs, parent, subs...)
 	if err != nil {
 		dev.Close()
 		return nil, err

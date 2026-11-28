@@ -22,13 +22,16 @@ type Program struct {
 // sources is an error, since a name must resolve to one pipeline. A
 // runtime fault in the compile stage or the device's build is
 // returned as an error, so the renderer starts in software instead of
-// the process ending.
-func Build(dev Device, parent Source, subs ...Source) (out *Program, err error) {
+// the process ending. The build's progress is reported to obs, which
+// may be nil.
+func Build(dev Device, obs BuildObserver, parent Source, subs ...Source) (out *Program, err error) {
 	defer func() {
 		if r := recover(); r != nil {
 			out, err = nil, fmt.Errorf("build fault: %v", r)
 		}
 	}()
+	obs = Observed(obs)
+	obs.Stage(StagePrepare)
 	prog, err := compile.Load(parent, subs...)
 	if err != nil {
 		return nil, err
@@ -45,7 +48,7 @@ func Build(dev Device, parent Source, subs ...Source) (out *Program, err error) 
 		}
 		names[name] = i
 	}
-	pipes, err := dev.Build(mod)
+	pipes, err := dev.Build(mod, obs)
 	if err != nil {
 		return nil, err
 	}

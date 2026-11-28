@@ -106,6 +106,16 @@ func TestCommandsNoAllocs(t *testing.T) {
 	devicetest.CommandsNoAllocs(t, openDevice(t))
 }
 
+// TestBuildReports runs devicetest.BuildReports on the device and
+// checks the stages: the prepare stage, then the library compile
+// before the per-entry step.
+func TestBuildReports(t *testing.T) {
+	stages := devicetest.BuildReports(t, openDevice(t))
+	if len(stages) != 2 || stages[0] != hostgpu.StagePrepare || stages[1] != hostgpu.StageLibrary {
+		t.Errorf("stages %v, want [StagePrepare StageLibrary]", stages)
+	}
+}
+
 // TestCompileError checks that a compiler failure comes back as an
 // error with the compiler's message rather than a crash.
 func TestCompileError(t *testing.T) {

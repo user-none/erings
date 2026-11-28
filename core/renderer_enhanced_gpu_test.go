@@ -69,7 +69,7 @@ func TestExecEnhancedGPUVDP1MatchesEnhancedSoftware(t *testing.T) {
 		for shift := uint32(0); shift <= 2; shift++ {
 			t.Run(fmt.Sprintf("%s shift %d", s.name, shift), func(t *testing.T) {
 				enhancedGPUVDP1Matches(t, s.benchVDP1Scene, shift, func(v2 *VDP2, v1 *VDP1) (*enhancedGPURenderer, error) {
-					prog, err := hostgpu.Build(&execDevice{}, parent, subs...)
+					prog, err := hostgpu.Build(&execDevice{}, nil, parent, subs...)
 					if err != nil {
 						t.Fatal(err)
 					}
@@ -87,7 +87,7 @@ func TestEnhancedGPUVDP1MatchesEnhancedSoftware(t *testing.T) {
 		for shift := uint32(0); shift <= 2; shift++ {
 			t.Run(fmt.Sprintf("%s shift %d", s.name, shift), func(t *testing.T) {
 				enhancedGPUVDP1Matches(t, s.benchVDP1Scene, shift, func(v2 *VDP2, v1 *VDP1) (*enhancedGPURenderer, error) {
-					return openEnhancedGPURenderer(v2, v1, defaultBackend())
+					return openEnhancedGPURenderer(v2, v1, defaultBackend(), nil)
 				})
 			})
 		}
@@ -107,7 +107,7 @@ func TestEnhancedGPUVDP1StateLoadMatchesWalk(t *testing.T) {
 	v1 := e.vdp1
 	stateLoadList(v1)
 	const shift = 1
-	prog, err := hostgpu.Build(&execDevice{}, parent, subs...)
+	prog, err := hostgpu.Build(&execDevice{}, nil, parent, subs...)
 	if err != nil {
 		t.Fatal(err)
 	}
@@ -175,7 +175,7 @@ func TestGPUStepPieces(t *testing.T) {
 		v1.lineRecords = walkRecords(vram, make(compute.VDP1FB, fbW*fbH*2), &op)
 		for shift := uint32(1); shift <= 3; shift++ {
 			t.Run(fmt.Sprintf("%s shift %d", f.name, shift), func(t *testing.T) {
-				prog, err := hostgpu.Build(&testDevice{}, parent, subs...)
+				prog, err := hostgpu.Build(&testDevice{}, nil, parent, subs...)
 				if err != nil {
 					t.Fatal(err)
 				}

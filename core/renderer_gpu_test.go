@@ -201,7 +201,7 @@ type testDevice struct {
 func (d *testDevice) Name() string                       { return "test" }
 func (d *testDevice) GroupThreads(hostgpu.GroupLoad) int { return 128 }
 
-func (d *testDevice) Build(mod *hostgpu.Module) ([]hostgpu.Pipeline, error) {
+func (d *testDevice) Build(mod *hostgpu.Module, _ hostgpu.BuildObserver) ([]hostgpu.Pipeline, error) {
 	pipes := make([]hostgpu.Pipeline, len(mod.Entries))
 	for i := range pipes {
 		pipes[i] = i
@@ -274,7 +274,7 @@ func TestNewGPURenderer(t *testing.T) {
 	parent, subs := ComputeSources()
 	e := NewEmulator()
 	dev := &testDevice{}
-	prog, err := hostgpu.Build(dev, parent, subs...)
+	prog, err := hostgpu.Build(dev, nil, parent, subs...)
 	if err != nil {
 		t.Fatal(err)
 	}
@@ -342,7 +342,7 @@ func TestNewGPURenderer(t *testing.T) {
 	}
 
 	dev = &testDevice{noBuffers: true}
-	if prog, err = hostgpu.Build(dev, parent, subs...); err != nil {
+	if prog, err = hostgpu.Build(dev, nil, parent, subs...); err != nil {
 		t.Fatal(err)
 	}
 	if _, err := newGPURenderer(e.vdp2, e.vdp1, prog, gpuBatchLines, false); err == nil {
@@ -369,15 +369,15 @@ func TestSetRendererSwitch(t *testing.T) {
 
 	e := NewEmulator()
 	defer e.Close()
-	if err := e.setRenderer(RendererSoftware, ""); err != nil || e.Renderer() != RendererSoftware {
+	if err := e.setRenderer(RendererSoftware, "", nil); err != nil || e.Renderer() != RendererSoftware {
 		t.Fatalf("a software request on the software renderer: err %v, renderer %d", err, e.Renderer())
 	}
 	dev := install(e)
-	if err := e.setRenderer(RendererGPU, "First"); err != nil || dev.closed || e.Renderer() != RendererGPU {
+	if err := e.setRenderer(RendererGPU, "First", nil); err != nil || dev.closed || e.Renderer() != RendererGPU {
 		t.Fatalf("a request on the active backend: err %v, closed %v, renderer %d", err, dev.closed, e.Renderer())
 	}
 
-	if err := e.setRenderer(RendererSoftware, ""); err != nil {
+	if err := e.setRenderer(RendererSoftware, "", nil); err != nil {
 		t.Fatal(err)
 	}
 	if !dev.closed {
@@ -388,7 +388,7 @@ func TestSetRendererSwitch(t *testing.T) {
 	}
 
 	dev = install(e)
-	err := e.setRenderer(RendererGPU, "Missing")
+	err := e.setRenderer(RendererGPU, "Missing", nil)
 	if !dev.closed {
 		t.Fatal("a request on another backend left the active device open")
 	}
@@ -706,7 +706,7 @@ func TestGPUEncodeNoAllocs(t *testing.T) {
 func TestGPUEncodeParamsBounds(t *testing.T) {
 	parent, subs := ComputeSources()
 	v := NewVDP2(NewSCU())
-	prog, err := hostgpu.Build(&testDevice{}, parent, subs...)
+	prog, err := hostgpu.Build(&testDevice{}, nil, parent, subs...)
 	if err != nil {
 		t.Fatal(err)
 	}
@@ -758,7 +758,7 @@ func TestGPUGrowFailureEndsFrame(t *testing.T) {
 	parent, subs := ComputeSources()
 	v, fb := benchVDP2Scenes()[0].build()
 	dev := &testDevice{}
-	prog, err := hostgpu.Build(dev, parent, subs...)
+	prog, err := hostgpu.Build(dev, nil, parent, subs...)
 	if err != nil {
 		t.Fatal(err)
 	}
@@ -837,7 +837,7 @@ func TestGPUFrameNoAllocs(t *testing.T) {
 		for _, s := range benchVDP2Scenes() {
 			t.Run(o.name+" "+s.name, func(t *testing.T) {
 				gpuFrameNoAllocs(t, s, func(v *VDP2) (frameRenderer, error) {
-					prog, err := hostgpu.Build(&testDevice{}, parent, subs...)
+					prog, err := hostgpu.Build(&testDevice{}, nil, parent, subs...)
 					if err != nil {
 						return nil, err
 					}
@@ -919,7 +919,7 @@ func TestGPUTakePages(t *testing.T) {
 	v := NewVDP2(NewSCU())
 	v.Write(0, 0x8000)           // DISP=1, 320x224
 	v.regs[vdp2RAMCTL] = 1 << 12 // CRAM mode 1: no mirror
-	prog, err := hostgpu.Build(&execDevice{}, parent, subs...)
+	prog, err := hostgpu.Build(&execDevice{}, nil, parent, subs...)
 	if err != nil {
 		t.Fatal(err)
 	}
@@ -1016,7 +1016,7 @@ func TestGPUEndFrameWithoutSubmission(t *testing.T) {
 	v1.setPairKept(false)
 	v2, fb := benchVDP2Scenes()[0].build()
 	dev := &execDevice{}
-	prog, err := hostgpu.Build(dev, parent, subs...)
+	prog, err := hostgpu.Build(dev, nil, parent, subs...)
 	if err != nil {
 		t.Fatal(err)
 	}
@@ -1114,7 +1114,7 @@ func TestGPUBatches(t *testing.T) {
 	for _, heavy := range []bool{false, true} {
 		v, fb := s.build()
 		dev := &testDevice{}
-		prog, err := hostgpu.Build(dev, parent, subs...)
+		prog, err := hostgpu.Build(dev, nil, parent, subs...)
 		if err != nil {
 			t.Fatal(err)
 		}

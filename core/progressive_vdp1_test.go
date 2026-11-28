@@ -507,7 +507,7 @@ func TestExecEnhancedGPUProgressiveMatchesSoftware(t *testing.T) {
 				defer e.close()
 				v1, v2 := s.build(), progressiveVDP2()
 				v2.enhance.cfg.shift = shift
-				prog, err := hostgpu.Build(&execDevice{}, parent, subs...)
+				prog, err := hostgpu.Build(&execDevice{}, nil, parent, subs...)
 				if err != nil {
 					t.Fatal(err)
 				}

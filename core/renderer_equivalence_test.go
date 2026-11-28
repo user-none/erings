@@ -94,7 +94,7 @@ func TestGPUVDP2MatchesSoftware(t *testing.T) {
 	for _, s := range benchVDP2Scenes() {
 		t.Run(s.name, func(t *testing.T) {
 			gpuMatchesSoftware(t, s, func(v *VDP2, v1 *VDP1) (*gpuRenderer, error) {
-				return openGPURenderer(v, v1, defaultBackend())
+				return openGPURenderer(v, v1, defaultBackend(), nil)
 			}, openSoftwareRenderer)
 		})
 	}
@@ -110,7 +110,7 @@ func TestEnhancedGPUMatchesEnhancedSoftware(t *testing.T) {
 			t.Run(fmt.Sprintf("%s shift %d", s.name, shift), func(t *testing.T) {
 				gpuMatchesSoftware(t, s, func(v *VDP2, v1 *VDP1) (*enhancedGPURenderer, error) {
 					v.setEnhance(enhanceConfig{shift: shift})
-					return openEnhancedGPURenderer(v, v1, defaultBackend())
+					return openEnhancedGPURenderer(v, v1, defaultBackend(), nil)
 				}, openEnhancedRenderer(shift))
 			})
 		}
@@ -131,7 +131,7 @@ func TestExecEnhancedGPUMatchesEnhancedSoftware(t *testing.T) {
 			for _, s := range enhancedScenes() {
 				t.Run(fmt.Sprintf("%s shift %d batch %d", s.name, shift, rows), func(t *testing.T) {
 					gpuMatchesSoftware(t, s, func(v *VDP2, v1 *VDP1) (*enhancedGPURenderer, error) {
-						prog, err := hostgpu.Build(&execDevice{}, parent, subs...)
+						prog, err := hostgpu.Build(&execDevice{}, nil, parent, subs...)
 						if err != nil {
 							return nil, err
 						}
@@ -159,7 +159,7 @@ func TestExecEnhancedGPUSubmitWithinRow(t *testing.T) {
 			t.Run(fmt.Sprintf("%s batch %d", s.name, rows), func(t *testing.T) {
 				sw, swFB := s.build()
 				v, fb := s.build()
-				prog, err := hostgpu.Build(&execDevice{}, parent, subs...)
+				prog, err := hostgpu.Build(&execDevice{}, nil, parent, subs...)
 				if err != nil {
 					t.Fatal(err)
 				}
@@ -223,7 +223,7 @@ func TestExecGPUVDP2MatchesSoftware(t *testing.T) {
 		for _, s := range benchVDP2Scenes() {
 			t.Run(fmt.Sprintf("%s batch %d", s.name, rows), func(t *testing.T) {
 				gpuMatchesSoftware(t, s, func(v *VDP2, v1 *VDP1) (*gpuRenderer, error) {
-					prog, err := hostgpu.Build(&execDevice{}, parent, subs...)
+					prog, err := hostgpu.Build(&execDevice{}, nil, parent, subs...)
 					if err != nil {
 						return nil, err
 					}

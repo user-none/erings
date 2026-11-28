@@ -972,7 +972,7 @@ func TestExecEnhancedGPUCheckerMatchesSoftware(t *testing.T) {
 					cfg := enhanceConfig{shift: shift, meshVDP1: true, meshVDP2: true}
 					dev := &execDevice{}
 					gpuMatchesSoftware(t, s, func(v *VDP2, v1 *VDP1) (*enhancedGPURenderer, error) {
-						prog, err := hostgpu.Build(dev, parent, subs...)
+						prog, err := hostgpu.Build(dev, nil, parent, subs...)
 						if err != nil {
 							return nil, err
 						}

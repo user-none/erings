@@ -36,6 +36,10 @@ type Emulator struct {
 	requestedRenderer Renderer
 	requestedBackend  string
 
+	// progress is the progress Start publishes while it opens the
+	// renderer (start_progress.go). StartProgress reads it.
+	progress *startProgress
+
 	// enhance is the enhancement configuration (enhance.go): the scale
 	// shift (SetUpscale), log2 of the scale N the frame renders at, 1
 	// to 4 for 2x, 4x, 8x, or 16x on both axes, whether deinterlacing
@@ -201,15 +205,16 @@ func NewEmulator() *Emulator {
 	slave := sh2.New(bus, false)
 
 	e := &Emulator{
-		bus:     bus,
-		master:  master,
-		slave:   slave,
-		scu:     scu,
-		smpc:    smpc,
-		vdp1:    vdp1,
-		vdp2:    vdp2,
-		scsp:    scsp,
-		cdblock: cdblock,
+		bus:      bus,
+		master:   master,
+		slave:    slave,
+		scu:      scu,
+		smpc:     smpc,
+		vdp1:     vdp1,
+		vdp2:     vdp2,
+		scsp:     scsp,
+		cdblock:  cdblock,
+		progress: &startProgress{},
 	}
 	e.useSoftwareRenderer()
 	e.requestedRenderer, e.requestedBackend = RendererGPU, defaultBackend()
@@ -493,9 +498,11 @@ func (e *Emulator) SetBIOS(key string, data []byte) error {
 // otherwise invisible to the rest of the emulator. Real-BIOS boots
 // construct nothing and leave the CPU hooks nil. The requested
 // renderer is selected first; a GPU that cannot open falls back to
-// software without failing Start.
+// software without failing Start. The renderer open's progress is
+// published to StartProgress and cleared once the renderer is open.
 func (e *Emulator) Start() error {
-	e.setRenderer(e.requestedRenderer, e.requestedBackend)
+	e.setRenderer(e.requestedRenderer, e.requestedBackend, e.progress)
+	e.progress.reset()
 
 	if !e.hasBIOS {
 		hle := NewHLEBIOS(e.bus, e.master, e.slave)
@@ -512,6 +519,13 @@ func (e *Emulator) Start() error {
 	go e.secondaryWorker()
 
 	return nil
+}
+
+// StartProgress returns what Start is doing. It is safe to call from
+// any goroutine at any time, including while Start runs, and does not
+// allocate. The returned Detail must not be modified.
+func (e *Emulator) StartProgress() Progress {
+	return e.progress.status()
 }
 
 // Close stops the frame workers spawned by Start and releases the
