@@ -407,6 +407,39 @@ func generate(b *Buffers, entry *DrawOp, pass, t, n uint32) {
 			start = int32(op.LineStart)
 		}
 		end := entryLineEnd(&op, boundLine, lastLine)
+		if blockBounds {
+			// A connecting line's or a segment's line at scale. Each
+			// form sets up its line, and the chunk is drawn from one
+			// call of the flat or the stepped form, so the emitted
+			// shader holds one copy of each.
+			var l squareLine
+			var next squareGeom
+			cut := false
+			flat := op.Pixel.CC < 4
+			if form == OpPolyline || form == OpLine {
+				squareSegment(&l, &op, &native, form, line, start, end)
+			} else {
+				// The line, and the line after it, bounded as the
+				// entry bounds it when the entry holds it. A line
+				// past the entry whose record is pending has no
+				// known extent, so the line before it keeps the
+				// sub-dots it may claim, and the entry drawn next
+				// writes them a second time.
+				squareQuadLine(b, &l, &op, &native, form, line, boundLine, start, end)
+				if line+1 < lines {
+					nl := min((line+1)>>lineShift, boundLines-1)
+					squareNextQuad(b, &next, &op, &native, form, line+1, nl, entryLineEnd(&op, nl, lastLine))
+					cut = next.AxisX == l.G.AxisX && (!next.Pending || uint32(line+1) < lineTo)
+				}
+				flat = flat && op.Kind == OpPolygon
+			}
+			if flat {
+				squareFlatChunk(b, &op, &l, key, j0, cut, &next)
+			} else {
+				squareStepChunk(b, &op, &l, key, j0, cut, &next)
+			}
+			continue
+		}
 		switch form {
 		case OpNormalSprite, OpScaledSprite:
 			var st SpriteRow
@@ -423,68 +456,34 @@ func generate(b *Buffers, entry *DrawOp, pass, t, n uint32) {
 				SpriteRowSpan(b.VRAM, b.FB, b.Round, &op, &st, line, x1, UnboundedCycles, 1)
 			}
 		case OpDistortedSprite, OpPolygon:
-			if blockBounds {
-				// The line, and the line after it, bounded as the
-				// entry bounds it when the entry holds it. A line
-				// past the entry whose record is pending has no
-				// known extent, so the line before it keeps the
-				// sub-dots it may claim, and the entry drawn next
-				// writes them a second time.
-				var l squareLine
-				var c squareGeom
-				squareQuadLine(b, &l, &op, &native, form, line, boundLine, start, end)
-				cut := false
-				if line+1 < lines {
-					nl := min((line+1)>>lineShift, boundLines-1)
-					squareNextQuad(b, &c, &op, &native, form, line+1, nl, entryLineEnd(&op, nl, lastLine))
-					cut = c.AxisX == l.G.AxisX && (!c.Pending || uint32(line+1) < lineTo)
-				}
-				if op.Kind == OpPolygon && op.Pixel.CC < 4 {
-					squareFlatChunk(b, &op, &l, key, j0, cut, &c)
-				} else {
-					squareStepChunk(b, &op, &l, key, j0, cut, &c)
-				}
-			} else {
-				var st QuadLine
-				BeginQuadLine(&op, &st, line)
-				if end >= 0 {
-					st.JEnd = min(end-1, st.JEnd)
-				} else if RecordStride(&op) != 0 {
-					st.JEnd = min(RecordedLineEnd(b.Records, &op, line)-1, st.JEnd)
-				}
-				st.Key = key
-				st.J = max(st.J, j0, start)
-				j1 := min(j0+GenChunk, st.JEnd+1)
-				if st.J < j1 {
-					QuadLineSpan(b.VRAM, b.FB, b.Round, &op, &st, j1, UnboundedCycles, 1)
-				}
+			var st QuadLine
+			BeginQuadLine(&op, &st, line)
+			if end >= 0 {
+				st.JEnd = min(end-1, st.JEnd)
+			} else if RecordStride(&op) != 0 {
+				st.JEnd = min(RecordedLineEnd(b.Records, &op, line)-1, st.JEnd)
+			}
+			st.Key = key
+			st.J = max(st.J, j0, start)
+			j1 := min(j0+GenChunk, st.JEnd+1)
+			if st.J < j1 {
+				QuadLineSpan(b.VRAM, b.FB, b.Round, &op, &st, j1, UnboundedCycles, 1)
 			}
 		case OpPolyline, OpLine:
-			if blockBounds {
-				var l squareLine
-				var c squareGeom
-				squareSegment(&l, &op, &native, form, line, start, end)
-				if op.Pixel.CC < 4 {
-					squareFlatChunk(b, &op, &l, key, j0, false, &c)
-				} else {
-					squareStepChunk(b, &op, &l, key, j0, false, &c)
-				}
-			} else {
-				var st Segment
-				x1, y1, x2, y2, gStart, gEnd := op.X[0], op.Y[0], op.X[1], op.Y[1], op.Gouraud[0], op.Gouraud[1]
-				if op.Kind == OpPolyline {
-					x1, y1, x2, y2, gStart, gEnd = PolylineLeg(&op, line)
-				}
-				BeginSegment(&st, x1, y1, x2, y2, gStart, gEnd)
-				st.Key = key
-				st.I = max(j0, start)
-				i1 := min(j0+GenChunk, st.IMax+1)
-				if end >= 0 {
-					i1 = min(i1, end)
-				}
-				if st.I < i1 {
-					SegmentSpan(b.FB, b.Round, &op, &st, i1, UnboundedCycles, 1)
-				}
+			var st Segment
+			x1, y1, x2, y2, gStart, gEnd := op.X[0], op.Y[0], op.X[1], op.Y[1], op.Gouraud[0], op.Gouraud[1]
+			if op.Kind == OpPolyline {
+				x1, y1, x2, y2, gStart, gEnd = PolylineLeg(&op, line)
+			}
+			BeginSegment(&st, x1, y1, x2, y2, gStart, gEnd)
+			st.Key = key
+			st.I = max(j0, start)
+			i1 := min(j0+GenChunk, st.IMax+1)
+			if end >= 0 {
+				i1 = min(i1, end)
+			}
+			if st.I < i1 {
+				SegmentSpan(b.FB, b.Round, &op, &st, i1, UnboundedCycles, 1)
 			}
 		}
 	}

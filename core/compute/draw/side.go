@@ -66,40 +66,48 @@ func putDotSide(fb compute.VDP1FB, rs *compute.RoundState, p *PixelParams, x, y 
 	meshBase, plainBase := sampleBases(MeshParity(x, row, p.ScaleShift, p.DIE, p.DILOdd), uint32(len(fb))/2)
 	mesh := p.SideMesh != 0
 	pass := p.Pass - PassStoreSide
+	// The samples the dot is stored into: count of them, first then
+	// second. They are stored from one call of storeSample, so the
+	// emitted shader holds one copy of the color calculation.
+	first, second, count := meshBase, plainBase, uint32(0)
 	if pass == PassStore {
-		storeSample(fb, p, index, meshBase, pixel, gouraud)
+		count = 1
 		if !mesh {
-			storeSample(fb, p, index, plainBase, pixel, gouraud)
+			count = 2
 		}
-		return
-	}
-	if ReadsDestination(p) {
+	} else {
+		if ReadsDestination(p) {
+			if pass == PassTag {
+				appendFragment(rs, index, key, pixel, gouraud, p.CC)
+			}
+			return
+		}
+		meshIndex := index + uint32(len(rs.Stamps))/2
 		if pass == PassTag {
-			appendFragment(rs, index, key, pixel, gouraud, p.CC)
+			if mesh {
+				rs.Stamps.Raise(meshIndex, key)
+			} else {
+				rs.Stamps.Raise(index, key)
+			}
+			return
 		}
-		return
-	}
-	meshIndex := index + uint32(len(rs.Stamps))/2
-	if pass == PassTag {
 		if mesh {
-			rs.Stamps.Raise(meshIndex, key)
-		} else {
-			rs.Stamps.Raise(index, key)
+			if rs.Stamps[meshIndex] == key && rs.Stamps[index] < key {
+				count = 1
+			}
+		} else if rs.Stamps[index] == key {
+			first, second, count = plainBase, meshBase, 1
+			if rs.Stamps[meshIndex] < key {
+				count = 2
+			}
 		}
-		return
 	}
-	if mesh {
-		if rs.Stamps[meshIndex] == key && rs.Stamps[index] < key {
-			storeSample(fb, p, index, meshBase, pixel, gouraud)
+	for s := range count {
+		base := first
+		if s == 1 {
+			base = second
 		}
-		return
-	}
-	if rs.Stamps[index] != key {
-		return
-	}
-	storeSample(fb, p, index, plainBase, pixel, gouraud)
-	if rs.Stamps[meshIndex] < key {
-		storeSample(fb, p, index, meshBase, pixel, gouraud)
+		storeSample(fb, p, index, base, pixel, gouraud)
 	}
 }
 
