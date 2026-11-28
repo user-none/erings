@@ -10,7 +10,6 @@ import (
 	"fmt"
 	"slices"
 	"strings"
-	"sync"
 	"testing"
 	"testing/fstest"
 
@@ -118,42 +117,6 @@ func failingSources() (parent, sub compile.Source) {
 		compile.Source{Path: path + "/sub", Files: fstest.MapFS{"sub.go": {Data: []byte(b.String())}}, Entries: []string{"Big0", "Over", "Big1", "Big2"}}
 }
 
-// entryCounter is a BuildObserver that counts the entries started and
-// finished and records a worker number out of range.
-type entryCounter struct {
-	mu       sync.Mutex
-	workers  int
-	started  int
-	finished int
-	faults   []string
-}
-
-func (c *entryCounter) Stage(hostgpu.BuildStage) {}
-
-func (c *entryCounter) Entries(total, workers int) {
-	c.mu.Lock()
-	defer c.mu.Unlock()
-	c.workers = workers
-}
-
-func (c *entryCounter) EntryStarted(worker int, name string) {
-	c.mu.Lock()
-	defer c.mu.Unlock()
-	if worker < 0 || worker >= c.workers {
-		c.faults = append(c.faults, fmt.Sprintf("%s started on worker %d of %d", name, worker, c.workers))
-	}
-	c.started++
-}
-
-func (c *entryCounter) EntryFinished(worker int) {
-	c.mu.Lock()
-	defer c.mu.Unlock()
-	if worker < 0 || worker >= c.workers {
-		c.faults = append(c.faults, fmt.Sprintf("entry finished on worker %d of %d", worker, c.workers))
-	}
-	c.finished++
-}
-
 // TestBuildFailureKeepsPipelines builds a module whose smallest entry
 // fails its binding limit check: the build returns that entry's error,
 // every other entry was started before it and built, every started
@@ -180,8 +143,8 @@ func TestBuildFailureKeepsPipelines(t *testing.T) {
 		}
 	}
 	d := openDevice(t)
-	c := &entryCounter{}
-	pipes, err := d.Build(mod, c)
+	r := &devicetest.BuildRecorder{}
+	pipes, err := d.Build(mod, r)
 	if pipes != nil {
 		t.Errorf("failed build returned %d pipelines", len(pipes))
 	}
@@ -189,14 +152,15 @@ func TestBuildFailureKeepsPipelines(t *testing.T) {
 	if err == nil || !strings.Contains(err.Error(), want) {
 		t.Fatalf("error %v, want one containing %q", err, want)
 	}
-	for _, f := range c.faults {
+	for _, f := range r.Faults() {
 		t.Error(f)
 	}
-	if c.started != len(sub.Entries) || c.finished != c.started {
-		t.Errorf("%d entries started and %d finished, want %d of each", c.started, c.finished, len(sub.Entries))
+	started := len(r.Started())
+	if started != len(sub.Entries) || r.Finished() != started {
+		t.Errorf("%d entries started and %d finished, want %d of each", started, r.Finished(), len(sub.Entries))
 	}
-	if len(d.pipes) != c.started-1 {
-		t.Errorf("device keeps %d pipelines, want %d: every started entry but Over", len(d.pipes), c.started-1)
+	if len(d.pipes) != started-1 {
+		t.Errorf("device keeps %d pipelines, want %d: every started entry but Over", len(d.pipes), started-1)
 	}
 }
 

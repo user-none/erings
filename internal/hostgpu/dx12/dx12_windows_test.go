@@ -9,6 +9,7 @@ import (
 	"embed"
 	"errors"
 	"io/fs"
+	"strings"
 	"testing"
 	"testing/fstest"
 
@@ -117,6 +118,46 @@ func openWithShaders(tb testing.TB, shaders fs.FS) *device {
 	}
 	tb.Cleanup(dev.Close)
 	return dev.(*device)
+}
+
+// TestBuildFailureKeepsPipelines builds the conformance entries with
+// the smallest blob truncated to half, so it is built last and fails:
+// the build returns that entry's error, every other entry was started
+// before it and built, every started entry finished, and the device
+// keeps the fill kernel and each pipeline the build created for Close.
+func TestBuildFailureKeepsPipelines(t *testing.T) {
+	shaders := conformanceShaders(t)
+	set := fstest.MapFS{}
+	smallest := ""
+	for _, e := range conformance.Entries {
+		blob, err := fs.ReadFile(shaders, e.Name+".dxil")
+		if err != nil {
+			t.Fatal(err)
+		}
+		set[e.Name+".dxil"] = &fstest.MapFile{Data: blob}
+		if smallest == "" || len(blob) < len(set[smallest+".dxil"].Data) {
+			smallest = e.Name
+		}
+	}
+	bad := set[smallest+".dxil"]
+	bad.Data = bad.Data[:len(bad.Data)/2]
+	dev := openWithShaders(t, set)
+	r := &devicetest.BuildRecorder{}
+	parent, sub := conformance.Sources()
+	_, err := hostgpu.Build(dev, r, parent, sub)
+	if want := " of " + smallest + ": "; err == nil || !strings.Contains(err.Error(), want) {
+		t.Fatalf("error %v, want one containing %q", err, want)
+	}
+	for _, f := range r.Faults() {
+		t.Error(f)
+	}
+	started := len(r.Started())
+	if started != len(conformance.Entries) || r.Finished() != started {
+		t.Errorf("%d entries started and %d finished, want %d of each", started, r.Finished(), len(conformance.Entries))
+	}
+	if len(dev.pipes) != started {
+		t.Errorf("device keeps %d pipelines, want %d: the fill and every started entry but %s", len(dev.pipes), started, smallest)
+	}
 }
 
 // TestBadBlob checks that a truncated blob is refused with the code

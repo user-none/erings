@@ -4,6 +4,7 @@
 package devicetest
 
 import (
+	"slices"
 	"sync"
 	"testing"
 
@@ -11,27 +12,30 @@ import (
 	"github.com/user-none/erings/internal/hostgpu/conformance"
 )
 
-// buildRecorder is a BuildObserver that keeps what a build reported
-// and the contract violations it saw.
-type buildRecorder struct {
+// BuildRecorder is a BuildObserver that keeps what a build reported
+// and the contract violations it saw: a worker out of the range
+// Entries gave, an entry started on a worker still building another,
+// and an entry finished on a worker building none. The zero value is
+// ready to use. Its accessors are read after the build returns.
+type BuildRecorder struct {
 	mu       sync.Mutex
 	stages   []hostgpu.BuildStage
 	entries  int // Entries calls
 	total    int
 	workers  int
-	running  []string       // the entry each worker is building
-	started  map[string]int // EntryStarted calls by entry name
+	running  []string // the entry each worker is building
+	started  []string // the entries started, in order
 	finished int
 	faults   []string
 }
 
-func (r *buildRecorder) Stage(s hostgpu.BuildStage) {
+func (r *BuildRecorder) Stage(s hostgpu.BuildStage) {
 	r.mu.Lock()
 	defer r.mu.Unlock()
 	r.stages = append(r.stages, s)
 }
 
-func (r *buildRecorder) Entries(total, workers int) {
+func (r *BuildRecorder) Entries(total, workers int) {
 	r.mu.Lock()
 	defer r.mu.Unlock()
 	r.entries++
@@ -39,7 +43,7 @@ func (r *buildRecorder) Entries(total, workers int) {
 	r.running = make([]string, workers)
 }
 
-func (r *buildRecorder) EntryStarted(worker int, name string) {
+func (r *BuildRecorder) EntryStarted(worker int, name string) {
 	r.mu.Lock()
 	defer r.mu.Unlock()
 	switch {
@@ -50,10 +54,10 @@ func (r *buildRecorder) EntryStarted(worker int, name string) {
 	default:
 		r.running[worker] = name
 	}
-	r.started[name]++
+	r.started = append(r.started, name)
 }
 
-func (r *buildRecorder) EntryFinished(worker int) {
+func (r *BuildRecorder) EntryFinished(worker int) {
 	r.mu.Lock()
 	defer r.mu.Unlock()
 	switch {
@@ -67,6 +71,35 @@ func (r *buildRecorder) EntryFinished(worker int) {
 	r.finished++
 }
 
+// EntriesReported is the number of Entries calls and the total and
+// workers of the last.
+func (r *BuildRecorder) EntriesReported() (calls, total, workers int) {
+	r.mu.Lock()
+	defer r.mu.Unlock()
+	return r.entries, r.total, r.workers
+}
+
+// Started is the entries started, in the order they were started.
+func (r *BuildRecorder) Started() []string {
+	r.mu.Lock()
+	defer r.mu.Unlock()
+	return slices.Clone(r.started)
+}
+
+// Finished is the number of EntryFinished calls.
+func (r *BuildRecorder) Finished() int {
+	r.mu.Lock()
+	defer r.mu.Unlock()
+	return r.finished
+}
+
+// Faults is the contract violations seen.
+func (r *BuildRecorder) Faults() []string {
+	r.mu.Lock()
+	defer r.mu.Unlock()
+	return slices.Clone(r.faults)
+}
+
 // BuildReports builds the conformance sources on the device with an
 // observer and checks the per-entry reports: one Entries call with
 // the entry count and at least one worker, one EntryStarted per entry
@@ -76,7 +109,7 @@ func (r *buildRecorder) EntryFinished(worker int) {
 func BuildReports(t *testing.T, dev hostgpu.Device) []hostgpu.BuildStage {
 	t.Helper()
 	parent, sub := conformance.AllSources()
-	r := &buildRecorder{started: map[string]int{}}
+	r := &BuildRecorder{}
 	if _, err := hostgpu.Build(dev, r, parent, sub); err != nil {
 		t.Fatal(err)
 	}
@@ -88,7 +121,7 @@ func BuildReports(t *testing.T, dev hostgpu.Device) []hostgpu.BuildStage {
 			r.entries, r.total, r.workers, len(sub.Entries))
 	}
 	for _, name := range sub.Entries {
-		if n := r.started[name]; n != 1 {
+		if n := countOf(r.started, name); n != 1 {
 			t.Errorf("entry %s started %d times, want once", name, n)
 		}
 	}
@@ -96,4 +129,15 @@ func BuildReports(t *testing.T, dev hostgpu.Device) []hostgpu.BuildStage {
 		t.Errorf("%d entries finished, want %d", r.finished, len(sub.Entries))
 	}
 	return r.stages
+}
+
+// countOf is the number of times name appears in names.
+func countOf(names []string, name string) int {
+	n := 0
+	for _, s := range names {
+		if s == name {
+			n++
+		}
+	}
+	return n
 }

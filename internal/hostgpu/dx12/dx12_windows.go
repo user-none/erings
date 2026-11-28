@@ -58,7 +58,7 @@ type device struct {
 	queueDesc commandQueueDesc
 	heap      heapProperties
 	desc      resourceDesc
-	psoDesc   computePipelineStateDesc
+	fillBuild buildScratch // the fill kernel's create values (buildFill)
 	model     featureDataShaderModel
 	arch      featureDataArchitecture
 	options   featureDataOptions1
@@ -68,6 +68,17 @@ type device struct {
 	newSlot   slot           // the slot takeSlot creates
 
 	placement placement // the heaps NewBuffer tries, by kind (choosePlacement)
+}
+
+// buildScratch is one pipeline builder's argument array and the value
+// the pipeline state create call takes by pointer. Build allocates one
+// per worker in a slice whose length is known only at run time, so the
+// elements are on the heap and keep their addresses across the calls,
+// and no two workers share one. The fill kernel's is a field of the
+// device.
+type buildScratch struct {
+	slots   [argSlots]uintptr
+	psoDesc computePipelineStateDesc
 }
 
 // bufferKinds is the number of buffer kinds, which index a placement.
@@ -249,15 +260,19 @@ func (d *device) open() error {
 }
 
 // buildFill builds the pipeline of the backend's fill kernel from the
-// embedded backend set. A build that embeds no backend set has no fill
+// embedded backend set and keeps it for Close. A build that embeds no backend set has no fill
 // and so no usable device: ErrUnavailable.
 func (d *device) buildFill() error {
 	blob, err := fs.ReadFile(backendBlobs, "dxil/backend/"+hlsl.FillEntry+".dxil")
 	if err != nil {
 		return unavailable("fill kernel: %v; run make dxil and rebuild", err)
 	}
-	d.fill, err = d.pipeline(hlsl.FillEntry, blob, hlsl.FillLayout())
-	return err
+	d.fill, err = d.pipeline(&d.fillBuild, hlsl.FillEntry, blob, hlsl.FillLayout())
+	if err != nil {
+		return err
+	}
+	d.pipes = append(d.pipes, d.fill)
+	return nil
 }
 
 // hardwareAdapter takes the first adapter that is not a software
@@ -301,56 +316,71 @@ func (d *device) GroupThreads(load hostgpu.GroupLoad) int {
 // signature the blob carries and the entry's layout, which carries
 // its workgroup.
 // A blob the set lacks is ErrUnavailable: the build embeds no
-// shaders, or the set is older than the compute sources. The entries
-// are built one after another and reported to obs as worker 0.
+// shaders, or the set is older than the compute sources. Every blob is
+// read before any pipeline is built, so a missing one fails the build
+// before the driver compiles anything.
+//
+// The entries are built in parallel by hostgpu.BuildEntries, largest
+// blob first, each worker on its own scratch. Every pipeline the build
+// created is kept for Close.
 func (d *device) Build(mod *compile.Module, obs hostgpu.BuildObserver) ([]hostgpu.Pipeline, error) {
-	obs.Entries(len(mod.Entries), 1)
-	pipes := make([]hostgpu.Pipeline, 0, len(mod.Entries))
-	for i := range mod.Entries {
-		p, err := d.buildEntry(obs, mod, i)
+	n := len(mod.Entries)
+	names := make([]string, n)
+	blobs := make([][]byte, n)
+	sizes := make([]int, n)
+	for i := range n {
+		names[i] = mod.Funcs[mod.Entries[i].Func].Name
+		blob, err := fs.ReadFile(d.shaders, names[i]+".dxil")
 		if err != nil {
-			return nil, err
+			return nil, unavailable("%s: %v", names[i], err)
 		}
-		pipes = append(pipes, p)
+		blobs[i], sizes[i] = blob, len(blob)
 	}
-	return pipes, nil
-}
-
-// buildEntry reads entry i's blob and builds its pipeline between the
-// entry's EntryStarted and EntryFinished reports.
-func (d *device) buildEntry(obs hostgpu.BuildObserver, mod *compile.Module, i int) (*pipeline, error) {
-	name := mod.Funcs[mod.Entries[i].Func].Name
-	obs.EntryStarted(0, name)
-	defer obs.EntryFinished(0)
-	blob, err := fs.ReadFile(d.shaders, name+".dxil")
+	workers := hostgpu.BuildWorkers(n)
+	scratch := make([]buildScratch, workers)
+	pipes := make([]*pipeline, n)
+	err := hostgpu.BuildEntries(obs, workers, names, sizes, func(w, i int) error {
+		p, err := d.pipeline(&scratch[w], names[i], blobs[i], hlsl.EntryLayout(mod, i))
+		pipes[i] = p
+		return err
+	})
+	for _, p := range pipes {
+		if p != nil {
+			d.pipes = append(d.pipes, p)
+		}
+	}
 	if err != nil {
-		return nil, unavailable("%s: %v", name, err)
+		return nil, err
 	}
-	return d.pipeline(name, blob, hlsl.EntryLayout(mod, i))
+	built := make([]hostgpu.Pipeline, n)
+	for i, p := range pipes {
+		built[i] = p
+	}
+	return built, nil
 }
 
 // pipeline creates the root signature the blob carries and the
-// compute pipeline state for the entry, and keeps them for Close.
-// The workgroup is the layout's, the numthreads the blob was emitted
-// with.
-func (d *device) pipeline(name string, blob []byte, layout hlsl.Layout) (*pipeline, error) {
+// compute pipeline state for the entry on the scratch s. The caller
+// keeps the pipeline for Close. A pipeline state that fails releases
+// the root signature, so a failed entry leaves nothing to keep. The
+// workgroup is the layout's, the numthreads the blob was emitted with.
+func (d *device) pipeline(s *buildScratch, name string, blob []byte, layout hlsl.Layout) (*pipeline, error) {
 	if len(blob) == 0 {
 		return nil, fmt.Errorf("%s: empty blob", name)
 	}
 	p := &pipeline{layout: layout, workgroup: [2]uint32{uint32(layout.Workgroup[0]), uint32(layout.Workgroup[1])}}
 	code := uintptr(unsafe.Pointer(&blob[0]))
-	r := com(&d.slots, d.dev, deviceCreateRootSignature, 0, code, uintptr(len(blob)), uintptr(unsafe.Pointer(&iidRootSignature)), uintptr(unsafe.Pointer(&p.rootSig)))
+	r := com(&s.slots, d.dev, deviceCreateRootSignature, 0, code, uintptr(len(blob)), uintptr(unsafe.Pointer(&iidRootSignature)), uintptr(unsafe.Pointer(&p.rootSig)))
 	if err := hresult(r, "root signature of "+name); err != nil {
 		return nil, err
 	}
-	d.psoDesc = computePipelineStateDesc{rootSignature: p.rootSig, code: code, codeLength: uintptr(len(blob))}
-	r = com(&d.slots, d.dev, deviceCreateComputePipelineState, uintptr(unsafe.Pointer(&d.psoDesc)), uintptr(unsafe.Pointer(&iidPipelineState)), uintptr(unsafe.Pointer(&p.state)))
+	s.psoDesc = computePipelineStateDesc{rootSignature: p.rootSig, code: code, codeLength: uintptr(len(blob))}
+	r = com(&s.slots, d.dev, deviceCreateComputePipelineState, uintptr(unsafe.Pointer(&s.psoDesc)), uintptr(unsafe.Pointer(&iidPipelineState)), uintptr(unsafe.Pointer(&p.state)))
 	runtime.KeepAlive(blob)
 	if err := hresult(r, "pipeline of "+name); err != nil {
-		release(&d.slots, &p.rootSig)
+		release(&s.slots, &p.rootSig)
 		return nil, err
 	}
-	d.pipes = append(d.pipes, p)
 	return p, nil
 }
 

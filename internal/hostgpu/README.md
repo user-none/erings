@@ -775,7 +775,12 @@ A backend implements Device, Buffer, and Commands (hostgpu.go):
   StageLibrary first. hostgpu.Build reports StagePrepare before the
   compile stage, and backend.Open reports StageDevice before opening
   the device. A nil observer is replaced with one that discards the
-  reports, so a backend never checks for nil.
+  reports, so a backend never checks for nil. The Vulkan and Direct3D
+  12 backends build their entries with BuildEntries
+  (build_workers.go): one worker goroutine per CPU Go runs on
+  (BuildWorkers), the largest entries first, each worker reporting
+  under its own number, no new entry taken after one fails, and the
+  error of the failed entry earliest in entry order returned.
 - GroupThreads sizes a group entry's row for its load on the device
   (GroupLoad, GroupWidth; see Entry points).
 - NewBuffer allocates a buffer of a kind, which names the caller's

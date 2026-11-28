@@ -6,13 +6,10 @@
 package vulkan
 
 import (
-	"cmp"
 	"errors"
 	"fmt"
 	"runtime"
-	"slices"
 	"sync"
-	"sync/atomic"
 	"unsafe"
 
 	"github.com/user-none/erings/internal/hostgpu"
@@ -400,87 +397,41 @@ func (d *device) GroupThreads(load hostgpu.GroupLoad) int {
 // block, and the compute pipeline. The binding count, the push size,
 // and the workgroup are held to the device's limits.
 //
-// The entries are built on one worker goroutine per CPU Go runs on, at
-// most one per entry, so the driver compiles separate entries on
-// separate cores. The workers take the entries largest SPIR-V first,
-// so a large entry is not left to compile alone at the end. Each
-// worker reports its entries to obs under its own number. After an
-// entry fails no worker takes another, and the entries already
-// building finish. Every pipeline the build created, including one
-// left by a failed entry, is kept for Close, and the error returned is
-// that of the failed entry earliest in the module's entry order.
+// The entries are built in parallel by hostgpu.BuildEntries, largest
+// SPIR-V first, each worker on its own scratch. Every pipeline the
+// build created, including one left by a failed entry, is kept for
+// Close.
 func (d *device) Build(mod *compile.Module, obs hostgpu.BuildObserver) ([]hostgpu.Pipeline, error) {
 	out, err := spirv.Emit(mod)
 	if err != nil {
 		return nil, err
 	}
 	n := len(out.Entries)
-	workers := min(runtime.GOMAXPROCS(0), n)
-	order := make([]int, n)
-	for i := range order {
-		order[i] = i
+	names := make([]string, n)
+	sizes := make([]int, n)
+	for i, en := range out.Entries {
+		names[i] = mod.Funcs[mod.Entries[i].Func].Name
+		sizes[i] = len(en.Code)
 	}
-	slices.SortStableFunc(order, func(a, b int) int {
-		return cmp.Compare(len(out.Entries[b].Code), len(out.Entries[a].Code))
-	})
-	obs.Entries(n, workers)
-	// Each entry's pipeline and error are written only by the worker
-	// building it, and read after the wait.
-	pipes := make([]*pipeline, n)
-	errs := make([]error, n)
+	workers := hostgpu.BuildWorkers(n)
 	scratch := make([]buildScratch, workers)
-	var next atomic.Int64
-	var stop atomic.Bool
-	var wg sync.WaitGroup
-	for w := range workers {
-		wg.Go(func() {
-			for !stop.Load() {
-				k := int(next.Add(1) - 1)
-				if k >= n {
-					return
-				}
-				i := order[k]
-				errs[i] = d.buildEntry(obs, &scratch[w], w, mod.Funcs[mod.Entries[i].Func].Name, out.Entries[i], &pipes[i])
-				if errs[i] != nil {
-					stop.Store(true)
-				}
-			}
-		})
-	}
-	wg.Wait()
-	var first error
-	for i, p := range pipes {
+	pipes := make([]*pipeline, n)
+	err = hostgpu.BuildEntries(obs, workers, names, sizes, func(w, i int) error {
+		return d.pipeline(&scratch[w], &pipes[i], names[i], out.Entries[i])
+	})
+	for _, p := range pipes {
 		if p != nil {
 			d.pipes = append(d.pipes, p)
 		}
-		if first == nil {
-			first = errs[i]
-		}
 	}
-	if first != nil {
-		return nil, first
+	if err != nil {
+		return nil, err
 	}
 	built := make([]hostgpu.Pipeline, n)
 	for i, p := range pipes {
 		built[i] = p
 	}
 	return built, nil
-}
-
-// buildEntry builds one entry's pipeline into *slot on worker w's
-// scratch, between its EntryStarted and EntryFinished reports. A
-// runtime fault in the build is returned as the entry's error, in the
-// form hostgpu.Build gives one, since hostgpu.Build's own recovery
-// does not reach a worker goroutine.
-func (d *device) buildEntry(obs hostgpu.BuildObserver, s *buildScratch, w int, name string, en spirv.EntryPoint, slot **pipeline) (err error) {
-	obs.EntryStarted(w, name)
-	defer obs.EntryFinished(w)
-	defer func() {
-		if r := recover(); r != nil {
-			err = fmt.Errorf("build fault: %v", r)
-		}
-	}()
-	return d.pipeline(s, slot, name, en)
 }
 
 // pipeline creates one entry's pipeline on the scratch s. The pipeline
