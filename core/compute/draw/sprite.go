@@ -129,7 +129,10 @@ func BeginSpriteRow(op *DrawOp, st *SpriteRow, row int32) int32 {
 // character (each destination dot reads the source position at its
 // center), advance the source read by the distance between samples,
 // halved under high speed shrink, and charge the larger of that
-// advance and pixCycles.
+// advance and pixCycles. An unshaded direct store (unshadedWrite)
+// stores each dot drawn through simpleStore with its unshadedValue,
+// the decision PutDot would reach. A shaded sprite goes through
+// PutDot.
 func SpriteRowSpan(vram *compute.VDP1VRAM, fb compute.VDP1FB, rs *compute.RoundState, op *DrawOp, st *SpriteRow, row, x1, budget int32, pixCycles int32) int32 {
 	if x1 > st.End {
 		x1 = st.End
@@ -146,6 +149,7 @@ func normalRowSpan(vram *compute.VDP1VRAM, fb compute.VDP1FB, rs *compute.RoundS
 	fbY := op.Y[0] + row
 	checkECD := SpriteRowChecksECD(op)
 	endsOnCount := EndsOnCount(&op.Pixel)
+	simple := unshadedWrite(&op.Pixel)
 	for st.X < x1 {
 		xc := st.X + YieldChunk
 		if xc > x1 {
@@ -171,7 +175,11 @@ func normalRowSpan(vram *compute.VDP1VRAM, fb compute.VDP1FB, rs *compute.RoundS
 			if op.Pixel.CC >= 4 {
 				gouraud = SpriteGouraud(op, st.X, row)
 			}
-			PutDot(fb, rs, &op.Pixel, op.X[0]+st.X, fbY, pixel, gouraud, st.Key)
+			if simple {
+				simpleStore(fb, op.X[0]+st.X, fbY, op.Pixel.ClipX, op.Pixel.ClipY, op.Pixel.FBWidth, unshadedValue(op.Pixel.CC, op.Pixel.MSBOn, pixel))
+			} else {
+				PutDot(fb, rs, &op.Pixel, op.X[0]+st.X, fbY, pixel, gouraud, st.Key)
+			}
 
 			st.X++
 			cycles += stepCycles(1, pixCycles, true)
@@ -190,6 +198,7 @@ func scaledRowSpan(vram *compute.VDP1VRAM, fb compute.VDP1FB, rs *compute.RoundS
 	hss := op.Flags&OpFlagHSS != 0
 	checkECD := SpriteRowChecksECD(op)
 	endsOnCount := EndsOnCount(&op.Pixel)
+	simple := unshadedWrite(&op.Pixel)
 	for st.X < x1 {
 		xc := st.X + YieldChunk
 		if xc > x1 {
@@ -218,7 +227,11 @@ func scaledRowSpan(vram *compute.VDP1VRAM, fb compute.VDP1FB, rs *compute.RoundS
 			if op.Pixel.CC >= 4 {
 				gouraud = SpriteGouraud(op, st.X, row)
 			}
-			PutDot(fb, rs, &op.Pixel, op.X[0]+st.X, fbY, pixel, gouraud, st.Key)
+			if simple {
+				simpleStore(fb, op.X[0]+st.X, fbY, op.Pixel.ClipX, op.Pixel.ClipY, op.Pixel.FBWidth, unshadedValue(op.Pixel.CC, op.Pixel.MSBOn, pixel))
+			} else {
+				PutDot(fb, rs, &op.Pixel, op.X[0]+st.X, fbY, pixel, gouraud, st.Key)
+			}
 
 			st.X++
 			cycles += stepCycles(adv, pixCycles, true)

@@ -54,8 +54,8 @@ func TestQuadLineScaledCornerSamples(t *testing.T) {
 								t.Fatalf("char %v flags %#x %dx%d shift %d line %d: row base %#x, want %#x", char, flags, w, h, shift, i, st.RowBase, nst.RowBase)
 							}
 							for j := range nst.Len + 1 {
-								got := QuadSrcU(&scaled, &st, quadU(&st, n*j, shift)>>(16+shift))
-								want := QuadSrcU(&native, &nst, quadU(&nst, j, 0)>>16)
+								got := QuadSrcU(quadU(&st, n*j, shift)>>(16+shift), scaled.CharW, st.HSSShrink, scaled.Flags&OpFlagHSSOdd != 0)
+								want := QuadSrcU(quadU(&nst, j, 0)>>16, native.CharW, nst.HSSShrink, native.Flags&OpFlagHSSOdd != 0)
 								if got != want {
 									t.Fatalf("char %v flags %#x %dx%d shift %d line %d step %d: column %d, want %d", char, flags, w, h, shift, i, j, got, want)
 								}

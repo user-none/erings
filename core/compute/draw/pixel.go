@@ -105,6 +105,16 @@ func ReadsDestination(p *PixelParams) bool {
 // value above any 16-bit pixel.
 const NoStore = 1 << 16
 
+// halfLuminance halves each channel of the pixel, the MSB kept: the
+// source pixel in color calculation modes 2 and 6, and the destination
+// pixel under shadow, modes 1 and 5.
+func halfLuminance(pixel uint32) uint32 {
+	sr := (pixel & 0x1F) >> 1
+	sg := ((pixel >> 5) & 0x1F) >> 1
+	sb := ((pixel >> 10) & 0x1F) >> 1
+	return (pixel & 0x8000) | sb<<10 | sg<<5 | sr
+}
+
 // ApplyColorCalc applies a color calculation mode other than replace
 // to a source pixel against the destination pixel dst, returning the
 // value to store or NoStore. Shadow (modes 1 and 5) halves the
@@ -112,16 +122,15 @@ const NoStore = 1 << 16
 // source and Gouraud unused. The other modes apply the Gouraud
 // correction for modes 4 to 7, then half luminance or half
 // transparency. It is one call for the non-replace modes, so that
-// Combine inlines into the per-dot store.
+// Combine inlines into the per-dot store. The distorted sprite's line
+// writes the Gouraud correction in place too (texturedLineSpan), and
+// TestDistortedDirectStoreMatchesPutDot holds the two equal.
 func ApplyColorCalc(cc, dst, pixel, gouraud uint32) uint32 {
 	if cc&3 == 1 {
 		if dst&0x8000 == 0 {
 			return NoStore
 		}
-		dr := (dst & 0x1F) >> 1
-		dg := ((dst >> 5) & 0x1F) >> 1
-		db := ((dst >> 10) & 0x1F) >> 1
-		return (dst & 0x8000) | db<<10 | dg<<5 | dr
+		return halfLuminance(dst)
 	}
 	if cc >= 4 {
 		sr := int32(pixel&0x1F) + int32(gouraud&0x1F) - 0x10
@@ -131,10 +140,7 @@ func ApplyColorCalc(cc, dst, pixel, gouraud uint32) uint32 {
 	}
 	switch cc & 3 {
 	case 2:
-		sr := (pixel & 0x1F) >> 1
-		sg := ((pixel >> 5) & 0x1F) >> 1
-		sb := ((pixel >> 10) & 0x1F) >> 1
-		return (pixel & 0x8000) | sb<<10 | sg<<5 | sr
+		return halfLuminance(pixel)
 	case 3:
 		if dst&0x8000 == 0 {
 			return pixel
@@ -160,6 +166,32 @@ func Combine(p *PixelParams, dst, pixel, gouraud uint32) uint32 {
 		return ApplyColorCalc(p.CC, dst, pixel, gouraud)
 	}
 	return pixel | p.MSBOn<<15
+}
+
+// unshadedValue is the value of an unshaded direct store
+// (unshadedWrite), from the color calculation mode cc, 0 or 2, and the
+// MSB-on bit msbOn (0 or 1): the value Combine gives with no
+// destination, the pixel with bit 15 set under MSB-on for replace and
+// its half luminance for mode 2. MSB-on arrives only with replace
+// (pixelParams), and Combine ignores it for mode 2, as this does. Its
+// only call is halfLuminance, small enough that a per-dot loop
+// computing the value is not slowed by it.
+func unshadedValue(cc, msbOn, pixel uint32) uint32 {
+	if cc == 0 {
+		return pixel | msbOn<<15
+	}
+	return halfLuminance(pixel)
+}
+
+// simpleStore is a direct store's write (SimpleWrite): the value as a
+// 16-bit word at (x, y) when the dot is inside the system clip
+// (clipX, clipY), in a frame buffer fbw pixels wide. It is the
+// decision PutDot reaches for a dot under SimpleWrite: the gate is the
+// system clip alone and the physical row is y.
+func simpleStore(fb compute.VDP1FB, x, y, clipX, clipY, fbw int32, value uint32) {
+	if x >= 0 && x <= clipX && y >= 0 && y <= clipY {
+		fb.PutU16BE(uint32(y*fbw+x)*2, uint16(value))
+	}
 }
 
 // PutDot writes the dot at (x, y): Admits decides whether it lands,

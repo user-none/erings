@@ -73,9 +73,16 @@ func SegmentAt(st *Segment, i int32) (x, y, err int32) {
 // most st.IMax+1, or to the first YieldChunk boundary at or past the
 // cycle budget with the segment unfinished, with op's color and pixel
 // write parameters, and returns the cycles charged, pixCycles per
-// dot.
+// dot. An unshaded direct store (unshadedWrite) stores each dot
+// through simpleStore with the segment's one unshadedValue, the
+// decision PutDot would reach. A shaded segment goes through PutDot.
 func SegmentSpan(fb compute.VDP1FB, rs *compute.RoundState, op *DrawOp, st *Segment, i1, budget int32, pixCycles int32) int32 {
 	cycles := int32(0)
+	simple := unshadedWrite(&op.Pixel)
+	value := uint32(0)
+	if simple {
+		value = unshadedValue(op.Pixel.CC, op.Pixel.MSBOn, op.Color)
+	}
 	x, y, err := SegmentAt(st, st.I)
 	for st.I < i1 {
 		ic := st.I + YieldChunk
@@ -87,7 +94,11 @@ func SegmentSpan(fb compute.VDP1FB, rs *compute.RoundState, op *DrawOp, st *Segm
 			if op.Pixel.CC >= 4 {
 				gouraud = LerpGouraud(st.GStart, st.GEnd, st.I, st.IMax+1)
 			}
-			PutDot(fb, rs, &op.Pixel, x, y, op.Color, gouraud, st.Key)
+			if simple {
+				simpleStore(fb, x, y, op.Pixel.ClipX, op.Pixel.ClipY, op.Pixel.FBWidth, value)
+			} else {
+				PutDot(fb, rs, &op.Pixel, x, y, op.Color, gouraud, st.Key)
+			}
 
 			if st.XMajor {
 				x += st.SX

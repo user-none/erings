@@ -447,10 +447,11 @@ func squareCut(cut bool, c *squareGeom, p, n int32) (lo, hi int32) {
 }
 
 // putSquareCut writes sub-dots [lo, hi] of column p less [cutLo,
-// cutHi], the range the next line claims, with the value: a plain
-// replace under the system clip (SimpleWrite) stores them directly,
-// the decision PutDot would reach.
-func putSquareCut(fb compute.VDP1FB, rs *compute.RoundState, op *DrawOp, simple bool, key uint32, axisX bool, p, lo, hi, cutLo, cutHi int32, pixel, gouraud uint32) {
+// cutHi], the range the next line claims: a direct store (simple)
+// stores value, the direct store's value the caller computed, through
+// simpleStore, the decision PutDot would reach, and any other write
+// goes through PutDot with the pixel and the Gouraud value.
+func putSquareCut(fb compute.VDP1FB, rs *compute.RoundState, op *DrawOp, simple bool, key uint32, axisX bool, p, lo, hi, cutLo, cutHi int32, pixel, gouraud, value uint32) {
 	for q := lo; q <= hi; q++ {
 		if q >= cutLo && q <= cutHi {
 			q = cutHi
@@ -461,9 +462,7 @@ func putSquareCut(fb compute.VDP1FB, rs *compute.RoundState, op *DrawOp, simple 
 			x, y = p, q
 		}
 		if simple {
-			if x >= 0 && x <= op.Pixel.ClipX && y >= 0 && y <= op.Pixel.ClipY {
-				fb.PutU16BE(uint32(y*op.Pixel.FBWidth+x)*2, uint16(pixel))
-			}
+			simpleStore(fb, x, y, op.Pixel.ClipX, op.Pixel.ClipY, op.Pixel.FBWidth, value)
 		} else {
 			PutDot(fb, rs, &op.Pixel, x, y, pixel, gouraud, key)
 		}
@@ -496,7 +495,7 @@ func squareBetween(q, nq, n int32) (lo, hi int32) {
 func squareStepChunk(b *Buffers, op *DrawOp, l *squareLine, key uint32, j0 int32, cut bool, c *squareGeom) {
 	n := int32(1) << op.Pixel.ScaleShift
 	shift := op.Pixel.ScaleShift
-	simple := SimpleWrite(&op.Pixel)
+	simple := unshadedWrite(&op.Pixel)
 	g := l.G
 	ja, jz := max(j0, l.First), min(j0+GenChunk-1, l.Last)
 	if ja > jz {
@@ -528,7 +527,7 @@ func squareStepChunk(b *Buffers, op *DrawOp, l *squareLine, key uint32, j0 int32
 		}
 		drawn, pixel, gouraud := true, op.Color, uint32(0)
 		if textured {
-			srcU := QuadSrcU(op, &l.Quad, u>>(16+shift))
+			srcU := QuadSrcU(u>>(16+shift), op.CharW, l.Quad.HSSShrink, op.Flags&OpFlagHSSOdd != 0)
 			dot := quadTexel(b.VRAM, op, l.Quad.RowBase, srcU)
 			var ec EndCodeCounter
 			drawn = TexelDraws(dot, op.ColorMode, op.Flags&OpFlagSPDOn, l.Quad.CheckECD, &ec, j)
@@ -546,6 +545,10 @@ func squareStepChunk(b *Buffers, op *DrawOp, l *squareLine, key uint32, j0 int32
 			}
 		}
 		if drawn {
+			value := uint32(0)
+			if simple {
+				value = unshadedValue(op.Pixel.CC, op.Pixel.MSBOn, pixel)
+			}
 			cj := g.P0 + g.Dir*j
 			free := cj
 			if g.Dir < 0 {
@@ -556,12 +559,12 @@ func squareStepChunk(b *Buffers, op *DrawOp, l *squareLine, key uint32, j0 int32
 					lo, hi := squareBetween(qp, qj, n)
 					for col := cj; col < cj+n; col++ {
 						cutLo, cutHi := squareCut(cut, c, col, n)
-						putSquareCut(b.FB, b.Round, op, simple, key, g.AxisX, col, lo, hi, cutLo, cutHi, pixel, gouraud)
+						putSquareCut(b.FB, b.Round, op, simple, key, g.AxisX, col, lo, hi, cutLo, cutHi, pixel, gouraud, value)
 					}
 				} else {
 					col := free - g.Dir
 					cutLo, cutHi := squareCut(cut, c, col, n)
-					putSquareCut(b.FB, b.Round, op, simple, key, g.AxisX, col, qj, qj+n-1, cutLo, cutHi, pixel, gouraud)
+					putSquareCut(b.FB, b.Round, op, simple, key, g.AxisX, col, qj, qj+n-1, cutLo, cutHi, pixel, gouraud, value)
 				}
 			}
 			lo, hi := qj, qj+n-1
@@ -573,11 +576,11 @@ func squareStepChunk(b *Buffers, op *DrawOp, l *squareLine, key uint32, j0 int32
 			if whole {
 				for col := cj; col < cj+n; col++ {
 					cutLo, cutHi := squareCut(cut, c, col, n)
-					putSquareCut(b.FB, b.Round, op, simple, key, g.AxisX, col, lo, hi, cutLo, cutHi, pixel, gouraud)
+					putSquareCut(b.FB, b.Round, op, simple, key, g.AxisX, col, lo, hi, cutLo, cutHi, pixel, gouraud, value)
 				}
 			} else {
 				cutLo, cutHi := squareCut(cut, c, free, n)
-				putSquareCut(b.FB, b.Round, op, simple, key, g.AxisX, free, lo, hi, cutLo, cutHi, pixel, gouraud)
+				putSquareCut(b.FB, b.Round, op, simple, key, g.AxisX, free, lo, hi, cutLo, cutHi, pixel, gouraud, value)
 				if !g.Holes && qn != qj {
 					// A segment's next dot is the next step's, one
 					// column on, whose square reaches every column
@@ -589,7 +592,7 @@ func squareStepChunk(b *Buffers, op *DrawOp, l *squareLine, key uint32, j0 int32
 							continue
 						}
 						cutLo, cutHi = squareCut(cut, c, col, n)
-						putSquareCut(b.FB, b.Round, op, simple, key, g.AxisX, col, lo, hi, cutLo, cutHi, pixel, gouraud)
+						putSquareCut(b.FB, b.Round, op, simple, key, g.AxisX, col, lo, hi, cutLo, cutHi, pixel, gouraud, value)
 					}
 				}
 			}
@@ -618,7 +621,11 @@ func squareColumnOf(g *squareGeom, u, n int32) int32 {
 // monotone, and less the range c claims when cut is set.
 func squareFlatChunk(b *Buffers, op *DrawOp, l *squareLine, key uint32, j0 int32, cut bool, c *squareGeom) {
 	n := int32(1) << op.Pixel.ScaleShift
-	simple := SimpleWrite(&op.Pixel)
+	simple := unshadedWrite(&op.Pixel)
+	value := uint32(0)
+	if simple {
+		value = unshadedValue(op.Pixel.CC, op.Pixel.MSBOn, op.Color)
+	}
 	g := l.G
 	if l.First > l.Last {
 		return
@@ -641,6 +648,6 @@ func squareFlatChunk(b *Buffers, op *DrawOp, l *squareLine, key uint32, j0 int32
 			}
 		}
 		cutLo, cutHi := squareCut(cut, c, p, n)
-		putSquareCut(b.FB, b.Round, op, simple, key, g.AxisX, p, lo, hi, cutLo, cutHi, op.Color, 0)
+		putSquareCut(b.FB, b.Round, op, simple, key, g.AxisX, p, lo, hi, cutLo, cutHi, op.Color, 0, value)
 	}
 }

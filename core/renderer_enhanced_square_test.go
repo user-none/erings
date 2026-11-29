@@ -57,7 +57,7 @@ func squareModel(vram *compute.VDP1VRAM, fb compute.VDP1FB, op *draw.DrawOp) {
 			drawn, pixel := true, op.Color
 			if tex {
 				u := int32(int64(st.UStart)<<(16+shift) + int64(st.DU)*int64(j))
-				srcU := draw.QuadSrcU(op, &st, u>>(16+shift))
+				srcU := draw.QuadSrcU(u>>(16+shift), op.CharW, st.HSSShrink, op.Flags&draw.OpFlagHSSOdd != 0)
 				d := draw.RowDotWord(vram, st.RowBase, srcU)
 				var ec draw.EndCodeCounter
 				drawn = draw.TexelDraws(d, op.ColorMode, op.Flags&draw.OpFlagSPDOn, st.CheckECD, &ec, j)

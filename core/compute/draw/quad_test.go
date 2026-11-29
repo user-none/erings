@@ -4,6 +4,7 @@
 package draw
 
 import (
+	"bytes"
 	"testing"
 
 	"github.com/user-none/erings/core/compute"
@@ -97,6 +98,46 @@ func TestEdgeAtMatchesStepping(t *testing.T) {
 // taking the dot toward the line's start: the last line of a
 // point-sided polygon from (185,136) to (197,147) has y 141.5 at
 // step 6, and one from (166,163) to (154,147) has x 164.5 at step 2.
+// TestDistortedDirectStoreMatchesPutDot holds the value texturedLineSpan
+// writes in place for a direct store to PutDot's: an RGB distorted
+// sprite whose texels run through the 16-bit range, MSB set and clear,
+// under a Gouraud table whose corners reach both clamp edges, drawn
+// once with the line's direct store and once with it cleared so every
+// dot goes through PutDot, for each mode a direct store admits (0, 2,
+// 4, 6) with MSB-on off and on. The frame buffers must match.
+func TestDistortedDirectStoreMatchesPutDot(t *testing.T) {
+	var vram compute.VDP1VRAM
+	const charW, charH = 64, 8
+	for i := uint32(0); i < charW*charH; i++ {
+		v := uint16(i*0x9E37 + 0x1234)
+		vram[i*2], vram[i*2+1] = uint8(v>>8), uint8(v)
+	}
+	for _, cc := range []uint32{0, 2, 4, 6} {
+		for _, msb := range []uint32{0, 1} {
+			op := DrawOp{Kind: OpDistortedSprite, ColorMode: 5, CharW: charW, CharH: charH, Flags: OpFlagSPDOn | OpFlagECDOff}
+			op.Gouraud = [4]uint32{0x0000, 0x7FFF, 0x4210, 0x03E0 | 0x1F}
+			op.Pixel = PixelParams{CC: cc, MSBOn: msb, ClipX: 319, ClipY: 223, FBWidth: 512, FBHeight: 256}
+			op.X = [4]int32{10, 120, 110, 4}
+			op.Y = [4]int32{8, 20, 90, 70}
+			if !SimpleWrite(&op.Pixel) {
+				t.Fatalf("cc %d msb %d: not a direct store", cc, msb)
+			}
+			direct, put := make(compute.VDP1FB, compute.VDP1FBSize), make(compute.VDP1FB, compute.VDP1FBSize)
+			for i := int32(0); i <= QuadSteps(&op); i++ {
+				var st QuadLine
+				BeginQuadLine(&op, &st, i)
+				QuadLineSpan(&vram, direct, nil, &op, &st, st.JEnd+1, UnboundedCycles, 1)
+				BeginQuadLine(&op, &st, i)
+				st.Simple = false
+				QuadLineSpan(&vram, put, nil, &op, &st, st.JEnd+1, UnboundedCycles, 1)
+			}
+			if !bytes.Equal(direct, put) {
+				t.Fatalf("cc %d msb %d: the direct store differs from PutDot", cc, msb)
+			}
+		}
+	}
+}
+
 func TestQuadPosRounding(t *testing.T) {
 	cases := []struct {
 		a, c   [2]int32

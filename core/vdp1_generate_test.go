@@ -85,7 +85,7 @@ func vdp1GenerateExtraScenes() []benchVDP1Scene {
 	}
 	none := func(v *VDP1) {}
 	fb8 := func(v *VDP1) { v.Write(0x00, 0x0001) }
-	return []benchVDP1Scene{
+	return append([]benchVDP1Scene{
 		{name: "erase full frame 8-bit", build: func() *VDP1 {
 			v, l := benchVDP1()
 			fb8(v)
@@ -107,6 +107,110 @@ func vdp1GenerateExtraScenes() []benchVDP1Scene {
 			l.add(benchCmd{ctrl: 0x0004, colr: 0x83E0, xa: 0, ya: 0, xb: 31, yb: 0, xc: 32, yc: 10, xd: 1, yd: 10})
 			l.add(benchCmd{ctrl: 0x0002, pmod: 5 << 3, srca: benchTexRGB / 8, size: benchSize32,
 				xa: 40, ya: 0, xb: 71, yb: 0, xc: 72, yc: 10, xd: 41, yd: 10})
+			l.end()
+			return v
+		}},
+	}, vdp1DirectStoreScenes()...)
+}
+
+// vdp1DirectStoreScenes are scenes for the store pass's direct dot
+// store, which the generate tests and the enhanced VDP1 tests both
+// draw: a 16-color distorted sprite with Gouraud, transparent dots
+// drawn, end codes off, and high speed shrink, at sizes that shrink
+// and enlarge the character; CC 0 scaled and normal sprites partly
+// outside the system clip in rows and columns; half luminance with and
+// without Gouraud on polygons and sprites; MSB-on sprites and polygons;
+// and half luminance and MSB-on on distorted sprites, scaled sprites,
+// polylines, and lines, the unshaded direct stores of each remaining
+// form.
+func vdp1DirectStoreScenes() []benchVDP1Scene {
+	return []benchVDP1Scene{
+		{name: "distorted sprite CLUT gouraud SPD ECD off HSS", build: func() *VDP1 {
+			v, l := benchVDP1()
+			benchGrid(l, 6, 4, 52, 54, func(x, y int16) benchCmd {
+				w := 8 + x/4
+				return benchCmd{ctrl: 0x0002, pmod: 1<<3 | 4 | 0x40 | 0x80 | 0x1000, colr: benchCLUT / 8,
+					srca: benchTex4 / 8, size: benchSize16, grda: benchGRDA,
+					xa: x + 2, ya: y, xb: x + 2 + w, yb: y + 3, xc: x + w, yc: y + 40, xd: x, yd: y + 36}
+			})
+			l.end()
+			return v
+		}},
+		{name: "scaled sprite clipped", build: func() *VDP1 {
+			v, l := benchVDP1()
+			benchGrid(l, 4, 3, 100, 100, func(x, y int16) benchCmd { return benchScaled(x-24, y-30, 56, 60) })
+			l.end()
+			return v
+		}},
+		{name: "normal sprite clipped", build: func() *VDP1 {
+			v, l := benchVDP1()
+			benchGrid(l, 3, 3, 156, 110, func(x, y int16) benchCmd { return benchNormal8(x-12, y-14) })
+			l.end()
+			return v
+		}},
+		{name: "half luminance", build: func() *VDP1 {
+			v, l := benchVDP1()
+			l.add(benchPolygon(10, 10, 2, 0x83FF))
+			l.add(benchPolygon(110, 60, 6, 0xFC1F))
+			benchGrid(l, 6, 1, 40, 0, func(x, y int16) benchCmd {
+				return benchCmd{pmod: 5<<3 | 2, srca: benchTexRGB / 8, size: benchSize32, xa: x, ya: y + 180}
+			})
+			benchGrid(l, 6, 1, 40, 0, func(x, y int16) benchCmd {
+				return benchCmd{ctrl: 0x0002, pmod: 4<<3 | 6, colr: 0x0100, srca: benchTex8 / 8, size: benchSize32,
+					grda: benchGRDA, xa: x + 4, ya: y + 120, xb: x + 34, yb: y + 122, xc: x + 32, yc: y + 160, xd: x + 2, yd: y + 156}
+			})
+			l.end()
+			return v
+		}},
+		{name: "MSB on", build: func() *VDP1 {
+			v, l := benchVDP1()
+			benchGrid(l, 8, 3, 38, 40, func(x, y int16) benchCmd {
+				c := benchNormal8(x, y)
+				c.pmod |= 0x8000
+				return c
+			})
+			l.add(benchPolygon(20, 130, 0x8000, 0x03E0))
+			l.end()
+			return v
+		}},
+		{name: "distorted sprite half luminance and MSB on", build: func() *VDP1 {
+			v, l := benchVDP1()
+			benchGrid(l, 6, 2, 50, 70, func(x, y int16) benchCmd { return benchDistorted(x+4, y, 2) })
+			benchGrid(l, 6, 1, 50, 0, func(x, y int16) benchCmd { return benchDistorted(x+4, y+150, 0x8000) })
+			l.end()
+			return v
+		}},
+		{name: "scaled sprite half luminance and MSB on", build: func() *VDP1 {
+			v, l := benchVDP1()
+			benchGrid(l, 4, 2, 80, 60, func(x, y int16) benchCmd {
+				c := benchScaled(x, y, 72, 50)
+				c.pmod |= 2
+				return c
+			})
+			benchGrid(l, 4, 1, 80, 0, func(x, y int16) benchCmd {
+				c := benchScaled(x, y+130, 72, 50)
+				c.pmod |= 0x8000
+				return c
+			})
+			l.end()
+			return v
+		}},
+		{name: "lines half luminance and MSB on", build: func() *VDP1 {
+			v, l := benchVDP1()
+			benchGrid(l, 6, 2, 50, 50, func(x, y int16) benchCmd {
+				c := benchPolyline(x+2, y)
+				c.pmod = 2
+				return c
+			})
+			benchGrid(l, 6, 1, 50, 0, func(x, y int16) benchCmd {
+				c := benchPolyline(x+2, y+110)
+				c.pmod = 0x8000
+				return c
+			})
+			for i := int16(0); i < 40; i++ {
+				l.add(benchCmd{ctrl: 0x0006, pmod: 2, colr: 0xFC1F, xa: i * 8, ya: 0, xb: 319 - i*8, yb: 223})
+				l.add(benchCmd{ctrl: 0x0006, pmod: 0x8000, colr: 0x03FF, xa: 0, ya: i * 5, xb: 319, yb: 223 - i*5})
+			}
 			l.end()
 			return v
 		}},

@@ -50,7 +50,7 @@ type QuadLine struct {
 	SrcReadU       int32          // last source column read, -1 before the first
 	HSSShrink      bool           // the line shrinks the texture horizontally under high speed shrink
 	CheckECD       bool           // end codes end the line
-	Simple         bool           // the pixel write is a plain 16-bit replace under the system clip
+	Simple         bool           // the pixel write is a direct store under the system clip (SimpleWrite)
 	Gouraud        GouraudStepper // at step 0
 }
 
@@ -79,16 +79,19 @@ func QuadPos(st *QuadLine, j int32) (px, py int32) {
 }
 
 // QuadSrcU is the source column read for texture column u (a texture
-// position's integer part): clamped to the character and snapped to
-// one parity under high speed shrink.
-func QuadSrcU(op *DrawOp, st *QuadLine, u int32) int32 {
+// position's integer part): clamped to the character's charW columns
+// and, when the line shrinks under high speed shrink (hssShrink),
+// snapped to the odd columns when hssOdd is set and the even ones
+// otherwise. The caller passes the op's and the line's fields, so a
+// loop holds them in locals.
+func QuadSrcU(u, charW int32, hssShrink, hssOdd bool) int32 {
 	if u < 0 {
 		u = 0
-	} else if u >= op.CharW {
-		u = op.CharW - 1
+	} else if u >= charW {
+		u = charW - 1
 	}
-	if st.HSSShrink {
-		if op.Flags&OpFlagHSSOdd != 0 {
+	if hssShrink {
+		if hssOdd {
 			return u | 1
 		}
 		return u &^ 1
@@ -361,9 +364,10 @@ func HoleFillDot(px, py, prevPx, prevPy int32) (gfx, gfy int32) {
 // balance to pixCycles for a dot drawn. Adjacent connecting lines
 // overlap and double-write where they share dots, matching hardware
 // (VDP1 manual Sec 1.6 "Anti-aliasing" / Sec 1.7), and each step
-// fills its hole-fill dot (HoleFills, HoleFillDot) before its own. A plain
-// replace under the system clip (SimpleWrite) stores its dots
-// directly, the decision PutDot would reach.
+// fills its hole-fill dot (HoleFills, HoleFillDot) before its own. A
+// direct store stores its dots through simpleStore, the decision
+// PutDot would reach: on a distorted sprite's line any direct store
+// (SimpleWrite), on a polygon's line an unshaded one (unshadedWrite).
 func QuadLineSpan(vram *compute.VDP1VRAM, fb compute.VDP1FB, rs *compute.RoundState, op *DrawOp, st *QuadLine, j1, budget int32, pixCycles int32) int32 {
 	if op.Kind == OpDistortedSprite {
 		return texturedLineSpan(vram, fb, rs, op, st, j1, budget, pixCycles)
@@ -373,13 +377,19 @@ func QuadLineSpan(vram *compute.VDP1VRAM, fb compute.VDP1FB, rs *compute.RoundSt
 
 // flatLineSpan is the polygon's loop: a constant color, every dot
 // drawn, pixCycles per dot. The stepping state runs in locals from
-// the closed forms at the entry step.
+// the closed forms at the entry step. An unshaded direct store
+// (unshadedWrite) stores the line's one value. A shaded line goes
+// through PutDot.
 func flatLineSpan(fb compute.VDP1FB, rs *compute.RoundState, op *DrawOp, st *QuadLine, j1, budget int32, pixCycles int32) int32 {
 	cycles := int32(0)
-	simple := st.Simple
 	shaded := op.Pixel.CC >= 4
+	simple := unshadedWrite(&op.Pixel)
 	shift := op.Pixel.ScaleShift
 	pixel := op.Color
+	value := uint32(0)
+	if simple {
+		value = unshadedValue(op.Pixel.CC, op.Pixel.MSBOn, pixel)
+	}
 	clipX, clipY, fbw := op.Pixel.ClipX, op.Pixel.ClipY, op.Pixel.FBWidth
 	rx, ry, ln := st.RX, st.RY, st.Len
 	dpx, dpy := st.DPX, st.DPY
@@ -411,17 +421,13 @@ func flatLineSpan(fb compute.VDP1FB, rs *compute.RoundState, op *DrawOp, st *Qua
 			if HoleFills(j, px, py, prevPx, prevPy) {
 				gfx, gfy := HoleFillDot(px, py, prevPx, prevPy)
 				if simple {
-					if gfx >= 0 && gfx <= clipX && gfy >= 0 && gfy <= clipY {
-						fb.PutU16BE(uint32(gfy*fbw+gfx)*2, uint16(pixel))
-					}
+					simpleStore(fb, gfx, gfy, clipX, clipY, fbw, value)
 				} else {
 					PutDot(fb, rs, &op.Pixel, gfx, gfy, pixel, gouraud, st.Key)
 				}
 			}
 			if simple {
-				if px >= 0 && px <= clipX && py >= 0 && py <= clipY {
-					fb.PutU16BE(uint32(py*fbw+px)*2, uint16(pixel))
-				}
+				simpleStore(fb, px, py, clipX, clipY, fbw, value)
 			} else {
 				PutDot(fb, rs, &op.Pixel, px, py, pixel, gouraud, st.Key)
 			}
@@ -449,16 +455,30 @@ func flatLineSpan(fb compute.VDP1FB, rs *compute.RoundState, op *DrawOp, st *Qua
 // when it enlarges, and each read counts) and transparent dots are
 // skipped, the second end code ends the line, and the source advance
 // is charged per dot. The position and texture run incrementally
-// from the closed forms at the entry step.
+// from the closed forms at the entry step. The op's and the line's
+// fields the loop reads, and the last source column read, are held in
+// locals. A direct store's value is computed once per drawn step, for
+// the step's hole fill dot and its own.
 func texturedLineSpan(vram *compute.VDP1VRAM, fb compute.VDP1FB, rs *compute.RoundState, op *DrawOp, st *QuadLine, j1, budget int32, pixCycles int32) int32 {
 	cycles := int32(0)
 	simple := st.Simple
 	endsOnCount := EndsOnCount(&op.Pixel)
 	shift := op.Pixel.ScaleShift
 	ufrac := 16 + shift
+	cc, msbOn := op.Pixel.CC, op.Pixel.MSBOn
+	shaded := cc >= 4
+	clipX, clipY, fbw := op.Pixel.ClipX, op.Pixel.ClipY, op.Pixel.FBWidth
+	colorMode, color, charW := op.ColorMode, op.Color, op.CharW
+	spd := op.Flags & OpFlagSPDOn
+	hssOdd := op.Flags&OpFlagHSSOdd != 0
+	hssShrink, checkECD := st.HSSShrink, st.CheckECD
+	rowBase := st.RowBase
+	dpx, dpy, du := st.DPX, st.DPY, st.DU
+	rx, ry, ln := st.RX, st.RY, st.Len
+	srcReadU := st.SrcReadU
 	j := st.J
-	px32 := ddaStart(st.LX, st.DPX, false) + st.DPX*int64(j)
-	py32 := ddaStart(st.LY, st.DPY, false) + st.DPY*int64(j)
+	px32 := ddaStart(st.LX, dpx, false) + dpx*int64(j)
+	py32 := ddaStart(st.LY, dpy, false) + dpy*int64(j)
 	u := quadU(st, j, shift)
 	prevPx, prevPy := st.LX, st.LY
 	if j > 0 {
@@ -474,52 +494,66 @@ func texturedLineSpan(vram *compute.VDP1VRAM, fb compute.VDP1FB, rs *compute.Rou
 		for j < jc {
 			px := int32(px32 >> DDAFraction)
 			py := int32(py32 >> DDAFraction)
-			if j == st.Len {
-				px = st.RX
-				py = st.RY
+			if j == ln {
+				px = rx
+				py = ry
 			}
-			srcU := QuadSrcU(op, st, u>>ufrac)
-			adv := sourceAdvance(st.SrcReadU, srcU, st.HSSShrink)
-			st.SrcReadU = srcU
+			srcU := QuadSrcU(u>>ufrac, charW, hssShrink, hssOdd)
+			adv := sourceAdvance(srcReadU, srcU, hssShrink)
+			srcReadU = srcU
 
 			var dot uint32
-			switch op.ColorMode {
+			switch colorMode {
 			case 0, 1:
-				dot = RowDotNibble(vram, st.RowBase, srcU)
+				dot = RowDotNibble(vram, rowBase, srcU)
 			case 2, 3, 4:
-				dot = RowDotByte(vram, st.RowBase, srcU)
+				dot = RowDotByte(vram, rowBase, srcU)
 			case 5:
-				dot = RowDotWord(vram, st.RowBase, srcU)
+				dot = RowDotWord(vram, rowBase, srcU)
 			}
-			draw := TexelDraws(dot, op.ColorMode, op.Flags&OpFlagSPDOn, st.CheckECD, &st.EC, j)
+			draw := TexelDraws(dot, colorMode, spd, checkECD, &st.EC, j)
 			if !draw && endsOnCount && st.EC.Ended() {
 				// The line ends: the last step drawn is the one
 				// before, the line's cutoff.
 				st.JEnd = j - 1
-				j = st.Len + 1
+				j = ln + 1
 				break
 			}
 			if draw {
-				pixel := DotToPixel(vram, dot, op.Color, op.ColorMode)
+				pixel := DotToPixel(vram, dot, color, colorMode)
 				gouraud := uint32(0)
-				if op.Pixel.CC >= 4 {
+				if shaded {
 					gouraud = g.Value(shift)
 				}
-				if HoleFills(j, px, py, prevPx, prevPy) {
-					gfx, gfy := HoleFillDot(px, py, prevPx, prevPy)
-					if simple {
-						if gfx >= 0 && gfx <= op.Pixel.ClipX && gfy >= 0 && gfy <= op.Pixel.ClipY {
-							fb.PutU16BE(uint32(gfy*op.Pixel.FBWidth+gfx)*2, uint16(pixel))
+				if simple {
+					// The value Combine gives with no destination,
+					// written in place with the Gouraud correction as
+					// ApplyColorCalc has it, since a call in this loop
+					// slows every distorted sprite.
+					// TestDistortedDirectStoreMatchesPutDot holds the
+					// result to PutDot's.
+					var value uint32
+					if shaded {
+						sr := int32(pixel&0x1F) + int32(gouraud&0x1F) - 0x10
+						sg := int32((pixel>>5)&0x1F) + int32((gouraud>>5)&0x1F) - 0x10
+						sb := int32((pixel>>10)&0x1F) + int32((gouraud>>10)&0x1F) - 0x10
+						value = (pixel & 0x8000) | clamp5(sb)<<10 | clamp5(sg)<<5 | clamp5(sr)
+						if cc&2 != 0 {
+							value = halfLuminance(value)
 						}
 					} else {
+						value = unshadedValue(cc, msbOn, pixel)
+					}
+					if HoleFills(j, px, py, prevPx, prevPy) {
+						gfx, gfy := HoleFillDot(px, py, prevPx, prevPy)
+						simpleStore(fb, gfx, gfy, clipX, clipY, fbw, value)
+					}
+					simpleStore(fb, px, py, clipX, clipY, fbw, value)
+				} else {
+					if HoleFills(j, px, py, prevPx, prevPy) {
+						gfx, gfy := HoleFillDot(px, py, prevPx, prevPy)
 						PutDot(fb, rs, &op.Pixel, gfx, gfy, pixel, gouraud, st.Key)
 					}
-				}
-				if simple {
-					if px >= 0 && px <= op.Pixel.ClipX && py >= 0 && py <= op.Pixel.ClipY {
-						fb.PutU16BE(uint32(py*op.Pixel.FBWidth+px)*2, uint16(pixel))
-					}
-				} else {
 					PutDot(fb, rs, &op.Pixel, px, py, pixel, gouraud, st.Key)
 				}
 				cycles += stepCycles(adv, pixCycles, true)
@@ -529,18 +563,19 @@ func texturedLineSpan(vram *compute.VDP1VRAM, fb compute.VDP1FB, rs *compute.Rou
 
 			prevPx = px
 			prevPy = py
-			if op.Pixel.CC >= 4 {
+			if shaded {
 				g.Step()
 			}
-			px32 += st.DPX
-			py32 += st.DPY
-			u += st.DU
+			px32 += dpx
+			py32 += dpy
+			u += du
 			j++
 		}
 		if cycles >= budget && j < j1 {
 			break
 		}
 	}
+	st.SrcReadU = srcReadU
 	st.J = j
 	return cycles
 }
@@ -576,13 +611,14 @@ func QuadLineTime(vram *compute.VDP1VRAM, op *DrawOp, st *QuadLine, j1, budget i
 	endsOnCount := EndsOnCount(&op.Pixel)
 	ufrac := 16 + op.Pixel.ScaleShift
 	u := quadU(st, j, op.Pixel.ScaleShift)
+	hssOdd := op.Flags&OpFlagHSSOdd != 0
 	for j < j1 {
 		jc := j + YieldChunk
 		if jc > j1 {
 			jc = j1
 		}
 		for j < jc {
-			srcU := QuadSrcU(op, st, u>>ufrac)
+			srcU := QuadSrcU(u>>ufrac, op.CharW, st.HSSShrink, hssOdd)
 			adv := sourceAdvance(st.SrcReadU, srcU, st.HSSShrink)
 			st.SrcReadU = srcU
 

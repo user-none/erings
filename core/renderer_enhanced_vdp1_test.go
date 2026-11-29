@@ -89,6 +89,7 @@ func enhancedVDP1Scenes(t *testing.T) []enhancedVDP1Scene {
 			return v
 		}}),
 	}
+	extra = append(extra, vdp1DirectStoreScenes()...)
 	var out []enhancedVDP1Scene
 	for _, s := range append(vdp1FrameScenes(), extra...) {
 		probe := s.build()

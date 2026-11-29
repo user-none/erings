@@ -31,14 +31,29 @@ func QuadSteps(op *DrawOp) int32 {
 	return ad
 }
 
-// SimpleWrite reports whether the pixel write is a plain 16-bit
-// replace gated by the system clip alone: no color calculation, MSB
-// set, mesh, user clip, double interlace, or 8-bit frame buffer, in
-// the walk's store pass. A rasterizer may then store the pixel
-// directly. An op drawn with side samples runs in a side pass, so it
-// is not a simple write.
+// SimpleWrite reports whether the pixel write is a direct 16-bit store
+// gated by the system clip alone, in the walk's store pass: no mesh,
+// user clip, double interlace, or 8-bit frame buffer, and a color
+// calculation mode that does not read the destination (replace, half
+// luminance, and either with Gouraud, MSB-on included). Such a dot's
+// value is Combine's with no destination and its write simpleStore,
+// the decision PutDot would reach. The distorted sprite's line at
+// native (texturedLineSpan) stores every such write directly, and the
+// other rasterizers, the square walks at scale among them, store only
+// the unshaded ones (unshadedWrite). An op drawn with side samples
+// runs in a side pass, so it is not a simple write.
 func SimpleWrite(p *PixelParams) bool {
-	return p.DIE == 0 && p.CC == 0 && p.MSBOn == 0 && p.Mesh == 0 && p.UserClip == 0 && !p.Is8bpp && p.Pass == PassStore
+	return p.DIE == 0 && p.CC&1 == 0 && p.Mesh == 0 && p.UserClip == 0 && !p.Is8bpp && p.Pass == PassStore
+}
+
+// unshadedWrite reports whether the pixel write is a direct store
+// (SimpleWrite) without Gouraud, modes 0 and 2, whose value is
+// unshadedValue. A shaded direct store's value needs the Gouraud
+// correction per dot, and a call for it slows a loop for every op, so
+// every rasterizer but the distorted sprite's line at native stores
+// only these directly and sends shaded writes through PutDot.
+func unshadedWrite(p *PixelParams) bool {
+	return SimpleWrite(p) && p.CC < 4
 }
 
 // RowStride is the bytes per character row for the color mode: 4 bits

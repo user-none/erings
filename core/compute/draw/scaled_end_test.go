@@ -207,7 +207,9 @@ func TestGenerateScaledEnds(t *testing.T) {
 				var ql QuadLine
 				BeginQuadLine(&op, &ql, row)
 				end, width = (int32(rec[row>>shift])+1)<<shift, ql.Len+1
-				srcOf = func(x int32) int32 { return QuadSrcU(&op, &ql, quadU(&ql, x, shift)>>(16+shift)) }
+				srcOf = func(x int32) int32 {
+					return QuadSrcU(quadU(&ql, x, shift)>>(16+shift), op.CharW, ql.HSSShrink, op.Flags&OpFlagHSSOdd != 0)
+				}
 			}
 			if end >= width {
 				t.Fatalf("kind %d row %d: the scaled line is not cut", native.Kind, row)

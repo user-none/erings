@@ -138,6 +138,40 @@ func TestCombine(t *testing.T) {
 	}
 }
 
+// TestUnshadedValueMatchesCombine holds unshadedValue to Combine with
+// no destination for the unshaded modes that do not read it (0 and 2),
+// with MSB-on off and on, over every 16-bit pixel.
+func TestUnshadedValueMatchesCombine(t *testing.T) {
+	for _, cc := range []uint32{0, 2} {
+		for _, msb := range []uint32{0, 1} {
+			p := PixelParams{CC: cc, MSBOn: msb}
+			for pixel := uint32(0); pixel <= 0xFFFF; pixel++ {
+				if got, want := unshadedValue(cc, msb, pixel), Combine(&p, 0, pixel, 0); got != want {
+					t.Fatalf("cc %d msb %d pixel %#04x: %#04x, want %#04x", cc, msb, pixel, got, want)
+				}
+			}
+		}
+	}
+}
+
+// TestSimpleStoreMatchesPutDot holds simpleStore to PutDot for a write
+// SimpleWrite admits, at dots inside the system clip, on each of its
+// edges, and past each edge.
+func TestSimpleStoreMatchesPutDot(t *testing.T) {
+	p := PixelParams{ClipX: 319, ClipY: 223, FBWidth: 512}
+	if !SimpleWrite(&p) {
+		t.Fatal("the params are not a simple write")
+	}
+	want, got := make(compute.VDP1FB, compute.VDP1FBSize), make(compute.VDP1FB, compute.VDP1FBSize)
+	for _, d := range [][2]int32{{0, 0}, {10, 20}, {319, 223}, {319, 0}, {0, 223}, {-1, 5}, {5, -1}, {320, 5}, {5, 224}, {-1, -1}, {511, 255}} {
+		PutDot(want, nil, &p, d[0], d[1], 0x7C1F, 0, 0)
+		simpleStore(got, d[0], d[1], p.ClipX, p.ClipY, p.FBWidth, 0x7C1F)
+		if !bytes.Equal(got, want) {
+			t.Fatalf("dot (%d, %d): simpleStore differs from PutDot", d[0], d[1])
+		}
+	}
+}
+
 // TestPutDotComposes checks PutDot against the gate, the read, the
 // combine, and the store composed by hand, over every mode with a
 // lit and a dim destination, a rejected position, and the two frame
