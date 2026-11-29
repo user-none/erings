@@ -16,7 +16,11 @@ import (
 // scale, slot count, display, VDP1 frame buffer mode, pair row factor,
 // which doubles the pair, the stamps, and the heads alone, and pair
 // sample factor, which doubles the pair and the stamps alone, so the
-// upper half of each starts at exactly half its length.
+// upper half of each starts at exactly half its length. Expanded
+// color's buffers are 0 before its activation and after it a plane of
+// a word per 16-bit pixel of the pair, the erase counts by the row
+// factor alone, and a fragment color per fragment slot, leaving every
+// other size as it is.
 func TestBufferSizes(t *testing.T) {
 	pow2At := func(name string, got, need int) {
 		t.Helper()
@@ -30,9 +34,20 @@ func TestBufferSizes(t *testing.T) {
 				for _, height := range []int{0, 224, 240, 256, 448, 480, 512} {
 					for _, px := range []int{0, 512 * 256, 1024 * 256, 512 * 512} {
 						for rowFactor := 1; rowFactor <= 2; rowFactor++ {
-							single := bufferSizes(shift, slots, width, height, px, rowFactor, 1)
+							single := bufferSizes(shift, slots, width, height, px, rowFactor, 1, false)
 							for sampleFactor := 1; sampleFactor <= 2; sampleFactor++ {
-								s := bufferSizes(shift, slots, width, height, px, rowFactor, sampleFactor)
+								s := bufferSizes(shift, slots, width, height, px, rowFactor, sampleFactor, false)
+								if s.wideColorBytes != 0 || s.wideTagBytes != 0 || s.wideEraseCountWords != 0 || s.wideFragmentWords != 0 {
+									t.Fatalf("shift %d factors %d %d: expanded color's buffers before its activation %+v", shift, rowFactor, sampleFactor, s)
+								}
+								w := bufferSizes(shift, slots, width, height, px, rowFactor, sampleFactor, true)
+								if w.wideColorBytes != 2*s.pairBytes || w.wideTagBytes != 2*s.pairBytes || w.wideEraseCountWords != compute.VDP1FBSize/16*rowFactor || w.wideFragmentWords != s.pool/4 {
+									t.Fatalf("shift %d factors %d %d: expanded color's buffers %+v", shift, rowFactor, sampleFactor, w)
+								}
+								w.wideColorBytes, w.wideTagBytes, w.wideEraseCountWords, w.wideFragmentWords = 0, 0, 0, 0
+								if w != s {
+									t.Fatalf("shift %d factors %d %d: expanded color changed another buffer", shift, rowFactor, sampleFactor)
+								}
 								rows := slots * (width << shift)
 								pow2At("layer words", s.layerWords, rows)
 								pow2At("line color bytes", s.lineColorBytes, rows)

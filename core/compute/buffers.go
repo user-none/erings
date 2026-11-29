@@ -138,3 +138,27 @@ type LineColor []byte
 // long at the native resolution: 16-bit big-endian pixels, or 8-bit
 // pixels in the 8-bit modes.
 type VDP1FB []byte
+
+// VDP1WideColors is expanded color's color plane of a half of an
+// enhanced renderer's VDP1 pair: a word per 16-bit pixel of the half,
+// the word of the pixel at byte offset o at index o/2, holding the
+// pixel's 8-bit color as a decoded color in bits 23:0. A color is
+// valid only while its tag matches (VDP1WideTags).
+type VDP1WideColors []uint32
+
+// VDP1WideTags is expanded color's tag plane of a pair half, a word per
+// 16-bit pixel at the same index as its color: the 16-bit pixel the
+// color was calculated for in bits 15:0, and the count of the pixel's
+// erase group when it was calculated in bits 31:16 (VDP1WideEraseCounts).
+type VDP1WideTags []uint32
+
+// VDP1WideEraseCounts is expanded color's erase counts of a pair half:
+// a word per erase group, 16 bytes of a native line of the half, that
+// counts the erases that covered the group.
+type VDP1WideEraseCounts []uint32
+
+// VDP1WideFragments is expanded color's fragment colors: a word per
+// fragment slot of the fragment pool, the 8-bit Gouraud value of a wide
+// op's fragment at its slot over the fragment's words, packed as a
+// decoded color.
+type VDP1WideFragments []uint32

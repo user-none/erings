@@ -450,8 +450,9 @@ func squareCut(cut bool, c *squareGeom, p, n int32) (lo, hi int32) {
 // cutHi], the range the next line claims: a direct store (simple)
 // stores value, the direct store's value the caller computed, through
 // simpleStore, the decision PutDot would reach, and any other write
-// goes through PutDot with the pixel and the Gouraud value.
-func putSquareCut(fb compute.VDP1FB, rs *compute.RoundState, op *DrawOp, simple bool, key uint32, axisX bool, p, lo, hi, cutLo, cutHi int32, pixel, gouraud, value uint32) {
+// goes through PutDot with the pixel, the Gouraud value, and the dot's
+// values dv.
+func putSquareCut(b *Buffers, op *DrawOp, simple bool, key uint32, axisX bool, p, lo, hi, cutLo, cutHi int32, pixel, gouraud, value uint32, dv *DotValues) {
 	for q := lo; q <= hi; q++ {
 		if q >= cutLo && q <= cutHi {
 			q = cutHi
@@ -462,9 +463,9 @@ func putSquareCut(fb compute.VDP1FB, rs *compute.RoundState, op *DrawOp, simple 
 			x, y = p, q
 		}
 		if simple {
-			simpleStore(fb, x, y, op.Pixel.ClipX, op.Pixel.ClipY, op.Pixel.FBWidth, value)
+			simpleStore(b, x, y, op.Pixel.ClipX, op.Pixel.ClipY, op.Pixel.FBWidth, value)
 		} else {
-			PutDot(fb, rs, &op.Pixel, x, y, pixel, gouraud, key)
+			PutDot(b, &op.Pixel, x, y, pixel, gouraud, key, dv)
 		}
 	}
 }
@@ -496,6 +497,7 @@ func squareStepChunk(b *Buffers, op *DrawOp, l *squareLine, key uint32, j0 int32
 	n := int32(1) << op.Pixel.ScaleShift
 	shift := op.Pixel.ScaleShift
 	simple := unshadedWrite(&op.Pixel)
+	var dv DotValues
 	g := l.G
 	ja, jz := max(j0, l.First), min(j0+GenChunk-1, l.Last)
 	if ja > jz {
@@ -514,6 +516,17 @@ func squareStepChunk(b *Buffers, op *DrawOp, l *squareLine, key uint32, j0 int32
 	if shaded && !segment {
 		gs = l.Quad.Gouraud
 		gs.Advance(ja)
+	}
+	// A wide shaded op's 8-bit Gouraud value: the connecting line's own
+	// stepper, or the segment's (segmentGouraud), advanced to the chunk.
+	wide := shaded && op.Pixel.Wide != 0
+	var gw GouraudStepper
+	if wide {
+		gw = l.Quad.GouraudWide
+		if segment {
+			gw = segmentGouraud(op, &l.Seg)
+		}
+		gw.Advance(ja)
 	}
 	qp, qj := int32(0), g.minor(ja)
 	if ja >= 1 {
@@ -544,6 +557,10 @@ func squareStepChunk(b *Buffers, op *DrawOp, l *squareLine, key uint32, j0 int32
 				gs.Step()
 			}
 		}
+		if wide {
+			dv.GouraudWide = gw.Wide(shift)
+			gw.Step()
+		}
 		if drawn {
 			value := uint32(0)
 			if simple {
@@ -559,12 +576,12 @@ func squareStepChunk(b *Buffers, op *DrawOp, l *squareLine, key uint32, j0 int32
 					lo, hi := squareBetween(qp, qj, n)
 					for col := cj; col < cj+n; col++ {
 						cutLo, cutHi := squareCut(cut, c, col, n)
-						putSquareCut(b.FB, b.Round, op, simple, key, g.AxisX, col, lo, hi, cutLo, cutHi, pixel, gouraud, value)
+						putSquareCut(b, op, simple, key, g.AxisX, col, lo, hi, cutLo, cutHi, pixel, gouraud, value, &dv)
 					}
 				} else {
 					col := free - g.Dir
 					cutLo, cutHi := squareCut(cut, c, col, n)
-					putSquareCut(b.FB, b.Round, op, simple, key, g.AxisX, col, qj, qj+n-1, cutLo, cutHi, pixel, gouraud, value)
+					putSquareCut(b, op, simple, key, g.AxisX, col, qj, qj+n-1, cutLo, cutHi, pixel, gouraud, value, &dv)
 				}
 			}
 			lo, hi := qj, qj+n-1
@@ -576,11 +593,11 @@ func squareStepChunk(b *Buffers, op *DrawOp, l *squareLine, key uint32, j0 int32
 			if whole {
 				for col := cj; col < cj+n; col++ {
 					cutLo, cutHi := squareCut(cut, c, col, n)
-					putSquareCut(b.FB, b.Round, op, simple, key, g.AxisX, col, lo, hi, cutLo, cutHi, pixel, gouraud, value)
+					putSquareCut(b, op, simple, key, g.AxisX, col, lo, hi, cutLo, cutHi, pixel, gouraud, value, &dv)
 				}
 			} else {
 				cutLo, cutHi := squareCut(cut, c, free, n)
-				putSquareCut(b.FB, b.Round, op, simple, key, g.AxisX, free, lo, hi, cutLo, cutHi, pixel, gouraud, value)
+				putSquareCut(b, op, simple, key, g.AxisX, free, lo, hi, cutLo, cutHi, pixel, gouraud, value, &dv)
 				if !g.Holes && qn != qj {
 					// A segment's next dot is the next step's, one
 					// column on, whose square reaches every column
@@ -592,7 +609,7 @@ func squareStepChunk(b *Buffers, op *DrawOp, l *squareLine, key uint32, j0 int32
 							continue
 						}
 						cutLo, cutHi = squareCut(cut, c, col, n)
-						putSquareCut(b.FB, b.Round, op, simple, key, g.AxisX, col, lo, hi, cutLo, cutHi, pixel, gouraud, value)
+						putSquareCut(b, op, simple, key, g.AxisX, col, lo, hi, cutLo, cutHi, pixel, gouraud, value, &dv)
 					}
 				}
 			}
@@ -626,6 +643,8 @@ func squareFlatChunk(b *Buffers, op *DrawOp, l *squareLine, key uint32, j0 int32
 	if simple {
 		value = unshadedValue(op.Pixel.CC, op.Pixel.MSBOn, op.Color)
 	}
+	// The line is unshaded, so its dots carry no values.
+	var dv DotValues
 	g := l.G
 	if l.First > l.Last {
 		return
@@ -648,6 +667,6 @@ func squareFlatChunk(b *Buffers, op *DrawOp, l *squareLine, key uint32, j0 int32
 			}
 		}
 		cutLo, cutHi := squareCut(cut, c, p, n)
-		putSquareCut(b.FB, b.Round, op, simple, key, g.AxisX, p, lo, hi, cutLo, cutHi, op.Color, 0, value)
+		putSquareCut(b, op, simple, key, g.AxisX, p, lo, hi, cutLo, cutHi, op.Color, 0, value, &dv)
 	}
 }

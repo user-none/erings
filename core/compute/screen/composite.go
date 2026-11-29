@@ -26,6 +26,13 @@ type CompositeInputs struct {
 	Sprite     compute.VDP1FB
 	Palette    *compute.Palette
 	VRAM       *compute.VDP2VRAM
+
+	// Expanded color's buffers of the half Sprite is: its color and tag
+	// planes and its erase counts, read for a row whose SpriteRow.Wide
+	// is set (SpriteWideWord).
+	SpriteWideColors      compute.VDP1WideColors
+	SpriteWideTags        compute.VDP1WideTags
+	SpriteWideEraseCounts compute.VDP1WideEraseCounts
 }
 
 // CompositeParams is the composite's configuration for one row.
@@ -57,6 +64,12 @@ type CompositeParams struct {
 	SpriteRow   SpriteRow
 	SWBit       uint32 // frame buffer bit that is the sprite window bit
 	SpriteCCOff bool   // hi-res palette restriction applies to sprites
+
+	// ExpandSpriteColor is expanded color's range expansion of RGB
+	// sprite pixels: a mixed-mode pixel with the MSB set is read as its
+	// color expanded (ExpandColor), or, when SpriteRow.Wide is set, as
+	// its 8-bit color where its tag is valid.
+	ExpandSpriteColor bool
 
 	// Color calculation.
 	CCMD       bool // add as is
@@ -191,6 +204,16 @@ func CompositeSpan(in *CompositeInputs, out compute.Framebuffer, p *CompositePar
 				// kinds have no pixel of their own.
 				if stype == ShadowNone || stype == ShadowMSBSprite {
 					pri, ccBits, colorMSB, rgb := p.Sprite.Decode(in.Palette, p.CRAMMode, spPixel)
+					if (p.ExpandSpriteColor || p.SpriteRow.Wide != 0) && p.Sprite.Mixed && spPixel&0x8000 != 0 {
+						// An RGB pixel: its 8-bit color where its tag is
+						// valid, its own color expanded otherwise.
+						rgb = ExpandColor(rgb)
+						if p.SpriteRow.Wide != 0 {
+							if w, g, ok := SpriteWideWord(&p.SpriteRow, x, p.ScaleShift, uint32(len(in.SpriteWideEraseCounts))); ok && WideTagMatches(in.SpriteWideTags[w], spPixel, in.SpriteWideEraseCounts[g]) {
+								rgb = in.SpriteWideColors[w] & ColorMask
+							}
+						}
+					}
 					// Priority 0 is transparent (Sec 11.1); games disable
 					// the sprite layer by writing PRISA-D = 0.
 					if pri != 0 {

@@ -5876,7 +5876,7 @@ func TestInvalidColorModeDrawsNothing(t *testing.T) {
 // pixel write with the VDP1's current clip and frame buffer state.
 func writePixelTest(v *VDP1, x, y int, pixel uint16, clipX, clipY int) {
 	pp := v.pixelParams(0, false, false, 0, clipX, clipY)
-	draw.PutDot(compute.VDP1FB(v.drawFB), nil, &pp, int32(x), int32(y), uint32(pixel), 0, 0)
+	draw.PutDot(&draw.Buffers{FB: compute.VDP1FB(v.drawFB)}, &pp, int32(x), int32(y), uint32(pixel), 0, 0, &draw.DotValues{})
 }
 
 // initDDAEdge starts a side-edge walk from (x1,y1) to (x2,y2) over

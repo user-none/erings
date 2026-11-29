@@ -38,6 +38,26 @@ func (v *VDP2) buildCRAMCache() {
 		screen.BuildPalette(cram, &v.palette, &p, i)
 	}
 	v.cramCacheValid = true
+	v.paletteLo, v.paletteHi, v.paletteChanged = 0, v.cramCacheMask, true
+}
+
+// markPaletteEntry widens the changed palette entries to entry i.
+func (v *VDP2) markPaletteEntry(i uint32) {
+	if !v.paletteChanged {
+		v.paletteLo, v.paletteHi, v.paletteChanged = i, i, true
+		return
+	}
+	v.paletteLo = min(v.paletteLo, i)
+	v.paletteHi = max(v.paletteHi, i)
+}
+
+// takePaletteChanges returns the palette entries changed since the
+// last take, lo through hi, and empties the range. ok is false when
+// none changed.
+func (v *VDP2) takePaletteChanges() (lo, hi uint32, ok bool) {
+	lo, hi, ok = v.paletteLo, v.paletteHi, v.paletteChanged
+	v.paletteChanged = false
+	return lo, hi, ok
 }
 
 // updatePaletteEntry re-decodes the palette entry holding CRAM byte
@@ -51,4 +71,5 @@ func (v *VDP2) updatePaletteEntry(addr uint32) {
 	}
 	p := screen.PaletteParams{Mode: v.cramCacheMode}
 	screen.BuildPalette((*compute.CRAM)(v.cram), &v.palette, &p, i)
+	v.markPaletteEntry(i)
 }

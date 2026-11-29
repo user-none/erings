@@ -19,16 +19,16 @@ func TestPaletteEntry(t *testing.T) {
 	cram[1500*2], cram[1500*2+1] = 0x03, 0xE0 // entry 1500: green (mode 1 only)
 	cram.PutU32BE(7*4, 0x81AA<<16|0xBBCC)     // mode 2 entry 7: B=AA, G=BB, R=CC, CC set, ignored bit 24
 
-	if e := PaletteEntry(cram, 0, 5); e != 0x80000000|0x0000F8 {
+	if e := PaletteEntry(cram, &PaletteParams{Mode: 0}, 5); e != 0x80000000|0x0000F8 {
 		t.Errorf("mode 0 entry 5 = 0x%08X", e)
 	}
-	if e := PaletteEntry(cram, 0, 1500); e != PaletteEntry(cram, 0, 1500&1023) {
+	if e := PaletteEntry(cram, &PaletteParams{Mode: 0}, 1500); e != PaletteEntry(cram, &PaletteParams{Mode: 0}, 1500&1023) {
 		t.Errorf("mode 0 masks to 1024 entries")
 	}
-	if e := PaletteEntry(cram, 1, 1500); e != 0x00F800 {
+	if e := PaletteEntry(cram, &PaletteParams{Mode: 1}, 1500); e != 0x00F800 {
 		t.Errorf("mode 1 entry 1500 = 0x%08X, want green", e)
 	}
-	if e := PaletteEntry(cram, 2, 7); e != 0x80AABBCC {
+	if e := PaletteEntry(cram, &PaletteParams{Mode: 2}, 7); e != 0x80AABBCC {
 		t.Errorf("mode 2 entry 7 = 0x%08X, want 0x80AABBCC", e)
 	}
 	pal := new(compute.Palette)

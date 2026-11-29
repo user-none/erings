@@ -126,10 +126,10 @@ func TestDistortedDirectStoreMatchesPutDot(t *testing.T) {
 			for i := int32(0); i <= QuadSteps(&op); i++ {
 				var st QuadLine
 				BeginQuadLine(&op, &st, i)
-				QuadLineSpan(&vram, direct, nil, &op, &st, st.JEnd+1, UnboundedCycles, 1)
+				QuadLineSpan(&Buffers{VRAM: &vram, FB: direct}, &op, &st, st.JEnd+1, UnboundedCycles, 1)
 				BeginQuadLine(&op, &st, i)
 				st.Simple = false
-				QuadLineSpan(&vram, put, nil, &op, &st, st.JEnd+1, UnboundedCycles, 1)
+				QuadLineSpan(&Buffers{VRAM: &vram, FB: put}, &op, &st, st.JEnd+1, UnboundedCycles, 1)
 			}
 			if !bytes.Equal(direct, put) {
 				t.Fatalf("cc %d msb %d: the direct store differs from PutDot", cc, msb)

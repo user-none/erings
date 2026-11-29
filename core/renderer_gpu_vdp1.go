@@ -132,6 +132,19 @@ type gpuVDP1Line struct {
 	// resolve reads.
 	side, meshStamps bool
 	resolve          draw.SideResolveParams
+	// wide is set when one of the record's ops is wide (expanded
+	// color), which every color calculation op taken after the
+	// activation is and none before, and wideResolve is the frame
+	// buffer geometry of its first wide op, which a round of wide ops
+	// without side samples resolves by (draw.WideResolveParams).
+	wide        bool
+	wideResolve draw.WideResolveParams
+	// counts is the erase groups an erase record covers, with the
+	// groups' count countGroups, which the encode advances after the
+	// erase (expanded color, wideEraseParams); 0 groups for any other
+	// record and before expanded color has activated.
+	counts      draw.EraseCountParams
+	countGroups int
 }
 
 // gpuChunks is the chunks of a set of ops (draw.OpChunks): the largest
@@ -161,7 +174,9 @@ func (r *gpuVDP1Line) hasOps() bool {
 // addOp gathers into the record the pages and the chunks of op, put in
 // the class's array, whether it is drawn with side samples and raises
 // the mesh stamps, and for the record's first such op the frame buffer
-// geometry its resolve reads (draw.SideResolveParams).
+// geometry its resolve reads (draw.SideResolveParams), and whether it
+// is wide, with the geometry of the record's first wide op
+// (draw.WideResolveParams).
 func (r *gpuVDP1Line) addOp(op *draw.DrawOp, class int) {
 	r.pages.addOpPages(op)
 	r.chunks[class].add(draw.OpChunks(op))
@@ -169,6 +184,10 @@ func (r *gpuVDP1Line) addOp(op *draw.DrawOp, class int) {
 	if p.Side != 0 && !r.side {
 		r.side = true
 		r.resolve = draw.SideResolveParams{FBWidth: p.FBWidth, ScaleShift: p.ScaleShift, DIE: p.DIE, DILOdd: p.DILOdd}
+	}
+	if p.Wide != 0 && !r.wide {
+		r.wide = true
+		r.wideResolve = draw.WideResolveParams{FBWidth: p.FBWidth, ScaleShift: p.ScaleShift}
 	}
 	r.meshStamps = r.meshStamps || p.SideMesh != 0 && !draw.ReadsDestination(p)
 }
@@ -250,10 +269,17 @@ type gpuVDP1Round struct {
 	// side, meshStamps, and resolve are the records' (gpuVDP1Line): a
 	// round holds records of one side, which selects its resolve, and
 	// takes the geometry of its first record, whose index first is the
-	// round's side resolve params row.
+	// round's side and wide resolve params row. wide is set when a
+	// record of the round is wide, with the geometry of the first such
+	// record: the round's fragments are then all wide ops', since every
+	// color calculation op is wide from the activation on and the
+	// activation submits the records taken before it, so the round
+	// resolves through the wide forms.
 	side, meshStamps bool
 	resolve          draw.SideResolveParams
 	first            int
+	wide             bool
+	wideResolve      draw.WideResolveParams
 }
 
 // growVDP1 gives region s op arrays of at least ops slots per class
@@ -349,15 +375,24 @@ func (g *gpuRenderer) takeVDP1(all bool) {
 	}
 	var scaled draw.DrawOp
 	for op, ok := take.next(&scaled); ok; op, ok = take.next(&scaled) {
-		if take.activated {
+		if take.activations != 0 {
 			// The line's pages and the entries before this one go in
 			// the submission ahead of the activation, against the
-			// pair they were taken for.
-			take.activated = false
+			// buffers they were taken for.
+			a := take.activations
+			take.activations = 0
 			g.pushVDP1Line(s, &rec)
-			if err := g.activateMesh(); err != nil {
-				g.failure = err
-				return
+			if a&activationMesh != 0 {
+				if err := g.activateMesh(); err != nil {
+					g.failure = err
+					return
+				}
+			}
+			if a&activationWide != 0 {
+				if err := g.activateWide(); err != nil {
+					g.failure = err
+					return
+				}
 			}
 			s = &g.staging[g.cur]
 			rec = g.newVDP1Line(s)
@@ -384,6 +419,9 @@ func (g *gpuRenderer) takeVDP1(all bool) {
 			slot := g.putOp(s, dev, class)
 			erase := gpuVDP1Line{erase: slot, buffer: op.Buffer}
 			erase.chunks[class].add(draw.OpChunks(dev))
+			if g.wide() {
+				erase.counts, erase.countGroups = wideEraseParams(dev)
+			}
 			s.lines = append(s.lines, erase)
 			rec = g.newVDP1Line(s)
 			continue
@@ -421,14 +459,15 @@ func (g *gpuRenderer) takeVDP1(all bool) {
 // every key drawn earlier, so cleared stamps order the rest of the
 // frame as the old ones would. The old buffers are retired to the
 // region whose submission holds the copy, the last to bind them, and
-// released after the wait on it (advanceStaging).
+// released after the wait on it (advanceStaging). Expanded color's
+// planes, once allocated, are doubled and copied the same way.
 func (g *gpuRenderer) activateMesh() error {
 	g.submitBatch()
 	if g.failure != nil {
 		return g.failure
 	}
 	v := g.vdp2
-	sz := bufferSizes(g.shift, gpuStagingRegions*g.batchRows*g.maxRowSlots, v.frame.width, v.DisplayHeight(), g.fbPixels, v.rowFactor(), v.sampleFactor())
+	sz := bufferSizes(g.shift, gpuStagingRegions*g.batchRows*g.maxRowSlots, v.frame.width, v.DisplayHeight(), g.fbPixels, v.rowFactor(), v.sampleFactor(), g.wide())
 	var pair [2]hostgpu.Buffer
 	for h := range pair {
 		b, err := g.prog.Device.NewBuffer(sz.pairBytes, hostgpu.BufferWorking)
@@ -456,7 +495,121 @@ func (g *gpuRenderer) activateMesh() error {
 	g.stampsStale = true
 	g.stampsDoubled = true
 	g.meshStampsClean = false
+	// Expanded color's planes, once allocated, double with the pair by
+	// the same rule (wideFrom), and the erase counts, which the samples
+	// share, are kept.
+	if g.wideColors[0] != nil {
+		for h := range g.wideColors {
+			planes := [2]*hostgpu.Buffer{&g.wideColors[h], &g.wideTags[h]}
+			for k, plane := range planes {
+				b, err := g.prog.Device.NewBuffer(sz.wideColorBytes, hostgpu.BufferWorking)
+				if err != nil {
+					return err
+				}
+				g.all = append(g.all, b)
+				s.retired = append(s.retired, *plane)
+				g.dropWideFill(*plane)
+				g.wideFrom[h][k] = *plane
+				*plane = b
+			}
+		}
+	}
 	return nil
+}
+
+// wide reports whether expanded color's VDP1 buffers are in use: on
+// the enhanced core once expanded color has activated
+// (VDP2.wideActive).
+func (g *gpuRenderer) wide() bool {
+	return g.enhanced && g.vdp2.enhance.wideActive
+}
+
+// activateWide allocates expanded color's planes, erase counts, and
+// fragment colors at its activation, before the activating entry is
+// put, without waiting on the device. The region being filled is
+// submitted first, so the records taken so far bind the buffers they
+// were taken with and the new bindings start a round. No old buffer
+// exists, so nothing is released and nothing waits.
+func (g *gpuRenderer) activateWide() error {
+	g.submitBatch()
+	if g.failure != nil {
+		return g.failure
+	}
+	return g.allocWide()
+}
+
+// allocWide gives expanded color's planes and erase counts, once in use
+// (wide), the sizes the pair takes, and the fragment colors a word per
+// fragment slot (bufferSizes), each one missing or shorter replaced.
+// A replaced buffer is bound by the submissions in flight, so the last
+// one is waited for before it is released. Every buffer allocated is
+// zeroed by the next submission ahead of everything else (wideFill): a
+// zeroed tag matches no pixel with the MSB set, so every pixel reads as
+// its own 5-bit color.
+func (g *gpuRenderer) allocWide() error {
+	if !g.wide() {
+		return nil
+	}
+	v := g.vdp2
+	sz := bufferSizes(g.shift, gpuStagingRegions*g.batchRows*g.maxRowSlots, v.frame.width, v.DisplayHeight(), g.fbPixels, v.rowFactor(), v.sampleFactor(), true)
+	want := []gpuGrowth{
+		{&g.wideColors[0], sz.wideColorBytes, hostgpu.BufferWorking},
+		{&g.wideColors[1], sz.wideColorBytes, hostgpu.BufferWorking},
+		{&g.wideTags[0], sz.wideTagBytes, hostgpu.BufferWorking},
+		{&g.wideTags[1], sz.wideTagBytes, hostgpu.BufferWorking},
+		{&g.wideCounts[0], sz.wideEraseCountWords * 4, hostgpu.BufferWorking},
+		{&g.wideCounts[1], sz.wideEraseCountWords * 4, hostgpu.BufferWorking},
+		{&g.wideFrags, sz.wideFragmentWords * 4, hostgpu.BufferWorking},
+	}
+	waited := false
+	for _, w := range want {
+		old := *w.buf
+		if old != nil && old.Size() >= w.size {
+			continue
+		}
+		if old != nil && !waited && g.sub != 0 {
+			if err := g.prog.Device.Wait(g.sub); err != nil {
+				return err
+			}
+			waited = true
+		}
+		b, err := g.prog.Device.NewBuffer(w.size, w.kind)
+		if err != nil {
+			return err
+		}
+		if old != nil {
+			g.releaseBuffer(old)
+			g.dropWideFill(old)
+		}
+		*w.buf = b
+		g.all = append(g.all, b)
+		g.wideFill = append(g.wideFill, b)
+	}
+	return nil
+}
+
+// dropWideFill removes b from the buffers the next submission zeroes.
+func (g *gpuRenderer) dropWideFill(b hostgpu.Buffer) {
+	for i, f := range g.wideFill {
+		if f == b {
+			g.wideFill = append(g.wideFill[:i], g.wideFill[i+1:]...)
+			return
+		}
+	}
+}
+
+// wideBind is expanded color's buffers the draws into half h bind: its
+// color and tag planes, its erase counts, and the fragment colors, or
+// the one-word buffers in their place while they are not allocated.
+func (g *gpuRenderer) wideBind(h uint32) (colors, tags, counts, frags hostgpu.Buffer) {
+	colors, tags, counts, frags = g.wideNone[0], g.wideNone[1], g.wideNone[2], g.wideNone[3]
+	if g.wideColors[h&1] != nil {
+		colors, tags, counts = g.wideColors[h&1], g.wideTags[h&1], g.wideCounts[h&1]
+	}
+	if g.wideFrags != nil {
+		frags = g.wideFrags
+	}
+	return colors, tags, counts, frags
 }
 
 // syncPair brings the CPU pair up to date with the device pair
@@ -555,7 +708,8 @@ func (g *gpuRenderer) putPieces(s *gpuStaging, rec *gpuVDP1Line, op, dev *draw.D
 		if !g.enhanced {
 			return p
 		}
-		deriveOp(&scaled, p, g.shift, g.vdp2.enhance.half[p.Buffer&1], g.vdp2.enhance.meshActive)
+		e := &g.vdp2.enhance
+		deriveOp(&scaled, p, g.shift, e.half[p.Buffer&1], e.meshActive, wideOp(e.cfg, p))
 		return &scaled
 	}
 	if perLine := gpuLineFragments(dev, g.shift); perLine <= g.fragmentCap {
@@ -711,6 +865,26 @@ func (g *gpuRenderer) encodeVDP1(cmds hostgpu.Commands, s *gpuStaging) {
 			s.resolve = b
 			g.all = append(g.all, b)
 		}
+		if s.wideResolve != nil {
+			b, err := g.prog.Device.NewBuffer(len(s.lines)*int(unsafe.Sizeof(draw.WideResolveParams{})), hostgpu.BufferUpload)
+			if err != nil {
+				g.failure = err
+				return
+			}
+			g.releaseBuffer(s.wideResolve)
+			s.wideResolve = b
+			g.all = append(g.all, b)
+		}
+		if s.countParams != nil {
+			b, err := g.prog.Device.NewBuffer(len(s.lines)*int(unsafe.Sizeof(draw.EraseCountParams{})), hostgpu.BufferUpload)
+			if err != nil {
+				g.failure = err
+				return
+			}
+			g.releaseBuffer(s.countParams)
+			s.countParams = b
+			g.all = append(g.all, b)
+		}
 	}
 	var round gpuVDP1Round
 	for i := range s.lines {
@@ -718,6 +892,10 @@ func (g *gpuRenderer) encodeVDP1(cmds hostgpu.Commands, s *gpuStaging) {
 		if r.erase >= 0 {
 			g.flushVDP1(cmds, s, &round)
 			g.dispatchGenerate(cmds, s, 1, 1, r.erase, r.erase+1, r.buffer, r.chunks[1])
+			// The counts advance in the same stage as the erase: the
+			// erase writes the pair alone and the advance the counts
+			// alone, and the barrier orders both before the next round.
+			g.dispatchEraseCounts(cmds, s, i, r)
 			cmds.Barrier()
 			continue
 		}
@@ -755,6 +933,10 @@ func (g *gpuRenderer) encodeVDP1(cmds hostgpu.Commands, s *gpuStaging) {
 			}
 		}
 		round.meshStamps = round.meshStamps || r.meshStamps
+		if r.wide && !round.wide {
+			round.wide = true
+			round.wideResolve = r.wideResolve
+		}
 		round.frags += r.frags
 		round.pages.union(&r.pages)
 		for c := range r.chunks {
@@ -804,11 +986,20 @@ func (g *gpuRenderer) flushVDP1(cmds hostgpu.Commands, s *gpuStaging, round *gpu
 	}
 	if round.frags > 0 {
 		fb := g.vdp1FB[round.buffer&1]
-		if round.side {
+		colors, tags, counts, frags := g.wideBind(round.buffer)
+		switch {
+		case round.side:
 			rows := unsafe.Slice((*draw.SideResolveParams)(unsafe.Pointer(&s.resolve.Bytes()[0])), s.resolve.Size()/int(unsafe.Sizeof(draw.SideResolveParams{})))
 			rows[round.first] = round.resolve
-			g.dispatchIndex(cmds, entryResolveSide, g.bind(fb, g.stamps, g.heads, g.pool, s.meshOps, s.resolve), g.heads.Size()/4, uintptr(round.first), unsafe.Sizeof(round.resolve))
-		} else {
+			if round.wide {
+				rows[round.first].Wide = 1
+			}
+			g.dispatchIndex(cmds, entryResolveSide, g.bind(fb, colors, tags, counts, g.stamps, g.heads, g.pool, frags, s.meshOps, s.resolve), g.heads.Size()/4, uintptr(round.first), unsafe.Sizeof(round.resolve))
+		case round.wide:
+			rows := unsafe.Slice((*draw.WideResolveParams)(unsafe.Pointer(&s.wideResolve.Bytes()[0])), s.wideResolve.Size()/int(unsafe.Sizeof(draw.WideResolveParams{})))
+			rows[round.first] = round.wideResolve
+			g.dispatchIndex(cmds, entryResolveWide, g.bind(fb, colors, tags, counts, g.stamps, g.heads, g.pool, frags, s.meshOps, s.wideResolve), g.heads.Size()/4, uintptr(round.first), unsafe.Sizeof(round.wideResolve))
+		default:
 			g.dispatchIndex(cmds, entryResolve, g.bind(fb, g.stamps, g.heads, g.pool), g.heads.Size()/4, 0, 0)
 		}
 		cmds.Barrier()
@@ -837,7 +1028,20 @@ func (g *gpuRenderer) dispatchGenerate(cmds hostgpu.Commands, s *gpuStaging, cla
 	if pass == 1 {
 		entry = entryGenerateWrite
 	}
-	g.dispatch(cmds, entry, g.bind(g.vdp1VRAM, g.vdp1FB[buffer&1], g.stamps, g.heads, g.pool, s.rec, s.ops[class]), rec, [2]int{threads, to - from})
+	colors, tags, counts, frags := g.wideBind(buffer)
+	g.dispatch(cmds, entry, g.bind(g.vdp1VRAM, g.vdp1FB[buffer&1], g.stamps, g.heads, g.pool, s.rec, colors, tags, counts, frags, s.ops[class]), rec, [2]int{threads, to - from})
+}
+
+// dispatchEraseCounts advances the erase counts of the groups the erase
+// of record i covers (draw.AdvanceEraseCounts), a thread per group, the
+// params row the record's own.
+func (g *gpuRenderer) dispatchEraseCounts(cmds hostgpu.Commands, s *gpuStaging, i int, r *gpuVDP1Line) {
+	if r.countGroups == 0 || g.wideCounts[r.buffer&1] == nil {
+		return
+	}
+	rows := unsafe.Slice((*draw.EraseCountParams)(unsafe.Pointer(&s.countParams.Bytes()[0])), s.countParams.Size()/int(unsafe.Sizeof(draw.EraseCountParams{})))
+	rows[i] = r.counts
+	g.dispatchIndex(cmds, entryAdvanceEraseCounts, g.bind(g.wideCounts[r.buffer&1], s.countParams), r.countGroups, uintptr(i), unsafe.Sizeof(r.counts))
 }
 
 // gpuFragmentPoolWords is the fragment pool's length, the capacity

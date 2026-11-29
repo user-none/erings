@@ -72,6 +72,33 @@ func (s *GouraudStepper) Value(shift uint32) uint32 {
 	return clamp5(s.B>>frac)<<10 | clamp5(s.G>>frac)<<5 | clamp5(s.R>>frac)
 }
 
+// Wide returns the current value at 8 bits per channel, packed as a
+// decoded color (bits 23:16 blue, 15:8 green, 7:0 red), for a stepper
+// made with the scale shift: each channel's fixed-point value at 3
+// more integer bits, clamped, so table value v reads as 8v and the
+// fraction below a 5-bit level is kept. An arithmetic shift of a value
+// below 0 stays below 0 and clamps to 0. It is expanded color's
+// Gouraud value (DotValues.GouraudWide), which does not round to the
+// hardware's 5 bits.
+func (s *GouraudStepper) Wide(shift uint32) uint32 {
+	frac := 16 + shift - 3
+	return clamp8(s.B>>frac)<<16 | clamp8(s.G>>frac)<<8 | clamp8(s.R>>frac)
+}
+
+// NewGouraudLine starts a stepper at left's current fixed-point values
+// and reaches right's after n-1 steps, both steppers made with the same
+// scale shift: a line between two edge steppers with no quantization
+// of its ends, no step for n of 1.
+func NewGouraudLine(left, right *GouraudStepper, n int32) GouraudStepper {
+	s := GouraudStepper{R: left.R, G: left.G, B: left.B}
+	if n > 1 {
+		s.DR = (right.R - left.R) / (n - 1)
+		s.DG = (right.G - left.G) / (n - 1)
+		s.DB = (right.B - left.B) / (n - 1)
+	}
+	return s
+}
+
 // Step advances one step.
 func (s *GouraudStepper) Step() {
 	s.R += s.DR

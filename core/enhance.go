@@ -29,12 +29,19 @@ import (
 // VDP1 mesh draws (the doubled pair, the side samples, and the rows
 // that reach them), meshVDP2 for VDP2 checkers (detection, the flags,
 // and the builder). The second composite serves both. The public
-// option sets both.
+// option sets both. Expanded color has two parts as well: expandRange
+// spreads the VDP2's 5-bit color sources over the full 8-bit range,
+// and wideVDP1 keeps 8-bit colors for the VDP1's color calculation
+// draws, which the VDP2 reads in place of their 5-bit pixels. The
+// wide colors use the full range, so wideVDP1 is meant to run with
+// expandRange. The public option sets both.
 type enhanceConfig struct {
 	shift       uint32
 	deinterlace bool
 	meshVDP1    bool
 	meshVDP2    bool
+	expandRange bool
+	wideVDP1    bool
 }
 
 // mesh reports whether either part of mesh transparency is on, which
@@ -43,7 +50,9 @@ func (c enhanceConfig) mesh() bool { return c.meshVDP1 || c.meshVDP2 }
 
 // enabled reports whether any enhancement is on, which selects the
 // enhanced renderers.
-func (c enhanceConfig) enabled() bool { return c.shift != 0 || c.deinterlace || c.mesh() }
+func (c enhanceConfig) enabled() bool {
+	return c.shift != 0 || c.deinterlace || c.mesh() || c.expandRange || c.wideVDP1
+}
 
 // fbHalfLayout is the layout of one half of the renderer-owned VDP1
 // pair, by physical index. A native half mirrors the CPU buffer row
@@ -68,7 +77,11 @@ type fbHalfLayout struct {
 // transparency on (opTake.next) and doubles the pair and the stamps
 // from then on (sampleFactor): each pair half holds the side samples in
 // its upper half and the stamps hold the mesh stamps in theirs. A game
-// that never draws a mesh keeps the sizes it had.
+// that never draws a mesh keeps the sizes it had. wideActive is set at
+// the session's first entry wideOp accepts with expanded color on
+// (opTake.next): the renderers allocate the color and tag planes and
+// the erase counts from then on, and advance the counts at each erase.
+// A game that never draws a color calculation op allocates none.
 //
 // side is, per half by physical index, the tiles of the half's pixels
 // that can have their main and side samples apart (sideTiles), and
@@ -81,6 +94,7 @@ type enhanceState struct {
 	pairDoubled bool
 	rowsDoubled bool
 	meshActive  bool
+	wideActive  bool
 	side        [2]sideTiles
 	frameSide   [2]sideTiles
 	checkPrev   [2]checkerPrev
@@ -383,7 +397,10 @@ func hasComposite(r *lineRecord) bool {
 // rowsDoubled is kept. maxRowSlots ignores it while deinterlacing is
 // off, and turning deinterlacing back on sizes for two records again.
 // Turning mesh transparency off clears meshActive, so the next renderer
-// opens at the single sizes and activates again at its first mesh. The
+// opens at the single sizes and activates again at its first mesh.
+// Turning expanded color off clears wideActive, so the next renderer
+// opens without the planes and activates again at its first color
+// calculation entry. The
 // renderer opened next fills its pair from the CPU pair, every pixel's
 // samples equal, so the side tiles are cleared. The renderer can open
 // mid-frame, so the checker detection's previous lines are forgotten:
@@ -395,6 +412,9 @@ func (v *VDP2) setEnhance(cfg enhanceConfig) {
 	}
 	if !cfg.meshVDP1 {
 		v.enhance.meshActive = false
+	}
+	if !cfg.wideVDP1 {
+		v.enhance.wideActive = false
 	}
 	v.enhance.side = [2]sideTiles{}
 	v.enhance.frameSide = [2]sideTiles{}
@@ -507,15 +527,64 @@ func (v *VDP2) beginField(v1 *VDP1) (grow bool) {
 // derive set, each entry is also derived for an enhanced pair
 // (deriveOp). The accurate GPU renderer takes the entries as they are.
 // With mesh transparency on, the first drawing entry with mesh set
-// activates it (meshActive) and sets activated, which the renderer
-// clears after doubling its pair and stamps, before it draws the entry.
+// activates it (meshActive) and sets activationMesh in activations;
+// with expanded color on, the first entry wideOp accepts activates it
+// (wideActive) and sets activationWide. The renderer handles the set
+// before it draws the entry, each bit by its enhancement's activation
+// (doubling its pair and stamps for activationMesh, allocating the
+// planes and erase counts for activationWide), and clears it.
 type opTake struct {
-	v1        *VDP1
-	v2        *VDP2
-	shift     uint32
-	derive    bool
-	end       int
-	activated bool
+	v1          *VDP1
+	v2          *VDP2
+	shift       uint32
+	derive      bool
+	end         int
+	activations uint32
+}
+
+// The activations an entry taken can report (opTake.activations):
+// mesh transparency's (meshActive) and expanded color's (wideActive).
+// A renderer handles them in this order, so an entry activating both
+// allocates expanded color's planes at the doubled pair's size.
+const (
+	activationMesh = 1 << iota
+	activationWide
+)
+
+// wideOp reports whether the entry op is drawn with expanded color's
+// 8-bit colors (draw.PixelParams.Wide): the VDP1 part on and the op a
+// color calculation op. The walk sets CC to 0 for 8-bit frame buffers
+// and MSB-on, so those ops are never wide, and replace ops and erases
+// run as they do without the option.
+func wideOp(cfg enhanceConfig, op *draw.DrawOp) bool {
+	return cfg.wideVDP1 && op.Kind != draw.OpErase && op.Pixel.CC != 0
+}
+
+// wideEraseParams is the rectangle of the derived erase op in erase
+// groups (draw.AdvanceEraseCounts) and the groups it covers, the
+// threads the advance takes: its native columns and rows, the derived
+// rectangle shifted down by the scale shift, rows of a doubled half
+// being its doubled rows.
+func wideEraseParams(op *draw.DrawOp) (draw.EraseCountParams, int) {
+	shift := op.Pixel.ScaleShift
+	bytes := int32(2)
+	if op.Pixel.Is8bpp {
+		bytes = 1
+	}
+	width := op.Pixel.FBWidth >> shift
+	x0, x1 := op.X[0]>>shift, op.X[2]>>shift
+	y0, y1 := op.Y[0]>>shift, op.Y[2]>>shift
+	if width <= 0 || x0 < 0 || y0 < 0 || x1 < x0 || y1 < y0 {
+		return draw.EraseCountParams{}, 0
+	}
+	g0, g1 := x0*bytes/draw.EraseGroupBytes, x1*bytes/draw.EraseGroupBytes
+	p := draw.EraseCountParams{
+		Group0:    uint32(g0),
+		Groups:    uint32(g1 - g0 + 1),
+		Row0:      uint32(y0),
+		RowGroups: uint32(width * bytes / draw.EraseGroupBytes),
+	}
+	return p, int(p.Groups) * int(y1-y0+1)
 }
 
 // beginOps starts a take of the entries at the configured scale,
@@ -540,9 +609,14 @@ func (t *opTake) next(dst *draw.DrawOp) (*draw.DrawOp, bool) {
 		if e.cfg.meshVDP1 && !e.meshActive && src.Kind != draw.OpErase && src.Pixel.Mesh != 0 {
 			e.meshActive = true
 			e.side = [2]sideTiles{}
-			t.activated = true
+			t.activations |= activationMesh
 		}
-		deriveOp(dst, src, t.shift, e.half[src.Buffer&1], e.meshActive)
+		wide := wideOp(e.cfg, src)
+		if wide && !e.wideActive {
+			e.wideActive = true
+			t.activations |= activationWide
+		}
+		deriveOp(dst, src, t.shift, e.half[src.Buffer&1], e.meshActive, wide)
 		if e.meshActive {
 			e.trackSide(dst, src.Buffer)
 		}

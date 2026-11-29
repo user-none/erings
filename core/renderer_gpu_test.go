@@ -70,6 +70,9 @@ func TestEntryNames(t *testing.T) {
 		entryResolveSide:      draw.ResolveSide,
 		entryCopyVDP1:         draw.CopyVDP1Pages,
 		entryCopyFB:           draw.CopyFBPages,
+
+		entryAdvanceEraseCounts: draw.AdvanceEraseCounts,
+		entryResolveWide:        draw.ResolveWide,
 	}
 	for i, fn := range fns {
 		if fn == nil {
@@ -287,7 +290,7 @@ func TestNewGPURenderer(t *testing.T) {
 			t.Errorf("entry %s has no pipeline", entryNames[i])
 		}
 	}
-	sizes := bufferSizes(0, gpuStagingRegions*g.batchRows, e.vdp2.frame.width, e.vdp2.DisplayHeight(), g.fbPixels, 1, 1)
+	sizes := bufferSizes(0, gpuStagingRegions*g.batchRows, e.vdp2.frame.width, e.vdp2.DisplayHeight(), g.fbPixels, 1, 1, false)
 	if len(g.all) == 0 || g.deviceFramebuffer == nil || g.deviceFramebuffer.Size() != sizes.framebufferWords*4 {
 		t.Error("the buffers were not allocated")
 	}

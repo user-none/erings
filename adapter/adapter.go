@@ -102,6 +102,15 @@ func (f *Factory) SystemInfo() coreif.SystemInfo {
 				PerGame:     true,
 			},
 			{
+				Key:         "expanded_color",
+				Label:       "Expanded Color",
+				Description: "Use the full color range and smooth shading and blending",
+				Type:        coreif.CoreOptionBool,
+				Default:     "false",
+				Category:    coreif.CoreOptionCategoryVideo,
+				PerGame:     true,
+			},
+			{
 				Key:         "renderer",
 				Label:       "Renderer",
 				Description: "Render on the GPU through a graphics API, or in software",

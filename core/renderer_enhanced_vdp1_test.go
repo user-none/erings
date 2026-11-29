@@ -148,8 +148,15 @@ func enhancedVDP1Drive(t *testing.T, s benchVDP1Scene, shift uint32) (*enhancedR
 // configuration cfg.
 func enhancedVDP1DriveConfig(t *testing.T, s benchVDP1Scene, cfg enhanceConfig) (*enhancedRenderer, *VDP1) {
 	t.Helper()
+	return enhancedVDP1DriveWith(t, s, cfg, spriteVDP2)
+}
+
+// enhancedVDP1DriveWith is enhancedVDP1DriveConfig over the VDP2 newV2
+// makes.
+func enhancedVDP1DriveWith(t *testing.T, s benchVDP1Scene, cfg enhanceConfig, newV2 func() *VDP2) (*enhancedRenderer, *VDP1) {
+	t.Helper()
 	v1 := s.build()
-	v2 := spriteVDP2()
+	v2 := newV2()
 	v2.setEnhance(cfg)
 	e := newEnhancedRenderer(v2, v1)
 	d := &vdp1FrameDrive{v1: v1, v2: v2, g: e}

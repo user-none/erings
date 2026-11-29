@@ -29,14 +29,21 @@ func enhancedGPUVDP1Matches(t *testing.T, s benchVDP1Scene, shift uint32, open f
 // enhancement configuration cfg.
 func enhancedGPUVDP1MatchesConfig(t *testing.T, s benchVDP1Scene, cfg enhanceConfig, open func(v2 *VDP2, v1 *VDP1) (*enhancedGPURenderer, error)) {
 	t.Helper()
-	v1, v2 := s.build(), spriteVDP2()
+	enhancedGPUVDP1MatchesWith(t, s, cfg, spriteVDP2, open)
+}
+
+// enhancedGPUVDP1MatchesWith is enhancedGPUVDP1MatchesConfig over the
+// VDP2s newV2 makes.
+func enhancedGPUVDP1MatchesWith(t *testing.T, s benchVDP1Scene, cfg enhanceConfig, newV2 func() *VDP2, open func(v2 *VDP2, v1 *VDP1) (*enhancedGPURenderer, error)) {
+	t.Helper()
+	v1, v2 := s.build(), newV2()
 	v2.setEnhance(cfg)
 	g, err := open(v2, v1)
 	if err != nil {
 		t.Skip(err)
 	}
 	defer g.close()
-	e, _ := enhancedVDP1DriveConfig(t, s, cfg)
+	e, _ := enhancedVDP1DriveWith(t, s, cfg, newV2)
 	defer e.close()
 	d := &vdp1FrameDrive{v1: v1, v2: v2, g: g}
 	d.frames(t)
@@ -46,11 +53,72 @@ func enhancedGPUVDP1MatchesConfig(t *testing.T, s benchVDP1Scene, cfg enhanceCon
 			t.Fatalf("physical buffer %d differs from the enhanced software renderer's at byte %d", i, firstDiff(got, want))
 		}
 	}
+	// Expanded color's erase counts, once allocated, and the 8-bit color
+	// each RGB pixel reads (wideReads). The planes themselves can hold
+	// different stale entries: a device round skips a dot a later dot of
+	// the round overwrites, where the software renderer stores both.
+	for i := range g.wideColors {
+		if (g.wideColors[i] == nil) != (e.wideColors[i] == nil) {
+			t.Fatalf("physical buffer %d: device planes allocated %v, software %v", i, g.wideColors[i] != nil, e.wideColors[i] != nil)
+		}
+		if g.wideColors[i] == nil {
+			continue
+		}
+		want := unsafe.Slice((*byte)(unsafe.Pointer(unsafe.SliceData(e.wideCounts[i]))), len(e.wideCounts[i])*4)
+		counts := deviceBytes(t, g.gpuRenderer, g.wideCounts[i])
+		if !bytes.Equal(counts, want) {
+			t.Fatalf("physical buffer %d: erase counts differ from the enhanced software renderer's at byte %d", i, firstDiff(counts, want))
+		}
+		fb := deviceBytes(t, g.gpuRenderer, g.vdp1FB[i])
+		colors, tags := deviceWords(t, g.gpuRenderer, g.wideColors[i]), deviceWords(t, g.gpuRenderer, g.wideTags[i])
+		width := uint32(v1.fbWidth()) << cfg.shift
+		got := wideReads(fb, colors, tags, deviceWords(t, g.gpuRenderer, g.wideCounts[i]), width, cfg.shift, v2.sampleFactor() == 2)
+		sw := wideReads(e.vdp1FB[i], e.wideColors[i], e.wideTags[i], e.wideCounts[i], width, cfg.shift, v2.sampleFactor() == 2)
+		for k := range sw {
+			if got[k] != sw[k] {
+				t.Fatalf("physical buffer %d: the 8-bit color read at word %d is %#06x, the software renderer's %#06x", i, k, got[k], sw[k])
+			}
+		}
+	}
 	stride, height := e.framebufferStride(), e.displayHeight()
 	if g.framebufferStride() != stride || g.displayHeight() != height {
 		t.Fatalf("stride %d height %d, want %d and %d", g.framebufferStride(), g.displayHeight(), stride, height)
 	}
 	equalRenderBytes(t, "frame", g.framebuffer()[:stride*height], e.framebuffer()[:stride*height])
+}
+
+// deviceWords is the words of a device buffer.
+func deviceWords(t *testing.T, g *gpuRenderer, b hostgpu.Buffer) []uint32 {
+	t.Helper()
+	data := deviceBytes(t, g, b)
+	return unsafe.Slice((*uint32)(unsafe.Pointer(&data[0])), len(data)/4)
+}
+
+// wideReads is the 8-bit color each 16-bit pixel of a pair half reads
+// with expanded color, the main samples and then the side samples when
+// side is set: the plane's color where the tag matches the pixel and
+// its erase group's count, the pixel expanded otherwise, and 0 for a
+// pixel with the MSB clear, which is not read as RGB. width is the
+// half's width in pixels at the scale shift.
+func wideReads(fb []byte, colors, tags, counts []uint32, width, shift uint32, side bool) []uint32 {
+	out := make([]uint32, len(fb)/2)
+	samples := uint32(len(out))
+	if side {
+		samples /= 2
+	}
+	for k := range out {
+		px := uint32(fb[2*k])<<8 | uint32(fb[2*k+1])
+		if px&0x8000 == 0 {
+			continue
+		}
+		i := uint32(k) % samples
+		count := counts[draw.EraseGroup(i/width>>shift, i%width>>shift, width>>shift, 2)]
+		out[k] = draw.ExpandPixel(px)
+		if draw.WideTagMatches(tags[k], px, count) {
+			out[k] = colors[k] & 0xFFFFFF
+		}
+	}
+	return out
 }
 
 // TestExecEnhancedGPUVDP1MatchesEnhancedSoftware drives every

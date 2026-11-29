@@ -177,7 +177,7 @@ func TestEndCodesCutOnlyAtNative(t *testing.T) {
 		fb := make(compute.VDP1FB, compute.VDP1FBSize)
 		var row SpriteRow
 		BeginSpriteRow(&sprite, &row, 0)
-		SpriteRowSpan(vram, fb, nil, &sprite, &row, 0, 16, UnboundedCycles, 1)
+		SpriteRowSpan(&Buffers{VRAM: vram, FB: fb}, &sprite, &row, 0, 16, UnboundedCycles, 1)
 		checkEndCodeRow(t, "sprite row shift "+string(rune('0'+shift)), fb, cut)
 
 		quad := DrawOp{Kind: OpDistortedSprite, CharW: 16, CharH: 1, ColorMode: 5, Pixel: pixel}
@@ -185,7 +185,7 @@ func TestEndCodesCutOnlyAtNative(t *testing.T) {
 		fb = make(compute.VDP1FB, compute.VDP1FBSize)
 		var line QuadLine
 		BeginQuadLine(&quad, &line, 0)
-		QuadLineSpan(vram, fb, nil, &quad, &line, line.JEnd+1, UnboundedCycles, 1)
+		QuadLineSpan(&Buffers{VRAM: vram, FB: fb}, &quad, &line, line.JEnd+1, UnboundedCycles, 1)
 		checkEndCodeRow(t, "distorted line shift "+string(rune('0'+shift)), fb, cut)
 	}
 }

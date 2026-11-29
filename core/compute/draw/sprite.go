@@ -93,6 +93,23 @@ func SpriteGouraud(op *DrawOp, x, row int32) uint32 {
 	return LerpGouraud(top, bot, row, SpriteRows(op))
 }
 
+// spriteRowGouraud is a wide shaded sprite's 8-bit Gouraud stepper
+// along row row: the left edge (corners 0 to 3) and the right edge
+// (corners 1 to 2) stepped over the rows to the row, and the row's
+// stepper between their values over its width (NewGouraudLine). It is
+// SpriteGouraud's bilinear interpolation, kept unrounded and stepped
+// by additions rather than divided per dot. A span entering the row
+// part way advances it to its column.
+func spriteRowGouraud(op *DrawOp, row int32) GouraudStepper {
+	shift := op.Pixel.ScaleShift
+	rows := SpriteRows(op)
+	left := NewGouraudStepper(op.Gouraud[0], op.Gouraud[3], rows, shift)
+	left.Advance(row)
+	right := NewGouraudStepper(op.Gouraud[1], op.Gouraud[2], rows, shift)
+	right.Advance(row)
+	return NewGouraudLine(&left, &right, SpriteRowWidth(op))
+}
+
 // SpriteRowChecksECD reports whether a sprite's rows check end codes:
 // not when the command disables them, and not on a scaled sprite
 // under high speed shrink, which disables end codes on the row it
@@ -133,17 +150,23 @@ func BeginSpriteRow(op *DrawOp, st *SpriteRow, row int32) int32 {
 // stores each dot drawn through simpleStore with its unshadedValue,
 // the decision PutDot would reach. A shaded sprite goes through
 // PutDot.
-func SpriteRowSpan(vram *compute.VDP1VRAM, fb compute.VDP1FB, rs *compute.RoundState, op *DrawOp, st *SpriteRow, row, x1, budget int32, pixCycles int32) int32 {
+func SpriteRowSpan(b *Buffers, op *DrawOp, st *SpriteRow, row, x1, budget int32, pixCycles int32) int32 {
 	if x1 > st.End {
 		x1 = st.End
 	}
 	if op.Kind == OpScaledSprite {
-		return scaledRowSpan(vram, fb, rs, op, st, row, x1, budget, pixCycles)
+		return scaledRowSpan(b, op, st, row, x1, budget, pixCycles)
 	}
-	return normalRowSpan(vram, fb, rs, op, st, row, x1, budget, pixCycles)
+	return normalRowSpan(b, op, st, row, x1, budget, pixCycles)
 }
 
-func normalRowSpan(vram *compute.VDP1VRAM, fb compute.VDP1FB, rs *compute.RoundState, op *DrawOp, st *SpriteRow, row, x1, budget int32, pixCycles int32) int32 {
+func normalRowSpan(b *Buffers, op *DrawOp, st *SpriteRow, row, x1, budget int32, pixCycles int32) int32 {
+	var dv DotValues
+	wide := op.Pixel.CC >= 4 && op.Pixel.Wide != 0
+	var gw GouraudStepper
+	if wide {
+		gw = spriteRowGouraud(op, row)
+	}
 	cycles := int32(0)
 	rowBase := spriteRowBase(op, row)
 	fbY := op.Y[0] + row
@@ -157,7 +180,7 @@ func normalRowSpan(vram *compute.VDP1VRAM, fb compute.VDP1FB, rs *compute.RoundS
 		}
 		for st.X < xc {
 			readX := NormalSrcX(op, st.X)
-			dot := ReadRowDot(vram, rowBase, readX, op.ColorMode)
+			dot := ReadRowDot(b.VRAM, rowBase, readX, op.ColorMode)
 			if !TexelDraws(dot, op.ColorMode, op.Flags&OpFlagSPDOn, checkECD, &st.EC, readX) {
 				if endsOnCount && st.EC.Ended() {
 					// The row ends at this column, its cutoff.
@@ -170,15 +193,20 @@ func normalRowSpan(vram *compute.VDP1VRAM, fb compute.VDP1FB, rs *compute.RoundS
 				continue
 			}
 
-			pixel := DotToPixel(vram, dot, op.Color, op.ColorMode)
+			pixel := DotToPixel(b.VRAM, dot, op.Color, op.ColorMode)
 			gouraud := uint32(0)
 			if op.Pixel.CC >= 4 {
 				gouraud = SpriteGouraud(op, st.X, row)
 			}
+			if wide {
+				w := gw
+				w.Advance(st.X)
+				dv.GouraudWide = w.Wide(op.Pixel.ScaleShift)
+			}
 			if simple {
-				simpleStore(fb, op.X[0]+st.X, fbY, op.Pixel.ClipX, op.Pixel.ClipY, op.Pixel.FBWidth, unshadedValue(op.Pixel.CC, op.Pixel.MSBOn, pixel))
+				simpleStore(b, op.X[0]+st.X, fbY, op.Pixel.ClipX, op.Pixel.ClipY, op.Pixel.FBWidth, unshadedValue(op.Pixel.CC, op.Pixel.MSBOn, pixel))
 			} else {
-				PutDot(fb, rs, &op.Pixel, op.X[0]+st.X, fbY, pixel, gouraud, st.Key)
+				PutDot(b, &op.Pixel, op.X[0]+st.X, fbY, pixel, gouraud, st.Key, &dv)
 			}
 
 			st.X++
@@ -191,7 +219,13 @@ func normalRowSpan(vram *compute.VDP1VRAM, fb compute.VDP1FB, rs *compute.RoundS
 	return cycles
 }
 
-func scaledRowSpan(vram *compute.VDP1VRAM, fb compute.VDP1FB, rs *compute.RoundState, op *DrawOp, st *SpriteRow, row, x1, budget int32, pixCycles int32) int32 {
+func scaledRowSpan(b *Buffers, op *DrawOp, st *SpriteRow, row, x1, budget int32, pixCycles int32) int32 {
+	var dv DotValues
+	wide := op.Pixel.CC >= 4 && op.Pixel.Wide != 0
+	var gw GouraudStepper
+	if wide {
+		gw = spriteRowGouraud(op, row)
+	}
 	cycles := int32(0)
 	rowBase := spriteRowBase(op, row)
 	fbY := op.Y[0] + row
@@ -209,7 +243,7 @@ func scaledRowSpan(vram *compute.VDP1VRAM, fb compute.VDP1FB, rs *compute.RoundS
 			adv := sourceAdvance(st.SrcReadX, srcX, hss)
 			st.SrcReadX = srcX
 
-			dot := ReadRowDot(vram, rowBase, srcX, op.ColorMode)
+			dot := ReadRowDot(b.VRAM, rowBase, srcX, op.ColorMode)
 			if !TexelDraws(dot, op.ColorMode, op.Flags&OpFlagSPDOn, checkECD, &st.EC, srcX) {
 				if endsOnCount && st.EC.Ended() {
 					// The row ends at this column, its cutoff.
@@ -222,15 +256,20 @@ func scaledRowSpan(vram *compute.VDP1VRAM, fb compute.VDP1FB, rs *compute.RoundS
 				continue
 			}
 
-			pixel := DotToPixel(vram, dot, op.Color, op.ColorMode)
+			pixel := DotToPixel(b.VRAM, dot, op.Color, op.ColorMode)
 			gouraud := uint32(0)
 			if op.Pixel.CC >= 4 {
 				gouraud = SpriteGouraud(op, st.X, row)
 			}
+			if wide {
+				w := gw
+				w.Advance(st.X)
+				dv.GouraudWide = w.Wide(op.Pixel.ScaleShift)
+			}
 			if simple {
-				simpleStore(fb, op.X[0]+st.X, fbY, op.Pixel.ClipX, op.Pixel.ClipY, op.Pixel.FBWidth, unshadedValue(op.Pixel.CC, op.Pixel.MSBOn, pixel))
+				simpleStore(b, op.X[0]+st.X, fbY, op.Pixel.ClipX, op.Pixel.ClipY, op.Pixel.FBWidth, unshadedValue(op.Pixel.CC, op.Pixel.MSBOn, pixel))
 			} else {
-				PutDot(fb, rs, &op.Pixel, op.X[0]+st.X, fbY, pixel, gouraud, st.Key)
+				PutDot(b, &op.Pixel, op.X[0]+st.X, fbY, pixel, gouraud, st.Key, &dv)
 			}
 
 			st.X++

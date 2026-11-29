@@ -52,16 +52,22 @@ func FragmentCap(poolWords uint32) uint32 {
 // list: a fragment slot reserved from the counter, the dot's words
 // stored, and the head exchanged for the slot, the prior head
 // becoming the fragment's link. A round is bounded by the host to
-// the pool's FragmentCap; a reservation past the end is dropped.
-func appendFragment(rs *compute.RoundState, index, key, pixel, gouraud, cc uint32) {
-	slot := FragmentWords + rs.Pool.Add(FragmentCounter, FragmentWords)
-	if slot+FragmentWords > uint32(len(rs.Pool)) {
+// the pool's FragmentCap; a reservation past the end is dropped. A
+// wide op's fragment also writes its 8-bit Gouraud value to the
+// fragment colors (compute.VDP1WideFragments) at its slot over the
+// fragment's words.
+func appendFragment(b *Buffers, p *PixelParams, index, key, pixel, gouraud uint32, dv *DotValues) {
+	slot := FragmentWords + b.Round.Pool.Add(FragmentCounter, FragmentWords)
+	if slot+FragmentWords > uint32(len(b.Round.Pool)) {
 		return
 	}
-	rs.Pool[slot] = key
-	rs.Pool[slot+1] = pixel | gouraud<<16
-	rs.Pool[slot+3] = cc
-	rs.Pool[slot+2] = rs.Heads.Swap(index, slot)
+	b.Round.Pool[slot] = key
+	b.Round.Pool[slot+1] = pixel | gouraud<<16
+	b.Round.Pool[slot+3] = p.CC
+	if p.Wide != 0 {
+		b.WideFragments[slot/FragmentWords] = dv.GouraudWide
+	}
+	b.Round.Pool[slot+2] = b.Round.Heads.Swap(index, slot)
 }
 
 // ClearStamps zeroes order stamp i, once per frame after the op list
@@ -321,15 +327,12 @@ func entryLineEnd(op *DrawOp, boundLine, lastLine int32) int32 {
 	return -1
 }
 
-// generate is the body of the two passes: thread t of n draws its
-// chunks of the entry in the pass, or in its side pass for an entry
-// drawn with side samples (PixelParams.Side).
+// generate is the body of the passes: thread t of n draws its chunks
+// of the entry in the pass, with the route its dots take (pixelRoute).
 func generate(b *Buffers, entry *DrawOp, pass, t, n uint32) {
 	op := *entry
-	if op.Pixel.Side != 0 {
-		pass += PassStoreSide
-	}
 	op.Pixel.Pass = pass
+	op.Pixel.Route = pixelRoute(&op.Pixel)
 	lines := OpLines(&op)
 	if lines == 0 {
 		return
@@ -453,7 +456,7 @@ func generate(b *Buffers, entry *DrawOp, pass, t, n uint32) {
 			st.X = max(j0, start)
 			x1 := min(j0+GenChunk, st.End)
 			if st.X < x1 {
-				SpriteRowSpan(b.VRAM, b.FB, b.Round, &op, &st, line, x1, UnboundedCycles, 1)
+				SpriteRowSpan(b, &op, &st, line, x1, UnboundedCycles, 1)
 			}
 		case OpDistortedSprite, OpPolygon:
 			var st QuadLine
@@ -467,7 +470,7 @@ func generate(b *Buffers, entry *DrawOp, pass, t, n uint32) {
 			st.J = max(st.J, j0, start)
 			j1 := min(j0+GenChunk, st.JEnd+1)
 			if st.J < j1 {
-				QuadLineSpan(b.VRAM, b.FB, b.Round, &op, &st, j1, UnboundedCycles, 1)
+				QuadLineSpan(b, &op, &st, j1, UnboundedCycles, 1)
 			}
 		case OpPolyline, OpLine:
 			var st Segment
@@ -483,7 +486,7 @@ func generate(b *Buffers, entry *DrawOp, pass, t, n uint32) {
 				i1 = min(i1, end)
 			}
 			if st.I < i1 {
-				SegmentSpan(b.FB, b.Round, &op, &st, i1, UnboundedCycles, 1)
+				SegmentSpan(b, &op, &st, i1, UnboundedCycles, 1)
 			}
 		}
 	}

@@ -14,12 +14,13 @@ import (
 
 // sideParams is p as an op drawn with side samples carries it, as the
 // enhanced renderers derive it (Side, SideMesh with Mesh cleared) and
-// generate runs it, in the side pass of pass.
+// generate runs it, in pass with its route.
 func sideParams(p PixelParams, pass uint32) PixelParams {
 	p.Side = 1
 	p.SideMesh = p.Mesh
 	p.Mesh = 0
-	p.Pass = pass + PassStoreSide
+	p.Pass = pass
+	p.Route = pixelRoute(&p)
 	return p
 }
 
@@ -127,14 +128,14 @@ func TestPutDotSideRules(t *testing.T) {
 								fb.PutU16BE(index*2, uint16(mainDst))
 								fb.PutU16BE(half+index*2, uint16(sideDst))
 							}
-							PutDot(got, nil, &p, x, y, 0x0C63, 0x7FFF, 0)
+							PutDot(&Buffers{FB: got}, &p, x, y, 0x0C63, 0x7FFF, 0, &DotValues{})
 							sideCompose(want, &p, x, y, 0x0C63, 0x7FFF)
 							if !bytes.Equal(got, want) {
 								t.Fatalf("cc %d msb %d 8bpp %t mesh %d (%d,%d) main %#04x side %#04x: PutDot differs from the rules", p.CC, msb, bpp8, mesh, x, y, mainDst, sideDst)
 							}
 						}
 					}
-					PutDot(got, nil, &p, 320, 20, 0x0C63, 0, 0)
+					PutDot(&Buffers{FB: got}, &p, 320, 20, 0x0C63, 0, 0, &DotValues{})
 					if !bytes.Equal(got, want) {
 						t.Fatalf("cc %d: a rejected dot stored", cc)
 					}
@@ -216,8 +217,8 @@ func TestPutDotSideParityIdentity(t *testing.T) {
 							}
 							side := sideParams(p, PassStore)
 							for _, x := range xs {
-								PutDot(single, nil, &p, x, y, o.pixel, o.g, 0)
-								PutDot(doubled, nil, &side, x, y, o.pixel, o.g, 0)
+								PutDot(&Buffers{FB: single}, &p, x, y, o.pixel, o.g, 0, &DotValues{})
+								PutDot(&Buffers{FB: doubled}, &side, x, y, o.pixel, o.g, 0, &DotValues{})
 							}
 						}
 						for k := range xs {
@@ -305,7 +306,7 @@ func TestSideRoundsMatchStore(t *testing.T) {
 				}
 				for i, p := range ops {
 					q := sideParams(p, PassStore)
-					PutDot(store, nil, &q, x, y, vals[i][0], vals[i][1], 0)
+					PutDot(&Buffers{FB: store}, &q, x, y, vals[i][0], vals[i][1], 0, &DotValues{})
 				}
 				for first := 0; first < len(ops); {
 					end := min(first+1+rng.Intn(4), len(ops))
@@ -315,12 +316,12 @@ func TestSideRoundsMatchStore(t *testing.T) {
 					for _, pass := range []uint32{PassTag, PassWrite} {
 						for i := first; i < end; i++ {
 							q := sideParams(ops[i], pass)
-							PutDot(rounds, rs, &q, x, y, vals[i][0], vals[i][1], LineKey(uint32(i), 0))
+							PutDot(&Buffers{FB: rounds, Round: rs}, &q, x, y, vals[i][0], vals[i][1], LineKey(uint32(i), 0), &DotValues{})
 						}
 					}
 					if !bpp8 {
 						before := rs.Stamps[index+stampWords/2] <= rs.Stamps[index]
-						ResolveSide(rounds, rs, meshOps, &resolve, index)
+						ResolveSide(rounds, nil, nil, nil, rs, nil, meshOps, &resolve, index)
 						if rs.Heads[index] != 0 {
 							if before {
 								walks[0]++

@@ -52,6 +52,7 @@ type QuadLine struct {
 	CheckECD       bool           // end codes end the line
 	Simple         bool           // the pixel write is a direct store under the system clip (SimpleWrite)
 	Gouraud        GouraudStepper // at step 0
+	GouraudWide    GouraudStepper // a wide shaded op's 8-bit Gouraud value at step 0, between the edge values unrounded (NewGouraudLine); the walk's ops never set it
 }
 
 // EdgeAt is the dot of the A-D edge from (x1, y1) to (x2, y2) over
@@ -299,6 +300,12 @@ func BeginQuadLine(op *DrawOp, st *QuadLine, i int32) int32 {
 		right := NewGouraudStepper(op.Gouraud[1], op.Gouraud[2], steps+1, shift)
 		right.Advance(i)
 		st.Gouraud = NewGouraudStepper(left.Value(shift), right.Value(shift), st.Len+1, shift)
+		if op.Pixel.Wide != 0 {
+			// The 8-bit value steps between the edge steppers' values
+			// as they are, so a gradient across the lines keeps the
+			// precision the 5-bit line ends drop.
+			st.GouraudWide = NewGouraudLine(&left, &right, st.Len+1)
+		}
 	}
 
 	st.J = 0
@@ -368,11 +375,11 @@ func HoleFillDot(px, py, prevPx, prevPy int32) (gfx, gfy int32) {
 // direct store stores its dots through simpleStore, the decision
 // PutDot would reach: on a distorted sprite's line any direct store
 // (SimpleWrite), on a polygon's line an unshaded one (unshadedWrite).
-func QuadLineSpan(vram *compute.VDP1VRAM, fb compute.VDP1FB, rs *compute.RoundState, op *DrawOp, st *QuadLine, j1, budget int32, pixCycles int32) int32 {
+func QuadLineSpan(b *Buffers, op *DrawOp, st *QuadLine, j1, budget int32, pixCycles int32) int32 {
 	if op.Kind == OpDistortedSprite {
-		return texturedLineSpan(vram, fb, rs, op, st, j1, budget, pixCycles)
+		return texturedLineSpan(b, op, st, j1, budget, pixCycles)
 	}
-	return flatLineSpan(fb, rs, op, st, j1, budget, pixCycles)
+	return flatLineSpan(b, op, st, j1, budget, pixCycles)
 }
 
 // flatLineSpan is the polygon's loop: a constant color, every dot
@@ -380,7 +387,8 @@ func QuadLineSpan(vram *compute.VDP1VRAM, fb compute.VDP1FB, rs *compute.RoundSt
 // the closed forms at the entry step. An unshaded direct store
 // (unshadedWrite) stores the line's one value. A shaded line goes
 // through PutDot.
-func flatLineSpan(fb compute.VDP1FB, rs *compute.RoundState, op *DrawOp, st *QuadLine, j1, budget int32, pixCycles int32) int32 {
+func flatLineSpan(b *Buffers, op *DrawOp, st *QuadLine, j1, budget int32, pixCycles int32) int32 {
+	var dv DotValues
 	cycles := int32(0)
 	shaded := op.Pixel.CC >= 4
 	simple := unshadedWrite(&op.Pixel)
@@ -402,6 +410,11 @@ func flatLineSpan(fb compute.VDP1FB, rs *compute.RoundState, op *DrawOp, st *Qua
 	}
 	g := st.Gouraud
 	g.Advance(j)
+	wide := shaded && op.Pixel.Wide != 0
+	gw := st.GouraudWide
+	if wide {
+		gw.Advance(j)
+	}
 	for j < j1 {
 		jc := j + YieldChunk
 		if jc > j1 {
@@ -418,23 +431,29 @@ func flatLineSpan(fb compute.VDP1FB, rs *compute.RoundState, op *DrawOp, st *Qua
 			if shaded {
 				gouraud = g.Value(shift)
 			}
+			if wide {
+				dv.GouraudWide = gw.Wide(shift)
+			}
 			if HoleFills(j, px, py, prevPx, prevPy) {
 				gfx, gfy := HoleFillDot(px, py, prevPx, prevPy)
 				if simple {
-					simpleStore(fb, gfx, gfy, clipX, clipY, fbw, value)
+					simpleStore(b, gfx, gfy, clipX, clipY, fbw, value)
 				} else {
-					PutDot(fb, rs, &op.Pixel, gfx, gfy, pixel, gouraud, st.Key)
+					PutDot(b, &op.Pixel, gfx, gfy, pixel, gouraud, st.Key, &dv)
 				}
 			}
 			if simple {
-				simpleStore(fb, px, py, clipX, clipY, fbw, value)
+				simpleStore(b, px, py, clipX, clipY, fbw, value)
 			} else {
-				PutDot(fb, rs, &op.Pixel, px, py, pixel, gouraud, st.Key)
+				PutDot(b, &op.Pixel, px, py, pixel, gouraud, st.Key, &dv)
 			}
 			prevPx = px
 			prevPy = py
 			if shaded {
 				g.Step()
+			}
+			if wide {
+				gw.Step()
 			}
 			px32 += dpx
 			py32 += dpy
@@ -459,7 +478,8 @@ func flatLineSpan(fb compute.VDP1FB, rs *compute.RoundState, op *DrawOp, st *Qua
 // fields the loop reads, and the last source column read, are held in
 // locals. A direct store's value is computed once per drawn step, for
 // the step's hole fill dot and its own.
-func texturedLineSpan(vram *compute.VDP1VRAM, fb compute.VDP1FB, rs *compute.RoundState, op *DrawOp, st *QuadLine, j1, budget int32, pixCycles int32) int32 {
+func texturedLineSpan(b *Buffers, op *DrawOp, st *QuadLine, j1, budget int32, pixCycles int32) int32 {
+	var dv DotValues
 	cycles := int32(0)
 	simple := st.Simple
 	endsOnCount := EndsOnCount(&op.Pixel)
@@ -486,6 +506,11 @@ func texturedLineSpan(vram *compute.VDP1VRAM, fb compute.VDP1FB, rs *compute.Rou
 	}
 	g := st.Gouraud
 	g.Advance(j)
+	wide := op.Pixel.CC >= 4 && op.Pixel.Wide != 0
+	gw := st.GouraudWide
+	if wide {
+		gw.Advance(j)
+	}
 	for j < j1 {
 		jc := j + YieldChunk
 		if jc > j1 {
@@ -505,11 +530,11 @@ func texturedLineSpan(vram *compute.VDP1VRAM, fb compute.VDP1FB, rs *compute.Rou
 			var dot uint32
 			switch colorMode {
 			case 0, 1:
-				dot = RowDotNibble(vram, rowBase, srcU)
+				dot = RowDotNibble(b.VRAM, rowBase, srcU)
 			case 2, 3, 4:
-				dot = RowDotByte(vram, rowBase, srcU)
+				dot = RowDotByte(b.VRAM, rowBase, srcU)
 			case 5:
-				dot = RowDotWord(vram, rowBase, srcU)
+				dot = RowDotWord(b.VRAM, rowBase, srcU)
 			}
 			draw := TexelDraws(dot, colorMode, spd, checkECD, &st.EC, j)
 			if !draw && endsOnCount && st.EC.Ended() {
@@ -520,10 +545,13 @@ func texturedLineSpan(vram *compute.VDP1VRAM, fb compute.VDP1FB, rs *compute.Rou
 				break
 			}
 			if draw {
-				pixel := DotToPixel(vram, dot, color, colorMode)
+				pixel := DotToPixel(b.VRAM, dot, color, colorMode)
 				gouraud := uint32(0)
 				if shaded {
 					gouraud = g.Value(shift)
+				}
+				if wide {
+					dv.GouraudWide = gw.Wide(shift)
 				}
 				if simple {
 					// The value Combine gives with no destination,
@@ -546,15 +574,15 @@ func texturedLineSpan(vram *compute.VDP1VRAM, fb compute.VDP1FB, rs *compute.Rou
 					}
 					if HoleFills(j, px, py, prevPx, prevPy) {
 						gfx, gfy := HoleFillDot(px, py, prevPx, prevPy)
-						simpleStore(fb, gfx, gfy, clipX, clipY, fbw, value)
+						simpleStore(b, gfx, gfy, clipX, clipY, fbw, value)
 					}
-					simpleStore(fb, px, py, clipX, clipY, fbw, value)
+					simpleStore(b, px, py, clipX, clipY, fbw, value)
 				} else {
 					if HoleFills(j, px, py, prevPx, prevPy) {
 						gfx, gfy := HoleFillDot(px, py, prevPx, prevPy)
-						PutDot(fb, rs, &op.Pixel, gfx, gfy, pixel, gouraud, st.Key)
+						PutDot(b, &op.Pixel, gfx, gfy, pixel, gouraud, st.Key, &dv)
 					}
-					PutDot(fb, rs, &op.Pixel, px, py, pixel, gouraud, st.Key)
+					PutDot(b, &op.Pixel, px, py, pixel, gouraud, st.Key, &dv)
 				}
 				cycles += stepCycles(adv, pixCycles, true)
 			} else {
@@ -565,6 +593,9 @@ func texturedLineSpan(vram *compute.VDP1VRAM, fb compute.VDP1FB, rs *compute.Rou
 			prevPy = py
 			if shaded {
 				g.Step()
+			}
+			if wide {
+				gw.Step()
 			}
 			px32 += dpx
 			py32 += dpy

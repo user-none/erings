@@ -51,6 +51,8 @@ const (
 	entryResolveSide
 	entryCopyVDP1
 	entryCopyFB
+	entryAdvanceEraseCounts
+	entryResolveWide
 	entryCount
 
 	// entryExternal marks the external image row in a chain. It is
@@ -94,6 +96,9 @@ var entryNames = [entryCount]string{
 	entryResolveSide:      "ResolveSide",
 	entryCopyVDP1:         "CopyVDP1Pages",
 	entryCopyFB:           "CopyFBPages",
+
+	entryAdvanceEraseCounts: "AdvanceEraseCounts",
+	entryResolveWide:        "ResolveWide",
 }
 
 // layerCount is the layer buffers a chain's spans write and the

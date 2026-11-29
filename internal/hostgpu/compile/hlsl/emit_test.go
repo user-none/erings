@@ -787,7 +787,7 @@ func TestEmitComputePackages(t *testing.T) {
 		}
 	}
 	composite := byName["CompositeSpan"]
-	if composite.Layout != (Layout{Buffers: 13, Constants: FixedWords + Lengths(mod), Lengths: true, Dynamic: 0b100111111111, Workgroup: [2]int{8, 8}}) || !strings.Contains(composite.Source, "void main(uint3 dtid : SV_DispatchThreadID) { // CompositeSpan") {
+	if composite.Layout != (Layout{Buffers: 16, Constants: FixedWords + Lengths(mod), Lengths: true, Dynamic: 0b111100111111111, Workgroup: [2]int{8, 8}}) || !strings.Contains(composite.Source, "void main(uint3 dtid : SV_DispatchThreadID) { // CompositeSpan") {
 		t.Errorf("composite shell %+v", composite.Layout)
 	}
 	tag := byName["GenerateTag"]

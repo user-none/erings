@@ -43,7 +43,7 @@ func TestResolveOrdersLongLists(t *testing.T) {
 				frags[i] = frag{key: uint32(rng.Intn(60)), color: 0x8000 | uint32(rng.Intn(1<<15)), cc: cc}
 			}
 			for _, f := range frags {
-				appendFragment(rs, pixel, f.key, f.color, 0, f.cc)
+				appendFragment(&Buffers{Round: rs}, &PixelParams{CC: f.cc}, pixel, f.key, f.color, 0, &DotValues{})
 			}
 			// The expected result: the live fragments in key order,
 			// one per key, the one nearest the list's head among

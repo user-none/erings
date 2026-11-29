@@ -13,8 +13,8 @@ import "github.com/user-none/erings/core/compute"
 // draws the pixels of even mesh parity (Admits), so at each pixel the
 // mesh sample, the one a mesh writes, is the main sample where the
 // pixel's mesh parity is even and the side sample where it is odd, and
-// the other is the plain sample. Such an op runs in a side pass, and
-// SideMesh is set when it is a mesh.
+// the other is the plain sample. Such an op has Side set, which gives
+// it a nonzero route (pixelRoute), and SideMesh set when it is a mesh.
 
 // MeshParity is the mesh parity, 0 or 1, of the pixel at column x of
 // physical row row: the native column plus the native row, the
@@ -41,7 +41,7 @@ func sampleBases(parity, side uint32) (mesh, plain uint32) {
 }
 
 // putDotSide is the pixel write of an op drawn with side samples, in
-// every side pass. A mesh dot (SideMesh) applies to the pixel's mesh
+// every pass. A mesh dot (SideMesh) applies to the pixel's mesh
 // sample alone, and any other dot to both samples, each against its
 // own destination.
 //
@@ -57,17 +57,17 @@ func sampleBases(parity, side uint32) (mesh, plain uint32) {
 // its key, and a mesh dot whose key the mesh stamp holds into the mesh
 // sample when the order stamp is below its key. Keys are distinct, so
 // one dot stores each sample.
-func putDotSide(fb compute.VDP1FB, rs *compute.RoundState, p *PixelParams, x, y int32, pixel, gouraud, key uint32) {
+func putDotSide(b *Buffers, p *PixelParams, x, y int32, pixel, gouraud, key uint32, dv *DotValues) {
 	if !Admits(p, x, y) {
 		return
 	}
 	row := PhysicalRow(p, y)
 	index := uint32(row*p.FBWidth + x)
-	meshBase, plainBase := sampleBases(MeshParity(x, row, p.ScaleShift, p.DIE, p.DILOdd), uint32(len(fb))/2)
+	meshBase, plainBase := sampleBases(MeshParity(x, row, p.ScaleShift, p.DIE, p.DILOdd), uint32(len(b.FB))/2)
 	mesh := p.SideMesh != 0
-	pass := p.Pass - PassStoreSide
+	pass := p.Pass
 	// The samples the dot is stored into: count of them, first then
-	// second. They are stored from one call of storeSample, so the
+	// second. They are stored from one call of storeDot, so the
 	// emitted shader holds one copy of the color calculation.
 	first, second, count := meshBase, plainBase, uint32(0)
 	if pass == PassStore {
@@ -78,26 +78,26 @@ func putDotSide(fb compute.VDP1FB, rs *compute.RoundState, p *PixelParams, x, y 
 	} else {
 		if ReadsDestination(p) {
 			if pass == PassTag {
-				appendFragment(rs, index, key, pixel, gouraud, p.CC)
+				appendFragment(b, p, index, key, pixel, gouraud, dv)
 			}
 			return
 		}
-		meshIndex := index + uint32(len(rs.Stamps))/2
+		meshIndex := index + uint32(len(b.Round.Stamps))/2
 		if pass == PassTag {
 			if mesh {
-				rs.Stamps.Raise(meshIndex, key)
+				b.Round.Stamps.Raise(meshIndex, key)
 			} else {
-				rs.Stamps.Raise(index, key)
+				b.Round.Stamps.Raise(index, key)
 			}
 			return
 		}
 		if mesh {
-			if rs.Stamps[meshIndex] == key && rs.Stamps[index] < key {
+			if b.Round.Stamps[meshIndex] == key && b.Round.Stamps[index] < key {
 				count = 1
 			}
-		} else if rs.Stamps[index] == key {
+		} else if b.Round.Stamps[index] == key {
 			first, second, count = plainBase, meshBase, 1
-			if rs.Stamps[meshIndex] < key {
+			if b.Round.Stamps[meshIndex] < key {
 				count = 2
 			}
 		}
@@ -107,40 +107,23 @@ func putDotSide(fb compute.VDP1FB, rs *compute.RoundState, p *PixelParams, x, y 
 		if s == 1 {
 			base = second
 		}
-		storeSample(fb, p, index, base, pixel, gouraud)
+		storeDot(b, p, index, base, pixel, gouraud, dv)
 	}
-}
-
-// storeSample applies the dot to the sample of pixel index whose
-// samples start at byte base of the frame buffer: the destination read
-// when the mode reads it, Combine, and a byte store in an 8-bit frame
-// buffer or a word store otherwise, nothing for NoStore.
-func storeSample(fb compute.VDP1FB, p *PixelParams, index, base, pixel, gouraud uint32) {
-	dst := uint32(0)
-	if ReadsDestination(p) {
-		dst = uint32(fb.U16BE(base + index*2))
-	}
-	out := Combine(p, dst, pixel, gouraud)
-	if out == NoStore {
-		return
-	}
-	if p.Is8bpp {
-		fb.PutU8(base+index, uint8(out))
-		return
-	}
-	fb.PutU16BE(base+index*2, uint16(out))
 }
 
 // SideResolveParams is the frame buffer geometry of a round of ops
 // drawn with side samples, from which ResolveSide finds each pixel's
-// mesh parity: the frame buffer's width in pixels at the scale, the
-// scale shift, and the double interlace gate and drawn field parity,
-// as the round's ops carry them (PixelParams).
+// mesh parity and erase group: the frame buffer's width in pixels at
+// the scale, the scale shift, and the double interlace gate and drawn
+// field parity, as the round's ops carry them (PixelParams), and Wide,
+// 1 when the round's ops are wide (expanded color), whose resolve
+// carries each sample's 8-bit color.
 type SideResolveParams struct {
 	FBWidth    int32
 	ScaleShift uint32
 	DIE        uint32
 	DILOdd     uint32
+	Wide       uint32
 }
 
 // ResolveSide is Resolve for a round of ops drawn with side samples:
@@ -155,8 +138,13 @@ type SideResolveParams struct {
 // samples start equal, the mesh stamp is not above the order stamp,
 // and no fragment applied to the mesh sample is a mesh, the plain
 // sample takes the same fragments and ends equal, so one walk serves
-// both. Entry point: one thread per 16-bit pixel.
-func ResolveSide(fb compute.VDP1FB, rs *compute.RoundState, meshOps *compute.MeshOps, p *SideResolveParams, i uint32) {
+// both. With Wide set each sample's walk also carries its 8-bit color
+// (CombineWide), starting from the color its tag validates or its pixel
+// expanded, and a sample left with the MSB set stores its color and
+// tag; the one walk then also requires the samples' colors to start
+// equal, since a mesh dot can leave equal samples over different
+// colors. Entry point: one thread per 16-bit pixel.
+func ResolveSide(fb compute.VDP1FB, colors compute.VDP1WideColors, tags compute.VDP1WideTags, counts compute.VDP1WideEraseCounts, rs *compute.RoundState, frags compute.VDP1WideFragments, meshOps *compute.MeshOps, p *SideResolveParams, i uint32) {
 	head := rs.Heads[i]
 	if head == 0 || p.FBWidth <= 0 {
 		return
@@ -168,19 +156,28 @@ func ResolveSide(fb compute.VDP1FB, rs *compute.RoundState, meshOps *compute.Mes
 	limit := FragmentCap(uint32(len(rs.Pool)))
 	meshStart := uint32(fb.U16BE(meshBase + i*2))
 	plainStart := uint32(fb.U16BE(plainBase + i*2))
-	out, applied, meshApplied := resolveWalk(rs, meshOps, head, limit, max(order, meshStamp), meshStart, false)
-	if applied {
-		fb.PutU16BE(meshBase+i*2, uint16(out))
+	wide := p.Wide != 0
+	meshWord, plainWord := meshBase/2+i, plainBase/2+i
+	count, meshColor, plainColor := uint32(0), uint32(0), uint32(0)
+	if wide {
+		shift := p.ScaleShift
+		count = counts[EraseGroup(uint32(row)>>shift, uint32(x)>>shift, uint32(p.FBWidth)>>shift, 2)]
+		meshColor = wideColorOf(colors, tags, meshWord, meshStart, count)
+		plainColor = wideColorOf(colors, tags, plainWord, plainStart, count)
 	}
-	if plainStart == meshStart && meshStamp <= order && !meshApplied {
+	out, color, applied, meshApplied := resolveWalk(rs, meshOps, frags, head, limit, max(order, meshStamp), meshStart, meshColor, false, wide)
+	if applied {
+		putResolved(fb, colors, tags, meshBase+i*2, meshWord, out, color, count, wide)
+	}
+	if plainStart == meshStart && plainColor == meshColor && meshStamp <= order && !meshApplied {
 		if applied {
-			fb.PutU16BE(plainBase+i*2, uint16(out))
+			putResolved(fb, colors, tags, plainBase+i*2, plainWord, out, color, count, wide)
 		}
 		return
 	}
-	out, applied, _ = resolveWalk(rs, meshOps, head, limit, order, plainStart, true)
+	out, color, applied, _ = resolveWalk(rs, meshOps, frags, head, limit, order, plainStart, plainColor, true, wide)
 	if applied {
-		fb.PutU16BE(plainBase+i*2, uint16(out))
+		putResolved(fb, colors, tags, plainBase+i*2, plainWord, out, color, count, wide)
 	}
 }
 
@@ -193,11 +190,13 @@ func fragmentIsMesh(meshOps *compute.MeshOps, key uint32) bool {
 
 // resolveWalk applies the fragments of the list from head keyed above
 // last to dst in draw order, each smallest key next, as Resolve does,
-// a mesh op's fragments skipped when skipMesh is set. It returns the
-// value, whether any fragment applied, and whether a mesh op's
-// fragment applied.
-func resolveWalk(rs *compute.RoundState, meshOps *compute.MeshOps, head, limit, last, dst uint32, skipMesh bool) (out uint32, applied, meshApplied bool) {
-	out = dst
+// a mesh op's fragments skipped when skipMesh is set. With wide set it
+// carries the 8-bit color too, from color, each fragment that stores
+// applied through CombineWide with the fragment's 8-bit Gouraud value
+// from frags. It returns the value, its 8-bit color, whether any
+// fragment applied, and whether a mesh op's fragment applied.
+func resolveWalk(rs *compute.RoundState, meshOps *compute.MeshOps, frags compute.VDP1WideFragments, head, limit, last, dst, color uint32, skipMesh, wide bool) (out, outColor uint32, applied, meshApplied bool) {
+	out, outColor = dst, color
 	for {
 		best := uint32(0xFFFFFFFF)
 		bestSlot := uint32(0)
@@ -211,10 +210,14 @@ func resolveWalk(rs *compute.RoundState, meshOps *compute.MeshOps, head, limit, 
 			steps++
 		}
 		if bestSlot == 0 {
-			return out, applied, meshApplied
+			return out, outColor, applied, meshApplied
 		}
 		v := rs.Pool[bestSlot+1]
-		if r := ApplyColorCalc(rs.Pool[bestSlot+3], out, v&0xFFFF, v>>16); r != NoStore {
+		cc := rs.Pool[bestSlot+3]
+		if r := ApplyColorCalc(cc, out, v&0xFFFF, v>>16); r != NoStore {
+			if wide {
+				outColor = CombineWide(cc, out, outColor, v&0xFFFF, frags[bestSlot/FragmentWords])
+			}
 			out = r
 		}
 		applied = true

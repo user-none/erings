@@ -203,6 +203,7 @@ func NBGCellSpan(vram *compute.VDP2VRAM, pal *compute.Palette, out compute.Layer
 	charMask := charPx - 1
 	row := uint32(p.Y * p.Width)
 	cramMode, cramOffset, transpOff := p.Screen.CRAMMode, p.Screen.CRAMOffset, p.Screen.TranspOff
+	expand := p.Screen.ExpandColor
 	plain, plainBase := p.Screen.Plain, p.Screen.PlainBase
 	shift, fracBits := p.Screen.ScaleShift, nbgFracBits(p)
 
@@ -274,6 +275,9 @@ func NBGCellSpan(vram *compute.VDP2VRAM, pal *compute.Palette, out compute.Layer
 				transp = true
 			} else {
 				rgb = RGB555To888(raw)
+				if expand {
+					rgb = ExpandColor(rgb)
+				}
 			}
 		case 4:
 			var opaque bool
@@ -302,6 +306,7 @@ func NBGBitmapSpan(vram *compute.VDP2VRAM, pal *compute.Palette, out compute.Lay
 	sy := p.BmpSy
 	bmpW := p.Screen.BmpWidth
 	cramMode, cramOffset, transpOff := p.Screen.CRAMMode, p.Screen.CRAMOffset, p.Screen.TranspOff
+	expand := p.Screen.ExpandColor
 	palette := p.Screen.BmpPalette
 	specialPri, specialCC := p.Screen.BmpSpecialPri, p.Screen.BmpSpecialCC
 	plain, plainBase := p.Screen.Plain, p.Screen.PlainBase
@@ -338,6 +343,9 @@ func NBGBitmapSpan(vram *compute.VDP2VRAM, pal *compute.Palette, out compute.Lay
 				transp = true
 			} else {
 				rgb = RGB555To888(raw)
+				if expand {
+					rgb = ExpandColor(rgb)
+				}
 			}
 		case 4:
 			var opaque bool

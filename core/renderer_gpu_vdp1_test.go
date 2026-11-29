@@ -20,7 +20,7 @@ import (
 // the draw, at the sizes bufferSizes gives for the frame buffer mode
 // with the most pixels at their finest addressing, one per byte.
 func newRoundState() *compute.RoundState {
-	s := bufferSizes(0, 0, 0, 0, compute.VDP1FBSize, 1, 1)
+	s := bufferSizes(0, 0, 0, 0, compute.VDP1FBSize, 1, 1, false)
 	return &compute.RoundState{
 		Stamps: make(compute.OrderStamps, s.stamps),
 		Heads:  make(compute.FragmentHeads, s.heads),
@@ -227,12 +227,16 @@ func (d *execDevice) run(c execCall) {
 	switch d.pipes[c.pipe] {
 	case "GenerateTag", "GenerateWrite":
 		b := draw.Buffers{
-			VRAM:    (*compute.VDP1VRAM)(execData(c.bufs[0])),
-			FB:      compute.VDP1FB(execData(c.bufs[1])),
-			Round:   roundState(2),
-			Records: words(c.bufs[5]),
+			VRAM:            (*compute.VDP1VRAM)(execData(c.bufs[0])),
+			FB:              compute.VDP1FB(execData(c.bufs[1])),
+			Round:           roundState(2),
+			Records:         words(c.bufs[5]),
+			WideColors:      words(c.bufs[6]),
+			WideTags:        words(c.bufs[7]),
+			WideEraseCounts: words(c.bufs[8]),
+			WideFragments:   words(c.bufs[9]),
 		}
-		ops := unsafe.Slice((*draw.DrawOp)(unsafe.Pointer(&execData(c.bufs[6])[c.rec.ParamsOffset])), c.rec.BoundY)
+		ops := unsafe.Slice((*draw.DrawOp)(unsafe.Pointer(&execData(c.bufs[10])[c.rec.ParamsOffset])), c.rec.BoundY)
 		n := c.rec.BoundX
 		gen := draw.GenerateTag
 		if d.pipes[c.pipe] == "GenerateWrite" {
@@ -267,11 +271,29 @@ func (d *execDevice) run(c execCall) {
 		}
 	case "ResolveSide":
 		fb := compute.VDP1FB(execData(c.bufs[0]))
-		rs := roundState(1)
-		meshOps := (*compute.MeshOps)(words(c.bufs[4]))
-		p := (*draw.SideResolveParams)(unsafe.Pointer(&execData(c.bufs[5])[c.rec.ParamsOffset]))
+		colors, tags, counts := words(c.bufs[1]), words(c.bufs[2]), words(c.bufs[3])
+		rs := roundState(4)
+		frags := words(c.bufs[7])
+		meshOps := (*compute.MeshOps)(words(c.bufs[8]))
+		p := (*draw.SideResolveParams)(unsafe.Pointer(&execData(c.bufs[9])[c.rec.ParamsOffset]))
 		for i := uint32(0); i < c.rec.BoundX; i++ {
-			draw.ResolveSide(fb, rs, meshOps, p, i)
+			draw.ResolveSide(fb, colors, tags, counts, rs, frags, meshOps, p, i)
+		}
+	case "ResolveWide":
+		fb := compute.VDP1FB(execData(c.bufs[0]))
+		colors, tags, counts := words(c.bufs[1]), words(c.bufs[2]), words(c.bufs[3])
+		rs := roundState(4)
+		frags := words(c.bufs[7])
+		meshOps := (*compute.MeshOps)(words(c.bufs[8]))
+		p := (*draw.WideResolveParams)(unsafe.Pointer(&execData(c.bufs[9])[c.rec.ParamsOffset]))
+		for i := uint32(0); i < c.rec.BoundX; i++ {
+			draw.ResolveWide(fb, colors, tags, counts, rs, frags, meshOps, p, i)
+		}
+	case "AdvanceEraseCounts":
+		counts := compute.VDP1WideEraseCounts(words(c.bufs[0]))
+		p := (*draw.EraseCountParams)(unsafe.Pointer(&execData(c.bufs[1])[c.rec.ParamsOffset]))
+		for i := range c.rec.BoundX {
+			draw.AdvanceEraseCounts(counts, p, i)
 		}
 	case "CopyVDP1Pages":
 		vram := (*compute.VDP1VRAM)(execData(c.bufs[0]))
@@ -317,6 +339,26 @@ func (d *execDevice) run(c execCall) {
 	}
 }
 
+// compositeInputs is the composite's inputs as a dispatch binds them,
+// from binding 0 in the group's field order: the six layers, the two
+// line colors, the sprite frame buffer, the palette, VRAM, and
+// expanded color's sprite planes and erase counts.
+func compositeInputs(c execCall, words func(hostgpu.Buffer) []uint32) screen.CompositeInputs {
+	in := screen.CompositeInputs{
+		Sprite:                execData(c.bufs[8]),
+		Palette:               (*compute.Palette)(words(c.bufs[9])),
+		VRAM:                  (*compute.VDP2VRAM)(execData(c.bufs[10])),
+		SpriteWideColors:      words(c.bufs[11]),
+		SpriteWideTags:        words(c.bufs[12]),
+		SpriteWideEraseCounts: words(c.bufs[13]),
+	}
+	for i := range in.Layers {
+		in.Layers[i] = words(c.bufs[i])
+	}
+	in.LineColors[0], in.LineColors[1] = execData(c.bufs[6]), execData(c.bufs[7])
+	return in
+}
+
 // runSpans executes a span entry's dispatch: every row's params at
 // its offset, and each thread of the row over its segment of the
 // row's width with the row state a thread starts from, zero.
@@ -355,27 +397,11 @@ func (d *execDevice) runSpans(c execCall, words func(hostgpu.Buffer) []uint32) {
 				var st screen.GradationState
 				screen.GradationSpan(words(c.bufs[0]), (*screen.GradationParams)(params), &st, x0, x1)
 			case "CompositeSpan":
-				in := screen.CompositeInputs{
-					Sprite:  execData(c.bufs[8]),
-					Palette: pal(9),
-					VRAM:    vram(10),
-				}
-				for i := range in.Layers {
-					in.Layers[i] = words(c.bufs[i])
-				}
-				in.LineColors[0], in.LineColors[1] = execData(c.bufs[6]), execData(c.bufs[7])
-				screen.CompositeSpan(&in, words(c.bufs[11]), (*screen.CompositeParams)(params), x0, x1)
+				in := compositeInputs(c, words)
+				screen.CompositeSpan(&in, words(c.bufs[14]), (*screen.CompositeParams)(params), x0, x1)
 			case "CompositeSideSpan":
-				in := screen.CompositeInputs{
-					Sprite:  execData(c.bufs[8]),
-					Palette: pal(9),
-					VRAM:    vram(10),
-				}
-				for i := range in.Layers {
-					in.Layers[i] = words(c.bufs[i])
-				}
-				in.LineColors[0], in.LineColors[1] = execData(c.bufs[6]), execData(c.bufs[7])
-				screen.CompositeSideSpan(&in, words(c.bufs[11]), words(c.bufs[12]), words(c.bufs[13]), (*screen.CompositeParams)(params), x0, x1)
+				in := compositeInputs(c, words)
+				screen.CompositeSideSpan(&in, words(c.bufs[14]), words(c.bufs[15]), words(c.bufs[16]), (*screen.CompositeParams)(params), x0, x1)
 			case "BuildSideSpan":
 				var in screen.SideBuildInputs
 				for i := range in.Layers {
@@ -1007,7 +1033,7 @@ func TestGPUVDP1FrameNoAllocs(t *testing.T) {
 func TestRoundStateSizes(t *testing.T) {
 	for shift := uint32(0); shift <= 3; shift++ {
 		for _, px := range []int{512 * 256, 1024 * 256, 512 * 512} {
-			s := bufferSizes(shift, 0, 0, 0, px, 1, 1)
+			s := bufferSizes(shift, 0, 0, 0, px, 1, 1, false)
 			for name, n := range map[string]int{"stamps": s.stamps, "heads": s.heads, "pool": s.pool} {
 				if n <= 0 || n&(n-1) != 0 {
 					t.Errorf("shift %d pixels %d: %s length %d is not a power of two", shift, px, name, n)
@@ -1018,7 +1044,7 @@ func TestRoundStateSizes(t *testing.T) {
 			}
 		}
 	}
-	s := bufferSizes(0, 0, 0, 0, compute.VDP1FBSize, 1, 1)
+	s := bufferSizes(0, 0, 0, 0, compute.VDP1FBSize, 1, 1, false)
 	if got, want := draw.FragmentCap(uint32(s.pool)), uint32(s.pool/draw.FragmentWords-1); got != want {
 		t.Errorf("fragment cap %d, want %d", got, want)
 	}

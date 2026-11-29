@@ -164,8 +164,8 @@ func TestSimpleStoreMatchesPutDot(t *testing.T) {
 	}
 	want, got := make(compute.VDP1FB, compute.VDP1FBSize), make(compute.VDP1FB, compute.VDP1FBSize)
 	for _, d := range [][2]int32{{0, 0}, {10, 20}, {319, 223}, {319, 0}, {0, 223}, {-1, 5}, {5, -1}, {320, 5}, {5, 224}, {-1, -1}, {511, 255}} {
-		PutDot(want, nil, &p, d[0], d[1], 0x7C1F, 0, 0)
-		simpleStore(got, d[0], d[1], p.ClipX, p.ClipY, p.FBWidth, 0x7C1F)
+		PutDot(&Buffers{FB: want}, &p, d[0], d[1], 0x7C1F, 0, 0, &DotValues{})
+		simpleStore(&Buffers{FB: got}, d[0], d[1], p.ClipX, p.ClipY, p.FBWidth, 0x7C1F)
 		if !bytes.Equal(got, want) {
 			t.Fatalf("dot (%d, %d): simpleStore differs from PutDot", d[0], d[1])
 		}
@@ -193,7 +193,7 @@ func TestPutDotComposes(t *testing.T) {
 					index := uint32(y*p.FBWidth + x)
 					want.PutU16BE(index*2, uint16(dst))
 					got.PutU16BE(index*2, uint16(dst))
-					PutDot(got, nil, &p, x, y, 0x0C63, 0x7FFF, 0)
+					PutDot(&Buffers{FB: got}, &p, x, y, 0x0C63, 0x7FFF, 0, &DotValues{})
 					d := uint32(0)
 					if ReadsDestination(&p) {
 						d = uint32(want.U16BE(index * 2))
@@ -209,7 +209,7 @@ func TestPutDotComposes(t *testing.T) {
 						t.Fatalf("cc %d msb %d 8bpp %t dst %#04x: PutDot differs from the composition", cc, msb, bpp8, dst)
 					}
 				}
-				PutDot(got, nil, &p, 320, 20, 0x0C63, 0, 0)
+				PutDot(&Buffers{FB: got}, &p, 320, 20, 0x0C63, 0, 0, &DotValues{})
 				if !bytes.Equal(got, want) {
 					t.Fatalf("cc %d: a rejected dot stored", cc)
 				}

@@ -304,10 +304,11 @@ type vdp1Device struct {
 	pipes [2]hostgpu.Pipeline // the tag pass and the write pass
 	bufs  []hostgpu.Buffer
 
-	vram, rec, opBuf    hostgpu.Buffer // upload buffers the passes read
-	pre                 hostgpu.Buffer // the frame buffer's pre-draw contents, which reset copies in
-	fb                  hostgpu.Buffer // working buffers the passes write
-	stamps, heads, pool hostgpu.Buffer // the round state, in field order
+	vram, rec, opBuf    hostgpu.Buffer    // upload buffers the passes read
+	pre                 hostgpu.Buffer    // the frame buffer's pre-draw contents, which reset copies in
+	fb                  hostgpu.Buffer    // working buffers the passes write
+	stamps, heads, pool hostgpu.Buffer    // the round state, in field order
+	wideNone            [4]hostgpu.Buffer // one-word buffers bound in place of expanded color's, which no scene uses
 	ops                 int
 }
 
@@ -362,12 +363,15 @@ func (d *vdp1Device) load(tb testing.TB, in vdp1GenerateInput) {
 	d.vram = buffer(compute.VDP1VRAMSize, hostgpu.BufferUpload)
 	d.pre = buffer(compute.VDP1FBSize, hostgpu.BufferUpload)
 	d.fb = buffer(compute.VDP1FBSize, hostgpu.BufferWorking)
-	s := bufferSizes(0, 0, 0, 0, compute.VDP1FBSize, 1, 1)
+	s := bufferSizes(0, 0, 0, 0, compute.VDP1FBSize, 1, 1, false)
 	d.stamps = buffer(s.stamps*4, hostgpu.BufferWorking)
 	d.heads = buffer(s.heads*4, hostgpu.BufferWorking)
 	d.pool = buffer(s.pool*4, hostgpu.BufferWorking)
 	d.rec = buffer(len(in.v.lineRecords)*4, hostgpu.BufferUpload)
 	d.opBuf = buffer(max(d.ops, 1)*opSize, hostgpu.BufferUpload)
+	for i := range d.wideNone {
+		d.wideNone[i] = buffer(4, hostgpu.BufferWorking)
+	}
 	copy(d.vram.Bytes(), in.v.vram)
 	copy(d.pre.Bytes(), in.pre)
 	rec := in.v.lineRecords
@@ -405,7 +409,10 @@ func (d *vdp1Device) draw(tb testing.TB, threads int, write bool) {
 	}
 	rec := hostgpu.Dispatch{BoundX: uint32(threads), BoundY: uint32(d.ops), ParamsStride: uint32(unsafe.Sizeof(draw.DrawOp{}))}
 	grid := [2]int{threads, d.ops}
-	bufs := []hostgpu.Buffer{d.vram, d.fb, d.stamps, d.heads, d.pool, d.rec, d.opBuf}
+	// The generate entries' buffers in the renderer's binding order
+	// (dispatchGenerate), expanded color's in their place as one word
+	// each, as the renderer binds them while they are not allocated.
+	bufs := []hostgpu.Buffer{d.vram, d.fb, d.stamps, d.heads, d.pool, d.rec, d.wideNone[0], d.wideNone[1], d.wideNone[2], d.wideNone[3], d.opBuf}
 	cmds.Dispatch(d.pipes[0], bufs, rec, grid)
 	if write {
 		cmds.Barrier()

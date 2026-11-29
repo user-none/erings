@@ -29,17 +29,21 @@ type enhancedRenderer struct {
 	vdp2              *VDP2
 	vdp1              *VDP1
 	shift             uint32
-	in                screen.CompositeInputs // its layer and line color buffers, the VDP2's palette and VRAM
+	in                screen.CompositeInputs // its layer and line color buffers, its palette, and the VDP2's VRAM
+	palette           compute.Palette        // the VDP2's CRAM decoded per entry, expanded with expanded color on (syncPalette)
 	outputFramebuffer compute.Framebuffer
-	rows              []lineRecord           // the current row's sub-row records
-	vdp1FB            [2]compute.VDP1FB      // the pair, by physical index
-	fbWrites          draw.FBWrites          // a take's CPU frame buffer write pages
-	pages             []uint32               // a take's pages, reused
-	rowFlags          compute.RowFlags       // the records' second composite values, with mesh transparency on
-	cells             compute.SideCells      // the cells of the row's records that take the second composite, with mesh transparency on
-	side              screen.CompositeParams // a slot's second composite params (sideParams), reused
-	build             screen.SideBuildInputs // the builder's buffers: the layer rows, the layers' checker flags, the row flags
-	buildParams       screen.SideBuildParams // a slot's builder params (sideBuildParams), reused
+	rows              []lineRecord                   // the current row's sub-row records
+	vdp1FB            [2]compute.VDP1FB              // the pair, by physical index
+	wideColors        [2]compute.VDP1WideColors      // expanded color's color planes by physical index, once it has activated
+	wideTags          [2]compute.VDP1WideTags        // expanded color's tag planes by physical index, once it has activated
+	wideCounts        [2]compute.VDP1WideEraseCounts // expanded color's erase counts by physical index, once it has activated
+	fbWrites          draw.FBWrites                  // a take's CPU frame buffer write pages
+	pages             []uint32                       // a take's pages, reused
+	rowFlags          compute.RowFlags               // the records' second composite values, with mesh transparency on
+	cells             compute.SideCells              // the cells of the row's records that take the second composite, with mesh transparency on
+	side              screen.CompositeParams         // a slot's second composite params (sideParams), reused
+	build             screen.SideBuildInputs         // the builder's buffers: the layer rows, the layers' checker flags, the row flags
+	buildParams       screen.SideBuildParams         // a slot's builder params (sideBuildParams), reused
 }
 
 // newEnhancedRenderer opens the enhanced renderer at the VDP2's
@@ -68,12 +72,36 @@ func newEnhancedRenderer(v *VDP2, v1 *VDP1) *enhancedRenderer {
 	for i := range e.vdp1FB {
 		e.vdp1FB[i] = make(compute.VDP1FB, s.pairBytes)
 	}
+	e.allocWide()
 	e.in.Sprite = noSpriteFB
-	e.in.Palette = &v.palette
+	e.in.Palette = &e.palette
 	e.in.VRAM = (*compute.VDP2VRAM)(v.vram)
+	v.takePaletteChanges()
+	e.buildPalette(0, v.cramCacheMask)
 	v1.fbWritesTaken = true
 	v1.resyncFB()
 	return e
+}
+
+// buildPalette rebuilds entries lo through hi of the renderer's
+// palette from the VDP2's CRAM for the mode the VDP2's cache was built
+// for (cramCacheMode), so the two palettes hold the same entries, the
+// renderer's expanded with expanded color on.
+func (e *enhancedRenderer) buildPalette(lo, hi uint32) {
+	v := e.vdp2
+	p := screen.PaletteParams{Mode: v.cramCacheMode, ExpandColor: v.enhance.cfg.expandRange}
+	cram := (*compute.CRAM)(v.cram)
+	for i := lo; i <= hi; i++ {
+		screen.BuildPalette(cram, &e.palette, &p, i)
+	}
+}
+
+// syncPalette rebuilds the palette entries the VDP2 changed since the
+// last take (takePaletteChanges).
+func (e *enhancedRenderer) syncPalette() {
+	if lo, hi, ok := e.vdp2.takePaletteChanges(); ok {
+		e.buildPalette(lo, hi)
+	}
 }
 
 // grow gives the layer, line color, and output frame buffers the
@@ -155,12 +183,14 @@ func (e *enhancedRenderer) renderLine(int) {
 	if !v.lineActive {
 		return
 	}
+	e.syncPalette()
 	e.in.Sprite = noSpriteFB
 	h := uint32(0)
 	if v.lineFB.data != nil {
 		h = e.vdp1.physicalBuffer(v.lineFB.data)
 		e.in.Sprite = e.vdp1FB[h]
 	}
+	e.in.SpriteWideColors, e.in.SpriteWideTags, e.in.SpriteWideEraseCounts = e.wideColors[h], e.wideTags[h], e.wideCounts[h]
 	width := int32(v.frame.width) << e.shift
 	if !v.enhance.cfg.mesh() {
 		for k := range v.rowSlots() {
@@ -208,7 +238,9 @@ func (e *enhancedRenderer) vdp1Line(int) {
 // not wait: each take applies the writes made since the last, so a
 // write made while an entry waits lands before the entry's draw. At
 // the end of the display, before the list restarts, every entry is
-// taken as it stands.
+// taken as it stands. Once expanded color has activated, each entry
+// draws with its half's planes and erase counts, and each erase
+// advances the counts of the groups it covers.
 func (e *enhancedRenderer) takeOps(all bool) {
 	v, v2 := e.vdp1, e.vdp2
 	e.takeFBWrites()
@@ -216,13 +248,27 @@ func (e *enhancedRenderer) takeOps(all bool) {
 	var op draw.DrawOp
 	take := v2.beginOps(v, true, all)
 	for _, ok := take.next(&op); ok; _, ok = take.next(&op) {
-		if take.activated {
-			take.activated = false
-			e.activateMesh()
+		if take.activations != 0 {
+			a := take.activations
+			take.activations = 0
+			if a&activationMesh != 0 {
+				e.activateMesh()
+			}
+			if a&activationWide != 0 {
+				e.allocWide()
+			}
 		}
-		b.FB = e.vdp1FB[op.Buffer&1]
+		h := op.Buffer & 1
+		b.FB = e.vdp1FB[h]
+		b.WideColors, b.WideTags, b.WideEraseCounts = e.wideColors[h], e.wideTags[h], e.wideCounts[h]
 		if op.Kind == draw.OpErase {
 			draw.EraseRows(b.FB, &op, 0, draw.OpLines(&op))
+			if v2.enhance.wideActive {
+				p, groups := wideEraseParams(&op)
+				for i := range uint32(groups) {
+					draw.AdvanceEraseCounts(b.WideEraseCounts, &p, i)
+				}
+			}
 			continue
 		}
 		draw.Generate(&b, &op, 0, 1)
@@ -235,10 +281,39 @@ func (e *enhancedRenderer) takeOps(all bool) {
 // the field's first take fills the new halves from the CPU pair
 // through the layout mapping.
 func (e *enhancedRenderer) growPair() {
-	s := bufferSizes(e.shift, len(e.rows), e.vdp2.frame.width, e.vdp2.DisplayHeight(), 0, e.vdp2.rowFactor(), e.vdp2.sampleFactor())
+	s := e.pairSizes()
 	for i := range e.vdp1FB {
 		if len(e.vdp1FB[i]) < s.pairBytes {
 			e.vdp1FB[i] = make(compute.VDP1FB, s.pairBytes)
+		}
+	}
+	e.allocWide()
+}
+
+// pairSizes is bufferSizes for the pair, the row stores' slots, and the
+// latched frame.
+func (e *enhancedRenderer) pairSizes() renderSizes {
+	v := e.vdp2
+	return bufferSizes(e.shift, len(e.rows), v.frame.width, v.DisplayHeight(), 0, v.rowFactor(), v.sampleFactor(), v.enhance.wideActive)
+}
+
+// allocWide gives expanded color's planes and erase counts, once it has
+// activated, the sizes the pair takes (pairSizes), each one shorter
+// replaced zeroed: a zeroed tag matches no pixel with the MSB set, so
+// every pixel of a new plane reads as its own 5-bit color. Before the
+// activation it allocates nothing.
+func (e *enhancedRenderer) allocWide() {
+	if !e.vdp2.enhance.wideActive {
+		return
+	}
+	s := e.pairSizes()
+	for h := range e.wideColors {
+		if len(e.wideColors[h])*4 < s.wideColorBytes {
+			e.wideColors[h] = make(compute.VDP1WideColors, s.wideColorBytes/4)
+			e.wideTags[h] = make(compute.VDP1WideTags, s.wideTagBytes/4)
+		}
+		if len(e.wideCounts[h]) < s.wideEraseCountWords {
+			e.wideCounts[h] = make(compute.VDP1WideEraseCounts, s.wideEraseCountWords)
 		}
 	}
 }
@@ -246,13 +321,29 @@ func (e *enhancedRenderer) growPair() {
 // activateMesh doubles the pair at mesh transparency's activation,
 // before the activating entry is drawn: each half is replaced by one
 // of twice its size whose lower and upper halves both hold the half's
-// pixels, so every pixel's main and side samples start equal.
+// pixels, so every pixel's main and side samples start equal. Expanded
+// color's planes, once allocated, double the same way, so each side
+// sample starts with its main sample's color and tag, and the erase
+// counts, which the samples share, are kept.
 func (e *enhancedRenderer) activateMesh() {
 	for i, old := range e.vdp1FB {
 		doubled := make(compute.VDP1FB, 2*len(old))
 		copy(doubled, old)
 		copy(doubled[len(old):], old)
 		e.vdp1FB[i] = doubled
+	}
+	for h, old := range e.wideColors {
+		if old == nil {
+			continue
+		}
+		colors := make(compute.VDP1WideColors, 2*len(old))
+		copy(colors, old)
+		copy(colors[len(old):], old)
+		e.wideColors[h] = colors
+		tags := make(compute.VDP1WideTags, 2*len(e.wideTags[h]))
+		copy(tags, e.wideTags[h])
+		copy(tags[len(e.wideTags[h]):], e.wideTags[h])
+		e.wideTags[h] = tags
 	}
 }
 
@@ -322,6 +413,7 @@ func (e *enhancedRenderer) displayHeight() int {
 // setup point. The shift is the configuration's.
 func (v *VDP2) scaleRow(dst, native *lineRecord, k int32) {
 	shift := v.enhance.cfg.shift
+	expand := v.enhance.cfg.expandRange
 	*dst = *native
 	n := int32(1) << shift
 	vram := (*compute.VDP2VRAM)(v.vram)
@@ -333,9 +425,12 @@ func (v *VDP2) scaleRow(dst, native *lineRecord, k int32) {
 			p.SubRow = k
 			p.MosaicH *= n
 			p.Screen.ScaleShift = shift
+			p.Screen.ExpandColor = expand
 			screen.ResolveNBGLine(vram, p)
 		case entryRBGCell, entryRBGBitmap:
-			v.scaleRBGRow(&dst.RBG[layer-screen.LayerRBG0], layer == screen.LayerRBG1, k)
+			p := &dst.RBG[layer-screen.LayerRBG0]
+			v.scaleRBGRow(p, layer == screen.LayerRBG1, k)
+			p.Screen.ExpandColor = expand
 		case entryGradation:
 			g := &dst.Grad
 			g.Width *= n
@@ -353,6 +448,11 @@ func (v *VDP2) scaleRow(dst, native *lineRecord, k int32) {
 				c.Runs.Runs[r].X1 *= n
 			}
 			v.scaleSpriteRow(&c.SpriteRow, k)
+			c.ExpandSpriteColor = expand
+			if expand {
+				// The back screen is a decoded 5-bit color.
+				c.BackRGB = screen.ExpandColor(c.BackRGB)
+			}
 		}
 	}
 }
@@ -383,6 +483,17 @@ func (v *VDP2) scaleSpriteRow(r *screen.SpriteRow, k int32) {
 	}
 	r.Width <<= shift
 	r.Height <<= shift
+	// Once expanded color has activated, the read's RGB pixels take
+	// their 8-bit colors (screen.SpriteWideWord), a direct read's
+	// groups from its native row's first pixel: the scaled row the byte
+	// offset names, shifted down.
+	if v.enhance.wideActive && r.Mode != screen.SpriteReadNone {
+		r.Wide = 1
+		if r.Mode == screen.SpriteRead16 && r.Width > 0 {
+			width := uint32(r.Width) >> shift
+			r.GroupRow = screen.EraseGroup(r.Row/(uint32(r.Width)*2)>>shift, 0, width, 2)
+		}
+	}
 }
 
 // scaleOp derives into dst the entry src scaled by the shift: an
@@ -451,14 +562,19 @@ func scaleOp(dst, src *draw.DrawOp, shift uint32) {
 // With side set, once mesh transparency has activated, every entry,
 // erases included, is drawn with side samples (Side), and a mesh's
 // Mesh moves to SideMesh, since its dots of odd mesh parity are drawn
-// into the side samples instead of skipped (draw.PixelParams).
-func deriveOp(dst, src *draw.DrawOp, shift uint32, l fbHalfLayout, side bool) {
+// into the side samples instead of skipped (draw.PixelParams). With
+// wide set, for an entry wideOp accepts, the op keeps 8-bit colors
+// beside its pixels (Wide).
+func deriveOp(dst, src *draw.DrawOp, shift uint32, l fbHalfLayout, side, wide bool) {
 	scaleOp(dst, src, shift)
 	p := &dst.Pixel
 	if side {
 		p.Side = 1
 		p.SideMesh = p.Mesh
 		p.Mesh = 0
+	}
+	if wide {
+		p.Wide = 1
 	}
 	if !l.doubled {
 		return

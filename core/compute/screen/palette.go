@@ -6,9 +6,11 @@ package screen
 import "github.com/user-none/erings/core/compute"
 
 // PaletteParams carries the CRAM mode (RAMCTL bits 13:12) for a
-// palette build.
+// palette build, and whether the build spreads the 5-bit colors of
+// modes 0 and 1 over the full 8-bit range (expanded color).
 type PaletteParams struct {
-	Mode uint32
+	Mode        uint32
+	ExpandColor bool
 }
 
 // PaletteMask returns the entry index mask for a CRAM mode: 2048
@@ -25,12 +27,18 @@ func PaletteMask(mode uint32) uint32 {
 // (Figure 3.9). In modes 0 and 1 an entry is 15-bit color data with
 // the color calculation bit in bit 15; in modes 2 and 3 it is 24-bit
 // color data with the bit in bit 31, the same layout as the palette
-// word.
-func PaletteEntry(cram *compute.CRAM, mode uint32, i uint32) uint32 {
+// word. With ExpandColor set, the color of modes 0 and 1 is expanded
+// (ExpandColor), the color calculation bit kept.
+func PaletteEntry(cram *compute.CRAM, p *PaletteParams, i uint32) uint32 {
+	mode := p.Mode
 	i &= PaletteMask(mode)
 	if mode <= 1 {
 		val := uint32(cram.U16BE(i * 2))
-		return val&0x8000<<16 | RGB555To888(val)
+		rgb := RGB555To888(val)
+		if p.ExpandColor {
+			rgb = ExpandColor(rgb)
+		}
+		return val&0x8000<<16 | rgb
 	}
 	val := uint32(cram.U16BE(i*4))<<16 | uint32(cram.U16BE(i*4+2))
 	return val & (0x80000000 | ColorMask)
@@ -39,7 +47,7 @@ func PaletteEntry(cram *compute.CRAM, mode uint32, i uint32) uint32 {
 // BuildPalette writes palette entry i. Entry point: one thread per
 // entry.
 func BuildPalette(cram *compute.CRAM, pal *compute.Palette, p *PaletteParams, i uint32) {
-	pal[i] = PaletteEntry(cram, p.Mode, i)
+	pal[i] = PaletteEntry(cram, p, i)
 }
 
 // PaletteColor reads the color for a CRAM address in the mode: the

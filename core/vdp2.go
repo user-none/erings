@@ -299,6 +299,15 @@ type VDP2 struct {
 	cramCacheMask  uint32
 	cramCacheValid bool
 
+	// The palette entries changed since a renderer last took them
+	// (takePaletteChanges): the lowest and highest entry index,
+	// meaningful while paletteChanged is set. An entry update widens
+	// the range to its entry and a rebuild sets it to every entry of
+	// the mode.
+	paletteLo      uint32
+	paletteHi      uint32
+	paletteChanged bool
+
 	// Row window state built by BeginLine (buildLineWindows) and
 	// consumed by the composite setup, and the sibling row's with
 	// deinterlacing on (siblingLineSetup).

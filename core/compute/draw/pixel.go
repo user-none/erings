@@ -3,8 +3,6 @@
 
 package draw
 
-import "github.com/user-none/erings/core/compute"
-
 // The pixel write's passes. The walk stores every dot as it draws
 // it (PassStore). A device draws a batch of ops in two passes over
 // the same dots with no order between its threads: the tag pass
@@ -20,20 +18,14 @@ const (
 	PassWrite = 2
 )
 
-// The passes of an op drawn with side samples (mesh transparency,
-// PixelParams.Side): generate runs such an op in the side pass of the
-// pass it runs, each side pass PassStoreSide above its pass, so the
-// store pass's is PassStoreSide itself. Such an op's pass is never
-// PassStore, so the walk's store path, which tests for it, is not
-// entered.
-const PassStoreSide = 3
-
 // PixelParams is the per-command state of the pixel write: the color
 // calculation mode and draw mode bits, the clip rectangles, the
-// frame buffer geometry, and the pass. The caller resolves the frame
-// buffer to draw into (under DIE=1 with DIL=1 the odd-field buffer)
-// and, for 8-bit frame buffers and MSB-on, sets CC to 0 since those
-// modes replace.
+// frame buffer geometry, the pass, and the route. The caller resolves
+// the frame buffer to draw into (under DIE=1 with DIL=1 the odd-field
+// buffer) and, for 8-bit frame buffers and MSB-on, sets CC to 0 since
+// those modes replace. The walk's ops run the store pass with route 0,
+// and generate sets both for the ops a device or an enhanced renderer
+// draws.
 type PixelParams struct {
 	CC         uint32 // CMDPMOD bits 2:0: 0 replace, 1 shadow, 2 half luminance, 3 half transparent, 4-7 with Gouraud
 	MSBOn      uint32 // CMDPMOD MON, 1 to set the pixel MSB: a bit the pixel write shifts into place
@@ -51,9 +43,33 @@ type PixelParams struct {
 	FBWidth    int32
 	FBHeight   int32  // rows of the frame buffer the op draws into
 	ScaleShift uint32 // log2 of the render scale N (N = 1 << ScaleShift), 0 at native: positions are in scaled dots, and the parities and the DIE row are taken on the native dot
-	Pass       uint32 // PassStore, PassTag, or PassWrite, or for an op drawn with side samples its side pass, the pass plus PassStoreSide
+	Pass       uint32 // PassStore, PassTag, or PassWrite
 	Side       uint32 // 1 for an op drawn with side samples (mesh transparency), whose frame buffer holds them in its upper half
 	SideMesh   uint32 // 1 for an op drawn with side samples that is a mesh, whose Mesh is then clear (putDotSide)
+	Wide       uint32 // 1 for a color calculation op drawn with expanded color, which keeps 8-bit colors beside its pixels (wide.go)
+	Route      uint32 // nonzero when a dot cannot take the plain store (pixelRoute)
+}
+
+// pixelRoute is the route of an op's dots, set once per op: nonzero
+// when a dot cannot take the plain store of the store pass, which is
+// in a keyed pass, for an op drawn with side samples, and for a wide
+// op, whose store also writes its 8-bit color. Each enhancement that
+// needs per-dot handling adds its condition here.
+func pixelRoute(p *PixelParams) uint32 {
+	if p.Pass != PassStore || p.Side != 0 || p.Wide != 0 {
+		return 1
+	}
+	return 0
+}
+
+// DotValues are the per-dot values the enhancements add to a dot, past
+// its pixel and Gouraud value, passed to the pixel write by pointer so
+// a later enhancement adds its fields here instead of changing the
+// span and store signatures. A span keeps one and sets its fields only
+// for an op that uses them. GouraudWide is expanded color's 8-bit
+// Gouraud value, packed as a decoded color.
+type DotValues struct {
+	GouraudWide uint32
 }
 
 // YieldChunk is the dots a span function draws between checks of its
@@ -184,33 +200,33 @@ func unshadedValue(cc, msbOn, pixel uint32) uint32 {
 }
 
 // simpleStore is a direct store's write (SimpleWrite): the value as a
-// 16-bit word at (x, y) when the dot is inside the system clip
-// (clipX, clipY), in a frame buffer fbw pixels wide. It is the
-// decision PutDot reaches for a dot under SimpleWrite: the gate is the
-// system clip alone and the physical row is y.
-func simpleStore(fb compute.VDP1FB, x, y, clipX, clipY, fbw int32, value uint32) {
+// 16-bit word at (x, y) of b's frame buffer when the dot is inside the
+// system clip (clipX, clipY), in a frame buffer fbw pixels wide. It is
+// the decision PutDot reaches for a dot under SimpleWrite: the gate is
+// the system clip alone and the physical row is y.
+func simpleStore(b *Buffers, x, y, clipX, clipY, fbw int32, value uint32) {
 	if x >= 0 && x <= clipX && y >= 0 && y <= clipY {
-		fb.PutU16BE(uint32(y*fbw+x)*2, uint16(value))
+		b.FB.PutU16BE(uint32(y*fbw+x)*2, uint16(value))
 	}
 }
 
-// PutDot writes the dot at (x, y): Admits decides whether it lands,
-// the physical row is y halved under DIE, and then the op's pass
-// decides what the dot does, one test per dot. The store pass reads
-// the destination when the mode reads it, Combine gives the value,
-// and the store is a byte in an 8-bit frame buffer and a word
-// otherwise. The tag and write passes go through putDotKeyed with
-// the dot's draw order key (LineKey); the store pass reads neither
-// the key nor the round state. An op drawn with side samples runs in
-// a side pass, so its dots go through putDotKeyed too, which hands
-// them to putDotSide.
+// PutDot writes the dot at (x, y) into b's frame buffer: Admits
+// decides whether it lands, the physical row is y halved under DIE,
+// and then the op's route decides what the dot does, one test per dot.
+// With route 0 the dot takes the plain store: the destination read
+// when the mode reads it, Combine for the value, and a byte store in
+// an 8-bit frame buffer and a word store otherwise, reading neither
+// the key nor the round state. Any other route goes through
+// putDotKeyed with the dot's draw order key (LineKey) and its values
+// dv. The plain store is the store primitive's (storeDot) plain part,
+// kept inline, since it is the walk's per-dot store.
 //
 // Under DIE=1 the game submits y in 0..2*height-1 (VDP1 manual Table
 // 1.2): the DIL parity filter discards the opposite parity and the
 // surviving y halves to the physical row.
-func PutDot(fb compute.VDP1FB, rs *compute.RoundState, p *PixelParams, x, y int32, pixel, gouraud, key uint32) {
-	if p.Pass != PassStore {
-		putDotKeyed(fb, rs, p, x, y, pixel, gouraud, key)
+func PutDot(b *Buffers, p *PixelParams, x, y int32, pixel, gouraud, key uint32, dv *DotValues) {
+	if p.Route != 0 {
+		putDotKeyed(b, p, x, y, pixel, gouraud, key, dv)
 		return
 	}
 	if !Admits(p, x, y) {
@@ -219,61 +235,98 @@ func PutDot(fb compute.VDP1FB, rs *compute.RoundState, p *PixelParams, x, y int3
 	index := uint32(PhysicalRow(p, y)*p.FBWidth + x)
 	dst := uint32(0)
 	if ReadsDestination(p) {
-		dst = uint32(fb.U16BE(index * 2))
+		dst = uint32(b.FB.U16BE(index * 2))
 	}
 	out := Combine(p, dst, pixel, gouraud)
 	if out == NoStore {
 		return
 	}
 	if p.Is8bpp {
-		fb.PutU8(index, uint8(out))
+		b.FB.PutU8(index, uint8(out))
 		return
 	}
-	fb.PutU16BE(index*2, uint16(out))
+	b.FB.PutU16BE(index*2, uint16(out))
 }
 
-// putDotKeyed is the pixel write of the tag and write passes: Admits
-// and the physical index as in the store pass. A dot that reads the
-// destination is appended to its pixel's fragment list in the tag
-// pass, for the round's resolve to apply in order, and is nothing
-// in the write pass. For a replace-class dot the tag pass raises
-// the pixel's order stamp to the dot's key, and the write pass
-// stores the dot as the store pass would when the stamp holds its
-// key. A dot of an op drawn with side samples, in any pass, goes to
-// putDotSide.
-func putDotKeyed(fb compute.VDP1FB, rs *compute.RoundState, p *PixelParams, x, y int32, pixel, gouraud, key uint32) {
-	if p.Pass >= PassStoreSide {
-		putDotSide(fb, rs, p, x, y, pixel, gouraud, key)
+// putDotKeyed is the pixel write of a dot whose route is not the plain
+// store, in every pass: Admits and the physical index as in PutDot. A
+// dot of an op drawn with side samples goes to putDotSide. In the
+// store pass the dot is stored through the store primitive (storeDot),
+// reading no round state. In the tag and write passes a dot that reads
+// the destination is appended to its pixel's fragment list in the tag
+// pass, for the round's resolve to apply in order, and is nothing in
+// the write pass. For a replace-class dot the tag pass raises the
+// pixel's order stamp to the dot's key, and the write pass stores the
+// dot through the store primitive when the stamp holds its key.
+func putDotKeyed(b *Buffers, p *PixelParams, x, y int32, pixel, gouraud, key uint32, dv *DotValues) {
+	if p.Side != 0 {
+		putDotSide(b, p, x, y, pixel, gouraud, key, dv)
 		return
 	}
 	if !Admits(p, x, y) {
 		return
 	}
 	index := uint32(PhysicalRow(p, y)*p.FBWidth + x)
-	if ReadsDestination(p) {
-		if p.Pass == PassTag {
-			appendFragment(rs, index, key, pixel, gouraud, p.CC)
+	if p.Pass != PassStore {
+		if ReadsDestination(p) {
+			if p.Pass == PassTag {
+				appendFragment(b, p, index, key, pixel, gouraud, dv)
+			}
+			return
 		}
-		return
+		if p.Pass == PassTag {
+			b.Round.Stamps.Raise(index, key)
+			return
+		}
+		if b.Round.Stamps[index] != key {
+			return
+		}
 	}
-	if p.Pass == PassTag {
-		rs.Stamps.Raise(index, key)
-		return
-	}
-	if rs.Stamps[index] != key {
-		return
-	}
+	storeDot(b, p, index, 0, pixel, gouraud, dv)
+}
+
+// storeDot is the store primitive: it applies the dot to the sample of
+// pixel index whose samples start at byte base of b's frame buffer,
+// the destination read when the mode reads it, Combine, and a byte
+// store in an 8-bit frame buffer or a word store otherwise, nothing
+// for NoStore. Every store of a dot whose route is not the plain store
+// goes through it. A wide op's store of a pixel with the MSB set, the
+// pixels the VDP2 reads as RGB in mixed mode, then writes the pixel's
+// 8-bit color (CombineWide) and its tag, the stored pixel with its
+// erase group's current count. A wide op is a color calculation op,
+// which never draws into an 8-bit frame buffer.
+func storeDot(b *Buffers, p *PixelParams, index, base, pixel, gouraud uint32, dv *DotValues) {
 	dst := uint32(0)
 	if ReadsDestination(p) {
-		dst = uint32(fb.U16BE(index * 2))
+		dst = uint32(b.FB.U16BE(base + index*2))
 	}
 	out := Combine(p, dst, pixel, gouraud)
 	if out == NoStore {
 		return
 	}
 	if p.Is8bpp {
-		fb.PutU8(index, uint8(out))
+		b.FB.PutU8(base+index, uint8(out))
 		return
 	}
-	fb.PutU16BE(index*2, uint16(out))
+	b.FB.PutU16BE(base+index*2, uint16(out))
+	if p.Wide == 0 || out&0x8000 == 0 {
+		return
+	}
+	w := base/2 + index
+	count := b.WideEraseCounts[wideGroup(p, index)]
+	dstColor := uint32(0)
+	if ReadsDestination(p) {
+		dstColor = wideColorOf(b.WideColors, b.WideTags, w, dst, count)
+	}
+	b.WideColors[w] = CombineWide(p.CC, dst, dstColor, pixel, dv.GouraudWide)
+	b.WideTags[w] = wideTag(out, count)
+}
+
+// wideGroup is the erase group of the pixel at physical index index of
+// the frame buffer p draws into, from its native position: its row
+// and column shifted down by the scale shift in rows of the native
+// width (EraseGroup). A pixel's side sample shares it.
+func wideGroup(p *PixelParams, index uint32) uint32 {
+	width := uint32(p.FBWidth)
+	return EraseGroup(index/width>>p.ScaleShift, index%width>>p.ScaleShift, width>>p.ScaleShift, 2)
 }

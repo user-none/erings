@@ -32,18 +32,20 @@ func QuadSteps(op *DrawOp) int32 {
 }
 
 // SimpleWrite reports whether the pixel write is a direct 16-bit store
-// gated by the system clip alone, in the walk's store pass: no mesh,
-// user clip, double interlace, or 8-bit frame buffer, and a color
-// calculation mode that does not read the destination (replace, half
-// luminance, and either with Gouraud, MSB-on included). Such a dot's
-// value is Combine's with no destination and its write simpleStore,
-// the decision PutDot would reach. The distorted sprite's line at
-// native (texturedLineSpan) stores every such write directly, and the
-// other rasterizers, the square walks at scale among them, store only
-// the unshaded ones (unshadedWrite). An op drawn with side samples
-// runs in a side pass, so it is not a simple write.
+// gated by the system clip alone, on the plain store's route (route 0,
+// the walk's store pass): no mesh, user clip, double interlace, or
+// 8-bit frame buffer, and a color calculation mode that does not read
+// the destination (replace, half luminance, and either with Gouraud,
+// MSB-on included). Such a dot's value is Combine's with no
+// destination and its write simpleStore, the decision PutDot would
+// reach. The distorted sprite's line at native (texturedLineSpan)
+// stores every such write directly, and the other rasterizers, the
+// square walks at scale among them, store only the unshaded ones
+// (unshadedWrite). A keyed pass, an op drawn with side samples, and a
+// wide op have a nonzero route (pixelRoute), so they are not simple
+// writes.
 func SimpleWrite(p *PixelParams) bool {
-	return p.DIE == 0 && p.CC&1 == 0 && p.Mesh == 0 && p.UserClip == 0 && !p.Is8bpp && p.Pass == PassStore
+	return p.DIE == 0 && p.CC&1 == 0 && p.Mesh == 0 && p.UserClip == 0 && !p.Is8bpp && p.Route == 0
 }
 
 // unshadedWrite reports whether the pixel write is a direct store

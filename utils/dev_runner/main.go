@@ -75,6 +75,7 @@ func main() {
 	upscale := flag.String("upscale", "1x", "Internal resolution: 1x (native), 2x, 4x, 8x, or 16x.")
 	deinterlace := flag.Bool("deinterlace", false, "Deinterlace: remove comb artifacts in interlaced games.")
 	meshTransparency := flag.Bool("mesh-transparency", false, "Mesh transparency: show checkerboard shadows and effects, on sprites and backgrounds, as 50% transparency.")
+	expandedColor := flag.Bool("expanded-color", false, "Expanded color: use the full color range and smooth shading and blending.")
 	flag.Parse()
 
 	if *record != "" && *replayPath != "" {
@@ -128,6 +129,9 @@ func main() {
 	}
 	if err := emu.SetMeshTransparency(*meshTransparency); err != nil {
 		log.Fatalf("mesh transparency: %v", err)
+	}
+	if err := emu.SetExpandedColor(*expandedColor); err != nil {
+		log.Fatalf("expanded color: %v", err)
 	}
 	rendererValue, ok := rendererOption(*renderer)
 	if !ok {

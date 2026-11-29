@@ -1095,7 +1095,7 @@ func TestMeshActiveRendererOpensDoubled(t *testing.T) {
 		t.Fatal(err)
 	}
 	defer g.close()
-	single := bufferSizes(1, 0, 0, 0, g.fbPixels, 1, 1)
+	single := bufferSizes(1, 0, 0, 0, g.fbPixels, 1, 1, false)
 	for i := range g.vdp1FB {
 		if want := 2 * single.pairBytes; g.vdp1FB[i].Size() != want {
 			t.Fatalf("device physical buffer %d holds %d bytes, want %d", i, g.vdp1FB[i].Size(), want)

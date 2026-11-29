@@ -7,13 +7,21 @@ import "github.com/user-none/erings/core/compute"
 
 // Buffers are the buffers an op draw reads and writes: the VDP1 VRAM
 // its texels come from, the frame buffer it draws into, the round
-// state of the device's passes, and the line records. The walk's
-// store pass reads no round state, and passes none.
+// state of the device's passes, the line records, and expanded color's
+// buffers of the frame buffer's half: its color and tag planes, its
+// erase counts, and the fragment colors of the device's rounds. The
+// walk's store pass reads no round state, and passes none. The walk's
+// ops are never wide, so it passes none of expanded color's buffers
+// either.
 type Buffers struct {
-	VRAM    *compute.VDP1VRAM
-	FB      compute.VDP1FB
-	Round   *compute.RoundState
-	Records compute.LineRecords
+	VRAM            *compute.VDP1VRAM
+	FB              compute.VDP1FB
+	Round           *compute.RoundState
+	Records         compute.LineRecords
+	WideColors      compute.VDP1WideColors
+	WideTags        compute.VDP1WideTags
+	WideEraseCounts compute.VDP1WideEraseCounts
+	WideFragments   compute.VDP1WideFragments
 }
 
 // DrawState is an op's progress through Draw. The walk calls Draw in
@@ -91,7 +99,7 @@ func Draw(b *Buffers, op *DrawOp, st *DrawState) {
 				if st.Timing {
 					st.Cycles += SpriteRowTime(b.VRAM, op, &st.Sprite, st.Line, width, budget-st.Cycles, st.PixCycles)
 				} else {
-					st.Cycles += SpriteRowSpan(b.VRAM, b.FB, b.Round, op, &st.Sprite, st.Line, width, budget-st.Cycles, st.PixCycles)
+					st.Cycles += SpriteRowSpan(b, op, &st.Sprite, st.Line, width, budget-st.Cycles, st.PixCycles)
 				}
 				if st.Cycles >= budget && st.Sprite.X < st.Sprite.End {
 					return
@@ -115,7 +123,7 @@ func Draw(b *Buffers, op *DrawOp, st *DrawState) {
 				if st.Timing {
 					st.Cycles += QuadLineTime(b.VRAM, op, &st.Quad, st.Quad.JEnd+1, budget-st.Cycles, st.PixCycles)
 				} else {
-					st.Cycles += QuadLineSpan(b.VRAM, b.FB, b.Round, op, &st.Quad, st.Quad.JEnd+1, budget-st.Cycles, st.PixCycles)
+					st.Cycles += QuadLineSpan(b, op, &st.Quad, st.Quad.JEnd+1, budget-st.Cycles, st.PixCycles)
 				}
 				if st.Cycles >= budget && st.Quad.J <= st.Quad.JEnd {
 					return
@@ -146,7 +154,7 @@ func Draw(b *Buffers, op *DrawOp, st *DrawState) {
 				if st.Timing {
 					st.Cycles += SegmentTime(&st.Seg, st.Seg.IMax+1, budget-st.Cycles, st.PixCycles)
 				} else {
-					st.Cycles += SegmentSpan(b.FB, b.Round, op, &st.Seg, st.Seg.IMax+1, budget-st.Cycles, st.PixCycles)
+					st.Cycles += SegmentSpan(b, op, &st.Seg, st.Seg.IMax+1, budget-st.Cycles, st.PixCycles)
 				}
 				if st.Cycles >= budget && st.Seg.I <= st.Seg.IMax {
 					return

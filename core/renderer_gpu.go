@@ -126,6 +126,14 @@ type gpuStaging struct {
 	meshOpsView *compute.MeshOps
 	meshOpsSet  bool
 	resolve     hostgpu.Buffer
+
+	// countParams is the enhanced core's erase count params (expanded
+	// color), a row per line record, the row of an erase record
+	// (draw.EraseCountParams), and wideResolve its wide resolve params,
+	// a row per line record, the row of a round's first record
+	// (draw.WideResolveParams).
+	countParams hostgpu.Buffer
+	wideResolve hostgpu.Buffer
 }
 
 // gpuRenderer renders the frame on the host GPU in batches of rows
@@ -181,6 +189,26 @@ type gpuRenderer struct {
 	// both halves of their replacements ahead of everything else; nil
 	// when no copy is pending.
 	pairFrom [2]hostgpu.Buffer
+
+	// Expanded color's VDP1 buffers on the enhanced core once it has
+	// activated (VDP2.wideActive, allocWide): the color and tag planes
+	// and the erase counts of each half by physical index, and the
+	// fragment colors of the rounds. wideNone holds the one-word buffers
+	// bound in their place before the activation and in the accurate
+	// renderer: the colors', the tags', the counts', and the fragment
+	// colors'. wideFrom is the planes mesh transparency's activation
+	// replaced, each half's colors and tags, which the next submission
+	// copies into both halves of their replacements as it does the pair
+	// (pairFrom), nil when no copy is pending. wideFill is the planes and
+	// counts allocated since the last submission, which the next
+	// submission zeroes ahead of everything else.
+	wideColors [2]hostgpu.Buffer
+	wideTags   [2]hostgpu.Buffer
+	wideCounts [2]hostgpu.Buffer
+	wideFrags  hostgpu.Buffer
+	wideNone   [4]hostgpu.Buffer
+	wideFrom   [2][2]hostgpu.Buffer
+	wideFill   []hostgpu.Buffer
 
 	// The second composite, allocated by the enhanced core when it opens
 	// with mesh transparency on: rowFlags holds the records' values
@@ -286,7 +314,9 @@ type gpuRenderer struct {
 	// its inputs staged and encoded; meshChecker with the VDP2 part on,
 	// when the layer flags are allocated and the checker entries and
 	// the builder are dispatched. grow allocates by them and every use
-	// of those buffers tests them.
+	// of those buffers tests them. expandRange is expanded color's range
+	// expansion as the renderer opened with it, on the enhanced core
+	// alone: the palette build expands the 5-bit colors.
 	batchRows   int
 	shift       uint32
 	maxRowSlots int
@@ -294,6 +324,7 @@ type gpuRenderer struct {
 	enhanced    bool
 	meshSide    bool
 	meshChecker bool
+	expandRange bool
 	subRows     []lineRecord
 	fbPixels    int
 
@@ -322,7 +353,7 @@ type gpuRenderer struct {
 	bounds   []gpuBoundary
 	modeRows []int
 	runs     []gpuRun
-	bufs     [16]hostgpu.Buffer
+	bufs     [24]hostgpu.Buffer
 
 	sub     hostgpu.Submission // the frame's last submission; 0 when none
 	failure error              // a runtime failure; the frame loop reports it
@@ -375,6 +406,7 @@ func newGPURenderer(v *VDP2, v1 *VDP1, prog *hostgpu.Program, batchRows int, enh
 		enhanced:    enhanced,
 		meshSide:    enhanced && v.enhance.cfg.mesh(),
 		meshChecker: enhanced && v.enhance.cfg.meshVDP2,
+		expandRange: enhanced && v.enhance.cfg.expandRange,
 		maxRowSlots: v.maxRowSlots(),
 		rowSlots:    v.rowSlots(),
 		fbPixels:    v1.fbWidth() * v1.fbHeight(),
@@ -404,6 +436,9 @@ func newGPURenderer(v *VDP2, v1 *VDP1, prog *hostgpu.Program, batchRows int, enh
 	buffer(&g.vdp1VRAM, compute.VDP1VRAMSize, hostgpu.BufferWorking)
 	buffer(&g.stage, compute.VDP1VRAMSize, hostgpu.BufferUpload)
 	buffer(&g.pairStage, 2*compute.VDP1FBSize, hostgpu.BufferReadback)
+	for i := range g.wideNone {
+		buffer(&g.wideNone[i], 4, hostgpu.BufferWorking)
+	}
 	for i := range g.staging {
 		s := &g.staging[i]
 		buffer(&s.vram, compute.PageStoreBytes, hostgpu.BufferUpload)
@@ -419,6 +454,8 @@ func newGPURenderer(v *VDP2, v1 *VDP1, prog *hostgpu.Program, batchRows int, enh
 		if enhanced {
 			buffer(&s.meshOps, compute.MeshOpsWords*4, hostgpu.BufferUpload)
 			buffer(&s.resolve, gpuVDP1Records*int(unsafe.Sizeof(draw.SideResolveParams{})), hostgpu.BufferUpload)
+			buffer(&s.countParams, gpuVDP1Records*int(unsafe.Sizeof(draw.EraseCountParams{})), hostgpu.BufferUpload)
+			buffer(&s.wideResolve, gpuVDP1Records*int(unsafe.Sizeof(draw.WideResolveParams{})), hostgpu.BufferUpload)
 		}
 	}
 	if err == nil {
@@ -538,7 +575,7 @@ type gpuGrowth struct {
 // rebuilt.
 func (g *gpuRenderer) grow() error {
 	v := g.vdp2
-	s := bufferSizes(g.shift, gpuStagingRegions*g.batchRows*g.maxRowSlots, v.frame.width, v.DisplayHeight(), g.fbPixels, v.rowFactor(), v.sampleFactor())
+	s := bufferSizes(g.shift, gpuStagingRegions*g.batchRows*g.maxRowSlots, v.frame.width, v.DisplayHeight(), g.fbPixels, v.rowFactor(), v.sampleFactor(), g.wide())
 	var record lineRecord
 	want := []gpuGrowth{
 		{&g.rows, s.rowRecords * int(unsafe.Sizeof(record)), hostgpu.BufferUpload},
@@ -609,6 +646,9 @@ func (g *gpuRenderer) grow() error {
 			g.stampsDoubled = v.sampleFactor() == 2
 			g.meshStampsClean = false
 		}
+	}
+	if err := g.allocWide(); err != nil {
+		return err
 	}
 	g.fragmentCap = draw.FragmentCap(uint32(g.pool.Size() / 4))
 	g.rowView = unsafe.Slice((*lineRecord)(unsafe.Pointer(&g.rows.Bytes()[0])), len(g.rows.Bytes())/int(unsafe.Sizeof(record)))
@@ -872,7 +912,7 @@ func (g *gpuRenderer) submitBatch() {
 	}
 	lines := v.rows.lines
 	mode, active := gpuModeFrom(lines, a, b)
-	if !active && len(s.bands) == 0 && len(s.lines) == 0 && g.pairFrom[0] == nil {
+	if !active && len(s.bands) == 0 && len(s.lines) == 0 && g.pairFrom[0] == nil && g.wideFrom[0][0] == nil && len(g.wideFill) == 0 {
 		return
 	}
 	if s.recHi > s.recLo {
@@ -930,6 +970,27 @@ func (g *gpuRenderer) submitBatch() {
 			cmds.Copy(g.vdp1FB[h], n, old, 0, n)
 		}
 		g.pairFrom = [2]hostgpu.Buffer{}
+		cmds.Barrier()
+	}
+	// Expanded color's new planes and counts are zeroed, and the planes
+	// mesh transparency's activation replaced are copied into both
+	// halves of their replacements, ahead of everything else.
+	if len(g.wideFill) != 0 || g.wideFrom[0][0] != nil {
+		for _, b := range g.wideFill {
+			cmds.Fill(b, 0, b.Size(), 0)
+		}
+		g.wideFill = g.wideFill[:0]
+		if g.wideFrom[0][0] != nil {
+			for h := range g.wideFrom {
+				planes := [2]hostgpu.Buffer{g.wideColors[h], g.wideTags[h]}
+				for k, old := range g.wideFrom[h] {
+					n := old.Size()
+					cmds.Copy(planes[k], 0, old, 0, n)
+					cmds.Copy(planes[k], n, old, 0, n)
+				}
+			}
+			g.wideFrom = [2][2]hostgpu.Buffer{}
+		}
 		cmds.Barrier()
 	}
 	inputs := g.encodeInputs(cmds, s)
@@ -1191,7 +1252,7 @@ func (g *gpuRenderer) boundaries(lines []lineRecord, a, b int, bands []gpuBand) 
 func (g *gpuRenderer) encodePalette(cmds hostgpu.Commands, mode uint32) {
 	mode &= gpuCRAMModes - 1
 	params := unsafe.Slice((*screen.PaletteParams)(unsafe.Pointer(&g.paletteParams.Bytes()[0])), gpuCRAMModes)
-	params[mode] = screen.PaletteParams{Mode: mode}
+	params[mode] = screen.PaletteParams{Mode: mode, ExpandColor: g.expandRange}
 	entries := int(screen.PaletteMask(mode)) + 1
 	g.dispatchIndex(cmds, entryPalette, g.bind(g.cram, g.palette, g.paletteParams), entries, uintptr(mode), unsafe.Sizeof(params[0]))
 }
@@ -1310,9 +1371,11 @@ func (g *gpuRenderer) encodeSide(cmds hostgpu.Commands, first, n int) {
 		if !vdp1 {
 			params, stride, offset = g.rows, uint32(unsafe.Sizeof(record)), uint32(unsafe.Offsetof(record.Comp))
 		}
+		colors, tags, counts := g.spriteWideBind(sprite)
 		buffers := g.bind(
 			g.layers[0], g.layers[1], g.layers[2], g.layers[3], g.layers[4], g.layers[5],
-			g.lineColor[0], g.lineColor[1], sprite, g.palette, g.vram, g.deviceFramebuffer, g.rowFlags, g.cells, params,
+			g.lineColor[0], g.lineColor[1], sprite, g.palette, g.vram, colors, tags, counts,
+			g.deviceFramebuffer, g.rowFlags, g.cells, params,
 		)
 		rec := hostgpu.Dispatch{
 			BoundX:       width,
@@ -1363,9 +1426,11 @@ func (g *gpuRenderer) encodeRun(cmds hostgpu.Commands, run gpuRun, first int, wi
 		if sprite == nil {
 			sprite = g.vdp1FB[0]
 		}
+		colors, tags, counts := g.spriteWideBind(sprite)
 		buffers = g.bind(
 			g.layers[0], g.layers[1], g.layers[2], g.layers[3], g.layers[4], g.layers[5],
-			g.lineColor[0], g.lineColor[1], sprite, g.palette, g.vram, g.deviceFramebuffer, g.rows,
+			g.lineColor[0], g.lineColor[1], sprite, g.palette, g.vram, colors, tags, counts,
+			g.deviceFramebuffer, g.rows,
 		)
 		offset = unsafe.Offsetof(record.Comp)
 	}
@@ -1427,6 +1492,21 @@ func (g *gpuRenderer) encodeChecker(cmds hostgpu.Commands, run gpuRun, slot, row
 	rec.Segment = screen.CheckerWordDots << g.shift
 	seg := int(rec.Segment)
 	g.dispatch(cmds, entry, buffers, rec, [2]int{(int(rec.BoundX) + seg - 1) / seg, rows})
+}
+
+// spriteWideBind is expanded color's planes and erase counts of the
+// pair half sprite is, the half the composite reads (captureSprite),
+// or the one-word buffers in their place while they are not allocated
+// (wideBind).
+func (g *gpuRenderer) spriteWideBind(sprite hostgpu.Buffer) (colors, tags, counts hostgpu.Buffer) {
+	h := uint32(0)
+	for i, fb := range g.vdp1FB {
+		if fb == sprite {
+			h = uint32(i)
+		}
+	}
+	colors, tags, counts, _ = g.wideBind(h)
+	return colors, tags, counts
 }
 
 // dispatch encodes one entry point's pipeline.
@@ -1499,9 +1579,9 @@ func (g *gpuRenderer) endFrame() {
 		s := &g.staging[i]
 		s.sub = 0
 		// Every submission has completed, so the retired buffers are
-		// bound by none, unless they are the source of a pair copy
-		// not yet submitted.
-		if err == nil && g.pairFrom[0] == nil {
+		// bound by none, unless they are the source of a pair or plane
+		// copy not yet submitted.
+		if err == nil && g.pairFrom[0] == nil && g.wideFrom[0][0] == nil {
 			for _, b := range s.retired {
 				g.releaseBuffer(b)
 			}

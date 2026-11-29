@@ -10,20 +10,21 @@ package screen
 // rotation screen's row params each hold one, and the spans and the
 // dot functions below read the screen through it.
 type ScreenParams struct {
-	ColorMode  uint32 // 0 16-color, 1 256, 2 2048, 3 32K, 4 16.7M
-	Char2x2    bool   // 16x16 characters
-	PNWord1    bool   // 1-word pattern names
-	AuxMode1   bool   // auxiliary mode 1 pattern names
-	PNCN       uint32 // pattern name control register
-	Priority   uint32
-	CRAMOffset uint32
-	CRAMMode   uint32
-	TranspOff  bool
-	SFPRMD     uint32 // special priority mode
-	SFCCMD     uint32 // special color calculation mode
-	SFCode     uint32 // the screen's special function code
-	ScreenCC   bool   // CCCTL enable for the screen
-	Checker    bool   // mesh transparency: the layer's checker entry detects 50% checkers on this row (twosample_checker.go)
+	ColorMode   uint32 // 0 16-color, 1 256, 2 2048, 3 32K, 4 16.7M
+	Char2x2     bool   // 16x16 characters
+	PNWord1     bool   // 1-word pattern names
+	AuxMode1    bool   // auxiliary mode 1 pattern names
+	PNCN        uint32 // pattern name control register
+	Priority    uint32
+	CRAMOffset  uint32
+	CRAMMode    uint32
+	TranspOff   bool
+	SFPRMD      uint32 // special priority mode
+	SFCCMD      uint32 // special color calculation mode
+	SFCode      uint32 // the screen's special function code
+	ScreenCC    bool   // CCCTL enable for the screen
+	Checker     bool   // mesh transparency: the layer's checker entry detects 50% checkers on this row (twosample_checker.go)
+	ExpandColor bool   // expanded color: RGB 32K dots spread over the full 8-bit range (ExpandColor)
 
 	// ScaleShift is log2 of the render scale N (N = 1 << ScaleShift),
 	// 0 at native: a source position is the native fixed-point value

@@ -241,11 +241,17 @@ type SpriteRow struct {
 	Shift   uint32
 	Doubled uint32
 	Parity  uint32
-	Is8bpp  bool
-	BaseX   int64
-	BaseY   int64
-	DX      int64
-	DY      int64
+	// Wide is 1 when the read's 16-bit RGB pixels take expanded color's
+	// 8-bit colors from the half's planes (SpriteWideWord), and
+	// GroupRow is the erase group of the first pixel of a direct read's
+	// native row.
+	Wide     uint32
+	GroupRow uint32
+	Is8bpp   bool
+	BaseX    int64
+	BaseY    int64
+	DX       int64
+	DY       int64
 }
 
 // SpritePixel16 reads column x of a 16-bit direct-read row: zero past
@@ -271,15 +277,61 @@ func SpritePixel8(fb compute.VDP1FB, r *SpriteRow, x int32) uint32 {
 // a physical row; in a doubled buffer the row read is that row's
 // doubled row of the read's parity, the scaled sub-row kept.
 func SpritePixelRotated(fb compute.VDP1FB, r *SpriteRow, x int32) uint32 {
-	sx := int32((r.BaseX + r.DX*int64(x)) >> 10)
-	sy := int32((r.BaseY + r.DY*int64(x)) >> 10)
-	if sx < 0 || sx >= r.Width || sy < 0 || sy >= r.Height {
+	row, sx, ok := spriteRotatedPos(r, x)
+	if !ok {
 		return 0
 	}
-	sub := sy & (int32(1)<<r.Shift - 1)
-	row := ((sy>>r.Shift)<<r.Doubled+int32(r.Parity))<<r.Shift + sub
 	if r.Is8bpp {
 		return uint32(fb.U8(uint32(row*r.Width + sx)))
 	}
 	return uint32(fb.U16BE(uint32(row*r.Width+sx) * 2))
+}
+
+// spriteRotatedPos is the physical row and column the rotated read of
+// column x lands on, or false outside the frame buffer.
+func spriteRotatedPos(r *SpriteRow, x int32) (row, sx int32, ok bool) {
+	sx = int32((r.BaseX + r.DX*int64(x)) >> 10)
+	sy := int32((r.BaseY + r.DY*int64(x)) >> 10)
+	if sx < 0 || sx >= r.Width || sy < 0 || sy >= r.Height {
+		return 0, 0, false
+	}
+	sub := sy & (int32(1)<<r.Shift - 1)
+	return ((sy>>r.Shift)<<r.Doubled+int32(r.Parity))<<r.Shift + sub, sx, true
+}
+
+// SpriteWideWord is the plane word and the erase group of the 16-bit
+// pixel the read of column x takes (expanded color, compute.
+// VDP1WideColors), or false when it takes none: the direct read's
+// pixel at its byte offset over two, its group the row's GroupRow and
+// the native column's, and the rotated read's pixel at its row and
+// column, its group from the native row and column it lands on. A
+// second composite's rotated read lands its rows a whole half on, in
+// the side samples, which share their pixel's group, so a native row
+// at or past the half's rows, rows of groups the counts hold, is taken
+// that many rows back. The 8-bit read takes no colors. shift is the
+// scale shift.
+func SpriteWideWord(r *SpriteRow, x int32, shift, groups uint32) (word, group uint32, ok bool) {
+	switch r.Mode {
+	case SpriteRead16:
+		x >>= r.Halve
+		if x >= r.Width {
+			return 0, 0, false
+		}
+		return r.Row/2 + uint32(x), r.GroupRow + EraseGroup(0, uint32(x)>>shift, uint32(r.Width)>>shift, 2), true
+	case SpriteReadRotated:
+		if r.Is8bpp {
+			return 0, 0, false
+		}
+		row, sx, in := spriteRotatedPos(r, x)
+		if !in {
+			return 0, 0, false
+		}
+		width := uint32(r.Width) >> r.Shift
+		nativeRow := uint32(row) >> r.Shift
+		if rows := groups / EraseGroup(1, 0, width, 2); nativeRow >= rows {
+			nativeRow -= rows
+		}
+		return uint32(row*r.Width + sx), EraseGroup(nativeRow, uint32(sx)>>r.Shift, width, 2), true
+	}
+	return 0, 0, false
 }

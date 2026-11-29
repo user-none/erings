@@ -261,6 +261,7 @@ func RBGCellSpan(vram *compute.VDP2VRAM, cram *compute.CRAM, pal *compute.Palett
 	charPx := p.Screen.CharPx
 	row := uint32(p.Y * p.Width)
 	cramMode, cramOffset, transpOff := p.Screen.CRAMMode, p.Screen.CRAMOffset, p.Screen.TranspOff
+	expand := p.Screen.ExpandColor
 	plain, plainBase := p.Screen.Plain, p.Screen.PlainBase
 	shift := p.Screen.ScaleShift
 
@@ -358,6 +359,9 @@ func RBGCellSpan(vram *compute.VDP2VRAM, cram *compute.CRAM, pal *compute.Palett
 				transp = true
 			} else {
 				rgb = RGB555To888(raw)
+				if expand {
+					rgb = ExpandColor(rgb)
+				}
 			}
 		case 4:
 			var opaque bool
@@ -382,6 +386,7 @@ func RBGBitmapSpan(vram *compute.VDP2VRAM, cram *compute.CRAM, pal *compute.Pale
 	row := uint32(p.Y * p.Width)
 	bmpW, bmpH := p.Screen.BmpWidth, p.Screen.BmpHeight
 	cramMode, cramOffset, transpOff := p.Screen.CRAMMode, p.Screen.CRAMOffset, p.Screen.TranspOff
+	expand := p.Screen.ExpandColor
 	palette := p.Screen.BmpPalette
 	specialPri, specialCC := p.Screen.BmpSpecialPri, p.Screen.BmpSpecialCC
 	plain, plainBase := p.Screen.Plain, p.Screen.PlainBase
@@ -431,6 +436,9 @@ func RBGBitmapSpan(vram *compute.VDP2VRAM, cram *compute.CRAM, pal *compute.Pale
 				transp = true
 			} else {
 				rgb = RGB555To888(raw)
+				if expand {
+					rgb = ExpandColor(rgb)
+				}
 			}
 		case 4:
 			var opaque bool

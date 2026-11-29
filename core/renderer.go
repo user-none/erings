@@ -101,7 +101,7 @@ func growFramebuffer(f compute.Framebuffer, words int) compute.Framebuffer {
 // color buffers hold only the rows in flight, so nothing is copied. It
 // returns the frame buffer and the sizes.
 func growRenderBuffers(v *VDP2, slots int, in *screen.CompositeInputs, f compute.Framebuffer) (compute.Framebuffer, renderSizes) {
-	s := bufferSizes(v.enhance.cfg.shift, slots, v.frame.width, v.DisplayHeight(), 0, v.rowFactor(), v.sampleFactor())
+	s := bufferSizes(v.enhance.cfg.shift, slots, v.frame.width, v.DisplayHeight(), 0, v.rowFactor(), v.sampleFactor(), false)
 	for i := range in.Layers {
 		if len(in.Layers[i]) < s.layerWords {
 			in.Layers[i] = make(compute.Layer, s.layerWords)
@@ -187,6 +187,22 @@ func (e *Emulator) SetMeshTransparency(on bool) error {
 		return nil
 	}
 	e.enhance.meshVDP1, e.enhance.meshVDP2 = on, on
+	return e.openRenderer(e.rendererMode, e.renderer.backend(), nil)
+}
+
+// SetExpandedColor turns expanded color on or off, both its VDP2 range
+// expansion and its VDP1 8-bit colors (enhanceConfig). With it on, the
+// enhanced renderers use the full 8-bit range for 5-bit colors and
+// keep the precision of the VDP1's shading and blending. A request
+// for the active state does nothing. A change reopens the renderer,
+// which at 1x switches between the accurate and enhanced renderers. A
+// GPU failure on the reopen falls back to software and returns the
+// reason.
+func (e *Emulator) SetExpandedColor(on bool) error {
+	if on == e.enhance.expandRange && on == e.enhance.wideVDP1 {
+		return nil
+	}
+	e.enhance.expandRange, e.enhance.wideVDP1 = on, on
 	return e.openRenderer(e.rendererMode, e.renderer.backend(), nil)
 }
 

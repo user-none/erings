@@ -3,8 +3,6 @@
 
 package draw
 
-import "github.com/user-none/erings/core/compute"
-
 // Segment is a Bresenham segment (a line command, one leg of a
 // polyline, or the A-B segment of a polygon whose side edges are
 // points): its start, its absolute deltas and step directions, and
@@ -76,7 +74,16 @@ func SegmentAt(st *Segment, i int32) (x, y, err int32) {
 // dot. An unshaded direct store (unshadedWrite) stores each dot
 // through simpleStore with the segment's one unshadedValue, the
 // decision PutDot would reach. A shaded segment goes through PutDot.
-func SegmentSpan(fb compute.VDP1FB, rs *compute.RoundState, op *DrawOp, st *Segment, i1, budget int32, pixCycles int32) int32 {
+func SegmentSpan(b *Buffers, op *DrawOp, st *Segment, i1, budget int32, pixCycles int32) int32 {
+	var dv DotValues
+	// A wide shaded op's 8-bit Gouraud value steps between the two
+	// table entries over the segment (segmentGouraud).
+	wide := op.Pixel.CC >= 4 && op.Pixel.Wide != 0
+	var gw GouraudStepper
+	if wide {
+		gw = segmentGouraud(op, st)
+		gw.Advance(st.I)
+	}
 	cycles := int32(0)
 	simple := unshadedWrite(&op.Pixel)
 	value := uint32(0)
@@ -94,10 +101,14 @@ func SegmentSpan(fb compute.VDP1FB, rs *compute.RoundState, op *DrawOp, st *Segm
 			if op.Pixel.CC >= 4 {
 				gouraud = LerpGouraud(st.GStart, st.GEnd, st.I, st.IMax+1)
 			}
+			if wide {
+				dv.GouraudWide = gw.Wide(op.Pixel.ScaleShift)
+				gw.Step()
+			}
 			if simple {
-				simpleStore(fb, x, y, op.Pixel.ClipX, op.Pixel.ClipY, op.Pixel.FBWidth, value)
+				simpleStore(b, x, y, op.Pixel.ClipX, op.Pixel.ClipY, op.Pixel.FBWidth, value)
 			} else {
-				PutDot(fb, rs, &op.Pixel, x, y, op.Color, gouraud, st.Key)
+				PutDot(b, &op.Pixel, x, y, op.Color, gouraud, st.Key, &dv)
 			}
 
 			if st.XMajor {
@@ -123,6 +134,13 @@ func SegmentSpan(fb compute.VDP1FB, rs *compute.RoundState, op *DrawOp, st *Segm
 		}
 	}
 	return cycles
+}
+
+// segmentGouraud is a wide shaded op's 8-bit Gouraud stepper along
+// segment st at dot 0: the two table entries over the segment's dots,
+// at the op's scale shift, stepped by additions.
+func segmentGouraud(op *DrawOp, st *Segment) GouraudStepper {
+	return NewGouraudStepper(st.GStart, st.GEnd, st.IMax+1, op.Pixel.ScaleShift)
 }
 
 // SegmentTime charges dots [st.I, i1) of the segment without drawing
