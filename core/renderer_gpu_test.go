@@ -62,8 +62,6 @@ func TestEntryNames(t *testing.T) {
 		entryCheckerNBGBitmap: screen.CheckerNBGBitmap,
 		entryCheckerRBGCell:   screen.CheckerRBGCell,
 		entryCheckerRBGBitmap: screen.CheckerRBGBitmap,
-		entryGenerateTag:      draw.GenerateTag,
-		entryGenerateWrite:    draw.GenerateWrite,
 		entryClearStamps:      draw.ClearStamps,
 		entryClearLists:       draw.ClearLists,
 		entryResolve:          draw.Resolve,
@@ -73,6 +71,9 @@ func TestEntryNames(t *testing.T) {
 
 		entryAdvanceEraseCounts: draw.AdvanceEraseCounts,
 		entryResolveWide:        draw.ResolveWide,
+	}
+	for e, fn := range generateFuncs {
+		fns[e] = fn
 	}
 	for i, fn := range fns {
 		if fn == nil {

@@ -32,12 +32,16 @@ import (
 //
 // A batch's ops are drawn in rounds. A round is a run of ops drawn
 // into one frame buffer by the two passes of the draw package's
-// generate entries, GenerateTag and GenerateWrite: every
-// op's dots tag their pixels with the op's line keys, and every op's
-// dots are drawn again where the tag is theirs, so a pixel takes the
-// round's last dot, which is the walk's order. The threads of a
-// dispatch draw the round's ops of one size class, so a small sprite
-// is not given the threads a full-screen part needs. A round ends
+// generate entries, a tag and a write entry for each kind of op
+// (draw.GenerateKind): every op's dots tag their pixels with the op's
+// line keys, and every op's dots are drawn again where the tag is
+// theirs, so a pixel takes the round's last dot, which is the walk's
+// order. The threads of a dispatch draw the round's ops of one class
+// (opClass), one kind of one size, so each dispatch runs the shader of
+// its kind alone and a small sprite is not given the threads a
+// full-screen part needs. The stamps order the round's ops whatever
+// dispatch draws them, so a pass's dispatches need no order between
+// them. A round ends
 // where the order between ops is not in the stamps: at an erase, which
 // is dispatched alone between its rounds; at a change of the frame
 // buffer drawn into; and at a page band that holds a page an op of
@@ -82,6 +86,32 @@ import (
 // all of them.
 const gpuVDP1LargeDots = 4096
 
+// The op classes (opClass): each drawing kind of draw.GenerateKind in
+// a small and a large class, class 2*kind + size, then the erase,
+// which is dispatched alone and takes no size. gpuOpClasses is the
+// count, the op arrays a region holds.
+const (
+	gpuEraseClass = 2 * draw.GenErase
+	gpuOpClasses  = gpuEraseClass + 1
+)
+
+// gpuOpArrayStart is the ops a class's array is first allocated with:
+// at open for the classes the renderer draws (drawsClass), at its first
+// op in a region for any other. It doubles when full.
+const gpuOpArrayStart = 1024
+
+// gpuGenerateEntries is the tag and the write entry of each drawing
+// kind, by draw.GenerateKind.
+var gpuGenerateEntries = [draw.GenErase][2]int{
+	draw.GenSprite:            {entryGenerateSpriteTag, entryGenerateSpriteWrite},
+	draw.GenQuad:              {entryGenerateQuadTag, entryGenerateQuadWrite},
+	draw.GenQuadScaled:        {entryGenerateQuadScaledTag, entryGenerateQuadScaledWrite},
+	draw.GenQuadScaledFlat:    {entryGenerateQuadScaledFlatTag, entryGenerateQuadScaledFlatWrite},
+	draw.GenSegment:           {entryGenerateSegmentTag, entryGenerateSegmentWrite},
+	draw.GenSegmentScaled:     {entryGenerateSegmentScaledTag, entryGenerateSegmentScaledWrite},
+	draw.GenSegmentScaledFlat: {entryGenerateSegmentScaledFlatTag, entryGenerateSegmentScaledFlatWrite},
+}
+
 // gpuStoreVDP1Pages is the slots of a region's VDP1 page store. A
 // region takes a line's pages only while it can still hold a whole
 // memory, so a take never overflows: a region that cannot is
@@ -103,16 +133,16 @@ const (
 const gpuOpSize = unsafe.Sizeof(draw.DrawOp{})
 
 // gpuVDP1Line is one line record of a region: the VDP1 page slots
-// taken at it, the op slots of each size class taken at it, the
-// physical frame buffer those ops draw into, and, for the record an
-// erase op is, the erase's slot in the large arrays (-1 otherwise).
+// taken at it, the op slots of each class taken at it, the physical
+// frame buffer those ops draw into, and, for the record an erase op
+// is, the erase's slot in the erase array (-1 otherwise).
 // The pages and the chunks of its ops are gathered as the ops are put,
 // so the encode never reads the op arrays, which the CPU writes and
 // the device reads.
 type gpuVDP1Line struct {
 	vram   [2]int
 	fb     [2][2]int // the slots of the CPU frame buffer writes taken at the line, by physical buffer
-	ops    [2][2]int
+	ops    [gpuOpClasses][2]int
 	erase  int
 	buffer uint32
 	frags  uint32 // the fragments the record's destination-reading ops can append, at most the capacity
@@ -121,9 +151,9 @@ type gpuVDP1Line struct {
 	// buffer's native width and pixel size as the take found them,
 	// and the half's layout (VDP2.pageCopyParams).
 	fbCopy [2]draw.PageCopyParams
-	band   gpuPageSet   // the VDP1 pages of the VRAM band taken at the line
-	pages  gpuPageSet   // the pages the record's ops read (addOpPages)
-	chunks [2]gpuChunks // by class, the chunks of the record's ops, an erase record's in the large class
+	band   gpuPageSet              // the VDP1 pages of the VRAM band taken at the line
+	pages  gpuPageSet              // the pages the record's ops read (addOpPages)
+	chunks [gpuOpClasses]gpuChunks // by class, the chunks of the record's ops
 	// side is set when the record's ops are drawn with side samples
 	// (mesh transparency), which every op taken after the activation is
 	// and none before, and meshStamps when one of them is a mesh
@@ -166,9 +196,14 @@ func (c *gpuChunks) union(o gpuChunks) {
 	c.sum = min(c.sum+o.sum, math.MaxInt32)
 }
 
-// hasOps reports whether the record holds ops of either class.
+// hasOps reports whether the record holds ops of any class.
 func (r *gpuVDP1Line) hasOps() bool {
-	return r.ops[0][1] > r.ops[0][0] || r.ops[1][1] > r.ops[1][0]
+	for _, o := range r.ops {
+		if o[1] > o[0] {
+			return true
+		}
+	}
+	return false
 }
 
 // addOp gathers into the record the pages and the chunks of op, put in
@@ -245,14 +280,18 @@ func (s *gpuPageSet) addOpPages(op *draw.DrawOp) {
 	s.addRange(draw.OpColorTable(op))
 }
 
-// opClass is the size class whose arrays op goes in: large (1) above
-// gpuVDP1LargeDots dots by lines, small (0) otherwise. An erase,
-// dispatched alone, goes in the large arrays.
+// opClass is the class whose array op goes in: the erase class for an
+// erase, otherwise its kind's (draw.GenerateKind) large class above
+// gpuVDP1LargeDots dots by lines and its small class at or below.
 func opClass(op *draw.DrawOp) int {
-	if op.Kind == draw.OpErase || int64(draw.OpLines(op))*int64(draw.OpDots(op)) > gpuVDP1LargeDots {
-		return 1
+	kind := int(draw.GenerateKind(op))
+	if kind == draw.GenErase {
+		return gpuEraseClass
 	}
-	return 0
+	if int64(draw.OpLines(op))*int64(draw.OpDots(op)) > gpuVDP1LargeDots {
+		return 2*kind + 1
+	}
+	return 2 * kind
 }
 
 // gpuVDP1Round is the round being gathered by the encode: its op
@@ -261,11 +300,11 @@ func opClass(op *draw.DrawOp) int {
 // chunks of its ops.
 type gpuVDP1Round struct {
 	open   bool
-	ops    [2][2]int
+	ops    [gpuOpClasses][2]int
 	buffer uint32
 	pages  gpuPageSet
 	frags  uint32
-	chunks [2]gpuChunks
+	chunks [gpuOpClasses]gpuChunks
 	// side, meshStamps, and resolve are the records' (gpuVDP1Line): a
 	// round holds records of one side, which selects its resolve, and
 	// takes the geometry of its first record, whose index first is the
@@ -282,27 +321,47 @@ type gpuVDP1Round struct {
 	wideResolve      draw.WideResolveParams
 }
 
-// growVDP1 gives region s op arrays of at least ops slots per class
-// and a line record buffer of at least recWords words, releasing the
-// ones it had. The region is idle: its buffers are grown as it is
-// filled or submitted, after the wait on the submission that last
-// read it.
-func (g *gpuRenderer) growVDP1(s *gpuStaging, ops, recWords int) error {
-	if ops > s.opCap {
-		for c := range s.ops {
-			b, err := g.prog.Device.NewBuffer(ops*int(gpuOpSize), hostgpu.BufferUpload)
-			if err != nil {
-				return err
-			}
-			if old := s.ops[c]; old != nil {
-				copy(b.Bytes(), old.Bytes())
-				g.releaseBuffer(old)
-			}
-			s.ops[c] = b
-			g.all = append(g.all, b)
-		}
-		s.opCap = ops
+// growOps gives region s an op array for class with twice the slots it
+// had, gpuOpArrayStart for the class's first, keeping the ops put and
+// releasing the old array. The region is idle: its buffers are grown
+// as it is filled, after the wait on the submission that last read
+// it.
+func (g *gpuRenderer) growOps(s *gpuStaging, class int) error {
+	ops := max(2*s.opCap[class], gpuOpArrayStart)
+	b, err := g.prog.Device.NewBuffer(ops*int(gpuOpSize), hostgpu.BufferUpload)
+	if err != nil {
+		return err
 	}
+	if old := s.ops[class]; old != nil {
+		copy(b.Bytes(), old.Bytes())
+		g.releaseBuffer(old)
+	}
+	s.ops[class] = b
+	s.opCap[class] = ops
+	g.all = append(g.all, b)
+	return nil
+}
+
+// drawsClass reports whether the renderer's ops fall in class, whose
+// arrays it allocates when it opens so a frame does not: the erase and
+// sprite classes, and the connecting-line and segment classes of the
+// renderer's scale, the scaled kinds when its ops are scaled
+// (draw.GenerateKind).
+func (g *gpuRenderer) drawsClass(class int) bool {
+	switch class / 2 {
+	case draw.GenQuad, draw.GenSegment:
+		return g.shift == 0
+	case draw.GenQuadScaled, draw.GenQuadScaledFlat, draw.GenSegmentScaled, draw.GenSegmentScaledFlat:
+		return g.shift != 0
+	}
+	return true
+}
+
+// growRecords gives region s a line record buffer of at least recWords
+// words, releasing the one it had. The region is idle: its buffers are
+// grown as it is filled or submitted, after the wait on the submission
+// that last read it.
+func (g *gpuRenderer) growRecords(s *gpuStaging, recWords int) error {
 	if recWords > s.recWords {
 		b, err := g.prog.Device.NewBuffer(recWords*4, hostgpu.BufferUpload)
 		if err != nil {
@@ -354,7 +413,7 @@ func (g *gpuRenderer) takeVDP1(all bool) {
 	}
 	take := v2.beginOps(v, g.enhanced, all)
 	if take.end > v.opsTaken && len(v.lineRecords) > s.recWords {
-		if err := g.growVDP1(s, s.opCap, len(v.lineRecords)); err != nil {
+		if err := g.growRecords(s, len(v.lineRecords)); err != nil {
 			g.failure = err
 			return
 		}
@@ -817,12 +876,13 @@ func (g *gpuRenderer) pushVDP1Line(s *gpuStaging, rec *gpuVDP1Line) {
 
 // putOp writes op into the region's array of its class, once, the
 // pass being the dispatch's (dispatchGenerate), and returns its
-// slot. An array with no slot free is grown first; when that fails
-// the failure is recorded, nothing is written, and the slot is -1.
+// slot. An array with no slot free, or none yet, is grown first
+// (growOps); when that fails the failure is recorded, nothing is
+// written, and the slot is -1.
 func (g *gpuRenderer) putOp(s *gpuStaging, op *draw.DrawOp, class int) int {
 	slot := s.opSlots[class]
-	if slot == s.opCap {
-		if err := g.growVDP1(s, 2*s.opCap, s.recWords); err != nil {
+	if slot == s.opCap[class] {
+		if err := g.growOps(s, class); err != nil {
 			g.failure = err
 			return -1
 		}
@@ -891,7 +951,7 @@ func (g *gpuRenderer) encodeVDP1(cmds hostgpu.Commands, s *gpuStaging) {
 		r := &s.lines[i]
 		if r.erase >= 0 {
 			g.flushVDP1(cmds, s, &round)
-			g.dispatchGenerate(cmds, s, 1, 1, r.erase, r.erase+1, r.buffer, r.chunks[1])
+			g.dispatchGenerate(cmds, s, gpuEraseClass, 1, r.erase, r.erase+1, r.buffer, r.chunks[gpuEraseClass])
 			// The counts advance in the same stage as the erase: the
 			// erase writes the pair alone and the advance the counts
 			// alone, and the barrier orders both before the next round.
@@ -977,8 +1037,9 @@ func (g *gpuRenderer) flushVDP1(cmds hostgpu.Commands, s *gpuStaging, round *gpu
 		cmds.Barrier()
 	}
 	for pass := 0; pass < 2; pass++ {
-		g.dispatchGenerate(cmds, s, 0, pass, round.ops[0][0], round.ops[0][1], round.buffer, round.chunks[0])
-		g.dispatchGenerate(cmds, s, 1, pass, round.ops[1][0], round.ops[1][1], round.buffer, round.chunks[1])
+		for c := range round.ops {
+			g.dispatchGenerate(cmds, s, c, pass, round.ops[c][0], round.ops[c][1], round.buffer, round.chunks[c])
+		}
 		cmds.Barrier()
 	}
 	if round.meshStamps {
@@ -1007,9 +1068,19 @@ func (g *gpuRenderer) flushVDP1(cmds hostgpu.Commands, s *gpuStaging, round *gpu
 	round.open = false
 }
 
+// generateEntry is the entry point that draws class's ops in the pass,
+// the tag pass (0) or the write pass (1) of the class's kind
+// (gpuGenerateEntries), or the erase entry for the erase class in
+// either.
+func generateEntry(class, pass int) int {
+	if class == gpuEraseClass {
+		return entryGenerateErase
+	}
+	return gpuGenerateEntries[class/2][pass]
+}
+
 // dispatchGenerate draws the ops at slots [from, to) of the class's
-// array into the frame buffer in the pass, the tag pass (0) or the
-// write pass (1) being the entry point dispatched, a group of
+// array into the frame buffer in the pass (generateEntry), a group of
 // threads across per op, the op as the group's params row. chunks is
 // the ops' chunks, from which and the op count the device sizes the
 // group (GroupThreads).
@@ -1024,10 +1095,7 @@ func (g *gpuRenderer) dispatchGenerate(cmds hostgpu.Commands, s *gpuStaging, cla
 		ParamsOffset: uint32(from) * uint32(gpuOpSize),
 		ParamsStride: uint32(gpuOpSize),
 	}
-	entry := entryGenerateTag
-	if pass == 1 {
-		entry = entryGenerateWrite
-	}
+	entry := generateEntry(class, pass)
 	colors, tags, counts, frags := g.wideBind(buffer)
 	g.dispatch(cmds, entry, g.bind(g.vdp1VRAM, g.vdp1FB[buffer&1], g.stamps, g.heads, g.pool, s.rec, colors, tags, counts, frags, s.ops[class]), rec, [2]int{threads, to - from})
 }

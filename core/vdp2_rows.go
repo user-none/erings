@@ -43,8 +43,21 @@ const (
 	entryCheckerNBGBitmap
 	entryCheckerRBGCell
 	entryCheckerRBGBitmap
-	entryGenerateTag
-	entryGenerateWrite
+	entryGenerateSpriteTag
+	entryGenerateSpriteWrite
+	entryGenerateQuadTag
+	entryGenerateQuadWrite
+	entryGenerateQuadScaledTag
+	entryGenerateQuadScaledWrite
+	entryGenerateQuadScaledFlatTag
+	entryGenerateQuadScaledFlatWrite
+	entryGenerateSegmentTag
+	entryGenerateSegmentWrite
+	entryGenerateSegmentScaledTag
+	entryGenerateSegmentScaledWrite
+	entryGenerateSegmentScaledFlatTag
+	entryGenerateSegmentScaledFlatWrite
+	entryGenerateErase
 	entryClearStamps
 	entryClearLists
 	entryResolve
@@ -88,8 +101,6 @@ var entryNames = [entryCount]string{
 	entryCheckerNBGBitmap: "CheckerNBGBitmap",
 	entryCheckerRBGCell:   "CheckerRBGCell",
 	entryCheckerRBGBitmap: "CheckerRBGBitmap",
-	entryGenerateTag:      "GenerateTag",
-	entryGenerateWrite:    "GenerateWrite",
 	entryClearStamps:      "ClearStamps",
 	entryClearLists:       "ClearLists",
 	entryResolve:          "Resolve",
@@ -99,6 +110,22 @@ var entryNames = [entryCount]string{
 
 	entryAdvanceEraseCounts: "AdvanceEraseCounts",
 	entryResolveWide:        "ResolveWide",
+
+	entryGenerateSpriteTag:              "GenerateSpriteTag",
+	entryGenerateSpriteWrite:            "GenerateSpriteWrite",
+	entryGenerateQuadTag:                "GenerateQuadTag",
+	entryGenerateQuadWrite:              "GenerateQuadWrite",
+	entryGenerateQuadScaledTag:          "GenerateQuadScaledTag",
+	entryGenerateQuadScaledWrite:        "GenerateQuadScaledWrite",
+	entryGenerateQuadScaledFlatTag:      "GenerateQuadScaledFlatTag",
+	entryGenerateQuadScaledFlatWrite:    "GenerateQuadScaledFlatWrite",
+	entryGenerateSegmentTag:             "GenerateSegmentTag",
+	entryGenerateSegmentWrite:           "GenerateSegmentWrite",
+	entryGenerateSegmentScaledTag:       "GenerateSegmentScaledTag",
+	entryGenerateSegmentScaledWrite:     "GenerateSegmentScaledWrite",
+	entryGenerateSegmentScaledFlatTag:   "GenerateSegmentScaledFlatTag",
+	entryGenerateSegmentScaledFlatWrite: "GenerateSegmentScaledFlatWrite",
+	entryGenerateErase:                  "GenerateErase",
 }
 
 // layerCount is the layer buffers a chain's spans write and the

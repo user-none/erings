@@ -790,9 +790,11 @@ func TestEmitComputePackages(t *testing.T) {
 	if composite.Layout != (Layout{Buffers: 16, Constants: FixedWords + Lengths(mod), Lengths: true, Dynamic: 0b111100111111111, Workgroup: [2]int{8, 8}}) || !strings.Contains(composite.Source, "void main(uint3 dtid : SV_DispatchThreadID) { // CompositeSpan") {
 		t.Errorf("composite shell %+v", composite.Layout)
 	}
-	tag := byName["GenerateTag"]
-	if !tag.Layout.Group || !tag.Layout.Lengths || !strings.Contains(tag.Source, "rt_atomic_max(") {
-		t.Errorf("generate shell %+v or the atomic max helper call missing", tag.Layout)
+	for _, name := range []string{"GenerateSpriteTag", "GenerateQuadTag", "GenerateQuadScaledTag", "GenerateQuadScaledFlatTag", "GenerateSegmentTag", "GenerateSegmentScaledTag", "GenerateSegmentScaledFlatTag"} {
+		tag := byName[name]
+		if !tag.Layout.Group || !tag.Layout.Lengths || !strings.Contains(tag.Source, "rt_atomic_max(") {
+			t.Errorf("%s shell %+v or the atomic max helper call missing", name, tag.Layout)
+		}
 	}
 }
 

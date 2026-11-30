@@ -273,47 +273,194 @@ func OpChunks(op *DrawOp) uint32 {
 	return uint32(lines) * uint32(perLine)
 }
 
-// GenerateTag is the tag pass of Generate, the device's draw of one
-// entry of a batch, a group entry point with the entry as the
-// group's params row: the group's
-// threads take the chunks of the entry's lines [LineFrom, LineTo) by
-// stride, the first line from LineStart and the last to LineEnd,
-// each entering its line at its chunk's first step through the
-// walk's own setup functions and running the walk's span over the
-// chunk, with no order between the threads. The pass is the entry
-// point dispatched, GenerateTag or GenerateWrite, and says what the
-// span's pixel write does with a dot, through the pixel params of the
-// thread's copy of the entry: the tag pass raises the pixel's order
-// stamp to the line's key and the write pass stores the dot whose
-// key the stamp holds. A textured line
-// ends where the walk's record says the end code rule ended it: a
-// thread entering a line part way has not read the end codes before
-// its chunk, and within the recorded range a fresh count never ends
-// the line, since the record already cut it at the second end code.
-// An entry's last line bounded by LineEnd is the same case: the walk
-// had not ended that line when the entry closed. At scale a sprite
-// row's end comes from its native row's record through ScaledRowEnd,
-// and the entry's bounds, scaled, apply to every sub-row of the
-// native rows they bound. A connecting line's or a segment's entry
-// keeps its native bounds, and a sub-dot draws when the native line
-// and step whose block holds it (quad.go) lie within them and, on a
-// textured line, at or before the native line's record.
-func GenerateTag(b *Buffers, entry *DrawOp, t, n, g uint32) {
-	generate(b, entry, PassTag, t, n)
+// The generate entry points are the device's draw of one entry of a
+// batch, a tag and a write entry for each kind of op (GenerateKind)
+// and one for an erase. Each is a group entry point with the entry as
+// the group's params row, the entry's kind being the one the entry
+// point draws, and holds only its kind's walk, so each emitted shader
+// holds one form's code. The group's threads take the chunks of the
+// entry's lines [LineFrom, LineTo) by stride, the first line from
+// LineStart and the last to LineEnd, each entering its line at its
+// chunk's first step through the walk's own setup functions and
+// running the walk's span over the chunk, with no order between the
+// threads. The pass is the entry point dispatched, tag or write, and
+// says what the span's pixel write does with a dot, through the pixel
+// params of the thread's copy of the entry: the tag pass raises the
+// pixel's order stamp to the line's key and the write pass stores the
+// dot whose key the stamp holds. A textured line ends where the walk's
+// record says the end code rule ended it: a thread entering a line
+// part way has not read the end codes before its chunk, and within the
+// recorded range a fresh count never ends the line, since the record
+// already cut it at the second end code. An entry's last line bounded
+// by LineEnd is the same case: the walk had not ended that line when
+// the entry closed.
+//
+// The kinds: a sprite (normal or scaled, at any scale); a
+// connecting-line form (distorted sprite or polygon) at native scale,
+// and at scale with its lines stepped (squareStepChunk) or flat
+// (squareFlatChunk); a segment form (polyline or line) at native scale,
+// and at scale stepped or flat; and an erase.
+const (
+	GenSprite = iota
+	GenQuad
+	GenQuadScaled
+	GenQuadScaledFlat
+	GenSegment
+	GenSegmentScaled
+	GenSegmentScaledFlat
+	GenErase
+)
+
+// GenerateKind is the kind of op's work, which names the entry points
+// that draw it: an erase, a sprite, or a connecting-line or segment
+// form, the last two at scale when the op's scale shift is set, where
+// they draw by native blocks (quad.go), flat when every dot of a line
+// carries one color (squareFlat).
+func GenerateKind(op *DrawOp) uint32 {
+	switch OpForm(op) {
+	case OpErase:
+		return GenErase
+	case OpNormalSprite, OpScaledSprite:
+		return GenSprite
+	case OpDistortedSprite, OpPolygon:
+		if op.Pixel.ScaleShift == 0 {
+			return GenQuad
+		}
+		if squareFlat(op) {
+			return GenQuadScaledFlat
+		}
+		return GenQuadScaled
+	}
+	if op.Pixel.ScaleShift == 0 {
+		return GenSegment
+	}
+	if squareFlat(op) {
+		return GenSegmentScaledFlat
+	}
+	return GenSegmentScaled
 }
 
-// GenerateWrite is the write pass of Generate.
-func GenerateWrite(b *Buffers, entry *DrawOp, t, n, g uint32) {
-	generate(b, entry, PassWrite, t, n)
+// GenerateSpriteTag is the tag pass of a sprite's draw. At scale a
+// sprite row's end comes from its native row's record through
+// ScaledRowEnd, and the entry's bounds, scaled, apply to every sub-row
+// of the native rows they bound.
+func GenerateSpriteTag(b *Buffers, entry *DrawOp, t, n, g uint32) {
+	generateSprite(b, entry, PassTag, t, n)
+}
+
+// GenerateSpriteWrite is the write pass of a sprite's draw.
+func GenerateSpriteWrite(b *Buffers, entry *DrawOp, t, n, g uint32) {
+	generateSprite(b, entry, PassWrite, t, n)
+}
+
+// GenerateQuadTag is the tag pass of a connecting-line form's draw at
+// native scale.
+func GenerateQuadTag(b *Buffers, entry *DrawOp, t, n, g uint32) {
+	generateQuad(b, entry, PassTag, t, n)
+}
+
+// GenerateQuadWrite is the write pass of a connecting-line form's
+// draw at native scale.
+func GenerateQuadWrite(b *Buffers, entry *DrawOp, t, n, g uint32) {
+	generateQuad(b, entry, PassWrite, t, n)
+}
+
+// GenerateQuadScaledTag is the tag pass of a connecting-line form's
+// draw at scale with its lines stepped. An entry at scale keeps its
+// native bounds, and a sub-dot draws when the native line and step
+// whose block holds it (quad.go) lie within them and, on a textured
+// line, at or before the native line's record; the same holds for the
+// other scaled connecting-line and segment entries.
+func GenerateQuadScaledTag(b *Buffers, entry *DrawOp, t, n, g uint32) {
+	generateQuadScaled(b, entry, PassTag, t, n)
+}
+
+// GenerateQuadScaledWrite is the write pass of a connecting-line
+// form's draw at scale with its lines stepped.
+func GenerateQuadScaledWrite(b *Buffers, entry *DrawOp, t, n, g uint32) {
+	generateQuadScaled(b, entry, PassWrite, t, n)
+}
+
+// GenerateQuadScaledFlatTag is the tag pass of a flat connecting-line
+// form's draw at scale.
+func GenerateQuadScaledFlatTag(b *Buffers, entry *DrawOp, t, n, g uint32) {
+	generateQuadScaledFlat(b, entry, PassTag, t, n)
+}
+
+// GenerateQuadScaledFlatWrite is the write pass of a flat
+// connecting-line form's draw at scale.
+func GenerateQuadScaledFlatWrite(b *Buffers, entry *DrawOp, t, n, g uint32) {
+	generateQuadScaledFlat(b, entry, PassWrite, t, n)
+}
+
+// GenerateSegmentTag is the tag pass of a segment form's draw at
+// native scale.
+func GenerateSegmentTag(b *Buffers, entry *DrawOp, t, n, g uint32) {
+	generateSegment(b, entry, PassTag, t, n)
+}
+
+// GenerateSegmentWrite is the write pass of a segment form's draw at
+// native scale.
+func GenerateSegmentWrite(b *Buffers, entry *DrawOp, t, n, g uint32) {
+	generateSegment(b, entry, PassWrite, t, n)
+}
+
+// GenerateSegmentScaledTag is the tag pass of a segment form's draw
+// at scale with its legs stepped.
+func GenerateSegmentScaledTag(b *Buffers, entry *DrawOp, t, n, g uint32) {
+	generateSegmentScaled(b, entry, PassTag, t, n)
+}
+
+// GenerateSegmentScaledWrite is the write pass of a segment form's
+// draw at scale with its legs stepped.
+func GenerateSegmentScaledWrite(b *Buffers, entry *DrawOp, t, n, g uint32) {
+	generateSegmentScaled(b, entry, PassWrite, t, n)
+}
+
+// GenerateSegmentScaledFlatTag is the tag pass of a flat segment
+// form's draw at scale.
+func GenerateSegmentScaledFlatTag(b *Buffers, entry *DrawOp, t, n, g uint32) {
+	generateSegmentScaledFlat(b, entry, PassTag, t, n)
+}
+
+// GenerateSegmentScaledFlatWrite is the write pass of a flat segment
+// form's draw at scale.
+func GenerateSegmentScaledFlatWrite(b *Buffers, entry *DrawOp, t, n, g uint32) {
+	generateSegmentScaledFlat(b, entry, PassWrite, t, n)
+}
+
+// GenerateErase draws an erase, dispatched on its own between the
+// rounds of keyed ops it separates: its rows share no pixel, so the
+// threads take them by stride and store directly, in no pass.
+func GenerateErase(b *Buffers, entry *DrawOp, t, n, g uint32) {
+	generateErase(b, entry, t, n)
 }
 
 // Generate draws the entry's chunks in the store pass, the pass the
 // walk draws in, reading no round state: thread t of n takes its
-// chunks by stride. Run as thread 0 of 1 it draws the entry's lines
-// and steps in order, the walk's own order, so a schedule that draws
+// chunks by stride, through the body of the entry's kind
+// (GenerateKind). Run as thread 0 of 1 it draws the entry's lines and
+// steps in order, the walk's own order, so a schedule that draws
 // entries one at a time in the list's order needs no rounds.
 func Generate(b *Buffers, entry *DrawOp, t, n uint32) {
-	generate(b, entry, PassStore, t, n)
+	switch GenerateKind(entry) {
+	case GenErase:
+		generateErase(b, entry, t, n)
+	case GenSprite:
+		generateSprite(b, entry, PassStore, t, n)
+	case GenQuad:
+		generateQuad(b, entry, PassStore, t, n)
+	case GenQuadScaled:
+		generateQuadScaled(b, entry, PassStore, t, n)
+	case GenQuadScaledFlat:
+		generateQuadScaledFlat(b, entry, PassStore, t, n)
+	case GenSegment:
+		generateSegment(b, entry, PassStore, t, n)
+	case GenSegmentScaled:
+		generateSegmentScaled(b, entry, PassStore, t, n)
+	case GenSegmentScaledFlat:
+		generateSegmentScaledFlat(b, entry, PassStore, t, n)
+	}
 }
 
 // entryLineEnd is the end the entry sets on its line boundLine, in
@@ -327,167 +474,330 @@ func entryLineEnd(op *DrawOp, boundLine, lastLine int32) int32 {
 	return -1
 }
 
-// generate is the body of the passes: thread t of n draws its chunks
-// of the entry in the pass, with the route its dots take (pixelRoute).
-func generate(b *Buffers, entry *DrawOp, pass, t, n uint32) {
+// genEntry is a thread's copy of an entry being drawn, with the pass
+// and the route its dots take (pixelRoute), and the chunks it splits
+// into: the entry's lines, the chunks per line, and the bounds. A
+// sprite's bounds are scaled with it, and at scale a sprite row is a
+// sub-row of native row row >> ScaleShift. A connecting line's or a
+// segment's at scale stay native (genBlocks), counting whole blocks
+// (native dots): the lines drawn are the native lines' sub-lines, line
+// l in the block of native line l >> ScaleShift, while a segment
+// form's lines are its legs, which do not multiply. FirstLine and
+// LastLine are the entry's first and last lines in the bounds' units,
+// and the chunks [0, Total) run over lines [LineFrom, LineTo).
+type genEntry struct {
+	Op         DrawOp
+	Form       uint32
+	Lines      int32
+	PerLine    int32
+	BoundLines int32
+	BoundShift uint32
+	LineShift  uint32
+	FirstLine  int32
+	LastLine   int32
+	LineFrom   uint32
+	LineTo     uint32
+	Total      uint32
+}
+
+// genChunk is chunk c of an entry: its line and first step, the line's
+// draw order key, the line's native line in the bounds' units, and the
+// entry's bounds on that line, its start step and its end (entryLineEnd).
+type genChunk struct {
+	Line      int32
+	J0        int32
+	Key       uint32
+	BoundLine int32
+	Start     int32
+	End       int32
+}
+
+// genBlocks is the entry at native scale, which a connecting-line or
+// segment form at scale is bounded and drawn by.
+type genBlocks struct {
+	Native DrawOp
+}
+
+// beginGenerate sets e up as the entry drawn in the pass, its bounds
+// its own, and reports whether it holds a chunk (genSetup, genBounds).
+func beginGenerate(e *genEntry, entry *DrawOp, pass uint32) bool {
+	if !genSetup(e, entry, pass) {
+		return false
+	}
+	return genBounds(e)
+}
+
+// beginGenerateBlocks sets e up as the entry drawn in the pass by
+// native blocks, the scaled connecting-line and segment kinds, with bk
+// the entry at native scale, and reports whether it holds a chunk. The
+// bounds count native lines and steps, and a connecting-line form's
+// lines are the native lines' sub-lines.
+func beginGenerateBlocks(e *genEntry, bk *genBlocks, entry *DrawOp, pass uint32) bool {
+	if !genSetup(e, entry, pass) {
+		return false
+	}
+	bk.Native = nativeOp(&e.Op)
+	e.BoundShift = 0
+	if e.Form == OpDistortedSprite || e.Form == OpPolygon {
+		e.BoundLines = OpLines(&bk.Native)
+		e.LineShift = e.Op.Pixel.ScaleShift
+	}
+	return genBounds(e)
+}
+
+// genSetup copies the entry into e for the pass, with its lines, form,
+// and chunks per line, its bounds its own lines, and reports whether
+// it can hold a chunk. An op whose dots cannot land, wholly outside
+// the system clip, holds none: at scale a part off the screen by a
+// margin can still hold millions of sub-dots.
+func genSetup(e *genEntry, entry *DrawOp, pass uint32) bool {
+	e.Op = *entry
+	e.Op.Pixel.Pass = pass
+	e.Op.Pixel.Route = pixelRoute(&e.Op.Pixel)
+	e.Lines = OpLines(&e.Op)
+	if e.Lines == 0 {
+		return false
+	}
+	if _, _, _, _, ok := OpBox(&e.Op); !ok {
+		return false
+	}
+	e.Form = OpForm(&e.Op)
+	e.PerLine = (OpDots(&e.Op) + GenChunk - 1) / GenChunk
+	if e.PerLine <= 0 {
+		return false
+	}
+	e.BoundLines = e.Lines
+	e.BoundShift, e.LineShift = e.Op.Pixel.ScaleShift, 0
+	return true
+}
+
+// genBounds sets e's lines and chunks from its bounds, LineFrom and
+// LineTo in the bounds' units, and reports whether it holds a chunk.
+func genBounds(e *genEntry) bool {
+	from := e.Op.LineFrom
+	to := e.Op.LineTo
+	if to == 0 || to > uint32(e.BoundLines) {
+		to = uint32(e.BoundLines)
+	}
+	if from >= to {
+		return false
+	}
+	e.FirstLine = int32(from) >> e.BoundShift
+	e.LastLine = (int32(to) - 1) >> e.BoundShift
+	e.LineFrom = from << e.LineShift
+	e.LineTo = min(to<<e.LineShift, uint32(e.Lines))
+	e.Total = (e.LineTo - e.LineFrom) * uint32(e.PerLine)
+	return true
+}
+
+// chunkAt sets ch to chunk c of the entry. The line's native line in
+// the bounds' units is the line itself, a sprite sub-row's native row,
+// or the native line whose block holds a connecting sub-line. The
+// first line starts at LineStart, and the last ends at LineEnd when
+// set (entryLineEnd), so that line's record is not final and is not
+// read.
+func chunkAt(e *genEntry, c uint32, ch *genChunk) {
+	ch.Line = int32(e.LineFrom + c/uint32(e.PerLine))
+	ch.J0 = int32(c%uint32(e.PerLine)) * GenChunk
+	ch.Key = LineKey(e.Op.Seq, ch.Line)
+	ch.BoundLine = ch.Line >> e.BoundShift
+	if e.LineShift != 0 {
+		ch.BoundLine = min(ch.Line>>e.LineShift, e.BoundLines-1)
+	}
+	ch.Start = 0
+	if ch.BoundLine == e.FirstLine {
+		ch.Start = int32(e.Op.LineStart)
+	}
+	ch.End = entryLineEnd(&e.Op, ch.BoundLine, e.LastLine)
+}
+
+// generateErase is the body of an erase's draw: thread t of n stores
+// the entry's rows by stride.
+func generateErase(b *Buffers, entry *DrawOp, t, n uint32) {
 	op := *entry
-	op.Pixel.Pass = pass
-	op.Pixel.Route = pixelRoute(&op.Pixel)
 	lines := OpLines(&op)
 	if lines == 0 {
 		return
 	}
-	// An op whose dots cannot land, wholly outside the system clip,
-	// is not walked: at scale a part off the screen by a margin can
-	// still hold millions of sub-dots.
 	if _, _, _, _, ok := OpBox(&op); !ok {
 		return
 	}
-	form := OpForm(&op)
-	if form == OpErase {
-		// An erase is dispatched on its own, between the rounds of
-		// keyed ops it separates: its rows share no pixel, so the
-		// threads take them by stride and store directly.
-		for r := int32(t); r < lines; r += int32(n) {
-			EraseRows(b.FB, &op, r, r+1)
-		}
+	for r := int32(t); r < lines; r += int32(n) {
+		EraseRows(b.FB, &op, r, r+1)
+	}
+}
+
+// generateSprite is the body of a sprite's draw in the pass: thread t
+// of n draws its chunks of the entry's rows.
+func generateSprite(b *Buffers, entry *DrawOp, pass, t, n uint32) {
+	var e genEntry
+	if !beginGenerate(&e, entry, pass) {
 		return
 	}
-	perLine := (OpDots(&op) + GenChunk - 1) / GenChunk
-	if perLine <= 0 {
+	for c := t; c < e.Total; c += n {
+		var ch genChunk
+		chunkAt(&e, c, &ch)
+		var st SpriteRow
+		BeginSpriteRow(&e.Op, &st, ch.Line)
+		if ch.End >= 0 {
+			st.End = min(ch.End, st.End)
+		} else {
+			st.End = min(RecordedLineEnd(b.Records, &e.Op, ch.Line), st.End)
+		}
+		st.Key = ch.Key
+		st.X = max(ch.J0, ch.Start)
+		x1 := min(ch.J0+GenChunk, st.End)
+		if st.X < x1 {
+			SpriteRowSpan(b, &e.Op, &st, ch.Line, x1, UnboundedCycles, 1)
+		}
+	}
+}
+
+// generateQuad is the body of a connecting-line form's draw at native
+// scale in the pass: thread t of n draws its chunks of the entry's
+// connecting lines.
+func generateQuad(b *Buffers, entry *DrawOp, pass, t, n uint32) {
+	var e genEntry
+	if !beginGenerate(&e, entry, pass) {
 		return
 	}
-	// The entry's bounds. A sprite's are scaled with it, and at scale
-	// a sprite row is a sub-row of native row row >> ScaleShift. A
-	// connecting line's or a segment's stay native, counting whole
-	// blocks (native dots): at scale the lines drawn are the native
-	// lines' sub-lines, line l in the block of native line l >>
-	// ScaleShift, while a segment form's lines are its legs, which do
-	// not multiply.
-	shift := op.Pixel.ScaleShift
-	blockBounds := shift != 0 && form != OpNormalSprite && form != OpScaledSprite
-	var native DrawOp
-	boundLines := lines
-	boundShift, lineShift := shift, uint32(0)
-	if blockBounds {
-		native = nativeOp(&op)
-		boundShift = 0
-		if form == OpDistortedSprite || form == OpPolygon {
-			boundLines = OpLines(&native)
-			lineShift = shift
+	for c := t; c < e.Total; c += n {
+		var ch genChunk
+		chunkAt(&e, c, &ch)
+		var st QuadLine
+		BeginQuadLine(&e.Op, &st, ch.Line)
+		if ch.End >= 0 {
+			st.JEnd = min(ch.End-1, st.JEnd)
+		} else if RecordStride(&e.Op) != 0 {
+			st.JEnd = min(RecordedLineEnd(b.Records, &e.Op, ch.Line)-1, st.JEnd)
+		}
+		st.Key = ch.Key
+		st.J = max(st.J, ch.J0, ch.Start)
+		j1 := min(ch.J0+GenChunk, st.JEnd+1)
+		if st.J < j1 {
+			QuadLineSpan(b, &e.Op, &st, j1, UnboundedCycles, 1)
 		}
 	}
-	from := op.LineFrom
-	to := op.LineTo
-	if to == 0 || to > uint32(boundLines) {
-		to = uint32(boundLines)
-	}
-	if from >= to {
+}
+
+// generateSegment is the body of a segment form's draw at native
+// scale in the pass: thread t of n draws its chunks of the entry's
+// legs.
+func generateSegment(b *Buffers, entry *DrawOp, pass, t, n uint32) {
+	var e genEntry
+	if !beginGenerate(&e, entry, pass) {
 		return
 	}
-	firstLine := int32(from) >> boundShift
-	lastLine := (int32(to) - 1) >> boundShift
-	lineFrom := from << lineShift
-	lineTo := min(to<<lineShift, uint32(lines))
-	total := (lineTo - lineFrom) * uint32(perLine)
-	for c := t; c < total; c += n {
-		line := int32(lineFrom + c/uint32(perLine))
-		j0 := int32(c%uint32(perLine)) * GenChunk
-		key := LineKey(op.Seq, line)
-		// The line's native line in the bounds' units: the line
-		// itself, a sprite sub-row's native row, or the native line
-		// whose block holds a connecting sub-line.
-		boundLine := line >> boundShift
-		if lineShift != 0 {
-			boundLine = min(line>>lineShift, boundLines-1)
+	for c := t; c < e.Total; c += n {
+		var ch genChunk
+		chunkAt(&e, c, &ch)
+		var st Segment
+		x1, y1, x2, y2, gStart, gEnd := e.Op.X[0], e.Op.Y[0], e.Op.X[1], e.Op.Y[1], e.Op.Gouraud[0], e.Op.Gouraud[1]
+		if e.Op.Kind == OpPolyline {
+			x1, y1, x2, y2, gStart, gEnd = PolylineLeg(&e.Op, ch.Line)
 		}
-		// The entry's bounds within its first and last lines: the
-		// first line starts at LineStart, and the last ends at
-		// LineEnd when set (entryLineEnd), so that line's record is
-		// not final and is not read.
-		start := int32(0)
-		if boundLine == firstLine {
-			start = int32(op.LineStart)
+		BeginSegment(&st, x1, y1, x2, y2, gStart, gEnd)
+		st.Key = ch.Key
+		st.I = max(ch.J0, ch.Start)
+		i1 := min(ch.J0+GenChunk, st.IMax+1)
+		if ch.End >= 0 {
+			i1 = min(i1, ch.End)
 		}
-		end := entryLineEnd(&op, boundLine, lastLine)
-		if blockBounds {
-			// A connecting line's or a segment's line at scale. Each
-			// form sets up its line, and the chunk is drawn from one
-			// call of the flat or the stepped form, so the emitted
-			// shader holds one copy of each.
-			var l squareLine
-			var next squareGeom
-			cut := false
-			flat := op.Pixel.CC < 4
-			if form == OpPolyline || form == OpLine {
-				squareSegment(&l, &op, &native, form, line, start, end)
-			} else {
-				// The line, and the line after it, bounded as the
-				// entry bounds it when the entry holds it. A line
-				// past the entry whose record is pending has no
-				// known extent, so the line before it keeps the
-				// sub-dots it may claim, and the entry drawn next
-				// writes them a second time.
-				squareQuadLine(b, &l, &op, &native, form, line, boundLine, start, end)
-				if line+1 < lines {
-					nl := min((line+1)>>lineShift, boundLines-1)
-					squareNextQuad(b, &next, &op, &native, form, line+1, nl, entryLineEnd(&op, nl, lastLine))
-					cut = next.AxisX == l.G.AxisX && (!next.Pending || uint32(line+1) < lineTo)
-				}
-				flat = flat && op.Kind == OpPolygon
-			}
-			if flat {
-				squareFlatChunk(b, &op, &l, key, j0, cut, &next)
-			} else {
-				squareStepChunk(b, &op, &l, key, j0, cut, &next)
-			}
-			continue
+		if st.I < i1 {
+			SegmentSpan(b, &e.Op, &st, i1, UnboundedCycles, 1)
 		}
-		switch form {
-		case OpNormalSprite, OpScaledSprite:
-			var st SpriteRow
-			BeginSpriteRow(&op, &st, line)
-			if end >= 0 {
-				st.End = min(end, st.End)
-			} else {
-				st.End = min(RecordedLineEnd(b.Records, &op, line), st.End)
-			}
-			st.Key = key
-			st.X = max(j0, start)
-			x1 := min(j0+GenChunk, st.End)
-			if st.X < x1 {
-				SpriteRowSpan(b, &op, &st, line, x1, UnboundedCycles, 1)
-			}
-		case OpDistortedSprite, OpPolygon:
-			var st QuadLine
-			BeginQuadLine(&op, &st, line)
-			if end >= 0 {
-				st.JEnd = min(end-1, st.JEnd)
-			} else if RecordStride(&op) != 0 {
-				st.JEnd = min(RecordedLineEnd(b.Records, &op, line)-1, st.JEnd)
-			}
-			st.Key = key
-			st.J = max(st.J, j0, start)
-			j1 := min(j0+GenChunk, st.JEnd+1)
-			if st.J < j1 {
-				QuadLineSpan(b, &op, &st, j1, UnboundedCycles, 1)
-			}
-		case OpPolyline, OpLine:
-			var st Segment
-			x1, y1, x2, y2, gStart, gEnd := op.X[0], op.Y[0], op.X[1], op.Y[1], op.Gouraud[0], op.Gouraud[1]
-			if op.Kind == OpPolyline {
-				x1, y1, x2, y2, gStart, gEnd = PolylineLeg(&op, line)
-			}
-			BeginSegment(&st, x1, y1, x2, y2, gStart, gEnd)
-			st.Key = key
-			st.I = max(j0, start)
-			i1 := min(j0+GenChunk, st.IMax+1)
-			if end >= 0 {
-				i1 = min(i1, end)
-			}
-			if st.I < i1 {
-				SegmentSpan(b, &op, &st, i1, UnboundedCycles, 1)
-			}
-		}
+	}
+}
+
+// quadScaledLine sets l up as the sub-line of chunk ch of a
+// connecting-line form drawn at scale, bk the entry at native scale,
+// and next as the line after it, each bounded as the entry bounds it
+// when the entry holds it, and reports whether l leaves next the
+// sub-dots next claims. A line past the entry whose record is pending
+// has no known extent, so the line before it keeps the sub-dots it may
+// claim, and the entry drawn next writes them a second time.
+func quadScaledLine(b *Buffers, e *genEntry, bk *genBlocks, ch *genChunk, l *squareLine, next *squareGeom) bool {
+	squareQuadLine(b, l, &e.Op, &bk.Native, e.Form, ch.Line, ch.BoundLine, ch.Start, ch.End)
+	if ch.Line+1 >= e.Lines {
+		return false
+	}
+	nl := min((ch.Line+1)>>e.LineShift, e.BoundLines-1)
+	squareNextQuad(b, next, &e.Op, &bk.Native, e.Form, ch.Line+1, nl, entryLineEnd(&e.Op, nl, e.LastLine))
+	return next.AxisX == l.G.AxisX && (!next.Pending || uint32(ch.Line+1) < e.LineTo)
+}
+
+// generateQuadScaled is the body of a connecting-line form's draw at
+// scale with its lines stepped in the pass: thread t of n draws its
+// chunks of the entry's sub-lines by native blocks.
+func generateQuadScaled(b *Buffers, entry *DrawOp, pass, t, n uint32) {
+	var e genEntry
+	var bk genBlocks
+	if !beginGenerateBlocks(&e, &bk, entry, pass) {
+		return
+	}
+	for c := t; c < e.Total; c += n {
+		var ch genChunk
+		chunkAt(&e, c, &ch)
+		var l squareLine
+		var next squareGeom
+		cut := quadScaledLine(b, &e, &bk, &ch, &l, &next)
+		squareStepChunk(b, &e.Op, &l, ch.Key, ch.J0, cut, &next)
+	}
+}
+
+// generateQuadScaledFlat is the body of a flat connecting-line form's
+// draw at scale in the pass: thread t of n draws its chunks of the
+// entry's sub-lines by native blocks.
+func generateQuadScaledFlat(b *Buffers, entry *DrawOp, pass, t, n uint32) {
+	var e genEntry
+	var bk genBlocks
+	if !beginGenerateBlocks(&e, &bk, entry, pass) {
+		return
+	}
+	for c := t; c < e.Total; c += n {
+		var ch genChunk
+		chunkAt(&e, c, &ch)
+		var l squareLine
+		var next squareGeom
+		cut := quadScaledLine(b, &e, &bk, &ch, &l, &next)
+		squareFlatChunk(b, &e.Op, &l, ch.Key, ch.J0, cut, &next)
+	}
+}
+
+// generateSegmentScaled is the body of a segment form's draw at scale
+// with its legs stepped in the pass: thread t of n draws its chunks of
+// the entry's legs by native blocks.
+func generateSegmentScaled(b *Buffers, entry *DrawOp, pass, t, n uint32) {
+	var e genEntry
+	var bk genBlocks
+	if !beginGenerateBlocks(&e, &bk, entry, pass) {
+		return
+	}
+	for c := t; c < e.Total; c += n {
+		var ch genChunk
+		chunkAt(&e, c, &ch)
+		var l squareLine
+		var next squareGeom
+		squareSegment(&l, &e.Op, &bk.Native, e.Form, ch.Line, ch.Start, ch.End)
+		squareStepChunk(b, &e.Op, &l, ch.Key, ch.J0, false, &next)
+	}
+}
+
+// generateSegmentScaledFlat is the body of a flat segment form's draw
+// at scale in the pass: thread t of n draws its chunks of the entry's
+// legs by native blocks.
+func generateSegmentScaledFlat(b *Buffers, entry *DrawOp, pass, t, n uint32) {
+	var e genEntry
+	var bk genBlocks
+	if !beginGenerateBlocks(&e, &bk, entry, pass) {
+		return
+	}
+	for c := t; c < e.Total; c += n {
+		var ch genChunk
+		chunkAt(&e, c, &ch)
+		var l squareLine
+		var next squareGeom
+		squareSegment(&l, &e.Op, &bk.Native, e.Form, ch.Line, ch.Start, ch.End)
+		squareFlatChunk(b, &e.Op, &l, ch.Key, ch.J0, false, &next)
 	}
 }

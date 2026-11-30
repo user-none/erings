@@ -224,8 +224,7 @@ func (d *execDevice) run(c execCall) {
 	roundState := func(i int) *compute.RoundState {
 		return &compute.RoundState{Stamps: words(c.bufs[i]), Heads: words(c.bufs[i+1]), Pool: words(c.bufs[i+2])}
 	}
-	switch d.pipes[c.pipe] {
-	case "GenerateTag", "GenerateWrite":
+	if gen, ok := generateFuncByName(d.pipes[c.pipe]); ok {
 		b := draw.Buffers{
 			VRAM:            (*compute.VDP1VRAM)(execData(c.bufs[0])),
 			FB:              compute.VDP1FB(execData(c.bufs[1])),
@@ -238,10 +237,6 @@ func (d *execDevice) run(c execCall) {
 		}
 		ops := unsafe.Slice((*draw.DrawOp)(unsafe.Pointer(&execData(c.bufs[10])[c.rec.ParamsOffset])), c.rec.BoundY)
 		n := c.rec.BoundX
-		gen := draw.GenerateTag
-		if d.pipes[c.pipe] == "GenerateWrite" {
-			gen = draw.GenerateWrite
-		}
 		for gi := range ops {
 			for t := range n {
 				gen(&b, &ops[gi], t, n, uint32(gi))
@@ -252,6 +247,9 @@ func (d *execDevice) run(c execCall) {
 			d.widths = make(map[uint32]int)
 		}
 		d.widths[n] += len(ops)
+		return
+	}
+	switch d.pipes[c.pipe] {
 	case "ClearStamps":
 		rs := roundState(0)
 		for i := uint32(0); i < c.rec.BoundX; i++ {
@@ -862,7 +860,7 @@ func TestGPUVDP1FrameMatchesWalkDevice(t *testing.T) {
 	}
 }
 
-// TestGPUVDP1SplitOpGrowsRegion fills a region past its initial op
+// TestGPUVDP1SplitOpGrowsRegion fills a class's op array past its first
 // capacity with the pieces of a destination-reading part alone: the
 // large-class parts completing after the frame change, which submits
 // the first region, count to a few slots under the capacity, and the
@@ -876,7 +874,7 @@ func TestGPUVDP1FrameMatchesWalkDevice(t *testing.T) {
 func TestGPUVDP1SplitOpGrowsRegion(t *testing.T) {
 	scene := manualDraw(benchVDP1Scene{name: "split op past the region capacity", build: func() *VDP1 {
 		v, l := benchVDP1()
-		for i := 0; i < vdp1OpCapacity+76; i++ {
+		for i := 0; i < gpuOpArrayStart+76; i++ {
 			l.add(benchCmd{ctrl: 0x0004, pmod: 0x0800, colr: 0x83E0, xa: -3000, ya: -10, xb: -951, yb: -10, xc: -951, yc: -9, xd: -3000, yd: -9})
 		}
 		l.add(benchCmd{ctrl: 0x0004, pmod: 0x0803, colr: 0x83E0, xa: -375, ya: -4095, xb: 0, yb: -4095, xc: 0, yc: 0, xd: -375, yd: 0})
@@ -899,7 +897,9 @@ func TestGPUVDP1SplitOpGrowsRegion(t *testing.T) {
 	vdp1FramesMatch(t, scene, g, v1, v2)
 	grown := false
 	for i := range g.staging {
-		grown = grown || g.staging[i].opCap > vdp1OpCapacity
+		for _, c := range g.staging[i].opCap {
+			grown = grown || c > gpuOpArrayStart
+		}
 	}
 	if !grown {
 		t.Error("no region grew past the initial op capacity")

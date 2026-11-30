@@ -87,7 +87,7 @@ type gpuStaging struct {
 	lineColorSlots [2][]int
 
 	// The VDP1 side (renderer_gpu_vdp1.go): the staged VDP1 VRAM
-	// pages with their table, the op arrays by size class with the
+	// pages with their table, the op arrays by class (opClass) with the
 	// slots filled and their capacity, the line records the
 	// region's rounds bind, the records range the region's ops
 	// reserve, the page copy params rows, and the line records the
@@ -103,9 +103,9 @@ type gpuStaging struct {
 	fbMaskWords     []uint32
 	fbPages         []uint32
 	fbSlots         int
-	ops             [2]hostgpu.Buffer
-	opSlots         [2]int
-	opCap           int
+	ops             [gpuOpClasses]hostgpu.Buffer // by class (opClass): the classes the renderer draws (drawsClass) allocated at open, any other nil until its first op
+	opSlots         [gpuOpClasses]int
+	opCap           [gpuOpClasses]int
 	rec             hostgpu.Buffer
 	recWords        int
 	recLo, recHi    uint32
@@ -486,9 +486,18 @@ func newGPURenderer(v *VDP2, v1 *VDP1, prog *hostgpu.Program, batchRows int, enh
 			s.meshOpsView = (*compute.MeshOps)(unsafe.Pointer(&s.meshOps.Bytes()[0]))
 		}
 		s.recLo, s.recHi = ^uint32(0), 0
-		if err := g.growVDP1(s, vdp1OpCapacity, len(v1.lineRecords)); err != nil {
+		if err := g.growRecords(s, len(v1.lineRecords)); err != nil {
 			g.close()
 			return nil, err
+		}
+		for c := range s.ops {
+			if !g.drawsClass(c) {
+				continue
+			}
+			if err := g.growOps(s, c); err != nil {
+				g.close()
+				return nil, err
+			}
 		}
 	}
 	g.pages = make([]uint32, 0, vdp2VRAMPages)
@@ -760,7 +769,7 @@ func (g *gpuRenderer) beginFrame() {
 func (g *gpuRenderer) resetStaging(i int) {
 	s := &g.staging[i]
 	s.vramSlots, s.cramSlots, s.bands, s.sub = 0, 0, s.bands[:0], 0
-	s.vdp1Slots, s.opSlots, s.lines = 0, [2]int{}, s.lines[:0]
+	s.vdp1Slots, s.opSlots, s.lines = 0, [gpuOpClasses]int{}, s.lines[:0]
 	s.fbSlots = 0
 	s.recLo, s.recHi = ^uint32(0), 0
 	if s.meshOpsSet {

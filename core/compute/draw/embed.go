@@ -17,9 +17,20 @@ import "embed"
 //go:embed side.go sprite.go square.go texel.go wide.go
 var Source embed.FS
 
-// Entries names the package's entry points: the op draw's two
-// passes, the order stamp clear, the fragment list clear, the
-// fragment resolve and its forms for side samples and for wide ops,
-// the VDP1 VRAM page copy, the frame buffer write copy, and expanded
-// color's erase count advance. A renderer indexes them by name.
-var Entries = [...]string{"GenerateTag", "GenerateWrite", "ClearStamps", "ClearLists", "Resolve", "ResolveSide", "ResolveWide", "CopyVDP1Pages", "CopyFBPages", "AdvanceEraseCounts"}
+// Entries names the package's entry points: the op draw's two passes
+// for each kind of its work (GenerateKind) and the erase's draw, the
+// order stamp clear, the fragment list clear, the fragment resolve
+// and its forms for side samples and for wide ops, the VDP1 VRAM page
+// copy, the frame buffer write copy, and expanded color's erase count
+// advance. A renderer indexes them by name.
+var Entries = [...]string{
+	"GenerateSpriteTag", "GenerateSpriteWrite",
+	"GenerateQuadTag", "GenerateQuadWrite",
+	"GenerateQuadScaledTag", "GenerateQuadScaledWrite",
+	"GenerateQuadScaledFlatTag", "GenerateQuadScaledFlatWrite",
+	"GenerateSegmentTag", "GenerateSegmentWrite",
+	"GenerateSegmentScaledTag", "GenerateSegmentScaledWrite",
+	"GenerateSegmentScaledFlatTag", "GenerateSegmentScaledFlatWrite",
+	"GenerateErase",
+	"ClearStamps", "ClearLists", "Resolve", "ResolveSide", "ResolveWide", "CopyVDP1Pages", "CopyFBPages", "AdvanceEraseCounts",
+}

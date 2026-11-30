@@ -195,7 +195,7 @@ func TestGenerateScaledEnds(t *testing.T) {
 		}
 		sfb := make(compute.VDP1FB, compute.VDP1FBSize<<(2*shift))
 		sb := Buffers{VRAM: vram, FB: sfb, Records: rec}
-		generate(&sb, &op, PassStore, 0, 1)
+		Generate(&sb, &op, 0, 1)
 
 		for row := range OpLines(&op) {
 			var end, width int32
@@ -256,7 +256,7 @@ func TestGenerateScaledEntryBounds(t *testing.T) {
 		rec[i] = 16
 	}
 	b := Buffers{VRAM: vram, FB: fb, Records: rec}
-	generate(&b, &sprite, PassStore, 0, 1)
+	Generate(&b, &sprite, 0, 1)
 	for y := range int32(n * 4) {
 		for x := range int32(n * 16) {
 			drawn := fbDot(fb, &sprite, x, y) != 0
@@ -280,7 +280,7 @@ func TestGenerateScaledEntryBounds(t *testing.T) {
 	poly.LineStart = 10
 	fb = make(compute.VDP1FB, compute.VDP1FBSize*n*n)
 	b.FB = fb
-	generate(&b, &poly, PassStore, 0, 1)
+	Generate(&b, &poly, 0, 1)
 	for x := range int32(43) {
 		// Leg 2, C to D, runs from x 40 to 0 on rows 40 and 41, native
 		// dot k at native x 20 - k, so native dots 10 onward hold the

@@ -281,7 +281,7 @@ func TestGPUStepPieces(t *testing.T) {
 						steps = (steps + n - 1) / n
 					}
 					rs.Pool[draw.FragmentCounter] = 0
-					draw.GenerateTag(&b, &piece, 0, 1, 0)
+					generatePass(&b, &piece, 0, 0, 1, 0)
 					if got, bound := rs.Pool[draw.FragmentCounter]/draw.FragmentWords, gpuStepFragments(steps, shift); got > bound {
 						t.Fatalf("piece %d (line %d, steps %d to %d): %d fragments, over its bound %d", slot, piece.LineFrom, piece.LineStart, piece.LineEnd, got, bound)
 					}
@@ -349,7 +349,7 @@ func TestGPULineFragments(t *testing.T) {
 				piece.LineFrom, piece.LineTo = l, l+1
 				scaleOp(&scaled, &piece, shift)
 				rs.Pool[draw.FragmentCounter] = 0
-				draw.GenerateTag(&b, &scaled, 0, 1, 0)
+				generatePass(&b, &scaled, 0, 0, 1, 0)
 				n := rs.Pool[draw.FragmentCounter] / draw.FragmentWords
 				if n > bound {
 					t.Fatalf("%s shift %d line %d: %d fragments, over the bound %d", f.name, shift, l, n, bound)

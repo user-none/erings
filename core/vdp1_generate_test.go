@@ -272,6 +272,47 @@ func TestVDP1GenerateMatchesWalk(t *testing.T) {
 	}
 }
 
+// generateFunc is a generate entry point's function.
+type generateFunc func(b *draw.Buffers, entry *draw.DrawOp, t, n, g uint32)
+
+// generateFuncs is the function each generate entry constant runs,
+// for the Go runs of the passes.
+var generateFuncs = map[int]generateFunc{
+	entryGenerateSpriteTag:              draw.GenerateSpriteTag,
+	entryGenerateSpriteWrite:            draw.GenerateSpriteWrite,
+	entryGenerateQuadTag:                draw.GenerateQuadTag,
+	entryGenerateQuadWrite:              draw.GenerateQuadWrite,
+	entryGenerateQuadScaledTag:          draw.GenerateQuadScaledTag,
+	entryGenerateQuadScaledWrite:        draw.GenerateQuadScaledWrite,
+	entryGenerateQuadScaledFlatTag:      draw.GenerateQuadScaledFlatTag,
+	entryGenerateQuadScaledFlatWrite:    draw.GenerateQuadScaledFlatWrite,
+	entryGenerateSegmentTag:             draw.GenerateSegmentTag,
+	entryGenerateSegmentWrite:           draw.GenerateSegmentWrite,
+	entryGenerateSegmentScaledTag:       draw.GenerateSegmentScaledTag,
+	entryGenerateSegmentScaledWrite:     draw.GenerateSegmentScaledWrite,
+	entryGenerateSegmentScaledFlatTag:   draw.GenerateSegmentScaledFlatTag,
+	entryGenerateSegmentScaledFlatWrite: draw.GenerateSegmentScaledFlatWrite,
+	entryGenerateErase:                  draw.GenerateErase,
+}
+
+// generateFuncByName is the function of the generate entry point
+// named name, and whether name is one.
+func generateFuncByName(name string) (generateFunc, bool) {
+	for e, fn := range generateFuncs {
+		if entryNames[e] == name {
+			return fn, true
+		}
+	}
+	return nil, false
+}
+
+// generatePass runs thread t of n of the pass, tag (0) or write (1),
+// over op through the entry point the renderer dispatches op's class
+// with (generateEntry).
+func generatePass(b *draw.Buffers, op *draw.DrawOp, pass int, t, n, g uint32) {
+	generateFuncs[generateEntry(opClass(op), pass)](b, op, t, n, g)
+}
+
 // vdp1GenerateMatch runs the passes and the resolve over the input's
 // entries and holds the frame buffer equal to the walk's.
 func vdp1GenerateMatch(t *testing.T, in vdp1GenerateInput) {
@@ -281,12 +322,12 @@ func vdp1GenerateMatch(t *testing.T, in vdp1GenerateInput) {
 	const n = 7
 	for i := range in.ops {
 		for th := n - 1; th >= 0; th-- {
-			draw.GenerateTag(&b, &in.ops[i], uint32(th), n, uint32(i))
+			generatePass(&b, &in.ops[i], 0, uint32(th), n, uint32(i))
 		}
 	}
 	for i := range in.ops {
 		for th := range uint32(n) {
-			draw.GenerateWrite(&b, &in.ops[i], th, n, uint32(i))
+			generatePass(&b, &in.ops[i], 1, th, n, uint32(i))
 		}
 	}
 	for i := range uint32(compute.VDP1FBSize / 2) {
@@ -297,11 +338,12 @@ func vdp1GenerateMatch(t *testing.T, in vdp1GenerateInput) {
 	}
 }
 
-// vdp1Device is the platform's device with the generate pipeline and
-// the buffers of one scene.
+// vdp1Device is the platform's device with the generate pipelines and
+// the buffers of one scene, its ops held as the renderer holds them:
+// in rounds split at each erase (vdp1Round), in list order.
 type vdp1Device struct {
 	prog  *hostgpu.Program
-	pipes [2]hostgpu.Pipeline // the tag pass and the write pass
+	pipes map[int]hostgpu.Pipeline // by generate entry constant
 	bufs  []hostgpu.Buffer
 
 	vram, rec, opBuf    hostgpu.Buffer    // upload buffers the passes read
@@ -309,12 +351,20 @@ type vdp1Device struct {
 	fb                  hostgpu.Buffer    // working buffers the passes write
 	stamps, heads, pool hostgpu.Buffer    // the round state, in field order
 	wideNone            [4]hostgpu.Buffer // one-word buffers bound in place of expanded color's, which no scene uses
-	ops                 int
+	rounds              []vdp1Round
+}
+
+// vdp1Round is a run of a scene's ops: an erase alone, at slot erase,
+// or the keyed ops between two erases, by class, class c at slots
+// classes[c] (erase -1).
+type vdp1Round struct {
+	erase   int
+	classes [gpuOpClasses][2]int
 }
 
 // openVDP1Device builds the compute sources on the platform's default
 // backend, skipping the test where there is none, and resolves the
-// generate pipeline.
+// generate pipelines.
 func openVDP1Device(tb testing.TB) *vdp1Device {
 	tb.Helper()
 	parent, subs := ComputeSources()
@@ -323,13 +373,13 @@ func openVDP1Device(tb testing.TB) *vdp1Device {
 		tb.Skip(err)
 	}
 	tb.Logf("device %s", prog.Device.Name())
-	d := &vdp1Device{prog: prog}
+	d := &vdp1Device{prog: prog, pipes: make(map[int]hostgpu.Pipeline)}
 	tb.Cleanup(func() {
 		d.release()
 		prog.Device.Close()
 	})
-	for i, name := range [2]string{"GenerateTag", "GenerateWrite"} {
-		if d.pipes[i], err = prog.Pipeline(name); err != nil {
+	for e := range generateFuncs {
+		if d.pipes[e], err = prog.Pipeline(entryNames[e]); err != nil {
 			tb.Fatal(err)
 		}
 	}
@@ -358,7 +408,6 @@ func (d *vdp1Device) load(tb testing.TB, in vdp1GenerateInput) {
 		d.bufs = append(d.bufs, b)
 		return b
 	}
-	d.ops = len(in.ops)
 	opSize := int(unsafe.Sizeof(draw.DrawOp{}))
 	d.vram = buffer(compute.VDP1VRAMSize, hostgpu.BufferUpload)
 	d.pre = buffer(compute.VDP1FBSize, hostgpu.BufferUpload)
@@ -368,7 +417,7 @@ func (d *vdp1Device) load(tb testing.TB, in vdp1GenerateInput) {
 	d.heads = buffer(s.heads*4, hostgpu.BufferWorking)
 	d.pool = buffer(s.pool*4, hostgpu.BufferWorking)
 	d.rec = buffer(len(in.v.lineRecords)*4, hostgpu.BufferUpload)
-	d.opBuf = buffer(max(d.ops, 1)*opSize, hostgpu.BufferUpload)
+	d.opBuf = buffer(max(len(in.ops), 1)*opSize, hostgpu.BufferUpload)
 	for i := range d.wideNone {
 		d.wideNone[i] = buffer(4, hostgpu.BufferWorking)
 	}
@@ -376,8 +425,34 @@ func (d *vdp1Device) load(tb testing.TB, in vdp1GenerateInput) {
 	copy(d.pre.Bytes(), in.pre)
 	rec := in.v.lineRecords
 	copy(d.rec.Bytes(), unsafe.Slice((*byte)(unsafe.Pointer(unsafe.SliceData(rec))), int(in.v.recordWords)*4))
-	if len(in.ops) > 0 {
-		copy(d.opBuf.Bytes(), unsafe.Slice((*byte)(unsafe.Pointer(&in.ops[0])), len(in.ops)*opSize))
+	ops := unsafe.Slice((*draw.DrawOp)(unsafe.Pointer(&d.opBuf.Bytes()[0])), len(in.ops))
+	d.rounds = d.rounds[:0]
+	slot := 0
+	for from := 0; from < len(in.ops); {
+		if opClass(&in.ops[from]) == gpuEraseClass {
+			ops[slot] = in.ops[from]
+			d.rounds = append(d.rounds, vdp1Round{erase: slot})
+			slot++
+			from++
+			continue
+		}
+		to := from
+		for to < len(in.ops) && opClass(&in.ops[to]) != gpuEraseClass {
+			to++
+		}
+		r := vdp1Round{erase: -1}
+		for c := range r.classes {
+			r.classes[c][0] = slot
+			for i := from; i < to; i++ {
+				if opClass(&in.ops[i]) == c {
+					ops[slot] = in.ops[i]
+					slot++
+				}
+			}
+			r.classes[c][1] = slot
+		}
+		d.rounds = append(d.rounds, r)
+		from = to
 	}
 }
 
@@ -398,25 +473,44 @@ func (d *vdp1Device) reset(tb testing.TB) {
 	}
 }
 
-// draw encodes the passes over the scene's ops, each op a group of
-// threads across, the write pass behind a barrier when both run, and
-// waits for the submission.
+// draw encodes the scene's rounds in order, as the renderer does
+// (encodeVDP1): an erase dispatched once on its own, and a round of
+// keyed ops through the passes, a dispatch per class through the
+// class's entry point (generateEntry), each op a group of threads
+// across, the write pass when write is set, a barrier after each
+// stage, and waits for the submission.
 func (d *vdp1Device) draw(tb testing.TB, threads int, write bool) {
 	tb.Helper()
 	cmds, err := d.prog.Device.Begin()
 	if err != nil {
 		tb.Fatal(err)
 	}
-	rec := hostgpu.Dispatch{BoundX: uint32(threads), BoundY: uint32(d.ops), ParamsStride: uint32(unsafe.Sizeof(draw.DrawOp{}))}
-	grid := [2]int{threads, d.ops}
 	// The generate entries' buffers in the renderer's binding order
 	// (dispatchGenerate), expanded color's in their place as one word
 	// each, as the renderer binds them while they are not allocated.
 	bufs := []hostgpu.Buffer{d.vram, d.fb, d.stamps, d.heads, d.pool, d.rec, d.wideNone[0], d.wideNone[1], d.wideNone[2], d.wideNone[3], d.opBuf}
-	cmds.Dispatch(d.pipes[0], bufs, rec, grid)
-	if write {
-		cmds.Barrier()
-		cmds.Dispatch(d.pipes[1], bufs, rec, grid)
+	opSize := uint32(unsafe.Sizeof(draw.DrawOp{}))
+	dispatch := func(entry, first, n int) {
+		rec := hostgpu.Dispatch{BoundX: uint32(threads), BoundY: uint32(n), ParamsOffset: uint32(first) * opSize, ParamsStride: opSize}
+		cmds.Dispatch(d.pipes[entry], bufs, rec, [2]int{threads, n})
+	}
+	for _, r := range d.rounds {
+		if r.erase >= 0 {
+			dispatch(entryGenerateErase, r.erase, 1)
+			cmds.Barrier()
+			continue
+		}
+		for p := range 2 {
+			if p == 1 && !write {
+				break
+			}
+			for c, s := range r.classes {
+				if s[1] > s[0] {
+					dispatch(generateEntry(c, p), s[0], s[1]-s[0])
+				}
+			}
+			cmds.Barrier()
+		}
 	}
 	if err := d.prog.Device.Wait(cmds.Commit()); err != nil {
 		tb.Fatal(err)
@@ -455,7 +549,7 @@ func vdp1TagPass(in vdp1GenerateInput) ([]byte, compute.OrderStamps) {
 	const n = 7
 	for i := range in.ops {
 		for th := range uint32(n) {
-			draw.GenerateTag(&b, &in.ops[i], th, n, uint32(i))
+			generatePass(&b, &in.ops[i], 0, th, n, uint32(i))
 		}
 	}
 	return fb, b.Round.Stamps

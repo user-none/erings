@@ -571,51 +571,68 @@ func squareStepChunk(b *Buffers, op *DrawOp, l *squareLine, key uint32, j0 int32
 			if g.Dir < 0 {
 				free = cj + n - 1
 			}
+			// The step writes up to three parts in turn, each a run of
+			// columns [c0, c1] holding sub-dots [lo, hi], from one
+			// store call so the emitted shader holds one copy of the
+			// dot's write. The hole fill dot's: the step's columns when
+			// the step owns the hole, else the column before the free
+			// one.
+			hc0, hc1, hlo, hhi := int32(1), int32(0), int32(0), int32(0)
 			if g.Holes && j >= 1 && qp != qj {
 				if g.HoleOwn {
-					lo, hi := squareBetween(qp, qj, n)
-					for col := cj; col < cj+n; col++ {
-						cutLo, cutHi := squareCut(cut, c, col, n)
-						putSquareCut(b, op, simple, key, g.AxisX, col, lo, hi, cutLo, cutHi, pixel, gouraud, value, &dv)
-					}
+					hc0, hc1 = cj, cj+n-1
+					hlo, hhi = squareBetween(qp, qj, n)
 				} else {
-					col := free - g.Dir
-					cutLo, cutHi := squareCut(cut, c, col, n)
-					putSquareCut(b, op, simple, key, g.AxisX, col, qj, qj+n-1, cutLo, cutHi, pixel, gouraud, value, &dv)
+					hc0, hc1 = free-g.Dir, free-g.Dir
+					hlo, hhi = qj, qj+n-1
 				}
 			}
-			lo, hi := qj, qj+n-1
+			// The dot's own square: every column when the next dot
+			// does not reach it, else the free column alone.
+			mlo, mhi := qj, qj+n-1
 			whole := !next
 			if next && g.Holes && !g.HoleOwn && qn != qj {
-				lo, hi = squareBetween(qj, qn, n)
+				mlo, mhi = squareBetween(qj, qn, n)
 				whole = true
 			}
+			mc0, mc1 := free, free
 			if whole {
-				for col := cj; col < cj+n; col++ {
+				mc0, mc1 = cj, cj+n-1
+			}
+			// A segment's next dot is the next step's, one column on,
+			// whose square reaches every column but the free one: those
+			// keep the slice up to its minor coordinate.
+			oc0, oc1, olo, ohi := int32(1), int32(0), int32(0), int32(0)
+			if !whole && !g.Holes && qn != qj {
+				oc0, oc1 = cj, cj+n-1
+				olo, ohi = squareBetween(qj, qn, n)
+			}
+			for part := int32(0); part < 3; part++ {
+				c0, c1, lo, hi, skip := hc0, hc1, hlo, hhi, hc1+1
+				if part == 1 {
+					c0, c1, lo, hi, skip = mc0, mc1, mlo, mhi, mc1+1
+				} else if part == 2 {
+					c0, c1, lo, hi, skip = oc0, oc1, olo, ohi, free
+				}
+				for col := c0; col <= c1; col++ {
+					if col == skip {
+						continue
+					}
 					cutLo, cutHi := squareCut(cut, c, col, n)
 					putSquareCut(b, op, simple, key, g.AxisX, col, lo, hi, cutLo, cutHi, pixel, gouraud, value, &dv)
-				}
-			} else {
-				cutLo, cutHi := squareCut(cut, c, free, n)
-				putSquareCut(b, op, simple, key, g.AxisX, free, lo, hi, cutLo, cutHi, pixel, gouraud, value, &dv)
-				if !g.Holes && qn != qj {
-					// A segment's next dot is the next step's, one
-					// column on, whose square reaches every column
-					// but the free one: those keep the slice up to
-					// its minor coordinate.
-					lo, hi = squareBetween(qj, qn, n)
-					for col := cj; col < cj+n; col++ {
-						if col == free {
-							continue
-						}
-						cutLo, cutHi = squareCut(cut, c, col, n)
-						putSquareCut(b, op, simple, key, g.AxisX, col, lo, hi, cutLo, cutHi, pixel, gouraud, value, &dv)
-					}
 				}
 			}
 		}
 		qp, qj = qj, qn
 	}
+}
+
+// squareFlat reports whether a connecting-line or segment form at
+// scale draws its lines flat (squareFlatChunk): an untextured op, any
+// but a distorted sprite, whose color calculation mode is below the
+// Gouraud modes, so every dot of a line carries one color.
+func squareFlat(op *DrawOp) bool {
+	return op.Kind != OpDistortedSprite && op.Pixel.CC < 4
 }
 
 // squareColumnOf is the column at ordinal u of g: the columns run
