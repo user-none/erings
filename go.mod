@@ -6,21 +6,21 @@ require (
 	github.com/ebitengine/oto/v3 v3.5.1
 	github.com/ebitengine/purego v0.11.3
 	github.com/ebitenui/ebitenui v0.7.3
-	github.com/gen2brain/mpeg v0.6.2
+	github.com/gen2brain/mpeg v0.7.0
 	github.com/hajimehoshi/ebiten/v2 v2.10.6
-	github.com/klauspost/compress v1.20.3
-	github.com/user-none/eblitui/coreif v0.10.0
-	github.com/user-none/eblitui/desktop v0.8.0
-	github.com/user-none/eblitui/romloader v0.4.2
+	github.com/klauspost/compress v1.20.5
+	github.com/user-none/eblitui/coreif v0.11.0
+	github.com/user-none/eblitui/desktop v0.9.0
+	github.com/user-none/eblitui/romloader v0.5.0
 	github.com/user-none/eblitui/rumble v1.0.1
 	github.com/user-none/go-chip-m68k v0.1.2
 	golang.design/x/clipboard v0.11.0
-	golang.org/x/image v0.47.0
-	golang.org/x/sys v0.49.0
+	golang.org/x/image v0.48.0
+	golang.org/x/sys v0.50.0
 )
 
 require (
-	github.com/andybalholm/brotli v1.2.7 // indirect
+	github.com/andybalholm/brotli v1.3.0 // indirect
 	github.com/bodgit/plumbing v1.3.0 // indirect
 	github.com/bodgit/sevenzip v1.6.5 // indirect
 	github.com/bodgit/windows v1.0.1 // indirect
@@ -30,18 +30,18 @@ require (
 	github.com/go-text/typesetting v0.3.5 // indirect
 	github.com/hashicorp/golang-lru/v2 v2.0.7 // indirect
 	github.com/jfreymuth/pulse v0.1.3 // indirect
-	github.com/nwaples/rardecode/v2 v2.4.5 // indirect
-	github.com/pierrec/lz4/v4 v4.1.33 // indirect
-	github.com/spf13/afero v1.15.0 // indirect
-	github.com/srwiley/rasterx v0.0.0-20220730225603-2ab79fcdd4ef // indirect
+	github.com/nwaples/rardecode/v2 v2.4.6 // indirect
+	github.com/pierrec/lz4/v4 v4.1.35 // indirect
+	github.com/spf13/afero v1.16.1 // indirect
+	github.com/srwiley/rasterx v0.0.0-20261128054241-78f2104be592 // indirect
 	github.com/stangelandcl/ppmd v0.1.1 // indirect
-	github.com/ulikunitz/xz v0.5.17 // indirect
+	github.com/ulikunitz/xz v0.5.18 // indirect
 	github.com/user-none/go-rcheevos v0.2.0 // indirect
 	go4.org v0.0.0-20261028031214-ed6929a230fe // indirect
 	golang.design/x/x11 v0.2.0 // indirect
-	golang.org/x/exp v0.0.0-20261014143641-f0251eb4aa3e // indirect
-	golang.org/x/exp/shiny v0.0.0-20261014143641-f0251eb4aa3e // indirect
-	golang.org/x/mobile v0.0.0-20261011034528-197770444867 // indirect
-	golang.org/x/sync v0.24.0 // indirect
-	golang.org/x/text v0.43.0 // indirect
+	golang.org/x/exp v0.0.0-20261204195416-b0c589a68986 // indirect
+	golang.org/x/exp/shiny v0.0.0-20261204195416-b0c589a68986 // indirect
+	golang.org/x/mobile v0.0.0-20261202152028-1141fba19917 // indirect
+	golang.org/x/sync v0.25.0 // indirect
+	golang.org/x/text v0.44.0 // indirect
 )
