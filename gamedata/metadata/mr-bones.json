@@ -1,0 +1,1347 @@
+{
+  "title": "Mr. Bones",
+  "category": "Games",
+  "developer": "Zono",
+  "genres": [
+    "Action",
+    "Horror",
+    "Platform"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "K-A"
+    },
+    {
+      "system": "ELSPA",
+      "rating": "3+"
+    },
+    {
+      "system": "Sega",
+      "rating": "All"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 4.5
+        },
+        {
+          "category": "Control",
+          "score": 4
+        },
+        {
+          "category": "FunFactor",
+          "score": 3.5
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.5
+        },
+        {
+          "score": 9
+        },
+        {
+          "score": 9
+        },
+        {
+          "score": 8
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.5
+        }
+      ]
+    },
+    {
+      "source": "SSM UK",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 66
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 26
+        }
+      ]
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.345
+        }
+      ]
+    },
+    {
+      "source": "SSM JP",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 8
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "MK-81016",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "MK81016-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1997-03-13"
+        }
+      ],
+      "barcodes": [
+        "4 974365 810160"
+      ],
+      "disc_count": 2,
+      "media": [
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "32:23:58",
+              "sectors": 145783,
+              "size": 342881616,
+              "crc32": "76b22ad4",
+              "md5": "98959b152c8a06c79ff08a408b3e415c",
+              "sha1": "1b79806daabbb875769f26879f442ff3a83cb749"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:45:61",
+              "sectors": 12436,
+              "size": 29249472,
+              "crc32": "d262cfbd",
+              "md5": "a3eb6b80dcac9f52fdb7ba766127ae85",
+              "sha1": "b356e51b6a1d6ddba513bc54c2627c822ef4abd3"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:25:48",
+              "sectors": 15423,
+              "size": 36274896,
+              "crc32": "543fe45e",
+              "md5": "a2dfd1f33d8c45f340e81a475d8c1643",
+              "sha1": "2184f9696bfe8861f67e1f2a96c74960690ff08f"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "05:07:25",
+              "sectors": 23050,
+              "size": 54213600,
+              "crc32": "cbdab6a6",
+              "md5": "75f523986f59f9e11c39ab3990df83ad",
+              "sha1": "838b49c7b838a415032280676743a011522d4516"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:06:00",
+              "sectors": 450,
+              "size": 1058400,
+              "crc32": "f912e1de",
+              "md5": "79dbfb4ed966a61dd45491ec65cb7dd7",
+              "sha1": "61bda7f20c7366c843c465cf9f4951bb1741f3ee"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:38:11",
+              "sectors": 20861,
+              "size": 49065072,
+              "crc32": "864f537a",
+              "md5": "f493e09d7961f0ea6f8ac02cbeeb2b04",
+              "sha1": "31eb8e33e49c042147b8a743dc78ef2879a028f7"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:06:00",
+              "sectors": 450,
+              "size": 1058400,
+              "crc32": "f912e1de",
+              "md5": "79dbfb4ed966a61dd45491ec65cb7dd7",
+              "sha1": "61bda7f20c7366c843c465cf9f4951bb1741f3ee"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:49:40",
+              "sectors": 17215,
+              "size": 40489680,
+              "crc32": "b5a64801",
+              "md5": "6c5280bad3638610c598f62ddd25a872",
+              "sha1": "018863c37141a314c5aa2b2a2c26aa7cc209fa48"
+            },
+            {
+              "number": 9,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:06:00",
+              "sectors": 450,
+              "size": 1058400,
+              "crc32": "f912e1de",
+              "md5": "79dbfb4ed966a61dd45491ec65cb7dd7",
+              "sha1": "61bda7f20c7366c843c465cf9f4951bb1741f3ee"
+            },
+            {
+              "number": 10,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:06:00",
+              "sectors": 450,
+              "size": 1058400,
+              "crc32": "f912e1de",
+              "md5": "79dbfb4ed966a61dd45491ec65cb7dd7",
+              "sha1": "61bda7f20c7366c843c465cf9f4951bb1741f3ee"
+            }
+          ],
+          "total": {
+            "length": "52:34:18",
+            "sectors": 236568,
+            "size": 556407936,
+            "crc32": "47f2aa85"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "MK-81016P-01342   A   12345"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Mr. Bones (Europe) (Disc 1)",
+              "name": "Mr. Bones (Disc 1)"
+            }
+          ]
+        },
+        {
+          "disc_number": 2,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "28:26:06",
+              "sectors": 127956,
+              "size": 300952512,
+              "crc32": "f93e209e",
+              "md5": "cedea4d03bc5fc0ada40fef1e136b18c",
+              "sha1": "89fb342b22d9440dca02f1167fdc617b127e5746"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:50:53",
+              "sectors": 3803,
+              "size": 8944656,
+              "crc32": "ef053223",
+              "md5": "a9adce30ab8a992d81f155261bbed746",
+              "sha1": "ad31ae4f7b3fe75cb507ad2f46b10e5a291cd244"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:06:00",
+              "sectors": 450,
+              "size": 1058400,
+              "crc32": "f912e1de",
+              "md5": "79dbfb4ed966a61dd45491ec65cb7dd7",
+              "sha1": "61bda7f20c7366c843c465cf9f4951bb1741f3ee"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:06:00",
+              "sectors": 450,
+              "size": 1058400,
+              "crc32": "f912e1de",
+              "md5": "79dbfb4ed966a61dd45491ec65cb7dd7",
+              "sha1": "61bda7f20c7366c843c465cf9f4951bb1741f3ee"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:37:36",
+              "sectors": 20811,
+              "size": 48947472,
+              "crc32": "f786a391",
+              "md5": "191e9f685551504a4da956e1c3bf6b51",
+              "sha1": "c3669dd522be1426ac2fcc8125a6e6d6080bc60a"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:06:00",
+              "sectors": 450,
+              "size": 1058400,
+              "crc32": "f912e1de",
+              "md5": "79dbfb4ed966a61dd45491ec65cb7dd7",
+              "sha1": "61bda7f20c7366c843c465cf9f4951bb1741f3ee"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:36:67",
+              "sectors": 16267,
+              "size": 38259984,
+              "crc32": "20e74e3f",
+              "md5": "e34d92deaac0165cead444dfb7da923a",
+              "sha1": "fae9d2f5ea17c0dafdf7726207cb2a7b0ab9c13a"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:06:00",
+              "sectors": 450,
+              "size": 1058400,
+              "crc32": "f912e1de",
+              "md5": "79dbfb4ed966a61dd45491ec65cb7dd7",
+              "sha1": "61bda7f20c7366c843c465cf9f4951bb1741f3ee"
+            },
+            {
+              "number": 9,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:58:21",
+              "sectors": 17871,
+              "size": 42032592,
+              "crc32": "d7e4ff9e",
+              "md5": "2094eb4e2fae76af9e5182f1e83941b1",
+              "sha1": "36f626693569346e57432bc12731c2f96e3d0f0a"
+            },
+            {
+              "number": 10,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:45:60",
+              "sectors": 12435,
+              "size": 29247120,
+              "crc32": "b09a94c2",
+              "md5": "384eebd49d66862a71ea085925d819b0",
+              "sha1": "acb145dd6f0154473f15cf4c7752296e25acd911"
+            },
+            {
+              "number": 11,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:17:60",
+              "sectors": 19335,
+              "size": 45475920,
+              "crc32": "6b56b034",
+              "md5": "c0e83d55bff2265e480ac89e46b4e5f2",
+              "sha1": "e1b147c133d2edd30b7cff854a1340dc6b72fdb0"
+            },
+            {
+              "number": 12,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:04:67",
+              "sectors": 13867,
+              "size": 32615184,
+              "crc32": "a0200c25",
+              "md5": "e0ebe39c1563d69db12b763f4577787c",
+              "sha1": "5c899816a4aed65acb2fb394ca66a202f1ff76d1"
+            }
+          ],
+          "total": {
+            "length": "52:01:70",
+            "sectors": 234145,
+            "size": 550709040,
+            "crc32": "adfc5b7c"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "MK-81016P-01394   A   12345"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Mr. Bones (Europe) (Disc 2)",
+              "name": "Mr. Bones (Disc 2)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "MK-81016",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "81016"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1996-10-18"
+        }
+      ],
+      "barcodes": [
+        "0 10086 81016 5"
+      ],
+      "disc_count": 2,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "0096-09-26 12:00:00.00 +00:00",
+            "modification": "0096-09-26 12:00:00.00 +00:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "32:20:43",
+              "sectors": 145543,
+              "size": 342317136,
+              "crc32": "9e540fd2",
+              "md5": "3a96d13c14b329946c1eaf5efbe03eab",
+              "sha1": "b179ecd17ce133925f598c0734fccdf2b9e02db5"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:45:61",
+              "sectors": 12436,
+              "size": 29249472,
+              "crc32": "d262cfbd",
+              "md5": "a3eb6b80dcac9f52fdb7ba766127ae85",
+              "sha1": "b356e51b6a1d6ddba513bc54c2627c822ef4abd3"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:25:48",
+              "sectors": 15423,
+              "size": 36274896,
+              "crc32": "543fe45e",
+              "md5": "a2dfd1f33d8c45f340e81a475d8c1643",
+              "sha1": "2184f9696bfe8861f67e1f2a96c74960690ff08f"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "05:07:25",
+              "sectors": 23050,
+              "size": 54213600,
+              "crc32": "cbdab6a6",
+              "md5": "75f523986f59f9e11c39ab3990df83ad",
+              "sha1": "838b49c7b838a415032280676743a011522d4516"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:06:00",
+              "sectors": 450,
+              "size": 1058400,
+              "crc32": "f912e1de",
+              "md5": "79dbfb4ed966a61dd45491ec65cb7dd7",
+              "sha1": "61bda7f20c7366c843c465cf9f4951bb1741f3ee"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:38:11",
+              "sectors": 20861,
+              "size": 49065072,
+              "crc32": "864f537a",
+              "md5": "f493e09d7961f0ea6f8ac02cbeeb2b04",
+              "sha1": "31eb8e33e49c042147b8a743dc78ef2879a028f7"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:06:00",
+              "sectors": 450,
+              "size": 1058400,
+              "crc32": "f912e1de",
+              "md5": "79dbfb4ed966a61dd45491ec65cb7dd7",
+              "sha1": "61bda7f20c7366c843c465cf9f4951bb1741f3ee"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:49:40",
+              "sectors": 17215,
+              "size": 40489680,
+              "crc32": "b5a64801",
+              "md5": "6c5280bad3638610c598f62ddd25a872",
+              "sha1": "018863c37141a314c5aa2b2a2c26aa7cc209fa48"
+            },
+            {
+              "number": 9,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:06:00",
+              "sectors": 450,
+              "size": 1058400,
+              "crc32": "f912e1de",
+              "md5": "79dbfb4ed966a61dd45491ec65cb7dd7",
+              "sha1": "61bda7f20c7366c843c465cf9f4951bb1741f3ee"
+            },
+            {
+              "number": 10,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:06:00",
+              "sectors": 450,
+              "size": 1058400,
+              "crc32": "f912e1de",
+              "md5": "79dbfb4ed966a61dd45491ec65cb7dd7",
+              "sha1": "61bda7f20c7366c843c465cf9f4951bb1741f3ee"
+            }
+          ],
+          "total": {
+            "length": "52:31:03",
+            "sectors": 236328,
+            "size": 555843456,
+            "crc32": "cde9a5fb"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "*12S*   1008681016-1S",
+              "mastering_sid": "IFPI L433",
+              "toolstamp": "A2"
+            },
+            {
+              "number": 2,
+              "mastering_code": "*7S*   1008681016-1S",
+              "mastering_sid": "IFPI L433",
+              "toolstamp": "X1",
+              "mould_sid": "IFPI 7453"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Mr. Bones (USA) (Disc 1)",
+              "name": "Mr. Bones (Disc 1)"
+            }
+          ]
+        },
+        {
+          "disc_number": 2,
+          "pvd": {
+            "creation": "0096-09-26 12:00:00.00 +00:00",
+            "modification": "0096-09-26 12:00:00.00 +00:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "28:23:14",
+              "sectors": 127739,
+              "size": 300442128,
+              "crc32": "dee00923",
+              "md5": "b1aebb2ed25fbc028195a0406c51fb9a",
+              "sha1": "3e03182fab54418f3e5616df4144531ca447320d"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:50:53",
+              "sectors": 3803,
+              "size": 8944656,
+              "crc32": "ef053223",
+              "md5": "a9adce30ab8a992d81f155261bbed746",
+              "sha1": "ad31ae4f7b3fe75cb507ad2f46b10e5a291cd244"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:06:00",
+              "sectors": 450,
+              "size": 1058400,
+              "crc32": "f912e1de",
+              "md5": "79dbfb4ed966a61dd45491ec65cb7dd7",
+              "sha1": "61bda7f20c7366c843c465cf9f4951bb1741f3ee"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:06:00",
+              "sectors": 450,
+              "size": 1058400,
+              "crc32": "f912e1de",
+              "md5": "79dbfb4ed966a61dd45491ec65cb7dd7",
+              "sha1": "61bda7f20c7366c843c465cf9f4951bb1741f3ee"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:37:36",
+              "sectors": 20811,
+              "size": 48947472,
+              "crc32": "f786a391",
+              "md5": "191e9f685551504a4da956e1c3bf6b51",
+              "sha1": "c3669dd522be1426ac2fcc8125a6e6d6080bc60a"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:06:00",
+              "sectors": 450,
+              "size": 1058400,
+              "crc32": "f912e1de",
+              "md5": "79dbfb4ed966a61dd45491ec65cb7dd7",
+              "sha1": "61bda7f20c7366c843c465cf9f4951bb1741f3ee"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:36:67",
+              "sectors": 16267,
+              "size": 38259984,
+              "crc32": "20e74e3f",
+              "md5": "e34d92deaac0165cead444dfb7da923a",
+              "sha1": "fae9d2f5ea17c0dafdf7726207cb2a7b0ab9c13a"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:06:00",
+              "sectors": 450,
+              "size": 1058400,
+              "crc32": "f912e1de",
+              "md5": "79dbfb4ed966a61dd45491ec65cb7dd7",
+              "sha1": "61bda7f20c7366c843c465cf9f4951bb1741f3ee"
+            },
+            {
+              "number": 9,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:58:21",
+              "sectors": 17871,
+              "size": 42032592,
+              "crc32": "d7e4ff9e",
+              "md5": "2094eb4e2fae76af9e5182f1e83941b1",
+              "sha1": "36f626693569346e57432bc12731c2f96e3d0f0a"
+            },
+            {
+              "number": 10,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:45:61",
+              "sectors": 12436,
+              "size": 29249472,
+              "crc32": "24db80c9",
+              "md5": "acc5d50313d9e8bc1bdb1d89bb4821f8",
+              "sha1": "5ce1eb28c24b37f7d0ab4133f42966049f17a45c"
+            },
+            {
+              "number": 11,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:17:60",
+              "sectors": 19335,
+              "size": 45475920,
+              "crc32": "6b56b034",
+              "md5": "c0e83d55bff2265e480ac89e46b4e5f2",
+              "sha1": "e1b147c133d2edd30b7cff854a1340dc6b72fdb0"
+            },
+            {
+              "number": 12,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:04:67",
+              "sectors": 13867,
+              "size": 32615184,
+              "crc32": "a8e14b78",
+              "md5": "d5b2d7e85246ca487cc2dd30a44660f8",
+              "sha1": "d88d3b91b29d2ab28ce23508ac89bc86f5a07ca5"
+            }
+          ],
+          "total": {
+            "length": "51:59:04",
+            "sectors": 233929,
+            "size": 550201008,
+            "crc32": "bc47b7cf"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "*9S*   1008681016-2S",
+              "mastering_sid": "IFPI L433",
+              "toolstamp": "A2"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Mr. Bones (USA) (Disc 2)",
+              "name": "Mr. Bones (Disc 2)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Assume the role of Mr. Bones, a dead blues musician resurrected from his grave who finds himself part of DaGoulian's evil army of darkness. Battle this army of darkness before it succeeds in spreading evil throughout the world!\n\n- Drop-dead, never-before-seen animation\n- Original music by blues guitarist Ronnie Montrose\n- Revolutionary, real-time shadows & story telling\n- Over 20 marrow-tingling levels of unique gameplay"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.001",
+      "id": "GS-9127",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ミスター・ボーンズ"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "GS-9127"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1997-06-26"
+        }
+      ],
+      "barcodes": [
+        "4 974365 091279"
+      ],
+      "disc_count": 2,
+      "media": [
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "29:26:08",
+              "sectors": 132458,
+              "size": 311541216,
+              "crc32": "295703ad",
+              "md5": "66cbbfa8e19bee154dff545e9d43208d",
+              "sha1": "889f15774fb04de26e4faed218a6ac7347b97bc7"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:45:62",
+              "sectors": 12437,
+              "size": 29251824,
+              "crc32": "bf169837",
+              "md5": "ff4eb9af8365dc448da0482a5df95e8c",
+              "sha1": "0cbc376419aa69a1e0b38ee0c043f0ea05732cce"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "03:25:48",
+              "sectors": 15423,
+              "size": 36274896,
+              "crc32": "03999b98",
+              "md5": "bb7e44e2c844ff04cd354179bdd4c7cd",
+              "sha1": "469f2a12040d6e9b2341ee6ea3a11c71fe0e26e8"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "05:07:25",
+              "sectors": 23050,
+              "size": 54213600,
+              "crc32": "d79c2b35",
+              "md5": "942b9aa740cef18111e30ae8853521df",
+              "sha1": "fd22c33520930b5c0853d59df2bf6b233fd2328f"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:06:00",
+              "sectors": 450,
+              "size": 1058400,
+              "crc32": "14fcd9e4",
+              "md5": "7a2c235d41f60b14249b228928a9fd75",
+              "sha1": "a581cdd23178c91324c0863d5b7466fed206d6cc"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "04:38:11",
+              "sectors": 20861,
+              "size": 49065072,
+              "crc32": "44c75bff",
+              "md5": "78618eafb4c679797d47746772fa5d27",
+              "sha1": "9b8948444e865dac90befcb6703a24389ae456fa"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:06:00",
+              "sectors": 450,
+              "size": 1058400,
+              "crc32": "14fcd9e4",
+              "md5": "7a2c235d41f60b14249b228928a9fd75",
+              "sha1": "a581cdd23178c91324c0863d5b7466fed206d6cc"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "03:49:40",
+              "sectors": 17215,
+              "size": 40489680,
+              "crc32": "5770d2ba",
+              "md5": "58a0317dd05e3f606ade403ac6cb0398",
+              "sha1": "0940ccdc27f61169dd37539a8edc257ed332d14a"
+            },
+            {
+              "number": 9,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:06:00",
+              "sectors": 450,
+              "size": 1058400,
+              "crc32": "14fcd9e4",
+              "md5": "7a2c235d41f60b14249b228928a9fd75",
+              "sha1": "a581cdd23178c91324c0863d5b7466fed206d6cc"
+            },
+            {
+              "number": 10,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:05:74",
+              "sectors": 449,
+              "size": 1056048,
+              "crc32": "77b4d1c3",
+              "md5": "69e85c9dbbcf6d98623398efad7003ba",
+              "sha1": "1bf829851864725dc692728c9660a812b7a9ac55"
+            }
+          ],
+          "total": {
+            "length": "49:36:43",
+            "sectors": 223243,
+            "size": 525067536,
+            "crc32": "1c22e14f"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "GS-9127P-01657-P1C   V",
+              "mastering_sid": "IFPI L231",
+              "toolstamp": "11",
+              "mould_sid": "IFPI 4011"
+            },
+            {
+              "number": 2,
+              "mastering_code": "GS-9127P-01657-P2C   V",
+              "mastering_sid": "IFPI L231",
+              "toolstamp": "12",
+              "mould_sid": "IFPI 4011"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Mr. Bones (Japan) (Disc 1)",
+              "name": "Mr. Bones (Disc 1)"
+            }
+          ]
+        },
+        {
+          "disc_number": 2,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "25:35:46",
+              "sectors": 115171,
+              "size": 270882192,
+              "crc32": "51e96595",
+              "md5": "44358bf34041b5565d13fc3140ffbb51",
+              "sha1": "f81dec3af18e0fec29d6330230bba5802bc82091"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:50:54",
+              "sectors": 3804,
+              "size": 8947008,
+              "crc32": "07863536",
+              "md5": "2ce12d16d5543fb9791b16a00e136b83",
+              "sha1": "6cf51887bfc136c921ecb5c3509ab5c7735a528f"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:06:00",
+              "sectors": 450,
+              "size": 1058400,
+              "crc32": "14fcd9e4",
+              "md5": "7a2c235d41f60b14249b228928a9fd75",
+              "sha1": "a581cdd23178c91324c0863d5b7466fed206d6cc"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:06:00",
+              "sectors": 450,
+              "size": 1058400,
+              "crc32": "14fcd9e4",
+              "md5": "7a2c235d41f60b14249b228928a9fd75",
+              "sha1": "a581cdd23178c91324c0863d5b7466fed206d6cc"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "04:37:36",
+              "sectors": 20811,
+              "size": 48947472,
+              "crc32": "5d8d4067",
+              "md5": "443139b76de18bdea8357de05cd33455",
+              "sha1": "f0fd056f5fe5993e90f0fb451dcbc0af15dc5a07"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:06:00",
+              "sectors": 450,
+              "size": 1058400,
+              "crc32": "14fcd9e4",
+              "md5": "7a2c235d41f60b14249b228928a9fd75",
+              "sha1": "a581cdd23178c91324c0863d5b7466fed206d6cc"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "03:36:67",
+              "sectors": 16267,
+              "size": 38259984,
+              "crc32": "d5929920",
+              "md5": "711f487e8d496a81429f6350241a7483",
+              "sha1": "1191685d406f079c67bdb43447c89efda60b12c8"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:06:00",
+              "sectors": 450,
+              "size": 1058400,
+              "crc32": "14fcd9e4",
+              "md5": "7a2c235d41f60b14249b228928a9fd75",
+              "sha1": "a581cdd23178c91324c0863d5b7466fed206d6cc"
+            },
+            {
+              "number": 9,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "03:58:21",
+              "sectors": 17871,
+              "size": 42032592,
+              "crc32": "decb5580",
+              "md5": "022ae2b1c1beadba60c51fa150aba3e3",
+              "sha1": "8913b6fbd1c2f8fe5dcb652f295a729edeca9db0"
+            },
+            {
+              "number": 10,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "02:45:61",
+              "sectors": 12436,
+              "size": 29249472,
+              "crc32": "93432a91",
+              "md5": "3313ba9a619ff4c6ebcfdc725a98a7a9",
+              "sha1": "9cda50f2f10a380809c71a436bf75b100ad4eaec"
+            },
+            {
+              "number": 11,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "04:17:60",
+              "sectors": 19335,
+              "size": 45475920,
+              "crc32": "f845e491",
+              "md5": "5c255abcf01da96b87462be48bfc5c50",
+              "sha1": "6558a7650b09ea3927c5cd7c86ba7492f06ee905"
+            },
+            {
+              "number": 12,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "03:04:66",
+              "sectors": 13866,
+              "size": 32612832,
+              "crc32": "716a0d1d",
+              "md5": "b966cea6cf0ba2c42715ac44d5248027",
+              "sha1": "1e45360f2a48bfd85930f6f05f38911302e7ec17"
+            }
+          ],
+          "total": {
+            "length": "49:11:36",
+            "sectors": 221361,
+            "size": 520641072,
+            "crc32": "46718d24"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "GS-9127P-01658-P1K   V",
+              "mastering_sid": "IFPI L237",
+              "toolstamp": "22",
+              "mould_sid": "IFPI 4011"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Mr. Bones (Japan) (Disc 2)",
+              "name": "Mr. Bones (Disc 2)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "en",
+          "text": "The immortal DaGoulian has discovered Skeletism, a rhythm-driven power that raises the dead, and has summoned an army of red-eyed skeletons to ravage the world. Only Mr. Bones, a skeleton brought to life by good, blue Skeletism, can stop him.\n\nEach stage plays differently, mixing platform action, rhythm challenges and other surprises across two discs. Fire plasma beams to turn evil skeletons good, and watch your Skeletism: take too much damage and Mr. Bones starts losing body parts, so you must gather and reassemble his bones to keep going. You can even rearrange his limbs to reach new places, and in the Guitar Solo stage you play along to win over a skeleton crowd.\n\n- Stages such as Grave Escape, Mausoleum, Guitar Solo, Underwater Ride and The Icy Lake\n- Rock soundtrack composed and performed by Ronnie Montrose\n- 1 player, memory backup"
+        }
+      ]
+    },
+    {
+      "label": "Taiken Sample-ban",
+      "content": "sample",
+      "distribution": "not_for_sale",
+      "id": "GS-9127",
+      "id_use": "retail",
+      "regions": [
+        "jp"
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "610-6666"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "build_date": "1997-05-13",
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "volume_label": "MR_BONES",
+          "pvd": {
+            "creation": "0096-09-26 12:00:00.00 +00:00",
+            "modification": "0096-09-26 12:00:00.00 +00:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "07:50:08",
+              "sectors": 35258,
+              "size": 82926816,
+              "crc32": "f1118e05",
+              "md5": "eef611c7401abca876916a1cacd97e3b",
+              "sha1": "59051622bb6a9ead529ca6a4929caa04da7067bd"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:45:62",
+              "sectors": 12437,
+              "size": 29251824,
+              "crc32": "bf169837",
+              "md5": "ff4eb9af8365dc448da0482a5df95e8c",
+              "sha1": "0cbc376419aa69a1e0b38ee0c043f0ea05732cce"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "03:25:48",
+              "sectors": 15423,
+              "size": 36274896,
+              "crc32": "03999b98",
+              "md5": "bb7e44e2c844ff04cd354179bdd4c7cd",
+              "sha1": "469f2a12040d6e9b2341ee6ea3a11c71fe0e26e8"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:06:00",
+              "sectors": 450,
+              "size": 1058400,
+              "crc32": "14fcd9e4",
+              "md5": "7a2c235d41f60b14249b228928a9fd75",
+              "sha1": "a581cdd23178c91324c0863d5b7466fed206d6cc"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:06:00",
+              "sectors": 450,
+              "size": 1058400,
+              "crc32": "14fcd9e4",
+              "md5": "7a2c235d41f60b14249b228928a9fd75",
+              "sha1": "a581cdd23178c91324c0863d5b7466fed206d6cc"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:06:00",
+              "sectors": 450,
+              "size": 1058400,
+              "crc32": "14fcd9e4",
+              "md5": "7a2c235d41f60b14249b228928a9fd75",
+              "sha1": "a581cdd23178c91324c0863d5b7466fed206d6cc"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:06:00",
+              "sectors": 450,
+              "size": 1058400,
+              "crc32": "14fcd9e4",
+              "md5": "7a2c235d41f60b14249b228928a9fd75",
+              "sha1": "a581cdd23178c91324c0863d5b7466fed206d6cc"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:06:00",
+              "sectors": 450,
+              "size": 1058400,
+              "crc32": "14fcd9e4",
+              "md5": "7a2c235d41f60b14249b228928a9fd75",
+              "sha1": "a581cdd23178c91324c0863d5b7466fed206d6cc"
+            },
+            {
+              "number": 9,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:06:00",
+              "sectors": 450,
+              "size": 1058400,
+              "crc32": "14fcd9e4",
+              "md5": "7a2c235d41f60b14249b228928a9fd75",
+              "sha1": "a581cdd23178c91324c0863d5b7466fed206d6cc"
+            },
+            {
+              "number": 10,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:05:74",
+              "sectors": 449,
+              "size": 1056048,
+              "crc32": "77b4d1c3",
+              "md5": "69e85c9dbbcf6d98623398efad7003ba",
+              "sha1": "1bf829851864725dc692728c9660a812b7a9ac55"
+            }
+          ],
+          "total": {
+            "length": "14:43:42",
+            "sectors": 66267,
+            "size": 155859984,
+            "crc32": "2133b6c3"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "610-6666P-01656-P2K   V",
+              "mastering_sid": "IFPI L237",
+              "toolstamp": "12",
+              "mould_sid": "IFPI 4011, IFPI4011"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Mr. Bones (Japan) (Demo)",
+              "name": "Mr. Bones"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

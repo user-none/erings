@@ -1,0 +1,178 @@
+{
+  "title": "Sega Ages: Phantasy Star Collection",
+  "category": "Games",
+  "developer": "Sega CS1",
+  "genres": [
+    "Role-Playing"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "All"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 5
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 9.1008
+        }
+      ]
+    },
+    {
+      "source": "SSM JP",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 9
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.003",
+      "id": "GS-9186",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "セガ・エイジス ファンタシー・スター・コレクション"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "GS-9186"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1998-04-02"
+        }
+      ],
+      "barcodes": [
+        "4 974365 091866"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1998-02-27 19:46:21.00 +05:00",
+            "modification": "1998-02-27 19:46:21.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "41:31:47",
+              "sectors": 186872,
+              "size": 439522944,
+              "crc32": "b20dbb2d",
+              "md5": "b56f80f1a3b543529de6b76a59d31991",
+              "sha1": "2aa51c772013aa1896b7570e738a832fdd87786f"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:28:37",
+              "sectors": 2137,
+              "size": 5026224,
+              "crc32": "8d258c18",
+              "md5": "16078a9e495e1f737dc03b58c03f7112",
+              "sha1": "d44948bd98b919ece50737e99cdd72ed21c50074"
+            }
+          ],
+          "total": {
+            "length": "42:00:09",
+            "sectors": 189009,
+            "size": 444549168,
+            "crc32": "b4a0b866"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "GS-9186P-02208   1MM1   C   83"
+            },
+            {
+              "number": 2,
+              "mastering_code": "GS-9186P-02208   1MM2   C   84",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3926"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Sega Ages - Phantasy Star Collection (Japan)",
+              "name": "Sega Ages: Phantasy Star Collection"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "僕には、かつてこの星を救ったという記憶がある・・・\n\n名作「ファンタシースター」シリーズ4本を完全網羅！オリジナルのかおりをそのままにサターンへ移植。"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "I have a memory of once saving this planet...\n\nAll four games in the classic Phantasy Star series, complete! Ported to the Saturn with the feel of the originals intact.\n\nJourney across the worlds of the Algol star system, including Palma, Motavia and Dezolis, in four role-playing adventures against the forces of darkness:\n\n- Phantasy Star\n- Phantasy Star II: Kaerazaru Toki no Owari ni\n- Phantasy Star III: Toki no Keishousha\n- Phantasy Star: Sennenki no Owari ni\n\nAn art gallery, arranged music and the original TV commercials round out the collection, along with options such as faster walking in II and III. For 1 player, with memory backup support."
+        }
+      ]
+    }
+  ]
+}

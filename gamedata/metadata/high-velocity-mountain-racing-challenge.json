@@ -1,0 +1,432 @@
+{
+  "title": "High Velocity: Mountain Racing Challenge",
+  "category": "Games",
+  "developer": "Cave",
+  "genres": [
+    "Racing"
+  ],
+  "max_players": 2,
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "K-A"
+    },
+    {
+      "system": "Sega",
+      "rating": "All"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 3
+        },
+        {
+          "category": "Sound",
+          "score": 2.5
+        },
+        {
+          "category": "Control",
+          "score": 3
+        },
+        {
+          "category": "FunFactor",
+          "score": 3
+        }
+      ]
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6.5
+        }
+      ]
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 5
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.8033
+        }
+      ]
+    },
+    {
+      "source": "SSM JP",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 7
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.002",
+      "id": "T-14402H",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-14402H"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Atlus Software"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1995-11-24"
+        }
+      ],
+      "barcodes": [
+        "7 30865 51002 3"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "02:27:67",
+              "sectors": 11092,
+              "size": 26088384,
+              "crc32": "713bfa2e",
+              "md5": "c255f879873503f79eeb97a0b24160b4",
+              "sha1": "2b72a5d362500bdad5c75625e5de014191074670"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "06:01:27",
+              "sectors": 27102,
+              "size": 63743904,
+              "crc32": "7f422a5c",
+              "md5": "8816a6d5e2d5d39bd98defc86ec6278a",
+              "sha1": "608431800e48ebbfdb2d7ab45aee3c5631b46614"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:27:04",
+              "sectors": 20029,
+              "size": 47108208,
+              "crc32": "2d1bb07c",
+              "md5": "756d425a654d6d6ea5558ff28bcf2049",
+              "sha1": "9ff1fb5326d9385679948c4cd9e009d8c6b2db0f"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:02",
+              "length": "06:01:48",
+              "sectors": 27123,
+              "size": 63793296,
+              "crc32": "d126c52f",
+              "md5": "c457d0cf48332b190aa5080ff6f74ad7",
+              "sha1": "1fe481faf8d16222b70b21b11293dfb9b413e88d"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "05:42:28",
+              "sectors": 25678,
+              "size": 60394656,
+              "crc32": "bed4dd6d",
+              "md5": "f07230863d48bcba936937782316751c",
+              "sha1": "a122112c6308fbb596296bdab1600a63d80bca99"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "05:59:20",
+              "sectors": 26945,
+              "size": 63374640,
+              "crc32": "1b0c22b9",
+              "md5": "539aef5e1b158c1b24bf015e185a6f18",
+              "sha1": "e08be37b401dc1f81495c87886e253425ffbe2e0"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:18:39",
+              "sectors": 10389,
+              "size": 24434928,
+              "crc32": "ed512d58",
+              "md5": "513f73f20da100ead6983dd0db8edc6d",
+              "sha1": "66827221b8a0f507b2018ff796f33cbe0cd95edc"
+            }
+          ],
+          "total": {
+            "length": "32:58:08",
+            "sectors": 148358,
+            "size": 348938016,
+            "crc32": "17db8062"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "SATURNT14402H   P1H",
+              "mastering_sid": "IFPI L238",
+              "toolstamp": "13",
+              "mould_sid": "IFPI 4111"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "High Velocity - Mountain Racing Challenge (USA)",
+              "name": "High Velocity: Mountain Racing Challenge"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Mountain racing has a whole new perspective! In High Velocity you'll power through three gripping courses that are based on actual alpine-styled roads. You're going for the title of \"King of the Mountain\" in these unsanctioned events - where speed and timing are the ultimate test of your driving skills!\n\nBuckle up and scream down the tracks in the hottest cars ever to nail a hair-pin turn. The challenge is for you to race the clock in a never-ending battle of nerves vs. time as you pit yourself against roads built at the top of the world. The better you do, the more power you'll crave! Finely tuned, your vehicle can blow the doors off of anything on the road - but can you really handle THAT much power?\n\nFeatures\n- Tune-up your car for maximum performance by adding a turbo charger, racing suspension, VR rated tires and much more!\n- Blast across three grueling mountain courses in whichever direction you prefer!\n- Unique split-screen feature merges when racing action gets up close and personal!\n- Customize the color, body type and engine components of your car!\n- Get the best time and become the King Of The Mountain!"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.003",
+      "id": "T-14401G",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "峠キング・ザ・スピリッツ"
+        },
+        {
+          "region": "jp",
+          "language": "ja-Latn",
+          "title": "Touge King the Spirits"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-14401G"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Atlus Software"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1995-11-10"
+        }
+      ],
+      "barcodes": [
+        "4 984995 800011"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "volume_label": "TOUGE_KING",
+          "pvd": {
+            "creation": "1995-10-10 00:01:02.00 +09:00",
+            "modification": "1995-10-10 00:01:02.00 +09:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "02:28:01",
+              "sectors": 11101,
+              "size": 26109552,
+              "crc32": "f12223bc",
+              "md5": "f536b29fe574ad2e07b8169063d8d22b",
+              "sha1": "03e5e9356c0ee9d5ae1bab8c57a1e1bfc0c63938"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "06:01:28",
+              "sectors": 27103,
+              "size": 63746256,
+              "crc32": "bb2f6d1b",
+              "md5": "a5f44cf2ff6196db655ec5ccd99f00ef",
+              "sha1": "e0621e6790437bed3a995f168eab0605ce7622b0"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "04:27:06",
+              "sectors": 20031,
+              "size": 47112912,
+              "crc32": "4da9eaa9",
+              "md5": "76296a2570ed66985bc76955b2f53408",
+              "sha1": "163e772299f64725ec8898b3ec591ce766d5b1fa"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "06:01:46",
+              "sectors": 27121,
+              "size": 63788592,
+              "crc32": "8caf11e2",
+              "md5": "838dc9c888fae9325bc7c58c4f67b283",
+              "sha1": "c7a0ab9efed5e5a24ee35d8d8e0f8488d5d866fd"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "05:42:28",
+              "sectors": 25678,
+              "size": 60394656,
+              "crc32": "db793c66",
+              "md5": "7830ac4d244d717f3cd949f280dae579",
+              "sha1": "9537aad0d38322628a9ca95256f943b05a23453a"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "05:59:20",
+              "sectors": 26945,
+              "size": 63374640,
+              "crc32": "a047c8e1",
+              "md5": "a5d5b57910a4d969233636e94874a09f",
+              "sha1": "6962f9740b3d531b2e4adef19ea2c060853e869e"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "02:18:38",
+              "sectors": 10388,
+              "size": 24432576,
+              "crc32": "22ecfdcd",
+              "md5": "e28190a2127473524a9f9cb7929143a8",
+              "sha1": "0fa2a0fb8a93a8b75191d7013a4b1ab669f23acd"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "02:48:29",
+              "sectors": 12629,
+              "size": 29703408,
+              "crc32": "7c6367ed",
+              "md5": "785c01c65fec429402a26474184800eb",
+              "sha1": "99a5c1d6a5e9d33b0ac55c0775644f2dfe660065"
+            }
+          ],
+          "total": {
+            "length": "35:46:46",
+            "sectors": 160996,
+            "size": 378662592,
+            "crc32": "564bf368"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-14401GP-00512-P1K   V",
+              "mastering_sid": "IFPI L237",
+              "toolstamp": "11, 22",
+              "mould_sid": "IFPI4011"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Touge King the Spirits (Japan)",
+              "name": "Touge King the Spirits"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "実在する峠道をモデリング！！フルポリゴン・3Dレースゲーム登場！！\n\n- 箱根、生駒、大垂水などの峠道3コースをモデリング！！\n- エントリーマシンは全6台！エンジン・タイヤ・サスペンションなど自由度の高いチューンナップが可能！オリジナルにセットアップしたマシンで峠を攻めろ！！\n- 画面は自車見下ろし型のリアビューと、ドライバー視点のドライバーズビューから選択！オートマチックとマニュアルはレース中いつでも切替が可能！\n- 「KING BATTLE」モード（1人用）、「VS. BATTLE」モード（2人用）のほか「TIME TRIAL（タイムトライアル）」モードを用意！対戦時の画面分割も上下分割・左右分割から任意に選択可能！\n- もちろんサターン専用「レーシングコントローラー」にも対応！！"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Modeled on real mountain passes!! A full-polygon 3D racing game arrives!!\n\n- Three mountain pass courses modeled on Hakone, Ikoma, Ootarumi and more!!\n- Six entry machines in all! Highly flexible tune-ups of the engine, tires, suspension and more! Attack the pass in a machine set up your own way!!\n- Choose between an overhead rear view of your car and a driver's view from the driver's seat! Switch between automatic and manual at any time during the race!\n- Includes the \"King Battle\" mode (1 player), the \"VS. Battle\" mode (2 players) and the \"Time Trial\" mode! For versus play, choose either a top-and-bottom or left-and-right split screen!\n- And of course, it supports the Saturn \"Racing Controller\"!!"
+        }
+      ]
+    }
+  ]
+}

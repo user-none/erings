@@ -1,0 +1,182 @@
+{
+  "title": "Ninpen Manmaru",
+  "category": "Games",
+  "developer": "TamTam",
+  "genres": [
+    "Action",
+    "Platform"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "All"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 5
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        }
+      ]
+    },
+    {
+      "source": "SSM JP",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 5
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.001",
+      "id": "T-35502G",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "忍ペンまん丸"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-35502G"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Enix"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1997-12-18"
+        }
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1997-11-08 01:33:17.00 +05:00",
+            "modification": "1997-11-08 01:33:17.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "05:24:26",
+              "sectors": 24326,
+              "size": 57214752,
+              "crc32": "0ed1ef28",
+              "md5": "fd39c220406a70b48f55462340864b61",
+              "sha1": "d70b79bd293faf38aa80b11adfc83be076560b9c"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:54:65",
+              "sectors": 4115,
+              "size": 9678480,
+              "crc32": "d41efe8f",
+              "md5": "c62a1ee5f8ae1fa5c2c5defa4a340e59",
+              "sha1": "3630f9ffd7577b4d45deddb9ab812aa42957c092"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:26:09",
+              "sectors": 10959,
+              "size": 25775568,
+              "crc32": "f783b90a",
+              "md5": "4a006db033d49db672d3594c6028aa8c",
+              "sha1": "2a75d4f61cc6ddde276e1d5f1f917f1973429d70"
+            }
+          ],
+          "total": {
+            "length": "08:45:25",
+            "sectors": 39400,
+            "size": 92668800,
+            "crc32": "166c0c1b"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-35502GP-02031   A",
+              "mould_sid": "IFPI 3Q0C"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Ninpen Manmaru (Japan)",
+              "name": "Ninpen Manmaru"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "「ネンガ様、ボクも修練しまーす。しまーす！」\n\n忍者修行の旅に出たまん丸が、山あり谷ありのステージを縦横無尽に駆け抜ける!!　数々の試練やワナを乗り越え、無事ネンガ様のもとにたどり着くことができるか!?"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "\"Lord Nenga, I'm gonna train too. I'm gonna train!\"\n\nSetting out on a journey of ninja training, Manmaru races freely across stages full of mountains and valleys!! Can he overcome countless trials and traps and safely reach Lord Nenga!?"
+        }
+      ]
+    }
+  ]
+}

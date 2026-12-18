@@ -1,0 +1,911 @@
+{
+  "title": "Manx TT SuperBike",
+  "category": "Games",
+  "developer": "Tantalus Interactive",
+  "genres": [
+    "Racing"
+  ],
+  "max_players": 2,
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "K-A"
+    },
+    {
+      "system": "ELSPA",
+      "rating": "3+"
+    },
+    {
+      "system": "Sega",
+      "rating": "All"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 3.5
+        },
+        {
+          "category": "Sound",
+          "score": 3.5
+        },
+        {
+          "category": "Control",
+          "score": 4
+        },
+        {
+          "category": "FunFactor",
+          "score": 3.5
+        }
+      ]
+    },
+    {
+      "source": "SSM UK",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 91
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 79
+        }
+      ]
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.347
+        }
+      ]
+    },
+    {
+      "source": "SSM JP",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 9
+        },
+        {
+          "score": 4
+        },
+        {
+          "score": 9
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "MK-81210",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "MK81210-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1997-03-20"
+        }
+      ],
+      "barcodes": [
+        "4 974365 812102"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "volume_label": "MANXTT_SUPER_BIKE",
+          "pvd": {
+            "creation": "1997-02-17 13:11:48.00 +05:00",
+            "modification": "1997-02-17 13:11:48.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "08:41:17",
+              "sectors": 39092,
+              "size": 91944384,
+              "crc32": "cf68669a",
+              "md5": "9650375b94f6edfbb2d6664478374c41",
+              "sha1": "543644d3932ff238a261b90272e04f96ae74930d"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:37:28",
+              "sectors": 2803,
+              "size": 6592656,
+              "crc32": "336cc015",
+              "md5": "2562d614780b4a17e040edb27bad5e1c",
+              "sha1": "92bc9ab67b3bf54f2034066544c15ba879cd6c7f"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:33:23",
+              "sectors": 2498,
+              "size": 5875296,
+              "crc32": "ac7302b8",
+              "md5": "44e463b8361960051c2c82998e4efc30",
+              "sha1": "45810fa9b4c180b90709afcb9928e28e9cebf79e"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:08:22",
+              "sectors": 622,
+              "size": 1462944,
+              "crc32": "5192985c",
+              "md5": "55c36bb83a3911a1ec774fe2ec254681",
+              "sha1": "d5bf76f5e93a4abe41b326c38f69438ccae1d543"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:38:35",
+              "sectors": 7385,
+              "size": 17369520,
+              "crc32": "6bd33c92",
+              "md5": "fc20b9adbb60cb2af6304f9fbbc03409",
+              "sha1": "28f9cf51c47630d80677db59ba671eb3c5616353"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:52:18",
+              "sectors": 8418,
+              "size": 19799136,
+              "crc32": "29f26ebe",
+              "md5": "78704e5a7a58bdb7f6e28c35d5d5c2db",
+              "sha1": "53aa515dd9549d8652e9479d39c0d544a7eb1a62"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:25:13",
+              "sectors": 6388,
+              "size": 15024576,
+              "crc32": "4656cd63",
+              "md5": "beb85cec083a259dccc25993bd420fae",
+              "sha1": "cddb961752b70eff4b39795b58fb11a0613c6838"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:26:18",
+              "sectors": 6468,
+              "size": 15212736,
+              "crc32": "1f710b00",
+              "md5": "b6698923746954e23fd47a8a56e738c9",
+              "sha1": "850bf89075dac059207c620a9141e1a6a3a45b9b"
+            },
+            {
+              "number": 9,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:07:06",
+              "sectors": 9531,
+              "size": 22416912,
+              "crc32": "7d9c15fe",
+              "md5": "764c15a0e511b7f817bf34c339a30d9f",
+              "sha1": "72faaa465b986b805ea70c61e76e154786d06d98"
+            },
+            {
+              "number": 10,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:41:12",
+              "sectors": 7587,
+              "size": 17844624,
+              "crc32": "ffa70e49",
+              "md5": "1e5211dcc1a86d8c2347d938d7f2cd3b",
+              "sha1": "2551ccbf4d5feeb46695762201680f46dcb576e9"
+            },
+            {
+              "number": 11,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:33:59",
+              "sectors": 7034,
+              "size": 16543968,
+              "crc32": "1baba033",
+              "md5": "324f44355cf4230295b03c8e0a3f47a4",
+              "sha1": "efd9fecc7603be9b1edb7999f35b842bf2419d18"
+            },
+            {
+              "number": 12,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:40:34",
+              "sectors": 3034,
+              "size": 7135968,
+              "crc32": "60d70caf",
+              "md5": "9aa582281b598415e2d9795b199c1ad5",
+              "sha1": "ba819d78e2f96163609df27f14eacf312c277467"
+            },
+            {
+              "number": 13,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:32:74",
+              "sectors": 2474,
+              "size": 5818848,
+              "crc32": "137daf72",
+              "md5": "072fcfd8a74c7df98395299d491d1280",
+              "sha1": "4d4ef6c8d2c5beec405423ad4e471d168703a4fc"
+            },
+            {
+              "number": 14,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:01:20",
+              "sectors": 4595,
+              "size": 10807440,
+              "crc32": "6ba0c8ca",
+              "md5": "cd974e74bdfa7fb42dc874306188f01b",
+              "sha1": "040af42f20d2566959fd7a0bce9c71eb6e03af81"
+            },
+            {
+              "number": 15,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:52:44",
+              "sectors": 3944,
+              "size": 9276288,
+              "crc32": "362bbc3e",
+              "md5": "65d38494103d8405b3a8297274e90f25",
+              "sha1": "2ec2d0157eca8ac19f8654edfb71574ec1217aa0"
+            },
+            {
+              "number": 16,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:40:24",
+              "sectors": 3024,
+              "size": 7112448,
+              "crc32": "6091c812",
+              "md5": "afcd383279f7f2e9cf03834eb1844ef5",
+              "sha1": "b38a69928e58772d44e55afb1848526cc1132042"
+            },
+            {
+              "number": 17,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:52:17",
+              "sectors": 3917,
+              "size": 9212784,
+              "crc32": "189cae72",
+              "md5": "565b7ba247431fbd0b20c584cf152c60",
+              "sha1": "418e64e3f1659518b28ec226722fd9e183f75671"
+            },
+            {
+              "number": 18,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:08:16",
+              "sectors": 616,
+              "size": 1448832,
+              "crc32": "191d021b",
+              "md5": "bdc3343b095fd0a72c6c176e7fe2006a",
+              "sha1": "44a05978cead0e25cdc49f4b65cc6ae494b9f006"
+            }
+          ],
+          "total": {
+            "length": "26:32:30",
+            "sectors": 119430,
+            "size": 280899360,
+            "crc32": "343d9cc6"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "MK-81210P-01411   A   12345"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Manx TT SuperBike (Europe)",
+              "name": "Manx TT SuperBike"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.001",
+      "id": "MK-81210",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "81210"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1997-07-29"
+        }
+      ],
+      "barcodes": [
+        "0 10086 81210 7"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "08:30:24",
+              "sectors": 38274,
+              "size": 90020448,
+              "crc32": "2894bd11",
+              "md5": "9cd6757b4d14a8009e7f60cb7b7749ea",
+              "sha1": "779a441c5ce7cf3456681eb279c0278203fe7aa9"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:37:28",
+              "sectors": 2803,
+              "size": 6592656,
+              "crc32": "ee2e329b",
+              "md5": "f83309c52ff3a1bac6888f13f7f31e18",
+              "sha1": "00e081191ea60f85ff6a6d7a6adf2b765114d63d"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:33:21",
+              "sectors": 2496,
+              "size": 5870592,
+              "crc32": "c7d46e79",
+              "md5": "4b7a976016e46906dc70c4069a9aba29",
+              "sha1": "b69bbfd7a5cac0382ee66ad8cc22795c260dd426"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:02",
+              "length": "00:08:24",
+              "sectors": 624,
+              "size": 1467648,
+              "crc32": "12d66328",
+              "md5": "b1c56b356ad57b892d8ec1a2708c551d",
+              "sha1": "74d50d82207f0f049f684053d6186b563966ac0c"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:38:35",
+              "sectors": 7385,
+              "size": 17369520,
+              "crc32": "31c3cf9c",
+              "md5": "88acf8e37cabc645dc387038d9860a11",
+              "sha1": "624a72c1b2a92f5d2473488d120e43dc791f1121"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:52:16",
+              "sectors": 8416,
+              "size": 19794432,
+              "crc32": "aa3e83f1",
+              "md5": "054f39648f7566e484234bfea3e2a09d",
+              "sha1": "4b4d13d7d25676eea3d59a1446f7cef327d8ccbe"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:02:02",
+              "length": "01:25:13",
+              "sectors": 6388,
+              "size": 15024576,
+              "crc32": "a9ac5fcb",
+              "md5": "bab314a2ad9db1c0d697cfb712035c68",
+              "sha1": "159085fca3ef8b9c3389bb13871556618ab81f03"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:02:02",
+              "length": "01:26:20",
+              "sectors": 6470,
+              "size": 15217440,
+              "crc32": "f8f6935f",
+              "md5": "a3c5126c2793aa25d20cef03e1fafd80",
+              "sha1": "254a492a9197bd19b1fb372b8204b4c57e35a047"
+            },
+            {
+              "number": 9,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:07:06",
+              "sectors": 9531,
+              "size": 22416912,
+              "crc32": "dbe9e79d",
+              "md5": "fab3ba278140b612ec5a2974296d065b",
+              "sha1": "049059a9d005d2a64543bf2fce9699bf08b4a04f"
+            },
+            {
+              "number": 10,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:41:12",
+              "sectors": 7587,
+              "size": 17844624,
+              "crc32": "4c08ff5c",
+              "md5": "db43608e72779a9ee8689ed4bf219540",
+              "sha1": "80beade58e2e3acc977f4d01607fb0eb2b759179"
+            },
+            {
+              "number": 11,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:33:57",
+              "sectors": 7032,
+              "size": 16539264,
+              "crc32": "008d5eed",
+              "md5": "d67cb1e3a906c9bc42dc0fa6b250a03b",
+              "sha1": "f8d82e7d12eff951a8ce68e4ac5e49a732a2f3d1"
+            },
+            {
+              "number": 12,
+              "type": "Audio",
+              "pregap": "00:02:02",
+              "length": "00:40:36",
+              "sectors": 3036,
+              "size": 7140672,
+              "crc32": "5b112f3b",
+              "md5": "07a53504e7fed7f36358a16f253b30d2",
+              "sha1": "120d2c06b2fa72f55c7614fc31921b2164ad109b"
+            },
+            {
+              "number": 13,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:32:74",
+              "sectors": 2474,
+              "size": 5818848,
+              "crc32": "5e506b11",
+              "md5": "2f5b7ac53aaad658d5b92f47a5b6b854",
+              "sha1": "c1479b6fd24350086b193d64e5c519d19684ebc1"
+            },
+            {
+              "number": 14,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:01:20",
+              "sectors": 4595,
+              "size": 10807440,
+              "crc32": "8fc031e3",
+              "md5": "859ca5d8999e017b76a6c53938a65f4c",
+              "sha1": "79963112318501a9313a2a4a5c2649adb040ac7d"
+            },
+            {
+              "number": 15,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:52:42",
+              "sectors": 3942,
+              "size": 9271584,
+              "crc32": "5b9d42c7",
+              "md5": "aaf366a8b36630f656d1ad0add290822",
+              "sha1": "c8e69056978324a39197b1947d7afdf764103a2a"
+            },
+            {
+              "number": 16,
+              "type": "Audio",
+              "pregap": "00:02:02",
+              "length": "00:40:26",
+              "sectors": 3026,
+              "size": 7117152,
+              "crc32": "dbdcc17a",
+              "md5": "00e0f6a2a0b36cd80445fb0537157ef9",
+              "sha1": "7c748e32fff8a2a154bdbc34fa9d1fda31443dd2"
+            },
+            {
+              "number": 17,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:52:17",
+              "sectors": 3917,
+              "size": 9212784,
+              "crc32": "33e6984c",
+              "md5": "d02e132ddf5e222d848c72b20f730738",
+              "sha1": "2afc9c8ee22b250131f876474ff7219d7ba847a2"
+            },
+            {
+              "number": 18,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:08:17",
+              "sectors": 617,
+              "size": 1451184,
+              "crc32": "22325ec7",
+              "md5": "26ef88ba7f4bc39e458d93c437d126f5",
+              "sha1": "6cf3c25d762d68cf7562060917e26173f0eacfdd"
+            }
+          ],
+          "total": {
+            "length": "26:21:38",
+            "sectors": 118613,
+            "size": 278977776,
+            "crc32": "7d9cf19b"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "SATURN81210 P4H",
+              "mastering_sid": "IFPI L238",
+              "toolstamp": "15",
+              "mould_sid": "IFPI 4111"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Manx TT SuperBike (USA)",
+              "name": "Manx TT SuperBike"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "The Pinnacle of SuperBike Racing!\n\nBased on the Arcade Hit, with real-time, texture-mapped graphics.\n\n2-Player, split-screen racing\n\nRecreated from the legendary Isle of Man Trophy races in England.\n\n8 custom-built bikes with authentic TT bike sound.\n\nChoose from 3 SuperBikes.\n\n4 Detailed Tracks\n2 grueling tracks from the arcade, plus 2 reversed courses.\n\nReach hair-raising speeds in 2 different driving perspectives. Automatic or 6-speed manual transmission."
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.001",
+      "id": "GS-9102",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "マンクスＴＴ スーパーバイク"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "GS-9102"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1997-03-14"
+        }
+      ],
+      "barcodes": [
+        "4 974365 091026"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "08:41:17",
+              "sectors": 39092,
+              "size": 91944384,
+              "crc32": "359dacfe",
+              "md5": "ec89b66615f7022cad4364b85156ab90",
+              "sha1": "08215f6e89e3d8b6693a3cc5e662dc57d1b5cd60"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:37:29",
+              "sectors": 2804,
+              "size": 6595008,
+              "crc32": "1ab1bef2",
+              "md5": "956c2c4df6300cf94131d3c893f50e41",
+              "sha1": "306bca66b6eab2544f37d365db1e6e38da8a3db4"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:33:23",
+              "sectors": 2498,
+              "size": 5875296,
+              "crc32": "e927df92",
+              "md5": "a7e7f45049dd0816db8997f11de6761f",
+              "sha1": "8c9f6a8106a0ccf0a050888f7fbdd1a1841110de"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:08:22",
+              "sectors": 622,
+              "size": 1462944,
+              "crc32": "e4fb0a7e",
+              "md5": "fe14ac59396cd26afdbd2e170c1cbf65",
+              "sha1": "4955114a657042647a8296105ec69472c80fdeae"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "01:38:35",
+              "sectors": 7385,
+              "size": 17369520,
+              "crc32": "56d24e6d",
+              "md5": "478e9354cd1cbeaa1c7d8566f85d2c5d",
+              "sha1": "e2f2befbfa1da2ac0f3163378d140777cfc0714a"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "01:52:18",
+              "sectors": 8418,
+              "size": 19799136,
+              "crc32": "e035a5c2",
+              "md5": "5bb5f49279c97a11250ec218c48ce1c6",
+              "sha1": "c7819e7db3e157222b7e55603a0644c07c587380"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "01:25:13",
+              "sectors": 6388,
+              "size": 15024576,
+              "crc32": "5fb95bf4",
+              "md5": "e7d701aecfd119f9059971bcac8f028a",
+              "sha1": "fc105a34f4c8e6f0d7ae9acf02e3708ba699325c"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "01:26:18",
+              "sectors": 6468,
+              "size": 15212736,
+              "crc32": "a70daef1",
+              "md5": "84853100bccaa25851ed4c62622594e6",
+              "sha1": "9b861189010a2e7f0b726991cfc00ab840bbbeb8"
+            },
+            {
+              "number": 9,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "02:07:06",
+              "sectors": 9531,
+              "size": 22416912,
+              "crc32": "ccb4e179",
+              "md5": "addd0c29ca8252667f479abb7b741514",
+              "sha1": "3e19d5860c286f9638be9b593862651eea1956c6"
+            },
+            {
+              "number": 10,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "01:41:12",
+              "sectors": 7587,
+              "size": 17844624,
+              "crc32": "85b235c8",
+              "md5": "4e451cf2af65b05367982a38aedc0e2e",
+              "sha1": "0e29ca7d29e8546151a51ee919649d2781a805dc"
+            },
+            {
+              "number": 11,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "01:33:59",
+              "sectors": 7034,
+              "size": 16543968,
+              "crc32": "55e0db32",
+              "md5": "588a62ffc81f4f703970c187fc242e91",
+              "sha1": "d53c431535790d3a00da53900343ad7484f5b699"
+            },
+            {
+              "number": 12,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:40:34",
+              "sectors": 3034,
+              "size": 7135968,
+              "crc32": "aaf6c147",
+              "md5": "8de9d941239c3ec40709fab58ce80f32",
+              "sha1": "410dc378041cd034fd78ce1ffa25911962e36ab1"
+            },
+            {
+              "number": 13,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:32:74",
+              "sectors": 2474,
+              "size": 5818848,
+              "crc32": "8ee55d22",
+              "md5": "e5bb2fc96380a5f028d7cbf6fd02751a",
+              "sha1": "307f297af113583625377c400a5c9efffbcc515a"
+            },
+            {
+              "number": 14,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "01:01:20",
+              "sectors": 4595,
+              "size": 10807440,
+              "crc32": "fb2f7f94",
+              "md5": "7cbe7eb46abb7fcac3b78355dae6656c",
+              "sha1": "86fb2519937c15c3633794a27054e669a014f31a"
+            },
+            {
+              "number": 15,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:52:44",
+              "sectors": 3944,
+              "size": 9276288,
+              "crc32": "c507b477",
+              "md5": "b45d59ed5f43177b2e54533ba2ffc7b0",
+              "sha1": "7b5cce078049781528f2096112a60a3cc9993b46"
+            },
+            {
+              "number": 16,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:40:24",
+              "sectors": 3024,
+              "size": 7112448,
+              "crc32": "821adf68",
+              "md5": "cf66e2e4f448462c259ba64744f7362a",
+              "sha1": "86e9940c188ed3a26d6ed85d36524edb56fa3503"
+            },
+            {
+              "number": 17,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:52:17",
+              "sectors": 3917,
+              "size": 9212784,
+              "crc32": "92b26ae3",
+              "md5": "b7ab8f84e51874ac549bb081dc58060e",
+              "sha1": "b72de0efbb13ee763941737badebf0406a5a8fee"
+            },
+            {
+              "number": 18,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:08:15",
+              "sectors": 615,
+              "size": 1446480,
+              "crc32": "e85ab924",
+              "md5": "16822018e3e44785587ee0ed318d8c6a",
+              "sha1": "8838e54da4da92ad8f5180e15e27a945c3030540"
+            }
+          ],
+          "total": {
+            "length": "26:32:30",
+            "sectors": 119430,
+            "size": 280899360,
+            "crc32": "09d42692"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "GS-9102P-01433-P2K   V",
+              "mastering_sid": "IFPI L237",
+              "toolstamp": "21",
+              "mould_sid": "IFPI 4021"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Manx TT SuperBike (Japan)",
+              "name": "Manx TT SuperBike"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "自然あふれる美しい島「マン島」を舞台に、いま、平均時速200kmオーバーの公道レース、マンクスTTの火蓋が切って落とされた!!\n\nバイクのアクション、スピード感そして、マン島のワイルドでトリッキーなコースをも忠実に再現。\n\nアーケードモードはもちろん、2P対戦、サターン、タイムトライアルなど、サターンオリジナルモードも充実。"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Set on the beautiful, nature-filled \"Isle of Man,\" the Manx TT, a public road race averaging over 200 km/h, has now begun!!\n\nThe bike action, the sense of speed, and even the wild and tricky courses of the Isle of Man are faithfully reproduced.\n\nAlong with Arcade Mode, there is a full set of Saturn original modes, including 2P battle, Saturn, and Time Trial."
+        }
+      ]
+    }
+  ]
+}

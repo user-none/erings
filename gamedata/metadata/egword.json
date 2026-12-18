@@ -1,0 +1,177 @@
+{
+  "title": "EGWord",
+  "category": "Applications",
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "All"
+    }
+  ],
+  "releases": [
+    {
+      "label": "WoPro Set",
+      "content": "final",
+      "distribution": "bundle",
+      "revision": "1.001",
+      "id": "T-7626G",
+      "regions": [
+        "jp"
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-7626G"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Koei"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1996-11-22"
+        }
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "04:12:17",
+              "sectors": 18917,
+              "size": 44492784,
+              "crc32": "fc1313b9",
+              "md5": "92fe5c465d0f63c0fb135fdbb29401ac",
+              "sha1": "3f7ac4d301bb6c22c65b8bffba0c517785283a6b"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:10:00",
+              "sectors": 750,
+              "size": 1764000,
+              "crc32": "51d0e6b5",
+              "md5": "4bdd055e72d673ff10f2b3096cb39cb9",
+              "sha1": "d5656239f592afb871c95bbbc801541d12fbc192"
+            }
+          ],
+          "total": {
+            "length": "04:22:17",
+            "sectors": 19667,
+            "size": 46256784,
+            "crc32": "68b1d415"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-7626GP-01164   1M1   C   6Y",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3915"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "EGWord (Japan) (1M)",
+              "name": "EGWord"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "en",
+          "text": "EGWord turns the Sega Saturn into a Japanese word processor. The disc comes as part of a complete set with a Canon BJC-210J printer and a printer interface cable, so you can write documents on your TV and print them out at home.\n\nThe Sega Saturn Keyboard and Sega Saturn Floppy Disk Drive are supported but sold separately."
+        }
+      ]
+    },
+    {
+      "label": "WoPro Set",
+      "content": "final",
+      "distribution": "bundle",
+      "revision": "1.021",
+      "id": "T-7626G",
+      "regions": [
+        "jp"
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-7626G"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Koei"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "04:15:54",
+              "sectors": 19179,
+              "size": 45109008,
+              "crc32": "d0c1c7a0",
+              "md5": "c285bf1b5ae351fc577d8b3645bc317d",
+              "sha1": "e85d329975215a4bf27810e2dddac2cef02fec09"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:10:00",
+              "sectors": 750,
+              "size": 1764000,
+              "crc32": "a1aba98b",
+              "md5": "bcfae1cfecac5be5f71bcf8666bf8a4d",
+              "sha1": "08881d1fa860443b7b4f613e05da08685dd95345"
+            }
+          ],
+          "total": {
+            "length": "04:25:54",
+            "sectors": 19929,
+            "size": 46873008,
+            "crc32": "931a107e"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-7626GP-01164A   10MM1   C   73",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3905"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "EGWord (Japan) (Rev A) (10M)",
+              "name": "EGWord"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

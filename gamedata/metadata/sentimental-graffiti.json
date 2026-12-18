@@ -1,0 +1,561 @@
+{
+  "title": "Sentimental Graffiti",
+  "category": "Games",
+  "developer": "Cybelle",
+  "genres": [
+    "Life Simulation"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "All"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.2022
+        }
+      ]
+    },
+    {
+      "source": "SSM JP",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 5
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.003",
+      "id": "T-20106G",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "センチメンタル・グラフティ"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-20106G"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "NEC Interchannel"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1998-01-22"
+        }
+      ],
+      "barcodes": [
+        "4 513244 900105"
+      ],
+      "disc_count": 2,
+      "media": [
+        {
+          "disc_number": 1,
+          "volume_label": "SENTIMENTAL_GRAFFITI",
+          "pvd": {
+            "creation": "1997-12-10 20:28:01.00 +05:00",
+            "modification": "1997-12-10 20:28:01.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "14:18:44",
+              "sectors": 64394,
+              "size": 151454688,
+              "crc32": "68ac9a0d",
+              "md5": "9947140b8b6385df81aacb7f010085ec",
+              "sha1": "c929b7f32b35996f38ef24b4a38c10fff9fbe454"
+            },
+            {
+              "number": 2,
+              "type": "Data/Mode 2",
+              "pregap": "00:03:00",
+              "length": "46:17:30",
+              "sectors": 208305,
+              "size": 489933360,
+              "crc32": "e6d884ba",
+              "md5": "2f6419b0986156df974203ab26daf8a1",
+              "sha1": "5e4d606b84f1a5b06c6d14bb132e5d5ac39e1e3b"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:05:05",
+              "sectors": 9380,
+              "size": 22061760,
+              "crc32": "f78a893a",
+              "md5": "257209206b2ba93d5363772671f51851",
+              "sha1": "8d0ed2f6cbf191af56845cda5bdf435ca737e38c"
+            }
+          ],
+          "total": {
+            "length": "62:41:04",
+            "sectors": 282079,
+            "size": 663449808,
+            "crc32": "8f0b3fe9"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-20106GP-02075   1M1 C 7Z"
+            },
+            {
+              "number": 2,
+              "mastering_code": "T-20106GP-02075   2MB2   C   7Z",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3925"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Sentimental Graffiti (Japan) (Disc 1) (Game Disc) (1M, 2MB2)",
+              "name": "Sentimental Graffiti (Disc 1) (Game Disc)"
+            }
+          ]
+        },
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "14:18:44",
+              "sectors": 64394,
+              "size": 151454688,
+              "crc32": "68ac9a0d",
+              "md5": "9947140b8b6385df81aacb7f010085ec",
+              "sha1": "c929b7f32b35996f38ef24b4a38c10fff9fbe454"
+            },
+            {
+              "number": 2,
+              "type": "Data/Mode 2",
+              "pregap": "00:03:00",
+              "length": "46:17:30",
+              "sectors": 208305,
+              "size": 489933360,
+              "crc32": "e6d884ba",
+              "md5": "2f6419b0986156df974203ab26daf8a1",
+              "sha1": "5e4d606b84f1a5b06c6d14bb132e5d5ac39e1e3b"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:05:05",
+              "sectors": 9380,
+              "size": 22061760,
+              "crc32": "4323ddfd",
+              "md5": "30520a049327e59c264cb6d60de8bbaa",
+              "sha1": "987f5ed2178fd6fda4ee325f953e126fe0e0fa65"
+            }
+          ],
+          "total": {
+            "length": "62:41:04",
+            "sectors": 282079,
+            "size": 663449808,
+            "crc32": "3ba26b2e"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-20106GP-02075   2MB3   C   7Z",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3978"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Sentimental Graffiti (Japan) (Disc 1) (Game Disc) (2MB3)",
+              "name": "Sentimental Graffiti (Disc 1) (Game Disc)"
+            }
+          ]
+        },
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "14:18:44",
+              "sectors": 64394,
+              "size": 151454688,
+              "crc32": "68ac9a0d",
+              "md5": "9947140b8b6385df81aacb7f010085ec",
+              "sha1": "c929b7f32b35996f38ef24b4a38c10fff9fbe454"
+            },
+            {
+              "number": 2,
+              "type": "Data/Mode 2",
+              "pregap": "00:03:00",
+              "length": "46:17:30",
+              "sectors": 208305,
+              "size": 489933360,
+              "crc32": "e6d884ba",
+              "md5": "2f6419b0986156df974203ab26daf8a1",
+              "sha1": "5e4d606b84f1a5b06c6d14bb132e5d5ac39e1e3b"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:05:05",
+              "sectors": 9380,
+              "size": 22061760,
+              "crc32": "f9b7df59",
+              "md5": "dcf2bdcf4488c9300ea040874271a47f",
+              "sha1": "c46334ea35d617685a6080076259181b722303bd"
+            }
+          ],
+          "total": {
+            "length": "62:41:04",
+            "sectors": 282079,
+            "size": 663449808,
+            "crc32": "8136698a"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-20106GP-02075   4MB1 C 7Z",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3982"
+            },
+            {
+              "number": 2,
+              "mastering_code": "T-20106GP-02075   4MM1 C 7Z",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3982"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Sentimental Graffiti (Japan) (Disc 1) (Game Disc) (4M)",
+              "name": "Sentimental Graffiti (Disc 1) (Game Disc)"
+            }
+          ]
+        },
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "14:18:44",
+              "sectors": 64394,
+              "size": 151454688,
+              "crc32": "68ac9a0d",
+              "md5": "9947140b8b6385df81aacb7f010085ec",
+              "sha1": "c929b7f32b35996f38ef24b4a38c10fff9fbe454"
+            },
+            {
+              "number": 2,
+              "type": "Data/Mode 2",
+              "pregap": "00:03:00",
+              "length": "46:17:30",
+              "sectors": 208305,
+              "size": 489933360,
+              "crc32": "e6d884ba",
+              "md5": "2f6419b0986156df974203ab26daf8a1",
+              "sha1": "5e4d606b84f1a5b06c6d14bb132e5d5ac39e1e3b"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:05:05",
+              "sectors": 9380,
+              "size": 22061760,
+              "crc32": "522b58fa",
+              "md5": "952b6ffca9437a12f691ee72d3d77d15",
+              "sha1": "8279655683b1dab83d71692b9d89222142abb64e"
+            }
+          ],
+          "total": {
+            "length": "62:41:04",
+            "sectors": 282079,
+            "size": 663449808,
+            "crc32": "2aaaee29"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-20106GP-02075   5MM1 C 7Z",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3978"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Sentimental Graffiti (Japan) (Disc 1) (Game Disc) (5M)",
+              "name": "Sentimental Graffiti (Disc 1) (Game Disc)"
+            }
+          ]
+        },
+        {
+          "disc_number": 2,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "48:01:27",
+              "sectors": 216102,
+              "size": 508271904,
+              "crc32": "b3004699",
+              "md5": "a744abc5f85a0087e876feeb547e933b",
+              "sha1": "6ae4e9a85fd7a5d174d13d9b2dd0a2c336434b4f"
+            },
+            {
+              "number": 2,
+              "type": "Data/Mode 2",
+              "pregap": "00:03:00",
+              "length": "02:16:70",
+              "sectors": 10270,
+              "size": 24155040,
+              "crc32": "37a7bf7f",
+              "md5": "9addf1bb81023f01bb6c3c252d4ed00a",
+              "sha1": "305ba537b8afbea64451c9cf24b58c42f78d04d8"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:22:00",
+              "sectors": 1650,
+              "size": 3880800,
+              "crc32": "7367dccc",
+              "md5": "2a04ef040f77dcff5900186b0e571695",
+              "sha1": "f8e27f1e4c71295adbb816d432672cba9f331b8e"
+            }
+          ],
+          "total": {
+            "length": "50:40:22",
+            "sectors": 228022,
+            "size": 536307744,
+            "crc32": "779ac861"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-20106GP-02075   1M2   C   7Z",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3965"
+            },
+            {
+              "number": 2,
+              "mastering_code": "T-20106GP-02076   2MB1   C   7Z",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3983"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Sentimental Graffiti (Japan) (Disc 2) (Second Window) (1M, 2M)",
+              "name": "Sentimental Graffiti (Disc 2) (Second Window)"
+            }
+          ]
+        },
+        {
+          "disc_number": 2,
+          "volume_label": "SENTIMENTALG_2ND",
+          "pvd": {
+            "creation": "1997-12-03 18:13:28.00 +05:00",
+            "modification": "1997-12-03 18:13:28.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "48:01:27",
+              "sectors": 216102,
+              "size": 508271904,
+              "crc32": "b3004699",
+              "md5": "a744abc5f85a0087e876feeb547e933b",
+              "sha1": "6ae4e9a85fd7a5d174d13d9b2dd0a2c336434b4f"
+            },
+            {
+              "number": 2,
+              "type": "Data/Mode 2",
+              "pregap": "00:03:00",
+              "length": "02:16:70",
+              "sectors": 10270,
+              "size": 24155040,
+              "crc32": "37a7bf7f",
+              "md5": "9addf1bb81023f01bb6c3c252d4ed00a",
+              "sha1": "305ba537b8afbea64451c9cf24b58c42f78d04d8"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:22:00",
+              "sectors": 1650,
+              "size": 3880800,
+              "crc32": "4af9cbfa",
+              "md5": "b4fc414c76909943fee1b1d61639ba4f",
+              "sha1": "3047ec8e80315230540b2b0dcb51f3955f012a1d"
+            }
+          ],
+          "total": {
+            "length": "50:40:22",
+            "sectors": 228022,
+            "size": 536307744,
+            "crc32": "4e04df57"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-20106GP-02076   4MM1   C   7Z",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3965"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Sentimental Graffiti (Japan) (Disc 2) (Second Window) (4M)",
+              "name": "Sentimental Graffiti (Disc 2) (Second Window)"
+            }
+          ]
+        },
+        {
+          "disc_number": 2,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "48:01:27",
+              "sectors": 216102,
+              "size": 508271904,
+              "crc32": "b3004699",
+              "md5": "a744abc5f85a0087e876feeb547e933b",
+              "sha1": "6ae4e9a85fd7a5d174d13d9b2dd0a2c336434b4f"
+            },
+            {
+              "number": 2,
+              "type": "Data/Mode 2",
+              "pregap": "00:03:00",
+              "length": "02:16:70",
+              "sectors": 10270,
+              "size": 24155040,
+              "crc32": "37a7bf7f",
+              "md5": "9addf1bb81023f01bb6c3c252d4ed00a",
+              "sha1": "305ba537b8afbea64451c9cf24b58c42f78d04d8"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:22:00",
+              "sectors": 1650,
+              "size": 3880800,
+              "crc32": "7bfa94f5",
+              "md5": "284b3445edd7c6ea1a26b1e42b16a199",
+              "sha1": "49d76acd80e797d4349a95cfeb85ed3ef09c76c2"
+            }
+          ],
+          "total": {
+            "length": "50:40:22",
+            "sectors": 228022,
+            "size": 536307744,
+            "crc32": "7f078058"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-20106GP-02075   5M3   C   7Z",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3909"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Sentimental Graffiti (Japan) (Disc 2) (Second Window) (5M)",
+              "name": "Sentimental Graffiti (Disc 2) (Second Window)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "あなたに、会いたい。"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "I want to see you.\n\nSentimental Graffiti is a romance simulation adventure. Just before spring break of your third year of high school, an unsigned letter arrives with those words. Your family moved often when you were a child, and the sender could be any of twelve girls you once knew in twelve cities across Japan, from Sapporo to Nagasaki. Over the following year, set out from Tokyo on weekends and holidays to find them again. Work part-time to pay for the trip, choose between trains, planes, ferries, night buses or hitchhiking, decide where to stay, and phone ahead to set up dates - but arrive late and her feelings will cool, and leave a girl too long without word and she will grow lonely.\n\n- Twelve heroines in twelve cities\n- Single player\n- Memory backup save\n- Two discs"
+        }
+      ]
+    }
+  ]
+}

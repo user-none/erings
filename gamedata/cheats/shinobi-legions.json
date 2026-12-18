@@ -1,0 +1,88 @@
+{
+  "master_codes": [
+    {
+      "ids": [
+        "GS-9010"
+      ],
+      "code": "F600500A C305"
+    },
+    {
+      "ids": [
+        "T-2301H"
+      ],
+      "code": "F602ADD4 C305\nB6002800 0000"
+    }
+  ],
+  "sets": [
+    {
+      "ids": [
+        "GS-9010"
+      ],
+      "action_replay": [
+        {
+          "name": "Invulnerability",
+          "code": "160EA2FC 0050"
+        },
+        {
+          "name": "Unlimited Lives",
+          "code": "160252B8 0009"
+        },
+        {
+          "name": "Unlimited Daggers",
+          "code": "160252B6 0063"
+        },
+        {
+          "name": "Unlimited Blue Power",
+          "code": "160252B2 0009"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "GS-9010",
+        "T-2301H"
+      ],
+      "action_replay": [
+        {
+          "name": "Unlimited Energy",
+          "code": "160EA2CA 0030\n160252B0 0030"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-2301H"
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Thunder Dragons",
+          "code": "160252BE 0001"
+        },
+        {
+          "name": "Infinite Daggers",
+          "code": "160252B6 0063"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "160EA2CA 0030"
+        },
+        {
+          "name": "Infinite Health",
+          "code": "160EA2FC FFFF"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "160252B8 0009"
+        },
+        {
+          "name": "Mega Jumps",
+          "code": "160EA2CE 0000"
+        },
+        {
+          "name": "Unlimited Thunder Dragons",
+          "code": "160252BE 0009"
+        }
+      ]
+    }
+  ]
+}

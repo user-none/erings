@@ -1,0 +1,185 @@
+{
+  "title": "Hatsukoi Monogatari",
+  "category": "Games",
+  "developer": "Axes Art Amuse",
+  "genres": [
+    "Adventure",
+    "Life Simulation"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "18"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5
+        },
+        {
+          "score": 4
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 5
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5.923
+        }
+      ]
+    },
+    {
+      "source": "SSM JP",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 4
+        },
+        {
+          "score": 5
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.001",
+      "id": "T-33004G",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "初恋物語"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-33004G"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Tokuma Shoten Intermedia"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1998-10-01"
+        }
+      ],
+      "barcodes": [
+        "4 515646 845046"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1998-08-20 23:38:31.00 +09:00",
+            "modification": "1998-08-20 23:38:31.00 +09:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "13:49:26",
+              "sectors": 62201,
+              "size": 146296752,
+              "crc32": "163e338b",
+              "md5": "9edd44d372d0c72fc69f8ad4e3954ac5",
+              "sha1": "66fe6c0e0f31029a8a22970576e666c8dab52e3d"
+            },
+            {
+              "number": 2,
+              "type": "Data/Mode 2",
+              "pregap": "00:02:00",
+              "length": "17:03:31",
+              "sectors": 76756,
+              "size": 180530112,
+              "crc32": "e738028c",
+              "md5": "c397ca11d572088eea7de9072ff26e81",
+              "sha1": "3a982a129cdf9f63054b55eb16fc1aea68dfc005"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:22:00",
+              "sectors": 1650,
+              "size": 3880800,
+              "crc32": "9f0c72a9",
+              "md5": "a0504ac125aabae3312a9f61d0becd00",
+              "sha1": "eb8a96c9bd1358cc8606e099bad61762df07790a"
+            }
+          ],
+          "total": {
+            "length": "31:14:57",
+            "sectors": 140607,
+            "size": 330707664,
+            "crc32": "68496652"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-33004GP-02397   A",
+              "mould_sid": "IFPI 3Q05"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Hatsukoi Monogatari (Japan)",
+              "name": "Hatsukoi Monogatari"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "初めて感じた恋心――\n――あなたが綴る物語\n\n初恋を感じたときのシチュエーションは、27通りの中から選択可能!ハッピーエンドから意外な結末まで、エンディングは120種類以上!!"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "The first stirrings of love - a story you write\n\nChoose the situation in which you first felt love from 27 possibilities! From happy endings to unexpected conclusions, there are over 120 endings!!"
+        }
+      ]
+    }
+  ]
+}

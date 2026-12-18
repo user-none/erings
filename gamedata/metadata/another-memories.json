@@ -1,0 +1,196 @@
+{
+  "title": "Another Memories",
+  "category": "Games",
+  "developer": "Starlight Marry",
+  "genres": [
+    "Adventure",
+    "Life Simulation"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "All"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 9.2025
+        }
+      ]
+    },
+    {
+      "source": "SSM JP",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.002",
+      "id": "T-38001G",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "アナザー・メモリーズ"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-38001G"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Starlight Marry"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1998-07-02"
+        }
+      ],
+      "barcodes": [
+        "4 539582 000017"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1998-04-30 14:13:55.00 +05:00",
+            "modification": "1998-04-30 14:13:55.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "06:21:32",
+              "sectors": 28607,
+              "size": 67283664,
+              "crc32": "db0a08bd",
+              "md5": "5674e27b216214ab2d42d53d8c202057",
+              "sha1": "87fd1d7eca5c6d1c398c66a2a1dd760c587f6a3f"
+            },
+            {
+              "number": 2,
+              "type": "Data/Mode 2",
+              "pregap": "00:02:00",
+              "length": "29:13:09",
+              "sectors": 131484,
+              "size": 309250368,
+              "crc32": "1bb2338e",
+              "md5": "51b6365ef0eddf948ea43f95710edaf9",
+              "sha1": "8de012772126499dd2b4094a2bce25b3de2ad927"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:49:33",
+              "sectors": 21708,
+              "size": 51057216,
+              "crc32": "739ab14a",
+              "md5": "63d620d7d167d269b3eadb2efc9e06d0",
+              "sha1": "75daffd5197e3b310328c2be756fa5a75dfd3563"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:28:48",
+              "sectors": 2148,
+              "size": 5052096,
+              "crc32": "52a1abed",
+              "md5": "6a5b39b4750af2977fe4b06e0dcf0cef",
+              "sha1": "3b1f5bc14c437226dcfd7249b19102954062fce0"
+            }
+          ],
+          "total": {
+            "length": "40:52:47",
+            "sectors": 183947,
+            "size": 432643344,
+            "crc32": "13f173d0"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-38001GP-02301   A",
+              "mould_sid": "IFPI 3Q01, IFPI 3Q05"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Another Memories (Japan)",
+              "name": "Another Memories"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "本当の君　見つけたい・・・\n\nパステルで描かれたイベントシーン\n物語とゲーム性を融合した自我システム\n役を作って大ダメージを与えるカードバトル\n互いに関連しあうマルチストーリー"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "I want to find the real you...\n\n- Event scenes drawn in pastels\n- An ego system that fuses story and gameplay\n- Card battles where you build hands to deal big damage\n- Multiple stories that interconnect with one another"
+        }
+      ]
+    }
+  ]
+}

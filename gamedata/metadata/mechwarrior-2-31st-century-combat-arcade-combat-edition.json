@@ -1,0 +1,650 @@
+{
+  "title": "MechWarrior 2: 31st Century Combat: Arcade Combat Edition",
+  "category": "Games",
+  "developer": "Quantum Factory",
+  "genres": [
+    "Action",
+    "Vehicle Simulation"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "K-A"
+    },
+    {
+      "system": "ELSPA",
+      "rating": "3+"
+    },
+    {
+      "system": "Sega",
+      "rating": "All"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 3.5
+        },
+        {
+          "category": "Sound",
+          "score": 3.5
+        },
+        {
+          "category": "Control",
+          "score": 4
+        },
+        {
+          "category": "FunFactor",
+          "score": 3.5
+        }
+      ]
+    },
+    {
+      "source": "SSM UK",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 89
+        }
+      ]
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 7
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 4
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 5
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "T-13004H",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "T-13004H-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Activision"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1997-05-09"
+        }
+      ],
+      "barcodes": [
+        "5 030917 000577"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "20:35:45",
+              "sectors": 92670,
+              "size": 217959840,
+              "crc32": "8a9ab7f8",
+              "md5": "a715743d994a3791c0ef3906aab01d6a",
+              "sha1": "958960ba8a8acb6bc152e8903c31682ab66836fb"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:13:60",
+              "sectors": 10035,
+              "size": 23602320,
+              "crc32": "8ee31891",
+              "md5": "8f8a0d86c97dfe445555e7401eec0cf0",
+              "sha1": "4ea5bd164fdd5ace54397f3ad0504b76aa8719de"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:05:54",
+              "sectors": 9429,
+              "size": 22177008,
+              "crc32": "6bdb6766",
+              "md5": "4ded4810ba773496bdc49caa3230024a",
+              "sha1": "bc13a806a3fbb7ce5b05bdd1975baa96b073f951"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:03:13",
+              "sectors": 9238,
+              "size": 21727776,
+              "crc32": "8037369f",
+              "md5": "48e4ad064868775b8ab8a03c71b2de06",
+              "sha1": "8542d80c959ea3bc7e445a1576dda22b9083cccc"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:59:22",
+              "sectors": 8947,
+              "size": 21043344,
+              "crc32": "f7ceb813",
+              "md5": "be26c260cf9ca2c9f1748c0e2e3d780e",
+              "sha1": "1689a64ef598a1405301a63d0764a71c4acddfd2"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:06:10",
+              "sectors": 9460,
+              "size": 22249920,
+              "crc32": "8926443c",
+              "md5": "4653213667a7138334ff5cfa225f95a6",
+              "sha1": "d3f1be0304e555dcb95aa51b61c158a723bc2733"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:05:51",
+              "sectors": 9426,
+              "size": 22169952,
+              "crc32": "4b3b1db1",
+              "md5": "0e4347607df00b8962bd41a07c044485",
+              "sha1": "ca2afcf39d990f06f3e601641350a7bfc40bde20"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:11:74",
+              "sectors": 9899,
+              "size": 23282448,
+              "crc32": "c017aaa0",
+              "md5": "07655b59a8fc7b97ca682713e652f533",
+              "sha1": "5a30c15b2d96cc8cd6abf673e99ca08c12dda805"
+            },
+            {
+              "number": 9,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:05:49",
+              "sectors": 9424,
+              "size": 22165248,
+              "crc32": "b5043f4a",
+              "md5": "632ad4af566c3310d6fe497c33ddf27a",
+              "sha1": "a662126d23935858910820275a87d57917bba29c"
+            },
+            {
+              "number": 10,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:22:36",
+              "sectors": 19686,
+              "size": 46301472,
+              "crc32": "4f757f05",
+              "md5": "be8a53e1b73c93bdd9ab6d6457cea52b",
+              "sha1": "32e7a5a897a33bfbe33891e0a903398a0812ab48"
+            }
+          ],
+          "total": {
+            "length": "41:49:39",
+            "sectors": 188214,
+            "size": 442679328,
+            "crc32": "a8b8ec2e"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-13004HP-01628 A 12345"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "MechWarrior 2 - 31st Century Combat - Arcade Combat Edition (Europe)",
+              "name": "MechWarrior 2: 31st Century Combat: Arcade Combat Edition"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "T-13004H",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-13004H"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Activision"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1997-04-01"
+        }
+      ],
+      "barcodes": [
+        "0 47875 53092 8"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "volume_label": "MECHWARRIOR2",
+          "pvd": {
+            "creation": "1997-03-14 05:48:28.00 +05:00",
+            "modification": "1997-03-14 05:48:28.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "20:35:35",
+              "sectors": 92660,
+              "size": 217936320,
+              "crc32": "d5aec3aa",
+              "md5": "128ce8c1c5496937547343427cd11589",
+              "sha1": "434f60af487b1c5bb41efcad89482874a933088d"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:13:58",
+              "sectors": 10033,
+              "size": 23597616,
+              "crc32": "b7754d3b",
+              "md5": "73727887bf1ab32fa68ec2ee6428eb21",
+              "sha1": "a0ba549e215bf453b3aa6dc7b3f2eea588406b0f"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:02",
+              "length": "02:05:56",
+              "sectors": 9431,
+              "size": 22181712,
+              "crc32": "494fd722",
+              "md5": "2e3287edfd598953b9077ae615dbc7a1",
+              "sha1": "aabdefb2e3fad0d8350a994c63169356cf32899b"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:03:13",
+              "sectors": 9238,
+              "size": 21727776,
+              "crc32": "74ed8c3b",
+              "md5": "d7fab9f66f58c7029abe8cce5654fe9b",
+              "sha1": "4f4eeb813643648c1decc10350f9430594fc4198"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:59:22",
+              "sectors": 8947,
+              "size": 21043344,
+              "crc32": "e090cdff",
+              "md5": "ca70afaf6a85f65b85ed332aaa883cd4",
+              "sha1": "e3a39878f8d334c51e5aaf4f15e39d31038fbb6b"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:06:10",
+              "sectors": 9460,
+              "size": 22249920,
+              "crc32": "73872816",
+              "md5": "29aa4c411ce93ab63aea0f74d5269eb1",
+              "sha1": "52b0e02d43727c190a913da46279554647d8b3ba"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:05:49",
+              "sectors": 9424,
+              "size": 22165248,
+              "crc32": "e3ac289a",
+              "md5": "213d0d057db7be3203dbb91a381235ab",
+              "sha1": "467564cf87d2480c698f75043ab6531eed109fad"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:02:02",
+              "length": "02:12:01",
+              "sectors": 9901,
+              "size": 23287152,
+              "crc32": "1bb88126",
+              "md5": "126925a52a46ac7c41a8662fe5ae866d",
+              "sha1": "b9ae4a593f1ea4cc01ba07670b7e6c8ab8ca5959"
+            },
+            {
+              "number": 9,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:05:47",
+              "sectors": 9422,
+              "size": 22160544,
+              "crc32": "f33b1aa7",
+              "md5": "c1b11ba55472651254699ec0ede49ef2",
+              "sha1": "0e10821b0430a84f64ba5397ed8af02dbd7f9a5e"
+            },
+            {
+              "number": 10,
+              "type": "Audio",
+              "pregap": "00:02:02",
+              "length": "04:22:39",
+              "sectors": 19689,
+              "size": 46308528,
+              "crc32": "30be7e6f",
+              "md5": "104212cc4ab2e43868ec375cdde5a9d5",
+              "sha1": "b3bf64712708a1622d7fef435d5fe8913e372e32"
+            }
+          ],
+          "total": {
+            "length": "41:49:30",
+            "sectors": 188205,
+            "size": 442658160,
+            "crc32": "12fd625f"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "JVC   SATURNT13004H P1H",
+              "toolstamp": "11, 14",
+              "mould_sid": "IFPI4111"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "MechWarrior 2 - 31st Century Combat - Arcade Combat Edition (USA)",
+              "name": "MechWarrior 2: 31st Century Combat: Arcade Combat Edition"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Rebuilt From the Ground Up\n\nIntroducing the all-new MechWarrior 2. Fully customized for the Sega Saturn, the Arcade Combat Edition features explosive 31st century combat with genuine shooter-style gameplay!\n\nThe year is 3057. A struggle for power fuels a society of warring clans. Bitter infighting perpetuates a universe of unrest. War is constant. Victory is temporary. Cease-fire is nonexistent. A pause in a stream of salvos is only a signal to re-calibrate crosshairs and redirect missiles. Time is scarce before the next unrelenting mission begins. For a MechWarrior, war is life. And death is the only true peace.\n\n48 Arcade-Style Missions\nIncluding 16 never-before-seen missions designed exclusively for the console system!\n\nUltra-Fast Gameplay\nSimplified instant action controls and missions thrust you into high-intensity mayhem!\n\nTurbo-Charged AI\nEquipped with more 'Mechs per mission and intensified mission objectives for more enemy kills!\n\nAwesome Power-Ups\nBonuses like Stealth, Invincibility and Fire-Rate Increase add to the furious 'Mech-to-'Mech combat!"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.002",
+      "id": "T-23406G",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "メックウォリア２"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "title": "MechWarrior 2"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-23406G"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Emotion Digital Software"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1997-09-25"
+        }
+      ],
+      "barcodes": [
+        "4 934569 501585"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "20:10:12",
+              "sectors": 90762,
+              "size": 213472224,
+              "crc32": "a999c197",
+              "md5": "5811f09ff48502860a6faf384a54f408",
+              "sha1": "3c59c7e40bceec98b390669b9865734bf3baceb0"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:13:60",
+              "sectors": 10035,
+              "size": 23602320,
+              "crc32": "a858d1b5",
+              "md5": "a17320910d03ee28947476c6c7c43512",
+              "sha1": "5074810567fd074a62e9b6a2e5bb9c4f98b29e1e"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:05:54",
+              "sectors": 9429,
+              "size": 22177008,
+              "crc32": "6bdb6766",
+              "md5": "4ded4810ba773496bdc49caa3230024a",
+              "sha1": "bc13a806a3fbb7ce5b05bdd1975baa96b073f951"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:03:13",
+              "sectors": 9238,
+              "size": 21727776,
+              "crc32": "8037369f",
+              "md5": "48e4ad064868775b8ab8a03c71b2de06",
+              "sha1": "8542d80c959ea3bc7e445a1576dda22b9083cccc"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:59:22",
+              "sectors": 8947,
+              "size": 21043344,
+              "crc32": "f7ceb813",
+              "md5": "be26c260cf9ca2c9f1748c0e2e3d780e",
+              "sha1": "1689a64ef598a1405301a63d0764a71c4acddfd2"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:06:10",
+              "sectors": 9460,
+              "size": 22249920,
+              "crc32": "8926443c",
+              "md5": "4653213667a7138334ff5cfa225f95a6",
+              "sha1": "d3f1be0304e555dcb95aa51b61c158a723bc2733"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:05:51",
+              "sectors": 9426,
+              "size": 22169952,
+              "crc32": "4b3b1db1",
+              "md5": "0e4347607df00b8962bd41a07c044485",
+              "sha1": "ca2afcf39d990f06f3e601641350a7bfc40bde20"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:11:74",
+              "sectors": 9899,
+              "size": 23282448,
+              "crc32": "c017aaa0",
+              "md5": "07655b59a8fc7b97ca682713e652f533",
+              "sha1": "5a30c15b2d96cc8cd6abf673e99ca08c12dda805"
+            },
+            {
+              "number": 9,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:05:49",
+              "sectors": 9424,
+              "size": 22165248,
+              "crc32": "b5043f4a",
+              "md5": "632ad4af566c3310d6fe497c33ddf27a",
+              "sha1": "a662126d23935858910820275a87d57917bba29c"
+            },
+            {
+              "number": 10,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:22:36",
+              "sectors": 19686,
+              "size": 46301472,
+              "crc32": "4f757f05",
+              "md5": "be8a53e1b73c93bdd9ab6d6457cea52b",
+              "sha1": "32e7a5a897a33bfbe33891e0a903398a0812ab48"
+            }
+          ],
+          "total": {
+            "length": "41:24:06",
+            "sectors": 186306,
+            "size": 438191712,
+            "crc32": "c7d40a2f"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-23406GP-01767   A",
+              "mould_sid": "IFPI 3Q08"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "MechWarrior 2 (Japan)",
+              "name": "MechWarrior 2"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "西暦3057年。\n我々の知らないバトルがそこにある。\n\n臨場感あふれる未来の戦場は、1度とらえた者を放さない。過酷な任務を克服し、メック戦士の名誉をつかめ。"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "The year 3057. A battle we know nothing of awaits there.\n\nThe immersive battlefield of the future never lets go of those it has captured. Overcome grueling missions and seize the honor of a Mech warrior.\n\nMechWarrior 2 puts you in the cockpit of a giant walking BattleMech. The Clans are at war with each other: join Clan Wolf or Clan Jade Falcon and fight their battle across distant worlds in first-person 3D combat.\n\nEach mission sends you out to search and destroy, scout or strike enemy bases. Pick from a range of Mechs, from nimble light models like the Firemoth to sturdier medium machines, keep an eye on your heat as you fire, and grab power-ups for speed bursts, invincibility, stealth, faster reloads and repairs. This edition is tuned for fast arcade-style action.\n\n- Two Clan campaigns\n- Dozens of missions on alien worlds\n- Power-ups for an arcade-style pace\n- Mission Stick compatible"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "title": "Techno Motor",
+  "category": "Applications",
+  "developer": "Denshi Media Services",
+  "genres": [
+    "Music"
+  ],
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "All"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.5853
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.004",
+      "id": "T-37601G",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "テクノ・モーター"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-37601G"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Denshi Media Services"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1998-03-26"
+        }
+      ],
+      "barcodes": [
+        "4 537305 230017"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "22:13:17",
+              "sectors": 99992,
+              "size": 235181184,
+              "crc32": "9188126a",
+              "md5": "ed16060be7bddf2230725d0ed14fc9d6",
+              "sha1": "b9c923c542110ef332815357c2728c082d59b86a"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:10:00",
+              "sectors": 750,
+              "size": 1764000,
+              "crc32": "82437320",
+              "md5": "e03343a8c9f1853d8af2f154b67e2dac",
+              "sha1": "8fd42dae3a71212cb64eb8eb2c7c4c8b037ebfbe"
+            }
+          ],
+          "total": {
+            "length": "22:23:17",
+            "sectors": 100742,
+            "size": 236945184,
+            "crc32": "eddd7834"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-37601GP-02153   A",
+              "mould_sid": "IFPI 3Q05"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Techno Motor (Japan)",
+              "name": "Techno Motor"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "シーケンサー:4トラック（ドラム、ベース、トラック1、トラック2）\n最大同時ロード音色数:14（ドラム6）\nミキサー:ミュート・ボリューム（0～31）・パン（L8～R8）・リバーブ（0～7）\nシーケンス解像度:32分音符、ベロシティ解像度:16\nBPM:30～250\nトランスポーズ:－12～＋12、コードエディタ、アルペジオエディタ、メロディエディタ、フレーズエディタ\n搭載音色数:11,716音色（ピッチドインストルメント約800、ドラム用音色約2500その他ノイズ・サンプルサウンド等）\nデータバックアップ:最大99（別売パワーメモリー使用時）"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "- Sequencer: 4 tracks (drums, bass, track 1, track 2)\n- Maximum simultaneously loaded sounds: 14 (6 drums)\n- Mixer: mute, volume (0-31), pan (L8-R8), reverb (0-7)\n- Sequence resolution: 32nd notes, velocity resolution: 16\n- BPM: 30-250\n- Transpose: -12 to +12, chord editor, arpeggio editor, melody editor, phrase editor\n- Built-in sounds: 11,716 (about 800 pitched instruments, about 2,500 drum sounds, plus noise and sample sounds)\n- Data backup: up to 99 (when using the separately sold Power Memory)"
+        }
+      ]
+    }
+  ]
+}

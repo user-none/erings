@@ -1,0 +1,497 @@
+{
+  "title": "Batman Forever: The Arcade Game",
+  "category": "Games",
+  "developer": "Iguana Entertainment",
+  "genres": [
+    "Beat 'em Up"
+  ],
+  "max_players": 2,
+  "cooperative": true,
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "K-A"
+    },
+    {
+      "system": "Sega",
+      "rating": "All"
+    },
+    {
+      "system": "ELSPA",
+      "rating": "11+"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 3
+        },
+        {
+          "category": "Sound",
+          "score": 3
+        },
+        {
+          "category": "Control",
+          "score": 4
+        },
+        {
+          "category": "FunFactor",
+          "score": 3.5
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5
+        },
+        {
+          "score": 6.5
+        },
+        {
+          "score": 4.5
+        },
+        {
+          "score": 3
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.2
+        }
+      ]
+    },
+    {
+      "source": "SSM JP",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 7
+        }
+      ]
+    },
+    {
+      "source": "SSM UK",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 63
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 37
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 68
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "T-8140H",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-8140H"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Acclaim Entertainment"
+        }
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1996-11-21"
+        }
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1996-10-08 00:00:00.00 +00:00",
+            "modification": "1996-10-08 00:00:00.00 +00:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "02:41:26",
+              "sectors": 12101,
+              "size": 28461552,
+              "crc32": "bdb8ea8d",
+              "md5": "f1bc2587d6cc781cc3a5cd63707959c6",
+              "sha1": "652b9046379a73d7752d249a08025c1004d03534"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:06:00",
+              "sectors": 450,
+              "size": 1058400,
+              "crc32": "4f8d1bc6",
+              "md5": "df7c76a234cdd806063621034788abf3",
+              "sha1": "042294768d7596313e4c4199bb179bfa460e5f41"
+            }
+          ],
+          "total": {
+            "length": "02:47:26",
+            "sectors": 12551,
+            "size": 29519952,
+            "crc32": "6c0f84d0"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "*2S*   T-8140H",
+              "mastering_sid": "IFPI L433",
+              "toolstamp": "A2",
+              "mould_sid": "IFPI 7456"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Batman Forever - The Arcade Game (USA)",
+              "name": "Batman Forever: The Arcade Game"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "It's a fight to the finish as Batman and Robin take on the dark side of Gotham City's underworld! Power-Up with devastating special moves and gadgets, then master the unique combo system which allows up to 400 hits! Batman Forever The Arcade Game....100% computer rendered street brawling arcade action!"
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "final",
+      "distribution": "not_for_sale",
+      "revision": "1.000",
+      "id": "T-8140H",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-8140H"
+        }
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1996-11-21"
+        }
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1996-10-08 00:00:00.00 +00:00",
+            "modification": "1996-10-08 00:00:00.00 +00:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "02:41:26",
+              "sectors": 12101,
+              "size": 28461552,
+              "crc32": "bdb8ea8d",
+              "md5": "f1bc2587d6cc781cc3a5cd63707959c6",
+              "sha1": "652b9046379a73d7752d249a08025c1004d03534"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:06:00",
+              "sectors": 450,
+              "size": 1058400,
+              "crc32": "4f8d1bc6",
+              "md5": "df7c76a234cdd806063621034788abf3",
+              "sha1": "042294768d7596313e4c4199bb179bfa460e5f41"
+            }
+          ],
+          "total": {
+            "length": "02:47:26",
+            "sectors": 12551,
+            "size": 29519952,
+            "crc32": "6c0f84d0"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "*2S*   T-8140H",
+              "mastering_sid": "IFPI L433",
+              "toolstamp": "A2",
+              "mould_sid": "IFPI 7456"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Batman Forever - The Arcade Game (USA)",
+              "name": "Batman Forever: The Arcade Game"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "T-8118G",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "バットマン・フォーエヴァー ～ジ・アーケード・ゲーム～"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-8118G"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Acclaim Japan"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1997-02-14"
+        }
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "02:41:26",
+              "sectors": 12101,
+              "size": 28461552,
+              "crc32": "a1ae93db",
+              "md5": "0782362c11ca394a2a8d2da69b9c7e44",
+              "sha1": "5a5de1bdccb75231731ca952a5e143fdcd231fd7"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:06:00",
+              "sectors": 450,
+              "size": 1058400,
+              "crc32": "a652cce1",
+              "md5": "63345cfbfc16dee9d547f9f5d0df638a",
+              "sha1": "fc7671aa73d5a83c3b6509542c44e79ce393494f"
+            }
+          ],
+          "total": {
+            "length": "02:47:26",
+            "sectors": 12551,
+            "size": 29519952,
+            "crc32": "c83131b2"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-8118GP-01253   1MB1   C   6X",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3913"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Batman Forever - The Arcade Game (Japan)",
+              "name": "Batman Forever: The Arcade Game"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "暗黒大都市、ゴッサムシティ・・・そして闇のヒーロー、バットマン＆ロビン！パワーアップした壮烈なスペシャルムーブ、そしてガジェット！アメリカンアーケードアクションを忠実に再現！まるごとゲームセンターの興奮が止まらない！"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "The dark metropolis, Gotham City... and the heroes of the night, Batman & Robin! Powered-up, spectacular special moves, and gadgets! American arcade action faithfully reproduced! The excitement of the whole game center never stops!\n\nTwo-Face and the Riddler have turned Gotham City upside down, and it's up to Batman and Robin to stop them. Punch, kick and combo your way through waves of thugs in this side-scrolling brawler, alone or with a friend fighting at your side.\n\n- Build your power meter for long combo chains and a screen-clearing burst attack\n- Grab gadgets such as the Batarang, shockwave bomb and taser gun\n- Step on Riddler and Two-Face pressure pads for random effects, including a hologram mode\n- Easy, Medium and Hard difficulty, with high scores saved to memory backup"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "T-8140H-50",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "T-8140H-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Acclaim Entertainment"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1996-11-16"
+        }
+      ],
+      "barcodes": [
+        "3 455198 208313"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1996-10-25 00:00:00.00 +00:00",
+            "modification": "1996-10-25 00:00:00.00 +00:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "02:41:26",
+              "sectors": 12101,
+              "size": 28461552,
+              "crc32": "8a8ac3a0",
+              "md5": "aca9744d6c8a611fc78850c6e9341a7f",
+              "sha1": "0b2e47f5d47e3001edb1ae1df0a8cdd3fca35a69"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:06:00",
+              "sectors": 450,
+              "size": 1058400,
+              "crc32": "cb94f153",
+              "md5": "30ced211c681baca324e02ef84899fbe",
+              "sha1": "152037fb3cddd669247f76e27a172ed914717713"
+            }
+          ],
+          "total": {
+            "length": "02:47:26",
+            "sectors": 12551,
+            "size": 29519952,
+            "crc32": "e4bbcadf"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "*2S*   T-8140H-50",
+              "mastering_sid": "IFPI L433",
+              "toolstamp": "A1"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Batman Forever - The Arcade Game (Europe)",
+              "name": "Batman Forever: The Arcade Game"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "It's a fight to the finish as Batman and Robin take on the dark side of Gotham City's underworld! Power-Up with devastating special moves and gadgets, then master the unique combo system which allows up to 400 hits! Batman Forever The Arcade Game....100% computer rendered street brawling arcade action!"
+        }
+      ]
+    }
+  ],
+  "unassigned_barcodes": [
+    "0 21481 82083 3"
+  ]
+}

@@ -1,0 +1,913 @@
+{
+  "title": "Highway 2000",
+  "category": "Games",
+  "developer": "Genki",
+  "genres": [
+    "Racing"
+  ],
+  "max_players": 2,
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "K-A"
+    },
+    {
+      "system": "ELSPA",
+      "rating": "11+"
+    },
+    {
+      "system": "Sega",
+      "rating": "18"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 2.5
+        },
+        {
+          "category": "Sound",
+          "score": 2
+        },
+        {
+          "category": "Control",
+          "score": 2.5
+        },
+        {
+          "category": "FunFactor",
+          "score": 2
+        }
+      ]
+    },
+    {
+      "source": "SSM UK",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 60
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 53
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 69
+        }
+      ]
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 5
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6.1275
+        }
+      ]
+    },
+    {
+      "source": "SSM JP",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 7
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "T-31101H",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-31101H"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Natsume"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1996-11-21"
+        }
+      ],
+      "barcodes": [
+        "7 19593 03008 9"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "volume_label": "HIGHWAY_2000",
+          "pvd": {
+            "creation": "1996-10-03 20:22:41.00 +05:00",
+            "modification": "1996-10-03 20:22:41.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "06:46:61",
+              "sectors": 30511,
+              "size": 71761872,
+              "crc32": "f2ea6cb9",
+              "md5": "47b2d5250bf11df8f5a03076325ab89f",
+              "sha1": "449fe675a2166891d5622b8eff5268f5d93761d4"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:08:00",
+              "sectors": 9600,
+              "size": 22579200,
+              "crc32": "da75d5ee",
+              "md5": "011597ff698ead9a7cd48741d5688074",
+              "sha1": "a016e0358408292da928637a96801c7d4a8d21fa"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:09:07",
+              "sectors": 9682,
+              "size": 22772064,
+              "crc32": "43988252",
+              "md5": "40e2736795155d5e795326f56fe041a6",
+              "sha1": "7fc789e7fec8c743d880053ba3a68e6ece8470a1"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:08:44",
+              "sectors": 9644,
+              "size": 22682688,
+              "crc32": "d35c37cc",
+              "md5": "3c0664a902b24959928db5b7adaa7c20",
+              "sha1": "fc4d220f81e775902e230cdd9c69919f4ef92f6b"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:07:51",
+              "sectors": 9576,
+              "size": 22522752,
+              "crc32": "20cb91cb",
+              "md5": "a9fda1895c23bb1ceb3402acba41f550",
+              "sha1": "cb0ba73f6964ce9b21b2a0e451459b4812a087d6"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:27:03",
+              "sectors": 6528,
+              "size": 15353856,
+              "crc32": "bc34dca5",
+              "md5": "83f72528f13a1e5f9abf9d02f83e30bc",
+              "sha1": "0a1474a3215f533c54978bcb702ded8dc8cb6e1b"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "05:42:20",
+              "sectors": 25670,
+              "size": 60375840,
+              "crc32": "5fb17de4",
+              "md5": "7c8a1fae2841e174fca47ad1a9ffbf5d",
+              "sha1": "058816ebbe63534769b3396c3bc09cfc79dea809"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:43:44",
+              "sectors": 21269,
+              "size": 50024688,
+              "crc32": "099a02f8",
+              "md5": "ad170a3a4a6c7bed1de0958027b1a7b0",
+              "sha1": "585bcae33b9062820e32ca60464410dd68528d34"
+            },
+            {
+              "number": 9,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:21:15",
+              "sectors": 19590,
+              "size": 46075680,
+              "crc32": "36df073f",
+              "md5": "c978098a0bcd484592b65b661a2beb84",
+              "sha1": "b0fed1c149674ff062793b2aaffe939bf6396724"
+            },
+            {
+              "number": 10,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:26:08",
+              "sectors": 6458,
+              "size": 15189216,
+              "crc32": "6da8cf39",
+              "md5": "90dd00f57edc72fc527b094b103394ab",
+              "sha1": "be6703431963d5af2834fd7c09cecd4dd10f7b4a"
+            },
+            {
+              "number": 11,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "05:32:18",
+              "sectors": 24918,
+              "size": 58607136,
+              "crc32": "e851d4d0",
+              "md5": "4f9ab26ea9783fae8de2f79ba2967419",
+              "sha1": "5e41bac3da0ccbed4b03a011517fd4d72d7c8dfe"
+            }
+          ],
+          "total": {
+            "length": "38:32:46",
+            "sectors": 173446,
+            "size": 407944992,
+            "crc32": "22e91af6"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "*1S*   T-31101H",
+              "mastering_sid": "IFPI L433",
+              "toolstamp": "A2",
+              "mould_sid": "IFPI 7430"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Highway 2000 (USA)",
+              "name": "Highway 2000"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "High Performance on the Highway!\n\nRev up for the road race of the century! Highway 2000 delivers driving excitement with all cylinders firing! Fly through five harrowing highway courses with your choice of three high performance racing machines - the speed and handling of the Mad Viper, the awesome acceleration of the Dark Nebula and the stick-to-the-road grip of the Rapid Fire. Slide with all four wheels into a hairpin curve. Negotiate treacherous tunnels, narrow bridges and heavy highway traffic. Challenge a fellow racer to a winner takes all, split screen barn burner! You can see the action from above, from the road or from the driver's seat. It's your race! Get out onto the highway and go!\n\n- Realistic Racing Action!\n- Five Highway Courses!\n- Three Furious Racing Machines!\n- Two Player Competition!"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.001",
+      "id": "T-6012H-50",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "T-6012H-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "JVC Musical Industries Europe"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1996-09"
+        }
+      ],
+      "barcodes": [
+        "0 91191 00711 4"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "06:49:01",
+              "sectors": 30676,
+              "size": 72149952,
+              "crc32": "73771c4b",
+              "md5": "ecb529b25c92dfe1bc0fa1ee3d919854",
+              "sha1": "6152e8f57ab058b46d7d300d59789fff52bb7325"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:07:04",
+              "sectors": 9529,
+              "size": 22412208,
+              "crc32": "e7bdf6fd",
+              "md5": "8067ade1bf3e0fea886616323dfc46a8",
+              "sha1": "756fec2211d20dbf936e8890dd78736cc8c45aa1"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:07:01",
+              "sectors": 9526,
+              "size": 22405152,
+              "crc32": "158ee0b9",
+              "md5": "876fc335badeb935e72f497e4d7452ed",
+              "sha1": "8b459cfce73010b21e00adc628a33113fa8acd63"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:07:03",
+              "sectors": 9528,
+              "size": 22409856,
+              "crc32": "d772fafd",
+              "md5": "9dd6b32d9daecc48556340025b5405a7",
+              "sha1": "d79afb672e3bbef8bfdb3264e701d0725286f161"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:07:01",
+              "sectors": 9526,
+              "size": 22405152,
+              "crc32": "cada8a0a",
+              "md5": "3d40d7a97080c3416f33962f522253f9",
+              "sha1": "2328f2f405c97599db6a9bc6282536085ff837af"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:25:45",
+              "sectors": 6420,
+              "size": 15099840,
+              "crc32": "e8e9e327",
+              "md5": "dd18588e96e75f15a26a5288a1518893",
+              "sha1": "bf7c878b6bfd3d33d52674df88d8fc76367e82ad"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:32:35",
+              "sectors": 11435,
+              "size": 26895120,
+              "crc32": "eb05f747",
+              "md5": "cda22641f464fed89d96616d6da462c3",
+              "sha1": "2b5c69109972e66ce1f7acd7d21e30ae0c5d3cf5"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:32:35",
+              "sectors": 11435,
+              "size": 26895120,
+              "crc32": "12ffa113",
+              "md5": "32a4ff458464d3e236b15db3908273bd",
+              "sha1": "15454f7d5b2349e6cae8e135a128b6eccbc4b8c7"
+            },
+            {
+              "number": 9,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:21:15",
+              "sectors": 19590,
+              "size": 46075680,
+              "crc32": "40e72838",
+              "md5": "e55c171433955a66ea19e52b0304c0a5",
+              "sha1": "2126d474d31006654c2edfc04f55dd84961d99b8"
+            },
+            {
+              "number": 10,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:24:09",
+              "sectors": 6309,
+              "size": 14838768,
+              "crc32": "ee0c57d0",
+              "md5": "13f604d27df2062b45e742269a6f15fd",
+              "sha1": "486636921e8eb2322c0a65628d86feb9a1105000"
+            },
+            {
+              "number": 11,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "05:32:18",
+              "sectors": 24918,
+              "size": 58607136,
+              "crc32": "243f200f",
+              "md5": "b7acf113b9dba46af496970d9c0c9ebf",
+              "sha1": "3b21d1fe397fa0d8c943cd4585fc0f998b43a388"
+            }
+          ],
+          "total": {
+            "length": "33:05:17",
+            "sectors": 148892,
+            "size": 350193984,
+            "crc32": "9790e45d"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-6012HP-00984   A"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Highway 2000 (Europe)",
+              "name": "Highway 2000"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "It's here - the Racer's wildest dream.\n\nRace your top sports car against stiff competition, with loads of hot babes for co-drivers. Drive the fastest cars in the world accompanied by some of the most beautiful women on the planet. Enjoy the thrill of coming first, beating all competition to get the girl. Then feel your eyes bulge in their sockets as she shows you her appreciation."
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.002",
+      "id": "T-9102G",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "湾岸デッドヒート"
+        },
+        {
+          "region": "jp",
+          "language": "ja-Latn",
+          "title": "Wangan Dead Heat"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-9102G"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Pack-In-Video"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1995-12-15"
+        }
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1995-11-08 14:27:55.00 +05:00",
+            "modification": "1995-11-08 14:27:55.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "25:57:24",
+              "sectors": 116799,
+              "size": 274711248,
+              "crc32": "404329ed",
+              "md5": "c027b37f8f56d06dba4bb0a93828d0f9",
+              "sha1": "c102aea332cfb1d53e49386d2b5045b6ba750428"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:07:05",
+              "sectors": 9530,
+              "size": 22414560,
+              "crc32": "034d1ecc",
+              "md5": "3f56ed6b9ba165d71900e93fec313fb7",
+              "sha1": "19fe5233f9b5fca585f5c8ba4b8dbb63d37e4db5"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "02:07:01",
+              "sectors": 9526,
+              "size": 22405152,
+              "crc32": "3a3a420a",
+              "md5": "7cfe16a928ea4fab39c1c57ef48f053e",
+              "sha1": "f21561e4ee80fb0ed57e853098ed30a48732a2de"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "02:07:03",
+              "sectors": 9528,
+              "size": 22409856,
+              "crc32": "a2652998",
+              "md5": "b9acf5eaa03bb23234ea4114fa8ea3b8",
+              "sha1": "79d41f755b9ac50812c53f6942aaf8690860f145"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "02:07:01",
+              "sectors": 9526,
+              "size": 22405152,
+              "crc32": "25aa1c46",
+              "md5": "9b0ecc7834c1bac1d69acbb775df8d02",
+              "sha1": "654a5c913368834ac1d2882fe968d760fea2553d"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "01:25:45",
+              "sectors": 6420,
+              "size": 15099840,
+              "crc32": "e1839287",
+              "md5": "881a0a2d5900e5058dbaaf9b17e66ca0",
+              "sha1": "88c3b1575319880c878dcdebfab3f868f4ce50f7"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "02:32:35",
+              "sectors": 11435,
+              "size": 26895120,
+              "crc32": "0dd4fa65",
+              "md5": "febb8677ebd2294ca848c547ff9e7d79",
+              "sha1": "a30d9f68eff111823e08700df99976a5c9ae3d8e"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "02:32:35",
+              "sectors": 11435,
+              "size": 26895120,
+              "crc32": "158a1963",
+              "md5": "fc348e8caec9bd927f8b27f5bbb9fbc0",
+              "sha1": "5b98a9800584171ea0930fa27a2dc24fbda83574"
+            },
+            {
+              "number": 9,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "04:21:15",
+              "sectors": 19590,
+              "size": 46075680,
+              "crc32": "80d7c945",
+              "md5": "a3a85389de2781de820513108452b9d3",
+              "sha1": "f6b5e067144a69963e8fa25b4a063c894f054821"
+            },
+            {
+              "number": 10,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "01:24:09",
+              "sectors": 6309,
+              "size": 14838768,
+              "crc32": "e4d0127d",
+              "md5": "0cefbcbc73a39f531e781e6c729ce776",
+              "sha1": "9e92eed36367bb947507f7418df560544e087286"
+            },
+            {
+              "number": 11,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "05:32:17",
+              "sectors": 24917,
+              "size": 58604784,
+              "crc32": "f80bb167",
+              "md5": "04a1c056cfa61d7d54745e3ca83d5030",
+              "sha1": "b6eb84a58ec73f7c659e2e57d1c94d93618d6b11"
+            }
+          ],
+          "total": {
+            "length": "52:13:40",
+            "sectors": 235015,
+            "size": 552755280,
+            "crc32": "ab11e65d"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-9102GP-00585-P1K   V",
+              "mastering_sid": "IFPI L237",
+              "toolstamp": "11, 12, 31",
+              "mould_sid": "IFPI4011"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Wangan Dead Heat (Japan)",
+              "name": "Wangan Dead Heat"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "首都高湾岸線をドリフトで突っ走れ!!\n\nバリバリのドリフト走行で首都高湾岸線を突っ走る本格志向のポリゴンカーアクション!!ギャラリーの女の子をキミのサイドシートに乗せて…熱いバトルが今、はじまる!!"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Drift your way down the Shuto Expressway Bayshore Route!!\n\nA serious polygon car action game where you tear down the Shuto Expressway Bayshore Route in full-on drifts!! Put a girl from the gallery in your passenger seat... and the heated battle begins now!!"
+        }
+      ]
+    },
+    {
+      "label": "Mihonhin",
+      "content": "final",
+      "distribution": "not_for_sale",
+      "revision": "1.002",
+      "id": "T-9102G",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja-Latn",
+          "title": "Wangan Dead Heat"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-9102G"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1995-12-15"
+        }
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1995-11-08 14:27:55.00 +05:00",
+            "modification": "1995-11-08 14:27:55.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "25:57:24",
+              "sectors": 116799,
+              "size": 274711248,
+              "crc32": "404329ed",
+              "md5": "c027b37f8f56d06dba4bb0a93828d0f9",
+              "sha1": "c102aea332cfb1d53e49386d2b5045b6ba750428"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:07:05",
+              "sectors": 9530,
+              "size": 22414560,
+              "crc32": "034d1ecc",
+              "md5": "3f56ed6b9ba165d71900e93fec313fb7",
+              "sha1": "19fe5233f9b5fca585f5c8ba4b8dbb63d37e4db5"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "02:07:01",
+              "sectors": 9526,
+              "size": 22405152,
+              "crc32": "3a3a420a",
+              "md5": "7cfe16a928ea4fab39c1c57ef48f053e",
+              "sha1": "f21561e4ee80fb0ed57e853098ed30a48732a2de"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "02:07:03",
+              "sectors": 9528,
+              "size": 22409856,
+              "crc32": "a2652998",
+              "md5": "b9acf5eaa03bb23234ea4114fa8ea3b8",
+              "sha1": "79d41f755b9ac50812c53f6942aaf8690860f145"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "02:07:01",
+              "sectors": 9526,
+              "size": 22405152,
+              "crc32": "25aa1c46",
+              "md5": "9b0ecc7834c1bac1d69acbb775df8d02",
+              "sha1": "654a5c913368834ac1d2882fe968d760fea2553d"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "01:25:45",
+              "sectors": 6420,
+              "size": 15099840,
+              "crc32": "e1839287",
+              "md5": "881a0a2d5900e5058dbaaf9b17e66ca0",
+              "sha1": "88c3b1575319880c878dcdebfab3f868f4ce50f7"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "02:32:35",
+              "sectors": 11435,
+              "size": 26895120,
+              "crc32": "0dd4fa65",
+              "md5": "febb8677ebd2294ca848c547ff9e7d79",
+              "sha1": "a30d9f68eff111823e08700df99976a5c9ae3d8e"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "02:32:35",
+              "sectors": 11435,
+              "size": 26895120,
+              "crc32": "158a1963",
+              "md5": "fc348e8caec9bd927f8b27f5bbb9fbc0",
+              "sha1": "5b98a9800584171ea0930fa27a2dc24fbda83574"
+            },
+            {
+              "number": 9,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "04:21:15",
+              "sectors": 19590,
+              "size": 46075680,
+              "crc32": "80d7c945",
+              "md5": "a3a85389de2781de820513108452b9d3",
+              "sha1": "f6b5e067144a69963e8fa25b4a063c894f054821"
+            },
+            {
+              "number": 10,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "01:24:09",
+              "sectors": 6309,
+              "size": 14838768,
+              "crc32": "e4d0127d",
+              "md5": "0cefbcbc73a39f531e781e6c729ce776",
+              "sha1": "9e92eed36367bb947507f7418df560544e087286"
+            },
+            {
+              "number": 11,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "05:32:17",
+              "sectors": 24917,
+              "size": 58604784,
+              "crc32": "f80bb167",
+              "md5": "04a1c056cfa61d7d54745e3ca83d5030",
+              "sha1": "b6eb84a58ec73f7c659e2e57d1c94d93618d6b11"
+            }
+          ],
+          "total": {
+            "length": "52:13:40",
+            "sectors": 235015,
+            "size": 552755280,
+            "crc32": "ab11e65d"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-9102GP-00585-P1K   V",
+              "mastering_sid": "IFPI L237",
+              "toolstamp": "11, 12, 31",
+              "mould_sid": "IFPI4011"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Wangan Dead Heat (Japan)",
+              "name": "Wangan Dead Heat"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "unassigned_barcodes": [
+    "4 988110 600241"
+  ]
+}

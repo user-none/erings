@@ -1,0 +1,120 @@
+{
+  "master_codes": [
+    {
+      "ids": [
+        "GS-9079"
+      ],
+      "code": "F6000914 C305\nB6002800 0000"
+    },
+    {
+      "ids": [
+        "MK-81014"
+      ],
+      "code": "F6000914 C305\nB6002800 0000"
+    }
+  ],
+  "sets": [
+    {
+      "ids": [
+        "GS-9079"
+      ],
+      "action_replay": [
+        {
+          "name": "Unlimited Energy for Player 1",
+          "code": "16061D50 00A0"
+        },
+        {
+          "name": "Unlimited Energy for Player 2",
+          "code": "16062E50 00A0"
+        },
+        {
+          "name": "No Energy for Player 1",
+          "code": "16061D50 0000"
+        },
+        {
+          "name": "No Energy for Player 2",
+          "code": "16062E50 0000"
+        },
+        {
+          "name": "No Ring Outs",
+          "code": "160E0068 004F"
+        }
+      ]
+    },
+    {
+      "action_replay": [
+        {
+          "name": "Low Gravity",
+          "code": "160E007A 0024"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "MK-81014"
+      ],
+      "action_replay": [
+        {
+          "name": "Allow Out Of Ring Fighting",
+          "code": "160E0068 004F"
+        },
+        {
+          "name": "Infinite Energy P1",
+          "code": "160621B8 00A0"
+        },
+        {
+          "name": "Infinite Time",
+          "code": "160E0032 0782"
+        },
+        {
+          "name": "Mega Kick",
+          "code": "160E007C 0000"
+        },
+        {
+          "name": "Play Bonus Level 10",
+          "code": "160E0002 0A0A"
+        },
+        {
+          "name": "Play Underwater",
+          "code": "160E0038 0010"
+        },
+        {
+          "name": "No Gravity",
+          "code": "160E007A 0000"
+        },
+        {
+          "name": "Ultra Gravity",
+          "code": "160E007A FFFF"
+        },
+        {
+          "name": "P1 Always Pa Lau",
+          "code": "360E000E 0000"
+        },
+        {
+          "name": "25% Energy P1",
+          "code": "D60621B8 00A0\n160621B8 0028"
+        },
+        {
+          "name": "50% Energy P1",
+          "code": "D60621B8 00A0\n160621B8 0050"
+        },
+        {
+          "name": "75% Energy P1",
+          "code": "D60621B8 00A0\n160621B8 0078"
+        },
+        {
+          "name": "No Energy P1",
+          "code": "160621B8 0000"
+        },
+        {
+          "name": "1-Hit Death Energy P1",
+          "code": "D60621B8 00A0\n160621B8 0001"
+        },
+        {
+          "name": "Play Under Water",
+          "code": "160E0038 0010\n160E001A 0002"
+        }
+      ]
+    }
+  ]
+}

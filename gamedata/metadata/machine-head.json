@@ -1,0 +1,1141 @@
+{
+  "title": "Machine Head",
+  "category": "Games",
+  "developer": "Core Design",
+  "genres": [
+    "Shooter"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "K-A"
+    },
+    {
+      "system": "ELSPA",
+      "rating": "11+"
+    },
+    {
+      "system": "Sega",
+      "rating": "All"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 3.5
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Control",
+          "score": 3.5
+        },
+        {
+          "category": "FunFactor",
+          "score": 3.5
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.5
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 6.5
+        },
+        {
+          "score": 6
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.25
+        }
+      ]
+    },
+    {
+      "source": "SSM UK",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 87
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 82
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 89
+        }
+      ]
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 5
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.6
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "T-7914H",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-7914H"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Eidos Interactive"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1996-11-25"
+        }
+      ],
+      "barcodes": [
+        "7 43175 95257 5"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "12:24:41",
+              "sectors": 55841,
+              "size": 131338032,
+              "crc32": "2f6f909c",
+              "md5": "86da7ca1ce407ab7f01ad3ac03418264",
+              "sha1": "9399a20a39cb0401f651547d14c26bd213286b40"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:25:73",
+              "sectors": 15448,
+              "size": 36333696,
+              "crc32": "5a248b55",
+              "md5": "2b17dd44f75b33c4ed1c02e2437e92a8",
+              "sha1": "ed32b2ea855bcc5f45b6c96c1eab172002b73367"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:13:52",
+              "sectors": 19027,
+              "size": 44751504,
+              "crc32": "97a3011e",
+              "md5": "e3fd80e857bddda234e61c985116713b",
+              "sha1": "561fea68196c62124e4fc4ac6d3d67706fddc1a3"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:54:40",
+              "sectors": 17590,
+              "size": 41371680,
+              "crc32": "3e281843",
+              "md5": "29e81ce6dd3dbb40c7a991fc39588729",
+              "sha1": "c23d6d7742f8d930a51acc4b713b6fd9860f43eb"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:02",
+              "length": "04:39:40",
+              "sectors": 20965,
+              "size": 49309680,
+              "crc32": "5358f51d",
+              "md5": "88072cd664e1206ce33bf7b752d99c70",
+              "sha1": "ed3a40c9463dc6509b0ebc48a66277303e008926"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "05:38:45",
+              "sectors": 25395,
+              "size": 59729040,
+              "crc32": "6b0528b0",
+              "md5": "e0af5de6367d92bf6febc02a3bf637d8",
+              "sha1": "2b12aaf48ebc0f15d1d66f5bc7a6ed7f75da9be3"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:02:02",
+              "length": "04:51:21",
+              "sectors": 21846,
+              "size": 51381792,
+              "crc32": "e15afea4",
+              "md5": "45a93f7a9d8b010db82a00977c9f2f00",
+              "sha1": "0aa8cba2ec6dc162921ca8834f409b571529153a"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:24:41",
+              "sectors": 19841,
+              "size": 46666032,
+              "crc32": "393462fb",
+              "md5": "dc11581ddbbd39d789324d92f843f272",
+              "sha1": "12276f440f11aaec605748c01d53890f2039516c"
+            },
+            {
+              "number": 9,
+              "type": "Audio",
+              "pregap": "00:02:02",
+              "length": "04:40:28",
+              "sectors": 21028,
+              "size": 49457856,
+              "crc32": "970934a6",
+              "md5": "c034a32595d832bf7a599eaeb4c4d0bf",
+              "sha1": "44445b5f1e7a90fe0b4a893c946f3dfbdce888e4"
+            },
+            {
+              "number": 10,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "05:34:40",
+              "sectors": 25090,
+              "size": 59011680,
+              "crc32": "68a87dfd",
+              "md5": "123fa9e29cbd1713c80dce4d6da6414b",
+              "sha1": "c22f5ee62cd294cec23cf40aa57eaee574fd180b"
+            },
+            {
+              "number": 11,
+              "type": "Audio",
+              "pregap": "00:02:02",
+              "length": "00:17:29",
+              "sectors": 1304,
+              "size": 3067008,
+              "crc32": "71f70842",
+              "md5": "f529a9546750f97f3c1aab13aa4c6608",
+              "sha1": "7d3cb3ef502045244aefc5885b2f7b9266b747e4"
+            }
+          ],
+          "total": {
+            "length": "54:05:00",
+            "sectors": 243375,
+            "size": 572418000,
+            "crc32": "4bc6cb9f"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "SATURNT7914H P1H",
+              "mastering_sid": "IFPI L238",
+              "toolstamp": "13",
+              "mould_sid": "IFPI 4111"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Machine Head (USA)",
+              "name": "Machine Head"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "The World Is Infected with a Deadly, Man-Made Virus.\n\nGuess Who's the Cure?\n\nIn the near future, an experiment in Nano technology has gone horribly wrong and a bio-engineered virus threatens to take over the world! You are selected to pilot through 15 levels of twisted, putrefied mutants in an effort to cleanse the planet of the rapidly reproducing virus. Oh, and by the way, you have a bomb strapped to your body that has a short fuse. It's a desperate race against time as you deploy flame throwers, disruptors and homing missiles to wipe out the virus before the world is mutated forever.\n\nFeatures:\n- Fully SGI rendered 3-D virtual landscapes with 360° mapping terrain!\n- Take on warped armies of dog-bats, giant spiders, grinning zombie clowns and dozens of terrifying mutations!\n- 15 adrenaline-pumping missions!\n- Gear up with chain guns, photons, io-storms and enough firepower to toast the mutant horde!"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "T-11505H50",
+      "regions": [
+        "eu"
+      ],
+      "titles": [
+        {
+          "region": "eu",
+          "language": "en",
+          "title": "Blam! Machinehead"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "T-11505H-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Core Design"
+        },
+        {
+          "region": "de",
+          "name": "Core Design"
+        },
+        {
+          "region": "fr",
+          "name": "Core Design"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1996-09"
+        }
+      ],
+      "barcodes": [
+        "5 032921 000475"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1996-08-30 00:00:00.00 +00:00",
+            "modification": "1996-08-30 00:00:00.00 +00:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "12:24:57",
+              "sectors": 55857,
+              "size": 131375664,
+              "crc32": "7190829e",
+              "md5": "f371550f4d27490f48ba1bacfe373330",
+              "sha1": "0b7deb06f3c796cb926e7adb08112f8ea22d2b49"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:25:73",
+              "sectors": 15448,
+              "size": 36333696,
+              "crc32": "e9ad9671",
+              "md5": "0b93801ee9e7d96d5ebe750d40024f4f",
+              "sha1": "6365cb053e406a5954e31ed106f5f59d7b81d003"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:13:52",
+              "sectors": 19027,
+              "size": 44751504,
+              "crc32": "67e0ea3d",
+              "md5": "d646779ce298afd3c97ad7fd6f736f12",
+              "sha1": "f8c4132c05541d346fc2d90b901cbacf3ca131de"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:54:42",
+              "sectors": 17592,
+              "size": 41376384,
+              "crc32": "a5be9538",
+              "md5": "1f59f8309ca86d0281b0779d2e14571b",
+              "sha1": "5261428400eecafd562bf9a1867183102c25ff2e"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:39:38",
+              "sectors": 20963,
+              "size": 49304976,
+              "crc32": "8405c1d0",
+              "md5": "4c8ca3fbb5a0d17016a6a13064d46fa9",
+              "sha1": "b38f9f6aa46ab560974eb3bae6b8c529b78081f8"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "05:38:47",
+              "sectors": 25397,
+              "size": 59733744,
+              "crc32": "007e5994",
+              "md5": "ab2b10c4b4fc4f4d3f68ed7b42321ecc",
+              "sha1": "ec0e799163ce7a9ca45be7eed3c807641c75d23f"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:51:19",
+              "sectors": 21844,
+              "size": 51377088,
+              "crc32": "94e173b9",
+              "md5": "f2b500bb28a05b8460b93b0ab74cd0f0",
+              "sha1": "4954627c5024c4ad31be62caba361d8e4470405e"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:24:43",
+              "sectors": 19843,
+              "size": 46670736,
+              "crc32": "bba62155",
+              "md5": "e9d2751539dcc369fc21ed10bb21ef8b",
+              "sha1": "1aa8d1c67ee93bc1b6342f1514a92a85767d7e63"
+            },
+            {
+              "number": 9,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:40:26",
+              "sectors": 21026,
+              "size": 49453152,
+              "crc32": "5197b8e5",
+              "md5": "72de9a8765126417e29698cccc6115b5",
+              "sha1": "fbfd3d854f5f640ef11840329343a43971f43716"
+            },
+            {
+              "number": 10,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "05:34:42",
+              "sectors": 25092,
+              "size": 59016384,
+              "crc32": "c52d838f",
+              "md5": "ab7c1b610051e0b51f67047020f2327d",
+              "sha1": "c6485702458caa360535a8624830807f2f38784b"
+            },
+            {
+              "number": 11,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:17:26",
+              "sectors": 1301,
+              "size": 3059952,
+              "crc32": "d5a6e572",
+              "md5": "a9f7219385e47b4cec5ad21bb060fa59",
+              "sha1": "005f5e258380ef29cffcd0dd0cb17db34de969f4"
+            }
+          ],
+          "total": {
+            "length": "54:05:15",
+            "sectors": 243390,
+            "size": 572453280,
+            "crc32": "4befb51e"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-11505HP-01076   C"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Blam! Machinehead (Europe)",
+              "name": "Blam! Machinehead"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "Hallucinations! Through the eyes of Doctor Kimberley Stride, as you ride the 'Vorpal' and fly over this jumble of gunfire, strategic objectives and psycho melodramas worthy of the best B-movies.\n\nVertigo! In high-tech virtual landscapes (Eye Tech!...), dizzying tunnels and full-screen video.\n\nLaughter! In the face of danger, as you burst with true existential joy in 3D across fifteen scenes, real adrenaline pumping stations.\n\nScreams! Of terror before frightening hordes of polygonal mutants.\n\nMercy Begged! When you face the Cerebro virus in the lair of all confrontations...\n\nPlay! Blam! Machinehead! For THE ride of your life!!!"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "T-11505H50",
+      "regions": [
+        "fr"
+      ],
+      "titles": [
+        {
+          "region": "fr",
+          "language": "en",
+          "title": "Blam! Machinehead"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "fr",
+          "number": "T-11505H-09"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Core Design"
+        },
+        {
+          "region": "fr",
+          "name": "Core Design"
+        }
+      ],
+      "languages": [
+        "fr"
+      ],
+      "release_dates": [
+        {
+          "region": "fr",
+          "date": "1996"
+        }
+      ],
+      "barcodes": [
+        "5 032921 000505"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "volume_label": "BLAM",
+          "pvd": {
+            "creation": "1996-08-30 00:00:00.00 +00:00",
+            "modification": "1996-08-30 00:00:00.00 +00:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "12:24:33",
+              "sectors": 55833,
+              "size": 131319216,
+              "crc32": "6970ad18",
+              "md5": "265efe547100557997cac4e70513174a",
+              "sha1": "fc183dbbc972fe7514ada46013ecd25fb3144087"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:25:73",
+              "sectors": 15448,
+              "size": 36333696,
+              "crc32": "efc31cee",
+              "md5": "5c678a4af4ad2daa824c88067ee8929f",
+              "sha1": "62730c49f44751a5d823d712a41521d3b80c829b"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:13:52",
+              "sectors": 19027,
+              "size": 44751504,
+              "crc32": "67e0ea3d",
+              "md5": "d646779ce298afd3c97ad7fd6f736f12",
+              "sha1": "f8c4132c05541d346fc2d90b901cbacf3ca131de"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:54:42",
+              "sectors": 17592,
+              "size": 41376384,
+              "crc32": "a5be9538",
+              "md5": "1f59f8309ca86d0281b0779d2e14571b",
+              "sha1": "5261428400eecafd562bf9a1867183102c25ff2e"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:39:38",
+              "sectors": 20963,
+              "size": 49304976,
+              "crc32": "8405c1d0",
+              "md5": "4c8ca3fbb5a0d17016a6a13064d46fa9",
+              "sha1": "b38f9f6aa46ab560974eb3bae6b8c529b78081f8"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "05:38:47",
+              "sectors": 25397,
+              "size": 59733744,
+              "crc32": "007e5994",
+              "md5": "ab2b10c4b4fc4f4d3f68ed7b42321ecc",
+              "sha1": "ec0e799163ce7a9ca45be7eed3c807641c75d23f"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:51:19",
+              "sectors": 21844,
+              "size": 51377088,
+              "crc32": "94e173b9",
+              "md5": "f2b500bb28a05b8460b93b0ab74cd0f0",
+              "sha1": "4954627c5024c4ad31be62caba361d8e4470405e"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:24:43",
+              "sectors": 19843,
+              "size": 46670736,
+              "crc32": "bba62155",
+              "md5": "e9d2751539dcc369fc21ed10bb21ef8b",
+              "sha1": "1aa8d1c67ee93bc1b6342f1514a92a85767d7e63"
+            },
+            {
+              "number": 9,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:40:26",
+              "sectors": 21026,
+              "size": 49453152,
+              "crc32": "5197b8e5",
+              "md5": "72de9a8765126417e29698cccc6115b5",
+              "sha1": "fbfd3d854f5f640ef11840329343a43971f43716"
+            },
+            {
+              "number": 10,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "05:34:42",
+              "sectors": 25092,
+              "size": 59016384,
+              "crc32": "c52d838f",
+              "md5": "ab7c1b610051e0b51f67047020f2327d",
+              "sha1": "c6485702458caa360535a8624830807f2f38784b"
+            },
+            {
+              "number": 11,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:17:26",
+              "sectors": 1301,
+              "size": 3059952,
+              "crc32": "d5a6e572",
+              "md5": "a9f7219385e47b4cec5ad21bb060fa59",
+              "sha1": "005f5e258380ef29cffcd0dd0cb17db34de969f4"
+            }
+          ],
+          "total": {
+            "length": "54:04:66",
+            "sectors": 243366,
+            "size": 572396832,
+            "crc32": "8ab56c11"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-11505HP-01078   A"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Blam! Machinehead (France)",
+              "name": "Blam! Machinehead"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "T-11505H50",
+      "regions": [
+        "de"
+      ],
+      "titles": [
+        {
+          "region": "de",
+          "language": "en",
+          "title": "Blam! Machinehead"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "de",
+          "number": "T-11505H-18"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Core Design"
+        },
+        {
+          "region": "de",
+          "name": "Core Design"
+        }
+      ],
+      "languages": [
+        "de"
+      ],
+      "release_dates": [
+        {
+          "region": "de",
+          "date": "1996-09"
+        }
+      ],
+      "barcodes": [
+        "5 032921 000536"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "12:24:12",
+              "sectors": 55812,
+              "size": 131269824,
+              "crc32": "493a4a23",
+              "md5": "dc215fc39e5f6423241220afce5e8ae3",
+              "sha1": "18f8c8feedb96e5ecaf369a5b87bcbd8eebcd235"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:25:73",
+              "sectors": 15448,
+              "size": 36333696,
+              "crc32": "71da803e",
+              "md5": "b948418d4dbe7a03a3573c12dbb02d32",
+              "sha1": "ff42b540e05b617aaaefaa7aa2cdd6e6da9fe10b"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:13:52",
+              "sectors": 19027,
+              "size": 44751504,
+              "crc32": "67e0ea3d",
+              "md5": "d646779ce298afd3c97ad7fd6f736f12",
+              "sha1": "f8c4132c05541d346fc2d90b901cbacf3ca131de"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:54:42",
+              "sectors": 17592,
+              "size": 41376384,
+              "crc32": "a5be9538",
+              "md5": "1f59f8309ca86d0281b0779d2e14571b",
+              "sha1": "5261428400eecafd562bf9a1867183102c25ff2e"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:39:38",
+              "sectors": 20963,
+              "size": 49304976,
+              "crc32": "8405c1d0",
+              "md5": "4c8ca3fbb5a0d17016a6a13064d46fa9",
+              "sha1": "b38f9f6aa46ab560974eb3bae6b8c529b78081f8"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "05:38:47",
+              "sectors": 25397,
+              "size": 59733744,
+              "crc32": "007e5994",
+              "md5": "ab2b10c4b4fc4f4d3f68ed7b42321ecc",
+              "sha1": "ec0e799163ce7a9ca45be7eed3c807641c75d23f"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:51:19",
+              "sectors": 21844,
+              "size": 51377088,
+              "crc32": "94e173b9",
+              "md5": "f2b500bb28a05b8460b93b0ab74cd0f0",
+              "sha1": "4954627c5024c4ad31be62caba361d8e4470405e"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:24:43",
+              "sectors": 19843,
+              "size": 46670736,
+              "crc32": "bba62155",
+              "md5": "e9d2751539dcc369fc21ed10bb21ef8b",
+              "sha1": "1aa8d1c67ee93bc1b6342f1514a92a85767d7e63"
+            },
+            {
+              "number": 9,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:40:26",
+              "sectors": 21026,
+              "size": 49453152,
+              "crc32": "5197b8e5",
+              "md5": "72de9a8765126417e29698cccc6115b5",
+              "sha1": "fbfd3d854f5f640ef11840329343a43971f43716"
+            },
+            {
+              "number": 10,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "05:34:42",
+              "sectors": 25092,
+              "size": 59016384,
+              "crc32": "c52d838f",
+              "md5": "ab7c1b610051e0b51f67047020f2327d",
+              "sha1": "c6485702458caa360535a8624830807f2f38784b"
+            },
+            {
+              "number": 11,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:17:26",
+              "sectors": 1301,
+              "size": 3059952,
+              "crc32": "d5a6e572",
+              "md5": "a9f7219385e47b4cec5ad21bb060fa59",
+              "sha1": "005f5e258380ef29cffcd0dd0cb17db34de969f4"
+            }
+          ],
+          "total": {
+            "length": "54:04:45",
+            "sectors": 243345,
+            "size": 572347440,
+            "crc32": "f7a8ce79"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-11505HP-01077   A"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Blam! Machinehead (Germany)",
+              "name": "Blam! Machinehead"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "T-7015G",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ブラム！ マシーンヘッド"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "title": "Blam! Machinehead"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-7015G"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Virgin Interactive Entertainment"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1997-05-23"
+        }
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1997-01-17 00:00:00.00 +00:00",
+            "modification": "1997-01-17 00:00:00.00 +00:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "12:29:20",
+              "sectors": 56195,
+              "size": 132170640,
+              "crc32": "2f9248a6",
+              "md5": "b780b33dd1bb70540381b5fc614385d7",
+              "sha1": "18987853fcc0ebde33f21093513fb7e97f2c23e9"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:25:73",
+              "sectors": 15448,
+              "size": 36333696,
+              "crc32": "1e2ee333",
+              "md5": "ee0ff4e292902cb9f13715a9f1e1630b",
+              "sha1": "689d8839ef018f14bb6f4e003b07b20191fa6855"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:13:52",
+              "sectors": 19027,
+              "size": 44751504,
+              "crc32": "ada7cfde",
+              "md5": "263a6ef0a23bf790ab36b9bb2bb1a864",
+              "sha1": "ef437ea51b59b5c67bed89eb9b90eac2ce63b8be"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:54:42",
+              "sectors": 17592,
+              "size": 41376384,
+              "crc32": "e48dd4b8",
+              "md5": "1fd407be8c7a467e8454f7ec8d3e6672",
+              "sha1": "9941110eb132a0e8b2aeeabde53dc8f1afbaee48"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:39:38",
+              "sectors": 20963,
+              "size": 49304976,
+              "crc32": "4ed0c1fe",
+              "md5": "61bc1a313a70828bb131b7955f7970ab",
+              "sha1": "b168393cfecf6914860f1adf2a9acef6f4530142"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "05:38:47",
+              "sectors": 25397,
+              "size": 59733744,
+              "crc32": "4d0ca2c9",
+              "md5": "d8e0b900463e182ff444c44524a04c0a",
+              "sha1": "04a8c765dfe0f725cdd05b8e67f0b26bfa2475df"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:51:19",
+              "sectors": 21844,
+              "size": 51377088,
+              "crc32": "462f9778",
+              "md5": "853eb85e3843395545ef7b890c8dba34",
+              "sha1": "a123b8a26185fa49118b8fbb543ac756d00f8dde"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:24:43",
+              "sectors": 19843,
+              "size": 46670736,
+              "crc32": "89065e44",
+              "md5": "91f799666db73747c9a21a0c1b7aa444",
+              "sha1": "403c8f4d7619319247d4f41bfb0c4277b72d3b9c"
+            },
+            {
+              "number": 9,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:40:26",
+              "sectors": 21026,
+              "size": 49453152,
+              "crc32": "a4179f7a",
+              "md5": "ce7a7c646dce8fd83616c796f1440908",
+              "sha1": "9e31638bc2c75c1ae302a25a97a702f7a0bf8823"
+            },
+            {
+              "number": 10,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "05:34:42",
+              "sectors": 25092,
+              "size": 59016384,
+              "crc32": "29197bd8",
+              "md5": "6c592b8b925f0a5d08920543a45c909d",
+              "sha1": "70f00c74a62f3d799e5057b629dabea9b07459f6"
+            },
+            {
+              "number": 11,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:17:26",
+              "sectors": 1301,
+              "size": 3059952,
+              "crc32": "ce906b82",
+              "md5": "d9cdda59b915a5bf944e75881ad158dc",
+              "sha1": "0c95d67fa775e43acd4d2369ebfc2b9c77c92772"
+            }
+          ],
+          "total": {
+            "length": "54:09:53",
+            "sectors": 243728,
+            "size": 573248256,
+            "crc32": "eae0134d"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-7015GP-01254   1MM1   C   73",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3905"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Blam! Machinehead (Japan)",
+              "name": "Blam! Machinehead"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "重低音ひびくテクノサウンド！サイバーパンクな興奮につつまれながら荒廃した世界を駆け抜ける迫力の3Dシューティング。今、その幕を開ける！"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Pounding bass-heavy techno sound! A hard-hitting 3D shooter in which you race through a ruined world, wrapped in cyberpunk excitement. The curtain rises now!\n\nIn the year 2020, a nanotechnology experiment gone wrong has turned one man into a living mass of gray goo that has swallowed most of the life on Earth. Scientist Dr. Kimberly Stride sets out across the goo-covered wastelands aboard an armed hovercraft, carrying a nuclear bomb meant for the creature's heart.\n\nSeen from the cockpit, you steer the hovercraft through the devastated landscape, blasting enemies and obstacles as you push on toward each objective on the map."
+        }
+      ]
+    }
+  ]
+}

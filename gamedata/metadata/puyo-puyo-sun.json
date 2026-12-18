@@ -1,0 +1,531 @@
+{
+  "title": "Puyo Puyo Sun",
+  "category": "Games",
+  "developer": "Compile",
+  "genres": [
+    "Puzzle"
+  ],
+  "max_players": 2,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "All"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.2892
+        }
+      ]
+    },
+    {
+      "source": "SSM JP",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.002",
+      "id": "T-6603G",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ぷよぷよＳＵＮ"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-6603G"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Compile"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1997-02-14"
+        }
+      ],
+      "barcodes": [
+        "4 988161 700020"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "volume_label": "PUYOPUYO_SUN",
+          "pvd": {
+            "creation": "1997-01-13 14:49:23.00 +05:00",
+            "modification": "1997-01-13 14:49:23.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "43:54:14",
+              "sectors": 197564,
+              "size": 464670528,
+              "crc32": "7ad79d38",
+              "md5": "2cfd26ffd2b82f9e5d7e7102af78e9e0",
+              "sha1": "4b0291bed2dbee1dccaad7e0352af557e1c4ee43"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:01",
+              "length": "00:30:61",
+              "sectors": 2311,
+              "size": 5435472,
+              "crc32": "2fce185c",
+              "md5": "2e16dbd6fa4dc53cf3b51906bb398fec",
+              "sha1": "6122a2b04f5e694f46ce3858ab1e8c70be89b654"
+            }
+          ],
+          "total": {
+            "length": "44:25:00",
+            "sectors": 199875,
+            "size": 470106000,
+            "crc32": "27b00f08"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-6603GP-01369   1M2   C   71",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3912"
+            },
+            {
+              "number": 2,
+              "mastering_code": "T-6603GP-01369   1M4   C   71",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3983"
+            },
+            {
+              "number": 3,
+              "mastering_code": "T-6603GP-01369   3M1   C   71",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3914"
+            },
+            {
+              "number": 4,
+              "mastering_code": "T-6603GP-01369   3MB2   C   71",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3915"
+            },
+            {
+              "number": 5,
+              "mastering_code": "T-6603GP-01369   3MB4   C   71",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3983"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Puyo Puyo Sun (Japan) (1M, 3M)",
+              "name": "Puyo Puyo Sun"
+            }
+          ]
+        },
+        {
+          "disc_number": 1,
+          "volume_label": "PUYOPUYO_SUN",
+          "pvd": {
+            "creation": "1997-01-13 14:49:23.00 +05:00",
+            "modification": "1997-01-13 14:49:23.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "43:54:14",
+              "sectors": 197564,
+              "size": 464670528,
+              "crc32": "7ad79d38",
+              "md5": "2cfd26ffd2b82f9e5d7e7102af78e9e0",
+              "sha1": "4b0291bed2dbee1dccaad7e0352af557e1c4ee43"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:01",
+              "length": "00:30:61",
+              "sectors": 2311,
+              "size": 5435472,
+              "crc32": "fe15c462",
+              "md5": "841434177a3c1ee5f4adbfde49f73914",
+              "sha1": "f8fc9cca0845f3655477156f84dcc23082b5a73b"
+            }
+          ],
+          "total": {
+            "length": "44:25:00",
+            "sectors": 199875,
+            "size": 470106000,
+            "crc32": "f66bd336"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-6603GP-01369   2M1   C   71",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3905"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Puyo Puyo Sun (Japan) (2M)",
+              "name": "Puyo Puyo Sun"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "ヤツがやってきた!?\n\nその名もあつ~い太陽ぷよ!\n\n待ってましたの第三弾!"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Here comes that guy!?\n\nIts name: the red-hot Sun Puyo!\n\nThe long-awaited third installment!\n\nAfter reading a magazine, Satan decides he wants a tan and uses his magic to make the sun bigger, turning the land into a sweltering tropical paradise. Arle and Carbuncle head for Satan's castle to put things back to normal, Schezo sets out to bring back the night, and Draco just grabs her bikini and goes sunbathing.\n\nStack falling Puyo and join ones of the same color to pop them, setting off chains that bury your rival in garbage Puyo. New Sun Puyo boost the damage of your attacks, so a well-timed counter can turn a match around.\n\n- Three heroes to choose from, one for each difficulty\n- Versus play for two players, with 17 characters to choose from\n- Comedy cut scenes and chain voices for every character\n- The familiar Tokoton Puyo Puyo mode is included"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "2.000",
+      "id": "T-6603G",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ぷよぷよＳＵＮ"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-6603G"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Compile"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1997-02-14"
+        }
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1997-01-23 10:22:26.00 +05:00",
+            "modification": "1997-01-23 10:22:26.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "43:54:14",
+              "sectors": 197564,
+              "size": 464670528,
+              "crc32": "e1afff40",
+              "md5": "bdc7629b8cb65436994737a79328f4fb",
+              "sha1": "8d67a56e70a606f5ddf2516e903a038a09dd027b"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:01",
+              "length": "00:30:61",
+              "sectors": 2311,
+              "size": 5435472,
+              "crc32": "3f0834c8",
+              "md5": "6766bee9b0363db69caf4ad76bef760e",
+              "sha1": "22da4a32edcf83c48cbcb78627a1212d53c215a2"
+            }
+          ],
+          "total": {
+            "length": "44:25:00",
+            "sectors": 199875,
+            "size": 470106000,
+            "crc32": "a0e47d4c"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-6603GP-01369A   10M3   C   74   6",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3902"
+            },
+            {
+              "number": 2,
+              "mastering_code": "T-6603GP-01369A   10M4   C   81",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3913, IFPI 3916"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Puyo Puyo Sun (Japan) (Rev A) (10M)",
+              "name": "Puyo Puyo Sun"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Satakore",
+      "content": "final",
+      "distribution": "rerelease",
+      "revision": "2.000",
+      "id": "T-6603G",
+      "regions": [
+        "jp"
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-6609G"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1998-07-30"
+        }
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1997-01-23 10:22:26.00 +05:00",
+            "modification": "1997-01-23 10:22:26.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "43:54:14",
+              "sectors": 197564,
+              "size": 464670528,
+              "crc32": "e1afff40",
+              "md5": "bdc7629b8cb65436994737a79328f4fb",
+              "sha1": "8d67a56e70a606f5ddf2516e903a038a09dd027b"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:01",
+              "length": "00:30:61",
+              "sectors": 2311,
+              "size": 5435472,
+              "crc32": "3f0834c8",
+              "md5": "6766bee9b0363db69caf4ad76bef760e",
+              "sha1": "22da4a32edcf83c48cbcb78627a1212d53c215a2"
+            }
+          ],
+          "total": {
+            "length": "44:25:00",
+            "sectors": 199875,
+            "size": 470106000,
+            "crc32": "a0e47d4c"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-6603GP-01369A   10M3   C   74   6",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3902"
+            },
+            {
+              "number": 2,
+              "mastering_code": "T-6603GP-01369A   10M4   C   81",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3913, IFPI 3916"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Puyo Puyo Sun (Japan) (Rev A) (10M)",
+              "name": "Puyo Puyo Sun"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "SegaNet Sen'you",
+      "content": "final",
+      "distribution": "edition",
+      "revision": "1.005",
+      "id": "GS-7111",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ぷよぷよＳＵＮ ＦＯＲ ＳＥＧＡＮＥＴ"
+        },
+        {
+          "region": "jp",
+          "language": "ja-Latn",
+          "title": "Puyo Puyo Sun for SegaNet"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "GS-7111"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1997-09-04"
+        }
+      ],
+      "barcodes": [
+        "4 974365 071110"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "44:10:62",
+              "sectors": 198812,
+              "size": 467605824,
+              "crc32": "c303595a",
+              "md5": "09074d619ccc5d7a115f7d3d4f1127f4",
+              "sha1": "b6e0114280bd31d864f128da7336cae48c6f056b"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:30:60",
+              "sectors": 2310,
+              "size": 5433120,
+              "crc32": "59be4da2",
+              "md5": "7e173a9f805840995eca661f0ed1f173",
+              "sha1": "2c043b3ab1087ece9cac6edc346ac94d81d0a4ac"
+            }
+          ],
+          "total": {
+            "length": "44:41:47",
+            "sectors": 201122,
+            "size": 473038944,
+            "crc32": "9ddc8c72"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "GS-7111P-01785-P1K   V",
+              "mastering_sid": "IFPI L237",
+              "toolstamp": "11",
+              "mould_sid": "IFPI 4011"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Puyo Puyo Sun for SegaNet (Japan)",
+              "name": "Puyo Puyo Sun for SegaNet"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "あのぷよSUNが、ネットで遊べる！\n\nセガサターンぷよぷよSUNもよろしくね！\nコンパイルクラブ会員募集中!!\n(詳しくは、取扱説明書の中を見てね～っ！)\n\n待ってましたの第三弾！\n\nヤツがやってきた!?\nその名もあつ～い太陽ぷよ！"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "That Puyo Puyo Sun can now be played online!\n\nAnd please check out Sega Saturn Puyo Puyo Sun too! Compile Club now recruiting members!! (For details, take a look inside the instruction manual!)\n\nThe long-awaited third installment!\n\nHe's here!? Its name is the red-hot Sun Puyo!\n\nThis edition of Puyo Puyo Sun is made for two-player battles over SegaNet. Stack the falling Puyo, pop groups of the same color and string pops into chains to bury your rival in garbage Puyo. New Sun Puyo boost the damage your attacks deal, so matches turn quickly and reward fast counterattacks.\n\nThe battles are played online, so an opponent on the network is required.\n\n- 2-player online battles over SegaNet (X-BAND)\n- Sun Puyo that power up your attacks\n- Requires the Sega Saturn Modem and Sega Saturn Media Card\n- Memory backup support"
+        }
+      ]
+    }
+  ],
+  "unassigned_barcodes": [
+    "4 988161 800669"
+  ]
+}

@@ -1,0 +1,183 @@
+{
+  "title": "Snatcher",
+  "category": "Games",
+  "developer": "Konami Computer Entertainment Tokyo",
+  "genres": [
+    "Adventure"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 7
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.3451
+        }
+      ]
+    },
+    {
+      "source": "SSM JP",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 9
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "T-9508G",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "スナッチャー"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-9508G"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Konami"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1996-03-29"
+        }
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "volume_label": "SNATCHER_CD",
+          "pvd": {
+            "creation": "1998-02-14 00:00:00.00 +00:00",
+            "modification": "1998-02-14 00:00:00.00 +00:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "45:16:20",
+              "sectors": 203720,
+              "size": 479149440,
+              "crc32": "61c1c029",
+              "md5": "fd6c0438987fcbc8f520efeed54b37a5",
+              "sha1": "a3ebab5b07a2b9a17aa68554072585be8839aba3"
+            },
+            {
+              "number": 2,
+              "type": "Data/Mode 2",
+              "pregap": "00:03:00",
+              "length": "05:32:05",
+              "sectors": 24905,
+              "size": 58576560,
+              "crc32": "c97664b6",
+              "md5": "cb39f1482668a119abadc9af32ea5d7e",
+              "sha1": "b3b7c515cf676e1fb95707a9ebf5946d4fa5ea0e"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:47:68",
+              "sectors": 3593,
+              "size": 8450736,
+              "crc32": "057211fb",
+              "md5": "3236f2d8100f1194d584f84d8d204402",
+              "sha1": "9237e792eb2bba9d126c203d8667bd2fc2991de7"
+            }
+          ],
+          "total": {
+            "length": "51:36:18",
+            "sectors": 232218,
+            "size": 546176736,
+            "crc32": "0b37cdcc"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-9508GP-00747   1M1   C   63",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3913"
+            },
+            {
+              "number": 2,
+              "mastering_code": "T-9508GP-00747   1MM1   C   63",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3904"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Snatcher (Japan)",
+              "name": "Snatcher"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "指令!ネオ・コウベ・シティのSNATCHER処理を完遂せよ。\n\nゲーム史にその名を残す、サイバーパンク・アドベンチャーゲームの傑作「スナッチャー」、セガサターンに待望の復活。近未来のネオ・コウベ・シティを舞台に、スナッチャーとジャンカーの壮絶な死闘が今始まった。次々と起こる怪事件を解決し、スナッチャーを追いつめろ!ネオ・コウベ・シティ・・・この街で油断は禁物だ。"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Orders! Complete the Snatcher Disposal in Neo Kobe City.\n\n\"Snatcher,\" the cyberpunk adventure game masterpiece whose name lives on in gaming history, makes its long-awaited return on the Sega Saturn. Set in the near-future Neo Kobe City, a fierce deadly struggle between Snatchers and Junkers has now begun. Solve the mysterious incidents that occur one after another and corner the Snatchers! Neo Kobe City... in this town, letting your guard down is forbidden."
+        }
+      ]
+    }
+  ]
+}

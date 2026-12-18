@@ -1,0 +1,175 @@
+{
+  "title": "Battle Athletess Daiundoukai",
+  "category": "Games",
+  "developer": "AIC Spirits",
+  "genres": [
+    "Adventure"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "All"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 4
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.1011
+        }
+      ]
+    },
+    {
+      "source": "SSM JP",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 4
+        },
+        {
+          "score": 7
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.002",
+      "id": "T-24601G",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "バトル・アスリーテス 大運動会"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-24601G"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Increment P"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1996-12-13"
+        }
+      ],
+      "barcodes": [
+        "4 995194 000201"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "volume_label": "DAIUNDOUKAI______",
+          "pvd": {
+            "creation": "1996-10-27 00:00:00.00 +09:00",
+            "modification": "1996-10-29 14:21:31.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "44:31:16",
+              "sectors": 200341,
+              "size": 471202032,
+              "crc32": "6a0c9f64",
+              "md5": "9a2df41054e59370f7207cdd713a43d2",
+              "sha1": "e1b7bd9941dae89a4cd4699f2c06cc53d467a641"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:22:00",
+              "sectors": 1650,
+              "size": 3880800,
+              "crc32": "b8c5ba27",
+              "md5": "d8ea7b7b046c139f6f36234fae37e72f",
+              "sha1": "deaea3be6d7604a44648e27ede8defbf9eee30de"
+            }
+          ],
+          "total": {
+            "length": "44:53:16",
+            "sectors": 201991,
+            "size": 475082832,
+            "crc32": "0d29fd9b"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-24601GP-01179   1MB1   C   6Y",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3925"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Battle Athletess Daiundoukai (Japan)",
+              "name": "Battle Athletess Daiundoukai"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "セガサターン発・豪快熱血美少女SFスポコンSLG\n\n「大学衛星」入学を夢見る神崎あかり（15才）をキミにおあずけする。合格できるようによろしく指導してやってくれ。任せたぜ！"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Born on the Sega Saturn: a bold, hot-blooded, pretty-girl sci-fi sports-coaching simulation\n\nWe are entrusting you with Akari Kanzaki (age 15), who dreams of entering \"University Satellite.\" Please coach her well so she can pass. Leave it to me!"
+        }
+      ]
+    }
+  ]
+}

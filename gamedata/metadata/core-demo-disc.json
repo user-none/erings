@@ -1,0 +1,174 @@
+{
+  "title": "Core Demo Disc",
+  "category": "Demos",
+  "developer": "Core Design",
+  "genres": [
+    "Compilation"
+  ],
+  "releases": [
+    {
+      "label": "Bundled with Magazine",
+      "content": "demo",
+      "distribution": "bundle",
+      "revision": "1.000",
+      "id": "610-6576",
+      "id_use": "retail",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "610-6576"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Future Publishing"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1997-03-14",
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1997"
+        }
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "volume_label": "SPOWER",
+          "pvd": {
+            "creation": "1997-03-14 00:00:00.00 +00:00",
+            "modification": "1997-03-14 00:00:00.00 +00:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "13:56:62",
+              "sectors": 62762,
+              "size": 147616224,
+              "crc32": "f6336f96",
+              "md5": "0689125490b6b9b9df5b4e3031d3e802",
+              "sha1": "b3b0848b37398333ea203ba3948da802c5ee840e"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:16:43",
+              "sectors": 14743,
+              "size": 34675536,
+              "crc32": "4af7f5df",
+              "md5": "098f18e1c2653e42065e0cd21df2454f",
+              "sha1": "51d9b4a28c3eef9f23584ae4aa0e62554d25ae59"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:30:69",
+              "sectors": 15819,
+              "size": 37206288,
+              "crc32": "704467bb",
+              "md5": "80bf298c293f1fe24dd25f604dba85a4",
+              "sha1": "7805a3d9547cfc7741381d472fed33e2a6d6548d"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:41:12",
+              "sectors": 16587,
+              "size": 39012624,
+              "crc32": "0673f8ab",
+              "md5": "112ccd73dfd9b5bbcb1cbfeaa34de03b",
+              "sha1": "e893cc9de3f8d43ad747f68416658c0b1d582acf"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:25:73",
+              "sectors": 15448,
+              "size": 36333696,
+              "crc32": "a1e34102",
+              "md5": "f6052702880efdfa5595c11d76c03e9b",
+              "sha1": "7097a1442b7e9c3eea0e89e5a7bc94ab736af617"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:13:52",
+              "sectors": 19027,
+              "size": 44751504,
+              "crc32": "67e0ea3d",
+              "md5": "d646779ce298afd3c97ad7fd6f736f12",
+              "sha1": "f8c4132c05541d346fc2d90b901cbacf3ca131de"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:00:58",
+              "sectors": 18058,
+              "size": 42472416,
+              "crc32": "3c404ca3",
+              "md5": "5932a80e6e51ff14f1251fb73ab33be9",
+              "sha1": "34df64cd75d081d6149f0faedb5f6430372d4091"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:17:26",
+              "sectors": 1301,
+              "size": 3059952,
+              "crc32": "d5a6e572",
+              "md5": "a9f7219385e47b4cec5ad21bb060fa59",
+              "sha1": "005f5e258380ef29cffcd0dd0cb17db34de969f4"
+            }
+          ],
+          "total": {
+            "length": "36:23:20",
+            "sectors": 163745,
+            "size": 385128240,
+            "crc32": "dd8901d2"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "610-6576P-01527   A   12345"
+            },
+            {
+              "number": 2,
+              "mastering_code": "790-0002E-0001   A   12345"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Core Demo Disc (Europe)",
+              "name": "Core Demo Disc"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "A demo disc showcasing Saturn games from Core Design, also issued with the first issue of Saturn Power magazine.\n\nPlayable demos:\n- Tomb Raider\n- Swagman\n- Blam! Machinehead\n\nNon-playable demo:\n- Fighting Force"
+        }
+      ]
+    }
+  ]
+}

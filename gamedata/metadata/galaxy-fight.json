@@ -1,0 +1,1436 @@
+{
+  "title": "Galaxy Fight",
+  "category": "Games",
+  "developer": "Santa Claus",
+  "genres": [
+    "Fighting"
+  ],
+  "max_players": 2,
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "T"
+    },
+    {
+      "system": "ELSPA",
+      "rating": "3+"
+    },
+    {
+      "system": "Sega",
+      "rating": "All"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 52
+        }
+      ]
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 5
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.4698
+        }
+      ]
+    },
+    {
+      "source": "SSM JP",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 4
+        },
+        {
+          "score": 6
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.002",
+      "id": "T-1504H",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-1504H"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sunsoft"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1996-07-03"
+        }
+      ],
+      "barcodes": [
+        "0 20763 11321 2"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1996-02-28 10:02:11.00 +05:00",
+            "modification": "1996-02-28 10:02:11.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "02:56:36",
+              "sectors": 13236,
+              "size": 31131072,
+              "crc32": "b0ade845",
+              "md5": "81f89d83d37c0a201ef1da11bb4e5ca9",
+              "sha1": "d3dfc9440ce74f5946664f1de2c74010b7cf316e"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:19:28",
+              "sectors": 1453,
+              "size": 3417456,
+              "crc32": "7b46fe72",
+              "md5": "178e89a384b40398a52dec50d73eeb02",
+              "sha1": "caf78dbcc6673f6722ed99f8fd651ea6927f11b9"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:54:09",
+              "sectors": 4059,
+              "size": 9546768,
+              "crc32": "55d5b24b",
+              "md5": "ea0d74069f44ce880e2a07700f50f8bf",
+              "sha1": "85a98c236ea055fe34eb6bb9594ce467b53ba99b"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:17:09",
+              "sectors": 1284,
+              "size": 3019968,
+              "crc32": "af77e103",
+              "md5": "b8a49ee73ea8114c5edcfc428a578d15",
+              "sha1": "aec4cf085616bf5b17b878a15bcdcedd6ebc95ee"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:51:61",
+              "sectors": 17386,
+              "size": 40891872,
+              "crc32": "65506622",
+              "md5": "428bd68cbe5bff7faabf493ade05c221",
+              "sha1": "85142b8756c70404f68caeeeb2df5f0aab3ff483"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:17:09",
+              "sectors": 1284,
+              "size": 3019968,
+              "crc32": "38db2e5c",
+              "md5": "6b5226ed5b0f96b7c00d47b4bcc4b2c2",
+              "sha1": "1f4c3172adcb221c41521e36d8145ff405921910"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:51:61",
+              "sectors": 17386,
+              "size": 40891872,
+              "crc32": "f0dc2807",
+              "md5": "4590040b2c02b0abec47e5dd52d00403",
+              "sha1": "97bb23e1e0ef2879303bf8dc788e20e53f3f5e18"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:17:09",
+              "sectors": 1284,
+              "size": 3019968,
+              "crc32": "25c6d1f7",
+              "md5": "9ca452b2ef1a251b32b286097b2888a3",
+              "sha1": "1f38823be2e5c03551f50a76f3ead53d2494c333"
+            },
+            {
+              "number": 9,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:51:60",
+              "sectors": 17385,
+              "size": 40889520,
+              "crc32": "4a163de7",
+              "md5": "0f3f671b2b3a99cd2848d8e36836de69",
+              "sha1": "c2df2a7af30482783fbf2b961d873eab5f2be443"
+            },
+            {
+              "number": 10,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:17:09",
+              "sectors": 1284,
+              "size": 3019968,
+              "crc32": "a7645998",
+              "md5": "56fba9a3007ccebd14749adc61bebb42",
+              "sha1": "607dc50c30b33bd3bcc08d6c878504734906ef85"
+            },
+            {
+              "number": 11,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:51:61",
+              "sectors": 17386,
+              "size": 40891872,
+              "crc32": "79202094",
+              "md5": "352b734dd4b04cfc908029ead23ee09d",
+              "sha1": "ba048d452015c22efac2e5f6870195fab60b8281"
+            },
+            {
+              "number": 12,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:17:09",
+              "sectors": 1284,
+              "size": 3019968,
+              "crc32": "ffe9b364",
+              "md5": "0ad0c028e1efcc7e84f5488bed0a7cc1",
+              "sha1": "3b3afa4536c6c9b575d6e6902ff9a58ef5785b17"
+            },
+            {
+              "number": 13,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:51:60",
+              "sectors": 17385,
+              "size": 40889520,
+              "crc32": "bc2a196d",
+              "md5": "967c12fc2c91e04c7f1c3b0c3607e2c5",
+              "sha1": "1386e7433369f269b2dd845d8ee7fc739525d3f3"
+            },
+            {
+              "number": 14,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:17:09",
+              "sectors": 1284,
+              "size": 3019968,
+              "crc32": "b618440b",
+              "md5": "67dbb0c02c90640a0c75294c4bc254eb",
+              "sha1": "0c70f88c059b386124353d4f4dab82102ae04f11"
+            },
+            {
+              "number": 15,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:51:61",
+              "sectors": 17386,
+              "size": 40891872,
+              "crc32": "3523c776",
+              "md5": "5a636ab4684613031be8ca55d771ee4b",
+              "sha1": "f4fd6c08d1947b151f3506355e2537442a90b986"
+            },
+            {
+              "number": 16,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:17:09",
+              "sectors": 1284,
+              "size": 3019968,
+              "crc32": "6b675195",
+              "md5": "cfd14ea4d8425dc1ac112462248e7d35",
+              "sha1": "3399e360529acb9813651ee1867d1b5c3807cefd"
+            },
+            {
+              "number": 17,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:51:61",
+              "sectors": 17386,
+              "size": 40891872,
+              "crc32": "32cf0dbf",
+              "md5": "fe336293cc2c6665756406851d20db6e",
+              "sha1": "ef3e52b748896f619910239f0ed28fb457c0dab6"
+            },
+            {
+              "number": 18,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:17:09",
+              "sectors": 1284,
+              "size": 3019968,
+              "crc32": "08c7c939",
+              "md5": "1c41c94b6a0a4d1d6cab34612d014fec",
+              "sha1": "8ba345365a8d70b491a099c987fd29b56d72f84e"
+            },
+            {
+              "number": 19,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:51:61",
+              "sectors": 17386,
+              "size": 40891872,
+              "crc32": "5a155cca",
+              "md5": "c5d01d20e9895f3ffce461bf393ddf28",
+              "sha1": "08fe95513538048490951b477022c552001023cb"
+            },
+            {
+              "number": 20,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:17:09",
+              "sectors": 1284,
+              "size": 3019968,
+              "crc32": "de6e7366",
+              "md5": "e4d6422058f14152d11e243ff2f0a4ad",
+              "sha1": "84f3b0d7d43ae235c534fdb1605028749b66ffd8"
+            },
+            {
+              "number": 21,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:51:61",
+              "sectors": 17386,
+              "size": 40891872,
+              "crc32": "969876a2",
+              "md5": "e852342a55236f758c30df1ae41186bd",
+              "sha1": "ea9f7c806687291aeed4fcc337d3db87b99abcce"
+            },
+            {
+              "number": 22,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:17:09",
+              "sectors": 1284,
+              "size": 3019968,
+              "crc32": "e588f8be",
+              "md5": "41a4c33e09f3699e31992412b2d34a63",
+              "sha1": "39cfe0bf2b8da6910441eb6b89d40700a1b5d7e1"
+            },
+            {
+              "number": 23,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:51:61",
+              "sectors": 17386,
+              "size": 40891872,
+              "crc32": "cc65fbe2",
+              "md5": "555ef4fc902b49acbb183c5ace0c28a3",
+              "sha1": "e278718ccdd987a7aba4187b75d802e112eb6c5a"
+            },
+            {
+              "number": 24,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:20:09",
+              "sectors": 1509,
+              "size": 3549168,
+              "crc32": "b315a19f",
+              "md5": "706f474150011a4fb30a039662fe9f71",
+              "sha1": "0517adeab91f25b238fbd937f5e468701eaba393"
+            },
+            {
+              "number": 25,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:51:61",
+              "sectors": 17386,
+              "size": 40891872,
+              "crc32": "fad78b90",
+              "md5": "711850d833c2624d6517ecf6f4540f11",
+              "sha1": "073bc0b7cfea543b659780ceee946342e28e80b4"
+            },
+            {
+              "number": 26,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:02:01",
+              "sectors": 18151,
+              "size": 42691152,
+              "crc32": "987a2715",
+              "md5": "2bf3e1ffb8c9c89c5c4425789b35205a",
+              "sha1": "33c7548a873095c9b0d1fb6815c2f487e4eb3df0"
+            },
+            {
+              "number": 27,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:13:27",
+              "sectors": 1002,
+              "size": 2356704,
+              "crc32": "3175af9b",
+              "md5": "ecf4f85fd49b892bd4b19d663753f350",
+              "sha1": "2337bbb079d75ba681859555f392929a92f5fadb"
+            },
+            {
+              "number": 28,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:12:09",
+              "sectors": 909,
+              "size": 2137968,
+              "crc32": "35db2d17",
+              "md5": "f44b50340df17514d0cf999313f325c7",
+              "sha1": "fe77756eacdea87c91fa1b7d1bf3b131153ec5cb"
+            },
+            {
+              "number": 29,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:12:56",
+              "sectors": 5456,
+              "size": 12832512,
+              "crc32": "bc747de8",
+              "md5": "28585f5b856ab97612ed01d837ba4373",
+              "sha1": "94d1c2f53bce14bdfae7989963d2b26bbf87172b"
+            },
+            {
+              "number": 30,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:08:00",
+              "sectors": 5100,
+              "size": 11995200,
+              "crc32": "08d08ea3",
+              "md5": "f4eaa02c6ccd761ef517eaf0bafca1ef",
+              "sha1": "24b286b6145acde9ef9b7e222c4741e9ebde3219"
+            },
+            {
+              "number": 31,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:04:05",
+              "sectors": 4805,
+              "size": 11301360,
+              "crc32": "d7f0d7c8",
+              "md5": "1439a061fbbe062f0b70bc8cf5a65f57",
+              "sha1": "a39f128a29997dd307c20118340076c88879a21c"
+            },
+            {
+              "number": 32,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:06:68",
+              "sectors": 5018,
+              "size": 11802336,
+              "crc32": "8af1ae15",
+              "md5": "b14a4eb129e81df53e096e272aa33ca5",
+              "sha1": "cd387311f6c234e47a3fbd82d1de8cc10c8397f4"
+            },
+            {
+              "number": 33,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:26:45",
+              "sectors": 1995,
+              "size": 4692240,
+              "crc32": "27236318",
+              "md5": "01a11283dc999db95b8508dd0dfa13b1",
+              "sha1": "bad02984aaa5ffd3a85ee3a93e2f2b1e68460679"
+            },
+            {
+              "number": 34,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:28:51",
+              "sectors": 6651,
+              "size": 15643152,
+              "crc32": "1b5c3530",
+              "md5": "7621e473aae541a151bf1526c46a97b1",
+              "sha1": "706a541bad46f8bd48d8456871a608b15bf9e7fb"
+            }
+          ],
+          "total": {
+            "length": "60:45:53",
+            "sectors": 273428,
+            "size": 643102656,
+            "crc32": "0676b25e"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "*1S*   T-1504H",
+              "mastering_sid": "IFPI L433",
+              "toolstamp": "A1"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Galaxy Fight (USA)",
+              "name": "Galaxy Fight"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Where Man and Demon meet is where the heavens and underworld wage war.\n\nEight battles on eight planets. Here's the hottest fighting action in the Galaxy - prepare for Hyper Battle Action!\n\nOnce every thousand years a god takes form in the galaxy, and this time it is Felden, a god of evil who means to rule over every world. Pick one of eight fighters, including Rolf, Kazuma, Juri, Roomi, Gunter, Alvan, Musafar and G. Done, and travel from planet to planet to defeat every challenger.\n\nBattles are 2D one-on-one bouts fought over the best of three timed rounds. Stages scroll endlessly in both directions, so there are no corners to trap anyone in. Light, medium and heavy attacks change depending on distance and stance, and dashing in adds extra power to your hits.\n\n- Story mode with character dialogue before and after each fight\n- Two-player versus mode\n- Five difficulty levels\n- Special moves can be assigned to buttons"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "T-1504H-50",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "T-1504H-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Sunsoft"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1996-03-25"
+        }
+      ],
+      "barcodes": [
+        "4 907940 130087"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "02:56:37",
+              "sectors": 13237,
+              "size": 31133424,
+              "crc32": "e6ad0b85",
+              "md5": "e326cbe3b00fd452414d9004b4abd2f8",
+              "sha1": "75c9d1392069ab86b3082f4a578d8cc02f4c8152"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:19:28",
+              "sectors": 1453,
+              "size": 3417456,
+              "crc32": "08d3738a",
+              "md5": "09b657549a35de8a54b6d68d6896634e",
+              "sha1": "2e404efc554984e794da624951c1f2529af8f456"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:54:09",
+              "sectors": 4059,
+              "size": 9546768,
+              "crc32": "55d5b24b",
+              "md5": "ea0d74069f44ce880e2a07700f50f8bf",
+              "sha1": "85a98c236ea055fe34eb6bb9594ce467b53ba99b"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:17:09",
+              "sectors": 1284,
+              "size": 3019968,
+              "crc32": "af77e103",
+              "md5": "b8a49ee73ea8114c5edcfc428a578d15",
+              "sha1": "aec4cf085616bf5b17b878a15bcdcedd6ebc95ee"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:51:61",
+              "sectors": 17386,
+              "size": 40891872,
+              "crc32": "65506622",
+              "md5": "428bd68cbe5bff7faabf493ade05c221",
+              "sha1": "85142b8756c70404f68caeeeb2df5f0aab3ff483"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:17:09",
+              "sectors": 1284,
+              "size": 3019968,
+              "crc32": "38db2e5c",
+              "md5": "6b5226ed5b0f96b7c00d47b4bcc4b2c2",
+              "sha1": "1f4c3172adcb221c41521e36d8145ff405921910"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:51:61",
+              "sectors": 17386,
+              "size": 40891872,
+              "crc32": "f0dc2807",
+              "md5": "4590040b2c02b0abec47e5dd52d00403",
+              "sha1": "97bb23e1e0ef2879303bf8dc788e20e53f3f5e18"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:17:09",
+              "sectors": 1284,
+              "size": 3019968,
+              "crc32": "25c6d1f7",
+              "md5": "9ca452b2ef1a251b32b286097b2888a3",
+              "sha1": "1f38823be2e5c03551f50a76f3ead53d2494c333"
+            },
+            {
+              "number": 9,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:51:60",
+              "sectors": 17385,
+              "size": 40889520,
+              "crc32": "4a163de7",
+              "md5": "0f3f671b2b3a99cd2848d8e36836de69",
+              "sha1": "c2df2a7af30482783fbf2b961d873eab5f2be443"
+            },
+            {
+              "number": 10,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:17:09",
+              "sectors": 1284,
+              "size": 3019968,
+              "crc32": "a7645998",
+              "md5": "56fba9a3007ccebd14749adc61bebb42",
+              "sha1": "607dc50c30b33bd3bcc08d6c878504734906ef85"
+            },
+            {
+              "number": 11,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:51:61",
+              "sectors": 17386,
+              "size": 40891872,
+              "crc32": "79202094",
+              "md5": "352b734dd4b04cfc908029ead23ee09d",
+              "sha1": "ba048d452015c22efac2e5f6870195fab60b8281"
+            },
+            {
+              "number": 12,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:17:09",
+              "sectors": 1284,
+              "size": 3019968,
+              "crc32": "ffe9b364",
+              "md5": "0ad0c028e1efcc7e84f5488bed0a7cc1",
+              "sha1": "3b3afa4536c6c9b575d6e6902ff9a58ef5785b17"
+            },
+            {
+              "number": 13,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:51:60",
+              "sectors": 17385,
+              "size": 40889520,
+              "crc32": "bc2a196d",
+              "md5": "967c12fc2c91e04c7f1c3b0c3607e2c5",
+              "sha1": "1386e7433369f269b2dd845d8ee7fc739525d3f3"
+            },
+            {
+              "number": 14,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:17:09",
+              "sectors": 1284,
+              "size": 3019968,
+              "crc32": "b618440b",
+              "md5": "67dbb0c02c90640a0c75294c4bc254eb",
+              "sha1": "0c70f88c059b386124353d4f4dab82102ae04f11"
+            },
+            {
+              "number": 15,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:51:61",
+              "sectors": 17386,
+              "size": 40891872,
+              "crc32": "3523c776",
+              "md5": "5a636ab4684613031be8ca55d771ee4b",
+              "sha1": "f4fd6c08d1947b151f3506355e2537442a90b986"
+            },
+            {
+              "number": 16,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:17:09",
+              "sectors": 1284,
+              "size": 3019968,
+              "crc32": "6b675195",
+              "md5": "cfd14ea4d8425dc1ac112462248e7d35",
+              "sha1": "3399e360529acb9813651ee1867d1b5c3807cefd"
+            },
+            {
+              "number": 17,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:51:61",
+              "sectors": 17386,
+              "size": 40891872,
+              "crc32": "32cf0dbf",
+              "md5": "fe336293cc2c6665756406851d20db6e",
+              "sha1": "ef3e52b748896f619910239f0ed28fb457c0dab6"
+            },
+            {
+              "number": 18,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:17:09",
+              "sectors": 1284,
+              "size": 3019968,
+              "crc32": "08c7c939",
+              "md5": "1c41c94b6a0a4d1d6cab34612d014fec",
+              "sha1": "8ba345365a8d70b491a099c987fd29b56d72f84e"
+            },
+            {
+              "number": 19,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:51:61",
+              "sectors": 17386,
+              "size": 40891872,
+              "crc32": "5a155cca",
+              "md5": "c5d01d20e9895f3ffce461bf393ddf28",
+              "sha1": "08fe95513538048490951b477022c552001023cb"
+            },
+            {
+              "number": 20,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:17:09",
+              "sectors": 1284,
+              "size": 3019968,
+              "crc32": "de6e7366",
+              "md5": "e4d6422058f14152d11e243ff2f0a4ad",
+              "sha1": "84f3b0d7d43ae235c534fdb1605028749b66ffd8"
+            },
+            {
+              "number": 21,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:51:61",
+              "sectors": 17386,
+              "size": 40891872,
+              "crc32": "969876a2",
+              "md5": "e852342a55236f758c30df1ae41186bd",
+              "sha1": "ea9f7c806687291aeed4fcc337d3db87b99abcce"
+            },
+            {
+              "number": 22,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:17:09",
+              "sectors": 1284,
+              "size": 3019968,
+              "crc32": "e588f8be",
+              "md5": "41a4c33e09f3699e31992412b2d34a63",
+              "sha1": "39cfe0bf2b8da6910441eb6b89d40700a1b5d7e1"
+            },
+            {
+              "number": 23,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:51:61",
+              "sectors": 17386,
+              "size": 40891872,
+              "crc32": "cc65fbe2",
+              "md5": "555ef4fc902b49acbb183c5ace0c28a3",
+              "sha1": "e278718ccdd987a7aba4187b75d802e112eb6c5a"
+            },
+            {
+              "number": 24,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:20:09",
+              "sectors": 1509,
+              "size": 3549168,
+              "crc32": "b315a19f",
+              "md5": "706f474150011a4fb30a039662fe9f71",
+              "sha1": "0517adeab91f25b238fbd937f5e468701eaba393"
+            },
+            {
+              "number": 25,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:51:61",
+              "sectors": 17386,
+              "size": 40891872,
+              "crc32": "fad78b90",
+              "md5": "711850d833c2624d6517ecf6f4540f11",
+              "sha1": "073bc0b7cfea543b659780ceee946342e28e80b4"
+            },
+            {
+              "number": 26,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:02:01",
+              "sectors": 18151,
+              "size": 42691152,
+              "crc32": "987a2715",
+              "md5": "2bf3e1ffb8c9c89c5c4425789b35205a",
+              "sha1": "33c7548a873095c9b0d1fb6815c2f487e4eb3df0"
+            },
+            {
+              "number": 27,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:13:27",
+              "sectors": 1002,
+              "size": 2356704,
+              "crc32": "3175af9b",
+              "md5": "ecf4f85fd49b892bd4b19d663753f350",
+              "sha1": "2337bbb079d75ba681859555f392929a92f5fadb"
+            },
+            {
+              "number": 28,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:12:09",
+              "sectors": 909,
+              "size": 2137968,
+              "crc32": "35db2d17",
+              "md5": "f44b50340df17514d0cf999313f325c7",
+              "sha1": "fe77756eacdea87c91fa1b7d1bf3b131153ec5cb"
+            },
+            {
+              "number": 29,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:12:56",
+              "sectors": 5456,
+              "size": 12832512,
+              "crc32": "bc747de8",
+              "md5": "28585f5b856ab97612ed01d837ba4373",
+              "sha1": "94d1c2f53bce14bdfae7989963d2b26bbf87172b"
+            },
+            {
+              "number": 30,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:08:00",
+              "sectors": 5100,
+              "size": 11995200,
+              "crc32": "08d08ea3",
+              "md5": "f4eaa02c6ccd761ef517eaf0bafca1ef",
+              "sha1": "24b286b6145acde9ef9b7e222c4741e9ebde3219"
+            },
+            {
+              "number": 31,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:04:05",
+              "sectors": 4805,
+              "size": 11301360,
+              "crc32": "d7f0d7c8",
+              "md5": "1439a061fbbe062f0b70bc8cf5a65f57",
+              "sha1": "a39f128a29997dd307c20118340076c88879a21c"
+            },
+            {
+              "number": 32,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:06:68",
+              "sectors": 5018,
+              "size": 11802336,
+              "crc32": "8af1ae15",
+              "md5": "b14a4eb129e81df53e096e272aa33ca5",
+              "sha1": "cd387311f6c234e47a3fbd82d1de8cc10c8397f4"
+            },
+            {
+              "number": 33,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:26:45",
+              "sectors": 1995,
+              "size": 4692240,
+              "crc32": "27236318",
+              "md5": "01a11283dc999db95b8508dd0dfa13b1",
+              "sha1": "bad02984aaa5ffd3a85ee3a93e2f2b1e68460679"
+            },
+            {
+              "number": 34,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:28:51",
+              "sectors": 6651,
+              "size": 15643152,
+              "crc32": "1b5c3530",
+              "md5": "7621e473aae541a151bf1526c46a97b1",
+              "sha1": "706a541bad46f8bd48d8456871a608b15bf9e7fb"
+            }
+          ],
+          "total": {
+            "length": "60:45:54",
+            "sectors": 273429,
+            "size": 643105008,
+            "crc32": "8f8428e9"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-1504HP-00668   A"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Galaxy Fight (Europe)",
+              "name": "Galaxy Fight"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "Where Man and Demon meet is where the heavens and underworld wage war.\n\nEight battles on eight planets. Here's the hottest fighting action in the Galaxy - prepare for Hyper Battle Action!\n\nOnce every thousand years a god takes form in the galaxy, and this time it is Felden, a god of evil who means to rule over every world. Pick one of eight fighters, including Rolf, Kazuma, Juri, Roomi, Gunter, Alvan, Musafar and G. Done, and travel from planet to planet to defeat every challenger.\n\nBattles are 2D one-on-one bouts fought over the best of three timed rounds. Stages scroll endlessly in both directions, so there are no corners to trap anyone in. Light, medium and heavy attacks change depending on distance and stance, and dashing in adds extra power to your hits.\n\n- Story mode with character dialogue before and after each fight\n- Two-player versus mode\n- Five difficulty levels\n- Special moves can be assigned to buttons"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.002",
+      "id": "T-1510G",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ギャラクシー・ファイト ～ユニバーサル・ウォリアーズ～"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "title": "Galaxy Fight: Universal Warriors"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-1510G"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sunsoft"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1995-11-22"
+        }
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1995-10-20 12:09:34.00 +05:00",
+            "modification": "1995-10-20 12:09:34.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "02:57:27",
+              "sectors": 13302,
+              "size": 31286304,
+              "crc32": "0e3a7e4c",
+              "md5": "139e8a7722bd50062ed62d5ccece112f",
+              "sha1": "547786763c39805c7594ab37236ae7219e730d56"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:19:28",
+              "sectors": 1453,
+              "size": 3417456,
+              "crc32": "9036c2eb",
+              "md5": "64fc79edc33a00d7f56f17211a980272",
+              "sha1": "208df2713e8c941a17d725c970bb0b72fa1eabdc"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:54:09",
+              "sectors": 4059,
+              "size": 9546768,
+              "crc32": "782f3819",
+              "md5": "e8e7a68fcc0f1f08a17e0b1c7d257ffa",
+              "sha1": "c52ad5b6147dc064ec934a6d9ff99ddcaa142556"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:17:09",
+              "sectors": 1284,
+              "size": 3019968,
+              "crc32": "fc2d5802",
+              "md5": "3abe07b8054cfbb9e9c721b496022953",
+              "sha1": "7e99b6ceb8b12fd75d4da8b5d253af281b2dccac"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:51:61",
+              "sectors": 17386,
+              "size": 40891872,
+              "crc32": "93781b56",
+              "md5": "81eb667dc6e02f9da99ca421f73bbb07",
+              "sha1": "584c33d66e46dfc0363963598af46dace6f2314f"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:17:09",
+              "sectors": 1284,
+              "size": 3019968,
+              "crc32": "3c656036",
+              "md5": "7af17954b9050c4c7712063c8a200d9a",
+              "sha1": "f51e455ad5ded1b1fd228620c0118b6b8e718096"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:51:61",
+              "sectors": 17386,
+              "size": 40891872,
+              "crc32": "614f3804",
+              "md5": "6f75f75fb09b439b6d059f661ab21474",
+              "sha1": "abca625cf16329c0b58a34670e704c6ad92e6e00"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:17:09",
+              "sectors": 1284,
+              "size": 3019968,
+              "crc32": "2d2447a0",
+              "md5": "d8d51b6cf4cc60d9cf1439906aa79dc0",
+              "sha1": "bf2bb2fdf2fe65365d5694d76bfc76c9d1b7e2db"
+            },
+            {
+              "number": 9,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:51:60",
+              "sectors": 17385,
+              "size": 40889520,
+              "crc32": "189936e2",
+              "md5": "01977b5e63926131b111abe533a55962",
+              "sha1": "1e08963dd187071549de3f8f2816cd608a8b812c"
+            },
+            {
+              "number": 10,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:17:09",
+              "sectors": 1284,
+              "size": 3019968,
+              "crc32": "d4d0fada",
+              "md5": "563ab298644441f5c972f383b46e018f",
+              "sha1": "a44128463ff497c59100e9be71941ae989e7b239"
+            },
+            {
+              "number": 11,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:51:61",
+              "sectors": 17386,
+              "size": 40891872,
+              "crc32": "fce1c43d",
+              "md5": "d1a9c99b36225e14c27666a6084fda6c",
+              "sha1": "36994e289c431498507f2c129672714f5055a6f2"
+            },
+            {
+              "number": 12,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:17:09",
+              "sectors": 1284,
+              "size": 3019968,
+              "crc32": "88f1759c",
+              "md5": "f65911d4361069a1f720aac06f2d0b1f",
+              "sha1": "ecac4ca30ebc31758e2119c5906e25c90ee9ca98"
+            },
+            {
+              "number": 13,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:51:60",
+              "sectors": 17385,
+              "size": 40889520,
+              "crc32": "bc1ce154",
+              "md5": "16465430b0135c32b79f1da13e50382d",
+              "sha1": "6907d431ad3da5fee9ac6e37779be75823d47996"
+            },
+            {
+              "number": 14,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:17:09",
+              "sectors": 1284,
+              "size": 3019968,
+              "crc32": "d1c3dc83",
+              "md5": "29e0830e17bbd6dbfe8bf15c737a4dfd",
+              "sha1": "80933419758cbfa9018b72c3c13c6b7c2eb92851"
+            },
+            {
+              "number": 15,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:51:61",
+              "sectors": 17386,
+              "size": 40891872,
+              "crc32": "787e3fcb",
+              "md5": "698650b470add434d7e90c05bf245252",
+              "sha1": "70e1ffb07d5152101d82bdc457beb012e0d8cd02"
+            },
+            {
+              "number": 16,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:17:09",
+              "sectors": 1284,
+              "size": 3019968,
+              "crc32": "1db9360b",
+              "md5": "17e4265f75dc623c205cc239147d81e6",
+              "sha1": "01e0f59ae16afdc0104937ba8ce22fc8a8e6bd35"
+            },
+            {
+              "number": 17,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:51:61",
+              "sectors": 17386,
+              "size": 40891872,
+              "crc32": "a9e6a16b",
+              "md5": "473f4fa6f8849b1964e2a7c60f8a2393",
+              "sha1": "6ea6447e10936302cb5eb2e8e22e2c5d9c7346cb"
+            },
+            {
+              "number": 18,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:17:09",
+              "sectors": 1284,
+              "size": 3019968,
+              "crc32": "b69dd94a",
+              "md5": "2014b5397bf6e7d24935b6004a5c4b1d",
+              "sha1": "dfbb3b7dc9887f20daea4fbf30f26922ed21bbb0"
+            },
+            {
+              "number": 19,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:51:61",
+              "sectors": 17386,
+              "size": 40891872,
+              "crc32": "af210f51",
+              "md5": "3e4fa70d902c79fe8f82ab7d3aaee2ff",
+              "sha1": "ff366a2c3d547fcbf32e293c50bdc1d8d228a122"
+            },
+            {
+              "number": 20,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:17:09",
+              "sectors": 1284,
+              "size": 3019968,
+              "crc32": "d447e8b9",
+              "md5": "c6c21323677cc848169f731a3fcbe5f3",
+              "sha1": "afcc3cc6d78463910bbf9ba929a4e8e5f41bb3da"
+            },
+            {
+              "number": 21,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:51:61",
+              "sectors": 17386,
+              "size": 40891872,
+              "crc32": "e4d996a2",
+              "md5": "f5602b84e57f83a7cc6c52b96d0e04d2",
+              "sha1": "0ce3341831cc3ae3ec5a7781e8afd5eada7d1440"
+            },
+            {
+              "number": 22,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:17:09",
+              "sectors": 1284,
+              "size": 3019968,
+              "crc32": "709a3d0b",
+              "md5": "fa1e7338c3685994bf669f8fe180a657",
+              "sha1": "1d8670113c76f3e24b99ebb2b1e6655afb3b5a4f"
+            },
+            {
+              "number": 23,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:51:61",
+              "sectors": 17386,
+              "size": 40891872,
+              "crc32": "45112a7d",
+              "md5": "70be37ef220d8bbc35e2e03655031dd6",
+              "sha1": "7a66b124d404bba21990988c7c2f8d32213b2ab9"
+            },
+            {
+              "number": 24,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:20:09",
+              "sectors": 1509,
+              "size": 3549168,
+              "crc32": "8b3b996f",
+              "md5": "d0603307af20aa26955cfbda8643b929",
+              "sha1": "8e4d696b87032a199f71d177eaec39dc8aa2524f"
+            },
+            {
+              "number": 25,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:51:61",
+              "sectors": 17386,
+              "size": 40891872,
+              "crc32": "8becf6e7",
+              "md5": "a341738e398bc234f317f1bb994443b3",
+              "sha1": "56f452a3d5ac658566c7391ac3feb028e18c31dc"
+            },
+            {
+              "number": 26,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:02:01",
+              "sectors": 18151,
+              "size": 42691152,
+              "crc32": "7af0ef79",
+              "md5": "dbf4e440f94a00d7eba8a6bcc0477f4b",
+              "sha1": "adc03abddff60f352a7a5109dfb15d542cc17c15"
+            },
+            {
+              "number": 27,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:13:27",
+              "sectors": 1002,
+              "size": 2356704,
+              "crc32": "696045ce",
+              "md5": "5abffa50a3287cdfb643047aca830d73",
+              "sha1": "5581a682dac4d58242621687202a863ee29a6d39"
+            },
+            {
+              "number": 28,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:12:09",
+              "sectors": 909,
+              "size": 2137968,
+              "crc32": "b75297f7",
+              "md5": "677a85afe5078c19adb83e002ee832c2",
+              "sha1": "675217c2f0ac38d1f4abc6abc0e0fa3cd992365e"
+            },
+            {
+              "number": 29,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:12:56",
+              "sectors": 5456,
+              "size": 12832512,
+              "crc32": "ad26da85",
+              "md5": "e19c4811ad66e30c9b2cf77bb010e461",
+              "sha1": "946a6bb147f8f2150aa3746002281009d238a088"
+            },
+            {
+              "number": 30,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:08:00",
+              "sectors": 5100,
+              "size": 11995200,
+              "crc32": "49bee7de",
+              "md5": "6b7256ea05d064a8b314fa9bfcc8025c",
+              "sha1": "cd08260198d67826cd7395a9e23ded3e56bb1caa"
+            },
+            {
+              "number": 31,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:04:05",
+              "sectors": 4805,
+              "size": 11301360,
+              "crc32": "52b87cf9",
+              "md5": "dc191897dfdbdbd871808e17bb96cbef",
+              "sha1": "fdfa7350b39bec29d8d701c9640cce1bbf763ed2"
+            },
+            {
+              "number": 32,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:06:68",
+              "sectors": 5018,
+              "size": 11802336,
+              "crc32": "da2addd7",
+              "md5": "fcec56345f3a5ba560b24b70f5150e9b",
+              "sha1": "3c8dbfbc3fddcb7eab8311e851331eeaf70b2a03"
+            },
+            {
+              "number": 33,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:26:45",
+              "sectors": 1995,
+              "size": 4692240,
+              "crc32": "2b3b1148",
+              "md5": "c6621d4ef265222f237891ea9a36c215",
+              "sha1": "42494d7fb7a4a9b9960dd589c1a78c20c0e9f3d0"
+            },
+            {
+              "number": 34,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:28:51",
+              "sectors": 6651,
+              "size": 15643152,
+              "crc32": "1e6c492c",
+              "md5": "21f16c76a5bcaee983b60378afd0e48f",
+              "sha1": "dd2f0435e85c9496b62db5a4a42c88dbfaebb109"
+            }
+          ],
+          "total": {
+            "length": "60:46:44",
+            "sectors": 273494,
+            "size": 643257888,
+            "crc32": "d30d6498"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-1510GP-00533   1M2   C   5Y",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3901"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Galaxy Fight - Universal Warriors (Japan)",
+              "name": "Galaxy Fight: Universal Warriors"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "人、神を望み、天、悪魔を降らす。\n\n8つの惑星を舞台に、熱い闘いを繰り広げるハイパーバトルアクション。"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Man longs for gods, and heaven sends down demons.\n\nA hyper battle action game of fierce fights staged across eight planets.\n\nOnce every thousand years a god takes form in the galaxy, and this time it is Felden, a god of evil who means to rule over every world. Pick one of eight fighters, including Rolf, Kazuma, Juri, Roomi, Gunter, Alvan, Musafar and G. Done, and travel from planet to planet to defeat every challenger.\n\nBattles are 2D one-on-one bouts fought over the best of three timed rounds. Stages scroll endlessly in both directions, so there are no corners to trap anyone in. Light, medium and heavy attacks change depending on distance and stance, and dashing in adds extra power to your hits.\n\n- Story mode with character dialogue before and after each fight\n- Two-player versus mode\n- Five difficulty levels\n- Special moves can be assigned to buttons"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,784 @@
+{
+  "title": "Worms",
+  "category": "Games",
+  "developer": "Team17 Software",
+  "genres": [
+    "Strategy"
+  ],
+  "max_players": 16,
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "K-A"
+    },
+    {
+      "system": "ELSPA",
+      "rating": "3+"
+    },
+    {
+      "system": "Sega",
+      "rating": "All"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 3
+        },
+        {
+          "category": "Sound",
+          "score": 2
+        },
+        {
+          "category": "Control",
+          "score": 3.5
+        },
+        {
+          "category": "FunFactor",
+          "score": 2.5
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 9
+        },
+        {
+          "score": 8.5
+        },
+        {
+          "score": 9
+        },
+        {
+          "score": 8
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6.75
+        }
+      ]
+    },
+    {
+      "source": "SSM UK",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 90
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 76
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 87
+        }
+      ]
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.1578
+        }
+      ]
+    },
+    {
+      "source": "SSM JP",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "T-16403H",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "T-16403H-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Ocean Software"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1996-01"
+        }
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1995-11-15 16:20:05.00 +05:00",
+            "modification": "1995-11-15 16:20:05.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "09:27:73",
+              "sectors": 42598,
+              "size": 100190496,
+              "crc32": "a01f101e",
+              "md5": "e17a2028153daf526f50575eb3bb7770",
+              "sha1": "ac8c5eb2aaa28abea170edd163007c4b3b7ce015"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:47:21",
+              "sectors": 21546,
+              "size": 50676192,
+              "crc32": "73f2a674",
+              "md5": "f6ae5eb33d79481dfa8e725476ee6270",
+              "sha1": "aed4cd5102fdba8cb499efd25d22ee3cee5e89f5"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "06:52:05",
+              "sectors": 30905,
+              "size": 72688560,
+              "crc32": "782c2250",
+              "md5": "344984a5855ac6051ef440db2d23a123",
+              "sha1": "6601630d7519061be1717ae120957e3a93b32379"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "06:32:29",
+              "sectors": 29429,
+              "size": 69217008,
+              "crc32": "7c213aa5",
+              "md5": "6d123371df82369333544881d081712f",
+              "sha1": "7004e4dd261f9f9c762b7ad7641eda2d74e66b44"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "06:40:22",
+              "sectors": 30022,
+              "size": 70611744,
+              "crc32": "e8e6af14",
+              "md5": "88a8849af6c323b0334aba3217a8670b",
+              "sha1": "647db42b34b56df6b17b6622c677401424db0a3d"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "06:35:66",
+              "sectors": 29691,
+              "size": 69833232,
+              "crc32": "f32f706e",
+              "md5": "0b522a05f111f7d705fac1fbdc4baa28",
+              "sha1": "506b5f86fb38731c17d73eea85ccc759fa9c92e8"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "06:57:49",
+              "sectors": 31324,
+              "size": 73674048,
+              "crc32": "0a127a0d",
+              "md5": "f9390b954af3680e79bec6e13c437093",
+              "sha1": "4b88775c72a5e1fc3a11dcc39d00a5e65f5708c7"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:13:31",
+              "sectors": 1006,
+              "size": 2366112,
+              "crc32": "3732f4d4",
+              "md5": "7fb01d26c55e86eb7e658e6cc1d1426d",
+              "sha1": "bf08c7d7675d649c7d5ec8c914ca7edb51e26f12"
+            }
+          ],
+          "total": {
+            "length": "48:06:71",
+            "sectors": 216521,
+            "size": 509257392,
+            "crc32": "46d77b0f"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-16403HP-00612   D"
+            },
+            {
+              "number": 2,
+              "mastering_code": "T-16403HP-00612   E"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Worms (Europe)",
+              "name": "Worms"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "NRJ Le Duo",
+      "content": "final",
+      "distribution": "bundle",
+      "revision": "1.000",
+      "id": "T-16403H",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "T-16403H-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Ocean Software"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1996-01"
+        }
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1995-11-15 16:20:05.00 +05:00",
+            "modification": "1995-11-15 16:20:05.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "09:27:73",
+              "sectors": 42598,
+              "size": 100190496,
+              "crc32": "a01f101e",
+              "md5": "e17a2028153daf526f50575eb3bb7770",
+              "sha1": "ac8c5eb2aaa28abea170edd163007c4b3b7ce015"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:47:21",
+              "sectors": 21546,
+              "size": 50676192,
+              "crc32": "73f2a674",
+              "md5": "f6ae5eb33d79481dfa8e725476ee6270",
+              "sha1": "aed4cd5102fdba8cb499efd25d22ee3cee5e89f5"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "06:52:05",
+              "sectors": 30905,
+              "size": 72688560,
+              "crc32": "782c2250",
+              "md5": "344984a5855ac6051ef440db2d23a123",
+              "sha1": "6601630d7519061be1717ae120957e3a93b32379"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "06:32:29",
+              "sectors": 29429,
+              "size": 69217008,
+              "crc32": "7c213aa5",
+              "md5": "6d123371df82369333544881d081712f",
+              "sha1": "7004e4dd261f9f9c762b7ad7641eda2d74e66b44"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "06:40:22",
+              "sectors": 30022,
+              "size": 70611744,
+              "crc32": "e8e6af14",
+              "md5": "88a8849af6c323b0334aba3217a8670b",
+              "sha1": "647db42b34b56df6b17b6622c677401424db0a3d"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "06:35:66",
+              "sectors": 29691,
+              "size": 69833232,
+              "crc32": "f32f706e",
+              "md5": "0b522a05f111f7d705fac1fbdc4baa28",
+              "sha1": "506b5f86fb38731c17d73eea85ccc759fa9c92e8"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "06:57:49",
+              "sectors": 31324,
+              "size": 73674048,
+              "crc32": "0a127a0d",
+              "md5": "f9390b954af3680e79bec6e13c437093",
+              "sha1": "4b88775c72a5e1fc3a11dcc39d00a5e65f5708c7"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:13:31",
+              "sectors": 1006,
+              "size": 2366112,
+              "crc32": "3732f4d4",
+              "md5": "7fb01d26c55e86eb7e658e6cc1d1426d",
+              "sha1": "bf08c7d7675d649c7d5ec8c914ca7edb51e26f12"
+            }
+          ],
+          "total": {
+            "length": "48:06:71",
+            "sectors": 216521,
+            "size": 509257392,
+            "crc32": "46d77b0f"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-16403HP-00612   D"
+            },
+            {
+              "number": 2,
+              "mastering_code": "T-16403HP-00612   E"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Worms (Europe)",
+              "name": "Worms"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "T-16403H",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-16403H"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Ocean of America"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1996-06-27"
+        }
+      ],
+      "barcodes": [
+        "0 20295 10005 6"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "volume_label": "WORMS",
+          "pvd": {
+            "creation": "1996-03-06 15:05:31.00 +05:00",
+            "modification": "1996-03-06 15:05:31.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "09:27:72",
+              "sectors": 42597,
+              "size": 100188144,
+              "crc32": "2511836c",
+              "md5": "3fe42faec16cedf651413182b3eef0f8",
+              "sha1": "0b732007c286420ab8aef89669956f73e7bbc97f"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:47:21",
+              "sectors": 21546,
+              "size": 50676192,
+              "crc32": "73f2a674",
+              "md5": "f6ae5eb33d79481dfa8e725476ee6270",
+              "sha1": "aed4cd5102fdba8cb499efd25d22ee3cee5e89f5"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "06:52:05",
+              "sectors": 30905,
+              "size": 72688560,
+              "crc32": "782c2250",
+              "md5": "344984a5855ac6051ef440db2d23a123",
+              "sha1": "6601630d7519061be1717ae120957e3a93b32379"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "06:32:29",
+              "sectors": 29429,
+              "size": 69217008,
+              "crc32": "7c213aa5",
+              "md5": "6d123371df82369333544881d081712f",
+              "sha1": "7004e4dd261f9f9c762b7ad7641eda2d74e66b44"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "06:40:22",
+              "sectors": 30022,
+              "size": 70611744,
+              "crc32": "e8e6af14",
+              "md5": "88a8849af6c323b0334aba3217a8670b",
+              "sha1": "647db42b34b56df6b17b6622c677401424db0a3d"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "06:35:66",
+              "sectors": 29691,
+              "size": 69833232,
+              "crc32": "f32f706e",
+              "md5": "0b522a05f111f7d705fac1fbdc4baa28",
+              "sha1": "506b5f86fb38731c17d73eea85ccc759fa9c92e8"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "06:57:49",
+              "sectors": 31324,
+              "size": 73674048,
+              "crc32": "0a127a0d",
+              "md5": "f9390b954af3680e79bec6e13c437093",
+              "sha1": "4b88775c72a5e1fc3a11dcc39d00a5e65f5708c7"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:13:31",
+              "sectors": 1006,
+              "size": 2366112,
+              "crc32": "56124dd2",
+              "md5": "f108d6e67d37aab8b4119955291c4203",
+              "sha1": "5bdf394907b8c3b1e2f8aaef3c3bc593b48f5527"
+            }
+          ],
+          "total": {
+            "length": "48:06:70",
+            "sectors": 216520,
+            "size": 509255040,
+            "crc32": "cb13c653"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "*1S*   T-16403H01",
+              "mastering_sid": "IFPI L433",
+              "toolstamp": "A1",
+              "mould_sid": "IFPI 7453"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Worms (USA)",
+              "name": "Worms"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "They're Mean, Moist and Loaded for Action!\n\nWorms is an ultra-fast-paced game of team strategy for up to 16 players. It's a little bit \"Lemmings\" and a lotta bit \"Terminator\"... only more pink and squishy. With bazookas, homing missiles and cluster bombs blasting the screen in an unrelenting fury, only the moist can survive!"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.001",
+      "id": "T-22404G",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ワームス"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-22405G"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "I'Max"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1997-03-04"
+        }
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1997-01-27 17:20:35.00 +05:00",
+            "modification": "1997-01-27 17:20:35.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "09:42:62",
+              "sectors": 43712,
+              "size": 102810624,
+              "crc32": "16410dd3",
+              "md5": "eb8f43ae4af1419c894df22b7aa4f57e",
+              "sha1": "1c48b1ac2a65e9c06b0090d423afe2fe75b12580"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "05:44:33",
+              "sectors": 25833,
+              "size": 60759216,
+              "crc32": "dd1a9aa9",
+              "md5": "87a144c0669b2439ddf110b3428daedf",
+              "sha1": "ce18db58a0184aa8d63ef69f4c4e8df340a98f9e"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "06:54:07",
+              "sectors": 31057,
+              "size": 73046064,
+              "crc32": "325a0052",
+              "md5": "65f95e0d78fd536323b8ab4046b66214",
+              "sha1": "6b4305c9dd5bb8b8f6663e35fc09a9fa096f777b"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "06:34:31",
+              "sectors": 29581,
+              "size": 69574512,
+              "crc32": "efc1b4ef",
+              "md5": "4a3d98f65723229d831a350fefd18014",
+              "sha1": "8657c8215e87f4eb8ec4935c36defe111c364d3c"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "06:42:08",
+              "sectors": 30158,
+              "size": 70931616,
+              "crc32": "4f11a33f",
+              "md5": "40e1a3ba69f6ba7474520475c8967ee4",
+              "sha1": "5cc02cd0df94885e52d6c3f1b203e8140b17cc9e"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "06:37:68",
+              "sectors": 29843,
+              "size": 70190736,
+              "crc32": "2b792585",
+              "md5": "540e4f6e9c8a5829dd50131c396505a9",
+              "sha1": "9c399b4f45fa3eedfeae94bb990c939184a00dfe"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "06:59:51",
+              "sectors": 31476,
+              "size": 74031552,
+              "crc32": "bb7b270e",
+              "md5": "a8e1af48e0a4a4aab311ac11bb327507",
+              "sha1": "b1c9a30c7e2f0738203c8430c4b49a5137ea3e18"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:22:32",
+              "sectors": 1682,
+              "size": 3956064,
+              "crc32": "c10b3151",
+              "md5": "c7b2dd046977c3e6286a210291b2a7ef",
+              "sha1": "9c156570c4af2d56a59576c43df78679bdbf7eed"
+            }
+          ],
+          "total": {
+            "length": "49:37:67",
+            "sectors": 223342,
+            "size": 525300384,
+            "crc32": "58b8d7dc"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-22405GP-01292-P1C   V",
+              "mastering_sid": "IFPI L231",
+              "toolstamp": "11",
+              "mould_sid": "IFPI4011"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Worms (Japan)",
+              "name": "Worms"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "超おもしろい。超ハマる。\n\n戦略アクティブシミュレーション『WORMS』!欧米を席巻した、全く新しいゲームがやってきた!!キャラクターものやシリーズもの全盛の今、敢えて時代遅れの提案をさせて頂きたい。「おもしろければ、いいじゃありませんか!」\n\nかわいいけど威力は抜群!?ちいちゃいからとナメてかかると痛いメみるぞ!\n\n高得点を得るため、あらゆる武器を駆使し、風向きや風圧まで考えにいれた「戦略を考える」ゲームの登場だ!!\n\nお菓子や火星などの変わったフィールドを含め10種類。なんと、地形のバリエーションは40億以上!"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Super Fun. Super Addictive.\n\nThe strategic active simulation \"WORMS\"! A completely new game that took Europe and America by storm has arrived!! In this age when character games and series games are all the rage, we dare to make an old-fashioned proposal: \"If it's fun, isn't that enough?!\"\n\nCute, but outstanding firepower!? Underestimate them because they're tiny and you'll be in for a world of hurt!\n\nHere comes a game where you \"think strategically,\" using every kind of weapon and even taking wind direction and wind strength into account to score high points!!\n\n10 kinds of fields, including unusual ones like sweets and Mars. And the terrain variations number over 4 billion!"
+        }
+      ]
+    }
+  ],
+  "unassigned_barcodes": [
+    "5 013156 810152"
+  ]
+}

@@ -1,0 +1,512 @@
+{
+  "title": "Sonic Jam",
+  "category": "Games",
+  "developer": "Sonic Team",
+  "genres": [
+    "Compilation",
+    "Platform"
+  ],
+  "max_players": 2,
+  "cooperative": true,
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "K-A"
+    },
+    {
+      "system": "ELSPA",
+      "rating": "3+"
+    },
+    {
+      "system": "Sega",
+      "rating": "All"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Control",
+          "score": 4.5
+        },
+        {
+          "category": "FunFactor",
+          "score": 4.5
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.5
+        },
+        {
+          "score": 8.5
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 8.5
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.25
+        }
+      ]
+    },
+    {
+      "source": "SSM UK",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 92
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 74
+        }
+      ]
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.929
+        }
+      ]
+    },
+    {
+      "source": "SSM JP",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 9
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "MK-81079",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "MK81079-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1997-08-21"
+        }
+      ],
+      "barcodes": [
+        "4 974365 810795"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "volume_label": "SONIC_JAM",
+          "pvd": {
+            "creation": "1997-07-18 00:01:00.00 +09:00",
+            "modification": "1997-07-18 00:01:00.00 +09:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "59:38:58",
+              "sectors": 268408,
+              "size": 631295616,
+              "crc32": "9a1f8fbc",
+              "md5": "bbb90b4ff64e6d9a52a3c5b1efd4ba30",
+              "sha1": "b82fbd64bb007265ccd59fc0a08e0af99c33128b"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:06:74",
+              "sectors": 524,
+              "size": 1232448,
+              "crc32": "1272f516",
+              "md5": "14be4484272b7b6944ca7f6c3e85a195",
+              "sha1": "08d0c2d1a104df4577a9787ef96fe1ffaa44736e"
+            }
+          ],
+          "total": {
+            "length": "59:45:57",
+            "sectors": 268932,
+            "size": 632528064,
+            "crc32": "ea865b42"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "12345 MK-81079P-01779 A",
+              "mould_sid": "IFPI 3T02"
+            },
+            {
+              "number": 2,
+              "mastering_code": "MK-81079P-01779 A"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Sonic Jam (Europe)",
+              "name": "Sonic Jam"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.004",
+      "id": "MK-81079",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "81079"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1997-08-22"
+        }
+      ],
+      "barcodes": [
+        "0 10086 81079 0"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1997-07-15 00:01:00.00 +09:00",
+            "modification": "1997-07-15 00:01:00.00 +09:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "59:38:59",
+              "sectors": 268409,
+              "size": 631297968,
+              "crc32": "ef4d69ef",
+              "md5": "4c3b955ad54ad6e3a307dd846f196783",
+              "sha1": "c4ff434556ff1fc744f94fc361b4308377587693"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:06:74",
+              "sectors": 524,
+              "size": 1232448,
+              "crc32": "1272f516",
+              "md5": "14be4484272b7b6944ca7f6c3e85a195",
+              "sha1": "08d0c2d1a104df4577a9787ef96fe1ffaa44736e"
+            }
+          ],
+          "total": {
+            "length": "59:45:58",
+            "sectors": 268933,
+            "size": 632530416,
+            "crc32": "3a2acf2f"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "*4S*   81079",
+              "mastering_sid": "IFPI L434",
+              "toolstamp": "A1",
+              "mould_sid": "IFPI 7456"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Sonic Jam (USA)",
+              "name": "Sonic Jam"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Sonic Overload!\n\nBuckle-up for a jam-packed, SuperSonic spectacular!\n\nYou get all four Hedgehog hits - on one blistering CD! Original Sonic The Hedgehog. Sonic 2. Sonic 3... Plus Sonic & Knuckles, the game that transforms Sonic 1, 2 and Sonic 3 into all new adventures! And if that's not enough to satisfy your need for fun, explore the completely new, fully interactive 3D Sonic Museum."
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.005",
+      "id": "GS-9147",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ソニック・ジャム"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "GS-9147"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1997-06-20"
+        }
+      ],
+      "barcodes": [
+        "4 974365 091477"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1997-06-20 00:01:00.00 +09:00",
+            "modification": "1997-06-20 00:01:00.00 +09:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "59:38:59",
+              "sectors": 268409,
+              "size": 631297968,
+              "crc32": "62255ec2",
+              "md5": "7f1ac13eb6d6d50423efa2a0899cb034",
+              "sha1": "de51baeacc559d4a0a559d4a7c5a444af1d1fc0a"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:22:00",
+              "sectors": 1650,
+              "size": 3880800,
+              "crc32": "9f0c72a9",
+              "md5": "a0504ac125aabae3312a9f61d0becd00",
+              "sha1": "eb8a96c9bd1358cc8606e099bad61762df07790a"
+            }
+          ],
+          "total": {
+            "length": "60:00:59",
+            "sectors": 270059,
+            "size": 635178768,
+            "crc32": "d42b141f"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "GS-9147P-01621-P1K   V",
+              "mastering_sid": "IFPI L237",
+              "toolstamp": "21, 23",
+              "mould_sid": "IFPI4011"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Sonic Jam (Japan)",
+              "name": "Sonic Jam"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "走る!! 走る!! ソニック・ザ・ヘッジホッグが走る!!\n\nソニックは走る。輝く太陽に向かって。\n\nソニックは走る。胸を張って正々堂々と。\n\nソニックは走る。太陽と一緒にどこまでも。\n\nソニックは走る。立ち止まらずに力いっぱい走り続ける。"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Run!! Run!! Sonic the Hedgehog runs!!\n\nSonic runs. Toward the shining sun.\n\nSonic runs. Chest out, fair and square.\n\nSonic runs. Together with the sun, as far as it goes.\n\nSonic runs. Never stopping, he keeps running with all his might.\n\nSonic Jam gathers Sonic the Hedgehog, Sonic the Hedgehog 2, Sonic the Hedgehog 3 and Sonic & Knuckles on one disc. Combine Sonic 3 with Sonic & Knuckles, or take Knuckles into Sonic 2, just as the lock-on cartridge allowed. Play each game in Original, Normal or Easy mode, try Time Attack, or jump straight into the Special Stages.\n\nBetween games, run Sonic freely around Sonic World, a 3D hub. Visit its buildings to browse a museum of artwork, manuals, character profiles, music and commercials, and take on missions such as collecting rings and finding Tails.\n\n- Four classic Sonic games\n- For 1 or 2 players\n- Compatible with the multi controller\n- Memory backup support"
+        }
+      ]
+    },
+    {
+      "label": "Satakore",
+      "content": "final",
+      "distribution": "rerelease",
+      "revision": "1.008",
+      "id": "GS-9147",
+      "regions": [
+        "jp"
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "GS-9200"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1998-07-23"
+        }
+      ],
+      "barcodes": [
+        "4 974365 092009"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1997-06-20 00:01:00.00 +09:00",
+            "modification": "1997-06-20 00:01:00.00 +09:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "59:38:59",
+              "sectors": 268409,
+              "size": 631297968,
+              "crc32": "20735b89",
+              "md5": "64c20d23b003edb1f94d7997b8455f6f",
+              "sha1": "3f312f597649f3311614d2de6070336c104daae5"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:22:00",
+              "sectors": 1650,
+              "size": 3880800,
+              "crc32": "9f0c72a9",
+              "md5": "a0504ac125aabae3312a9f61d0becd00",
+              "sha1": "eb8a96c9bd1358cc8606e099bad61762df07790a"
+            }
+          ],
+          "total": {
+            "length": "60:00:59",
+            "sectors": 270059,
+            "size": 635178768,
+            "crc32": "6ff7dc26"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "GS-9147P-01621A-P1K   V",
+              "mastering_sid": "IFPI L237",
+              "toolstamp": "12",
+              "mould_sid": "IFPI 4011"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Sonic Jam (Japan) (Rev A)",
+              "name": "Sonic Jam"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

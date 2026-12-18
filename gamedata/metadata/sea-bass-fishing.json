@@ -1,0 +1,473 @@
+{
+  "title": "Sea Bass Fishing",
+  "category": "Games",
+  "developer": "A Wave",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "ELSPA",
+      "rating": "3+"
+    },
+    {
+      "system": "Sega",
+      "rating": "All"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "SSM UK",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 80
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 74
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 80
+        }
+      ]
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 9
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6.6734
+        }
+      ]
+    },
+    {
+      "source": "SSM JP",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 5
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.002",
+      "id": "T-6009H-50",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "T-6009H-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "JVC Musical Industries Europe"
+        }
+      ],
+      "languages": [
+        "en",
+        "fr",
+        "de"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1996-09"
+        }
+      ],
+      "barcodes": [
+        "0 91191 00611 7"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1996-07-26 11:08:00.00 +05:00",
+            "modification": "1996-07-26 11:08:00.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "16:48:45",
+              "sectors": 75645,
+              "size": 177917040,
+              "crc32": "5a8b7c7f",
+              "md5": "e16071e68f21bfa30e58b52482757a59",
+              "sha1": "9e3174cf99aa6c9d4fc86ebe049869f8245d4e52"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:23:04",
+              "sectors": 19729,
+              "size": 46402608,
+              "crc32": "9716651c",
+              "md5": "a8a22f8ffb386dbc8542f59af5670fcf",
+              "sha1": "bcf7634688c5f248906571cac083f5e804391811"
+            }
+          ],
+          "total": {
+            "length": "21:11:49",
+            "sectors": 95374,
+            "size": 224319648,
+            "crc32": "5cea995e"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-6009HP-00998   A"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Sea Bass Fishing (Europe) (En,Fr,De)",
+              "name": "Sea Bass Fishing"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "No more fishy tales, it's time to wind in that dream catch in the comfort of your own home. Follow the instructor's expert advice and choose from an extensive range of tackle developed by the fishing experts at Daiwa.\n\nFrom Barracuda to Tuna, watch the bite close up in beautifully rendered 3D graphics, as the perspective zooms in on the underwater action. With a choice of Tournament and Free Fishing modes you can learn how to be a better fisherman and even fry up your catch in the lodge keeper's kitchen, so there will be no more talk about the one that got away."
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.001",
+      "id": "T-6005G",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "シーバス・フィッシング"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "title": "SeaBass Fishing"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-6005G"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Victor Entertainment"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1996-02-23"
+        }
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "volume_label": "SEABASS_FISHING",
+          "pvd": {
+            "creation": "1996-01-06 11:03:24.00 +05:00",
+            "modification": "1996-01-06 11:03:24.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "16:47:52",
+              "sectors": 75577,
+              "size": 177757104,
+              "crc32": "a863c236",
+              "md5": "646a0b530dd83638690376d18b44608b",
+              "sha1": "71b1bd25bf0adf860e0cf493e8796e4974480b5f"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:06:01",
+              "sectors": 451,
+              "size": 1060752,
+              "crc32": "6510eebd",
+              "md5": "8937079d2cd7b1c588d7311b624ea3e2",
+              "sha1": "af73a3bbd44048dbbe64e43051801dd929f882a1"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:55:06",
+              "sectors": 4131,
+              "size": 9716112,
+              "crc32": "c4df4544",
+              "md5": "4c4481902591039469c5e4c6108a1dab",
+              "sha1": "c84b196235928dff9dfa7d2ad34b20dbffc95e05"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:29:51",
+              "sectors": 2226,
+              "size": 5235552,
+              "crc32": "29ff583a",
+              "md5": "b8af3ad42664f2c44b70929691ce4311",
+              "sha1": "35f5e18b80a5897b4c560ddb3817fe94720fa315"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:30:18",
+              "sectors": 2268,
+              "size": 5334336,
+              "crc32": "b247bb43",
+              "md5": "581a79d5866128321c804cdb0c971634",
+              "sha1": "93728c7a46047d8a529917b55910d585d9fac4cc"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "01:12:31",
+              "sectors": 5431,
+              "size": 12773712,
+              "crc32": "d68742e5",
+              "md5": "1ae6ccc7b93b8c326a245bef0d22cbe9",
+              "sha1": "9a24b703e423337eea32d1abfce44786fc8561cc"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:26:41",
+              "sectors": 1991,
+              "size": 4682832,
+              "crc32": "091bdb52",
+              "md5": "da7920c87ee573634653602d65e42670",
+              "sha1": "36453c338d8cb5b610ee26d7c3067495e027b466"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:54:56",
+              "sectors": 4106,
+              "size": 9657312,
+              "crc32": "8d29e7ad",
+              "md5": "ba81cbde20c0b4349c18aa711b73a1bf",
+              "sha1": "9dbc65e166aab4f4b603fb6027d71a73279ab404"
+            },
+            {
+              "number": 9,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "01:20:73",
+              "sectors": 6073,
+              "size": 14283696,
+              "crc32": "3008d74c",
+              "md5": "0595b223a93c3e1afa21e143790ca636",
+              "sha1": "22f25f8cc70cc119025929f1eebf7a91ca70632d"
+            },
+            {
+              "number": 10,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:14:23",
+              "sectors": 1073,
+              "size": 2523696,
+              "crc32": "a5232fd8",
+              "md5": "2376464cec6f9570a9d6d6b2376de5d6",
+              "sha1": "bdd7a995c879fc0162e3690f0a587c9f986d40ff"
+            },
+            {
+              "number": 11,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:15:49",
+              "sectors": 1174,
+              "size": 2761248,
+              "crc32": "9befc445",
+              "md5": "92f618836c6a77f88e077a1fef2622de",
+              "sha1": "2c2925d4c610f5b6838cf55b1d21d826138f28d5"
+            },
+            {
+              "number": 12,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:33:31",
+              "sectors": 2506,
+              "size": 5894112,
+              "crc32": "b2625d8e",
+              "md5": "1d5e616dd2d3817e1bdcd11ea95a69cc",
+              "sha1": "04a88c11912e38589d738138b0314ebf1b38a154"
+            },
+            {
+              "number": 13,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:29:09",
+              "sectors": 2184,
+              "size": 5136768,
+              "crc32": "37a6d34c",
+              "md5": "ee97b8868d856f3ba6ade9e57be85cc7",
+              "sha1": "9b4d8a7a61431d33696fa6d1db47fbc5881ac76f"
+            },
+            {
+              "number": 14,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:22:58",
+              "sectors": 1708,
+              "size": 4017216,
+              "crc32": "e36a98e3",
+              "md5": "bcad9ae77b2171020c1fe5e8d50ea3a5",
+              "sha1": "e47c17960d93e84591de9dd8dec763dea74decd6"
+            },
+            {
+              "number": 15,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:26:31",
+              "sectors": 1981,
+              "size": 4659312,
+              "crc32": "30820fac",
+              "md5": "1dd62da6c657a6ebb1032b8508c16bad",
+              "sha1": "c2f700a1da032317327580c003b713ec3f28a094"
+            },
+            {
+              "number": 16,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:19:24",
+              "sectors": 1449,
+              "size": 3408048,
+              "crc32": "fdcc929b",
+              "md5": "b51d9c526e2b7cf1f1d3679b6adda2e7",
+              "sha1": "994e6f9e5a250c995a281996ade4060bb7ec3047"
+            },
+            {
+              "number": 17,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:24:00",
+              "sectors": 1800,
+              "size": 4233600,
+              "crc32": "7d3a0671",
+              "md5": "996b74d417be4d064bc5633c70c1f919",
+              "sha1": "2636b0bb61194b34293df9e3aa6fdec9b2576cdb"
+            }
+          ],
+          "total": {
+            "length": "25:48:29",
+            "sectors": 116129,
+            "size": 273135408,
+            "crc32": "d3784668"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-6005GP-00662-P1K   V",
+              "mastering_sid": "IFPI L237",
+              "toolstamp": "11",
+              "mould_sid": "IFPI 4011, IFPI4011"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "SeaBass Fishing (Japan)",
+              "name": "SeaBass Fishing"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "家庭で痛快フィッシング!!\n\n海のゲームフィッシングとして人気の高いシーバス（日本名スズキ）を対象魚とした本格的ルアー・フィッシング・ゲーム"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Exhilarating fishing at home!!\n\nA full-fledged lure fishing game targeting the sea bass (suzuki in Japanese), a popular fish in saltwater game fishing.\n\nPick a spot on the coast, choose your lure from the tackle box and cast. Once a fish bites, the fight plays out up close with 3D polygon fish: watch the line tension, the length of line out and the depth as you work your catch in.\n\n- Tournament Mode, plus a Free Fishing Mode where you choose the fish you want to catch and fish as you like\n- Real fishing tackle, made in cooperation with Daiwa Seiko\n- A Fishing Introduction corner where sea bass lure fishing expert Masami Murakoshi teaches the basics by voice, so beginners can play with confidence"
+        }
+      ]
+    }
+  ]
+}

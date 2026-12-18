@@ -1,0 +1,94 @@
+{
+  "title": "Sega Internet-Selain",
+  "category": "Applications",
+  "releases": [
+    {
+      "label": "Bundled with Net Link Internet Modem",
+      "content": "final",
+      "distribution": "bundle",
+      "revision": "1.012",
+      "id": "T-319-03H",
+      "regions": [
+        "fi"
+      ],
+      "product_numbers": [
+        {
+          "region": "fi",
+          "number": "80124"
+        }
+      ],
+      "languages": [
+        "fi"
+      ],
+      "release_dates": [
+        {
+          "region": "fi",
+          "date": "1997"
+        }
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "volume_label": "PLANETWEB_INTERNET_BROWSER",
+          "pvd": {
+            "creation": "1997-04-10 00:01:02.00 +09:00",
+            "modification": "1997-04-10 00:01:02.00 +09:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "00:39:48",
+              "sectors": 2973,
+              "size": 6992496,
+              "crc32": "e0711279",
+              "md5": "4e93508c1b0b16d91c7f33b37fa9f3d2",
+              "sha1": "9511957e65692e7e19a8a46c814da786442eeec2"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:23:36",
+              "sectors": 1761,
+              "size": 4141872,
+              "crc32": "a1e78f7f",
+              "md5": "5df975d6731b5f54b35d91d07ba5b409",
+              "sha1": "24db99e7336ee321833607973bc446265432315e"
+            }
+          ],
+          "total": {
+            "length": "01:03:09",
+            "sectors": 4734,
+            "size": 11134368,
+            "crc32": "af75586e"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "*3S*   80124B   B",
+              "mastering_sid": "IFPI L434",
+              "toolstamp": "A1"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Sega Internet-Selain (Finland)",
+              "name": "Sega Internet-Selain"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "fi",
+          "language": "en",
+          "text": "Sega Internet-Selain is the Finnish-language edition of the Sega Saturn web browser for the NetLink Internet Modem. With the modem in the Saturn's cartridge slot and connected to a phone line, insert this disc to browse the World Wide Web and use email on your TV, with menus and text in Finnish.\n\nThe browser smooths text for easy reading on a television screen. Navigate with the control pad, or connect a keyboard and mouse for easier typing and pointing."
+        }
+      ]
+    }
+  ]
+}

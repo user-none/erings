@@ -1,0 +1,503 @@
+{
+  "title": "Criticom",
+  "category": "Games",
+  "developer": "Kronos Digital Entertainment",
+  "genres": [
+    "Fighting"
+  ],
+  "max_players": 2,
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "T"
+    },
+    {
+      "system": "Sega",
+      "rating": "All"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 2
+        },
+        {
+          "category": "Sound",
+          "score": 2
+        },
+        {
+          "category": "Control",
+          "score": 1.5
+        },
+        {
+          "category": "FunFactor",
+          "score": 2
+        }
+      ]
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 4.1
+        }
+      ]
+    },
+    {
+      "source": "SSM JP",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 3
+        },
+        {
+          "score": 4
+        },
+        {
+          "score": 5
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "T-2302H",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-2302 H"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "VIC Tokai"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1996-03-26"
+        }
+      ],
+      "barcodes": [
+        "0 34912 72803 5"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1996-03-21 00:13:48.00 +05:00",
+            "modification": "1996-03-21 00:13:48.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "22:53:35",
+              "sectors": 103010,
+              "size": 242279520,
+              "crc32": "c1e87cdd",
+              "md5": "bf8d2b9733212d4a010fc478e6d87bb9",
+              "sha1": "80a53ffe354c8a85c9f5e252b27b42e6e2cc5353"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:40:04",
+              "sectors": 7504,
+              "size": 17649408,
+              "crc32": "d38a21df",
+              "md5": "f8e60637c66e46442e374db45be776a6",
+              "sha1": "7b3183b8aa149056813b54f96fdf278b877f38d3"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:38:28",
+              "sectors": 7378,
+              "size": 17353056,
+              "crc32": "47ca439b",
+              "md5": "a8f901aed7e852b3e3d7307979d9c012",
+              "sha1": "018866c91e009c9fc02a7977c5377a9799e8c4fb"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:44:49",
+              "sectors": 7849,
+              "size": 18460848,
+              "crc32": "1707d588",
+              "md5": "f51574b0d11c13cfe7b2a6abf6a8c230",
+              "sha1": "e6caade17192c22b44ee012f762a3bbf3ea41133"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:02",
+              "length": "01:41:00",
+              "sectors": 7575,
+              "size": 17816400,
+              "crc32": "41d2c738",
+              "md5": "b388eb4d242bc030d071711f8a315ac1",
+              "sha1": "bccc6b360695c9796cd01bc3acfb7abb33d269b2"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:02",
+              "length": "01:35:40",
+              "sectors": 7165,
+              "size": 16852080,
+              "crc32": "0f268a7c",
+              "md5": "46bd2e16184d5b53f49230683a30302a",
+              "sha1": "fec4122bdd8ffea139e47c5a353b82e2d34b40ae"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:44:31",
+              "sectors": 7831,
+              "size": 18418512,
+              "crc32": "37e30182",
+              "md5": "a827eea33630cef1558f690f57f6496b",
+              "sha1": "4532dae8f24a9e3dba4dcc634ac41bd139f6066d"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:45:24",
+              "sectors": 7899,
+              "size": 18578448,
+              "crc32": "e5d7182d",
+              "md5": "edb410c164ff689ac52e8a0f22db04cb",
+              "sha1": "d42d8ef8675b688c1085c33e74345e00d248bee5"
+            },
+            {
+              "number": 9,
+              "type": "Audio",
+              "pregap": "00:02:02",
+              "length": "01:38:32",
+              "sectors": 7382,
+              "size": 17362464,
+              "crc32": "f4e0ab1b",
+              "md5": "47ca2a8cc955fcfd20d426f739275412",
+              "sha1": "8858d005d3f449fa45ad122d348516bd0d89865e"
+            },
+            {
+              "number": 10,
+              "type": "Audio",
+              "pregap": "00:02:02",
+              "length": "00:32:03",
+              "sectors": 2403,
+              "size": 5651856,
+              "crc32": "af728c19",
+              "md5": "845522acc5d1161d73d2ed4112256091",
+              "sha1": "2bce69de5917319d357fa64a2c16df08dd270a3c"
+            },
+            {
+              "number": 11,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:32:01",
+              "sectors": 2401,
+              "size": 5647152,
+              "crc32": "060ec658",
+              "md5": "3a657c048a69b344106ac2922e4beb7c",
+              "sha1": "cf75425dd8e7093fa751e368d3c3304db29106da"
+            },
+            {
+              "number": 12,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:45:33",
+              "sectors": 7908,
+              "size": 18599616,
+              "crc32": "cd3b906a",
+              "md5": "cf57f8483cf7a2ab99c4f5f2a82e66e9",
+              "sha1": "77696d34a94fcb32345fac2026ddcc4081b497ed"
+            }
+          ],
+          "total": {
+            "length": "39:10:55",
+            "sectors": 176305,
+            "size": 414669360,
+            "crc32": "d2317594"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "SATURNT2302H P2H",
+              "mastering_sid": "IFPI L238",
+              "toolstamp": "11, 13, 21, 23",
+              "mould_sid": "IFPI4111"
+            },
+            {
+              "number": 2,
+              "mastering_code": "SATURNT2302H P3H",
+              "mastering_sid": "IFPI L238",
+              "toolstamp": "12",
+              "mould_sid": "IFPI 4111"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Criticom (USA)",
+              "name": "Criticom"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Everything Else Is for Mere Mortals.\n\n- 8 exotic personas with unique transformations resulting in a total of 24 different playable characters.\n- Hollywood style cinematics in game introduction and individual character introductions.\n- Multiple hit chain combos, projectile and weapon attacks.\n- True 3-D character control."
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.001",
+      "id": "T-2302G",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "クリティコム ～ザ・クリティカル・コンバット～"
+        },
+        {
+          "region": "jp",
+          "language": "ja-Latn",
+          "title": "Criticom: The Critical Combat"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-2302G"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "VIC Tokai"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1997-02-28"
+        }
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "22:44:33",
+              "sectors": 102333,
+              "size": 240687216,
+              "crc32": "fd12e55d",
+              "md5": "1f5f42a7cd94de49df6e05a3a0c68cf4",
+              "sha1": "db4064e3a94946118f3a2d91ebe6771d096c7849"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:40:04",
+              "sectors": 7504,
+              "size": 17649408,
+              "crc32": "38145f1d",
+              "md5": "83cc4786559b4875fe026057e26785a4",
+              "sha1": "4c8b81b9bebaa7e5af4b21a6f28df7300c13ddb2"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:38:28",
+              "sectors": 7378,
+              "size": 17353056,
+              "crc32": "19c4481f",
+              "md5": "616cbfb40cabf6dc50f555fdd2d83c12",
+              "sha1": "cd7e9f07cd44cf7c7043c73c7d03e327127b264f"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:44:51",
+              "sectors": 7851,
+              "size": 18465552,
+              "crc32": "0fe7592c",
+              "md5": "b9ebe143fdd4ac42879acc9c5e100e91",
+              "sha1": "6841d935ad187a360b1114c9783f6c725ef7ebf3"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:41:00",
+              "sectors": 7575,
+              "size": 17816400,
+              "crc32": "98e21d40",
+              "md5": "7295afac122aa972ba03b4dc403ec6b1",
+              "sha1": "5969969e1bf33b6a7a98dcade89dcf40746de875"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:35:38",
+              "sectors": 7163,
+              "size": 16847376,
+              "crc32": "30d4b6e7",
+              "md5": "404b6bee8a2a2b5a9b751c522727c15b",
+              "sha1": "f4973ee4a2f66db420841bb41475dcb8be8f8590"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:44:31",
+              "sectors": 7831,
+              "size": 18418512,
+              "crc32": "d3fd060a",
+              "md5": "1cae76d55a554b6098a4f966d9de5022",
+              "sha1": "b74e919d2928d792595dc04815c580b5e235d3e2"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:45:26",
+              "sectors": 7901,
+              "size": 18583152,
+              "crc32": "73d6bf53",
+              "md5": "1f62c634a0570fe82a05c3eab9c259b3",
+              "sha1": "834aa66e175eaa3386dca039a1f4823d0f45a538"
+            },
+            {
+              "number": 9,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:38:32",
+              "sectors": 7382,
+              "size": 17362464,
+              "crc32": "eeeaee90",
+              "md5": "2c45c70b268d8c56c34dd06110f55aad",
+              "sha1": "8962715a68dd060f01038c5a66aed8618ddc0ca0"
+            },
+            {
+              "number": 10,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:32:01",
+              "sectors": 2401,
+              "size": 5647152,
+              "crc32": "45caf9a4",
+              "md5": "dd7ac8e7bb3101beb5f7990285118515",
+              "sha1": "d38d2000d0bdf0fbbee9e0122ccf07b0beb2ed17"
+            },
+            {
+              "number": 11,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:32:01",
+              "sectors": 2401,
+              "size": 5647152,
+              "crc32": "69261d1c",
+              "md5": "e66412a112e591b70efba7a7829fd8d1",
+              "sha1": "102edc300bebf48148ff0a9215693ce96e0619a2"
+            },
+            {
+              "number": 12,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:45:32",
+              "sectors": 7907,
+              "size": 18597264,
+              "crc32": "e5e5bf51",
+              "md5": "67d128eebb225bb7a7f78a7e310184cf",
+              "sha1": "5b40b02f3f4ed0cd002102c94f1d83c236c8c491"
+            }
+          ],
+          "total": {
+            "length": "39:01:52",
+            "sectors": 175627,
+            "size": 413074704,
+            "crc32": "49bf0ab8"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-2302GP-01376   1MM1   C   72",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3912"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Criticom - The Critical Combat (Japan)",
+              "name": "Criticom: The Critical Combat"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "驚異のCG映像による新世代3D格闘ゲーム!\n\n聖なる石を求めて闘う8体の近未来戦士たち。敵を倒し勝利すると、新たな「技」を身につけ成長するキャラクター。3D格闘ゲームでは初のレベルアップの概念を取り入れた新世代ゲーム!\n\nHit And Way ―ヒットアンドウェイ―\n\n必殺の連続技を回転してよける。3D空間に繰り広げられる闘いを制するポイントは、いかに敵の攻撃をかわしスキを突くかだ。近未来の戦士たちに挑戦をするプレイヤーよ、Hit And Wayが勝負の分かれ目となる。"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "A New-Generation 3D Fighting Game with Amazing CG Visuals!\n\nEight near-future warriors fight in search of a sacred stone. Defeat an enemy and win, and your character grows by learning new \"techniques.\" A new-generation game that is the first 3D fighting game to bring in the concept of leveling up!\n\nHit And Way\n\nDodge deadly combos by rotating. The key to winning battles that unfold in 3D space is how well you evade the enemy's attacks and strike at openings. Players who challenge the warriors of the near future: Hit And Way will decide victory or defeat."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1166 @@
+{
+  "title": "D",
+  "category": "Games",
+  "developer": "Warp",
+  "genres": [
+    "Adventure"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "T"
+    },
+    {
+      "system": "ELSPA",
+      "rating": "15+"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4.5
+        },
+        {
+          "category": "Sound",
+          "score": 4.5
+        },
+        {
+          "category": "Control",
+          "score": 4
+        },
+        {
+          "category": "FunFactor",
+          "score": 4
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.5
+        },
+        {
+          "score": 8.5
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 8
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        }
+      ]
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 9
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 7
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.7921
+        }
+      ]
+    },
+    {
+      "source": "SSM JP",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 8
+        }
+      ]
+    },
+    {
+      "source": "SSM UK",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 83
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 39
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 67
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "T-8106H",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-8106H"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Acclaim Entertainment"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1996-03-05"
+        }
+      ],
+      "barcodes": [
+        "0 21481 82048 2"
+      ],
+      "disc_count": 2,
+      "media": [
+        {
+          "disc_number": 1,
+          "volume_label": "D",
+          "pvd": {
+            "creation": "1995-12-16 10:33:58.00 +05:00",
+            "modification": "1995-12-16 10:33:58.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "53:51:04",
+              "sectors": 242329,
+              "size": 569957808,
+              "crc32": "c7280ba5",
+              "md5": "1b04041814252169018d313e8f827c65",
+              "sha1": "41e1743838b9dbd121e70dd3412accc985deb152"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:09:74",
+              "sectors": 749,
+              "size": 1761648,
+              "crc32": "6c4f6340",
+              "md5": "06932e57d27a28d68b3fb1277d855e07",
+              "sha1": "6795d1da9b65cf6e690db89358021a9effe2902c"
+            }
+          ],
+          "total": {
+            "length": "54:01:03",
+            "sectors": 243078,
+            "size": 571719456,
+            "crc32": "0ab71897"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-8106H-1S",
+              "mastering_sid": "IFPI L433",
+              "toolstamp": "1/96 5SX1"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "D (USA) (Disc 1)",
+              "name": "D (Disc 1)"
+            }
+          ]
+        },
+        {
+          "disc_number": 2,
+          "volume_label": "D",
+          "pvd": {
+            "creation": "1995-12-16 11:50:59.00 +05:00",
+            "modification": "1995-12-16 11:50:59.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "50:30:13",
+              "sectors": 227263,
+              "size": 534522576,
+              "crc32": "76f94728",
+              "md5": "342903209b2e44d808840a03b0bdbf1a",
+              "sha1": "8f4e0bc072e62d9df00af9937f28d2457a61144e"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:09:74",
+              "sectors": 749,
+              "size": 1761648,
+              "crc32": "480d3657",
+              "md5": "80d71af6d35bb6d5dc7bb45e4f8365da",
+              "sha1": "09d01e3decbe5fc68321b7b7b89426955a376d64"
+            }
+          ],
+          "total": {
+            "length": "50:40:12",
+            "sectors": 228012,
+            "size": 536284224,
+            "crc32": "d7229c11"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-8106H-2S",
+              "mastering_sid": "IFPI L433",
+              "toolstamp": "1/96 6SA2",
+              "mould_sid": "IFPI 7453"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "D (USA) (Disc 2)",
+              "name": "D (Disc 2)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "A full moon rises over L.A. National Hospital.\nD... the Daughter.\nInside - the father, a doctor gone mad...\nD... Darkness.\nbut why? Outside - the daughter...\nD... Destiny.\nthe innocent, the seeker.\nD... Despair.\nYou are about to enter the darkness forever!\nD... Delirium.\nWith stunning computer-rendered 3-D graphics, D's descent into\nD... Death.\nthe dark pit of your soul is a tour-de-force\nD... Damnation.\nof terrifying secrets and challenges.\n\nLaura Harris learns that her father, the director of a Los Angeles hospital, has killed people inside and shut himself in. When she goes in to find out why, the hospital turns into a dark, medieval castle, and she must search its halls to reach him.\n\nThis interactive horror adventure unfolds in computer-rendered full-motion video. Guide Laura through the castle, examine items and choose which way to go as you solve its puzzles and uncover the truth. There is no saving or pausing - you have two real hours to reach the end, and what you do decides how the story finishes.\n\n- Spread across 2 discs\n- Multiple endings"
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "id": "T-8106H",
+      "id_use": "retail",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1995-12-16",
+      "disc_count": 2,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1996-02-05 12:44:35.00 +05:00",
+            "modification": "1996-02-05 12:44:35.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "53:51:03",
+              "sectors": 242328,
+              "size": 569955456,
+              "crc32": "325f9918",
+              "md5": "7b4bb0823009193dd253ac201a600d3a",
+              "sha1": "2b7dab011de4ce8035847bb7d261d9dbc5e7f327"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:10:00",
+              "sectors": 750,
+              "size": 1764000,
+              "crc32": "82437320",
+              "md5": "e03343a8c9f1853d8af2f154b67e2dac",
+              "sha1": "8fd42dae3a71212cb64eb8eb2c7c4c8b037ebfbe"
+            }
+          ],
+          "total": {
+            "length": "54:01:03",
+            "sectors": 243078,
+            "size": 571719456,
+            "crc32": "25caea52"
+          },
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "D (USA) (Disc 1) (Beta) (1996-02-05)",
+              "name": "D (Disc 1)"
+            }
+          ]
+        },
+        {
+          "disc_number": 2,
+          "pvd": {
+            "creation": "1996-02-05 12:46:14.00 +05:00",
+            "modification": "1996-02-05 12:46:14.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "50:30:12",
+              "sectors": 227262,
+              "size": 534520224,
+              "crc32": "ce8fdc31",
+              "md5": "d545a7bf0b6da1186e979379815fa8eb",
+              "sha1": "49c52ff805689b9453054b848e2c38bc6328ec23"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:10:00",
+              "sectors": 750,
+              "size": 1764000,
+              "crc32": "82437320",
+              "md5": "e03343a8c9f1853d8af2f154b67e2dac",
+              "sha1": "8fd42dae3a71212cb64eb8eb2c7c4c8b037ebfbe"
+            }
+          ],
+          "total": {
+            "length": "50:40:12",
+            "sectors": 228012,
+            "size": 536284224,
+            "crc32": "8ae8769e"
+          },
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "D (USA) (Disc 2) (Beta) (1996-02-05)",
+              "name": "D (Disc 2)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "T-8101G  V",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "Ｄの食卓"
+        },
+        {
+          "region": "jp",
+          "language": "ja-Latn",
+          "title": "D no Shokutaku"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Acclaim Japan"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1995-07-28"
+        }
+      ],
+      "disc_count": 2,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1995-07-06 00:29:38.00 +05:00",
+            "modification": "1995-07-06 00:29:38.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "53:11:73",
+              "sectors": 239398,
+              "size": 563064096,
+              "crc32": "dd6522fa",
+              "md5": "8ebabf2b1cd866eec3b9538b5b748df5",
+              "sha1": "ac553a14fb16ab6ad173f946c9b92752c751b56e"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:10:00",
+              "sectors": 750,
+              "size": 1764000,
+              "crc32": "82437320",
+              "md5": "e03343a8c9f1853d8af2f154b67e2dac",
+              "sha1": "8fd42dae3a71212cb64eb8eb2c7c4c8b037ebfbe"
+            }
+          ],
+          "total": {
+            "length": "53:21:73",
+            "sectors": 240148,
+            "size": 564828096,
+            "crc32": "925e2af5"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-8101GP-00407-P1K   V",
+              "mastering_sid": "IFPI L237",
+              "toolstamp": "12, 13",
+              "mould_sid": "IFPI4001"
+            },
+            {
+              "number": 2,
+              "mastering_code": "T-8101GP-00407-P2K   V",
+              "mastering_sid": "IFPI L237",
+              "toolstamp": "13, 14",
+              "mould_sid": "IFPI4011"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "D no Shokutaku (Japan) (Disc 1)",
+              "name": "D no Shokutaku (Disc 1)"
+            }
+          ]
+        },
+        {
+          "disc_number": 2,
+          "pvd": {
+            "creation": "1995-07-06 01:04:41.00 +05:00",
+            "modification": "1995-07-06 01:04:41.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "50:28:26",
+              "sectors": 227126,
+              "size": 534200352,
+              "crc32": "27f308e0",
+              "md5": "cb8a7087dbb9b765f4772d6b02ee9994",
+              "sha1": "79e928d28038a56785757187a2161e4f48ba270e"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:10:00",
+              "sectors": 750,
+              "size": 1764000,
+              "crc32": "82437320",
+              "md5": "e03343a8c9f1853d8af2f154b67e2dac",
+              "sha1": "8fd42dae3a71212cb64eb8eb2c7c4c8b037ebfbe"
+            }
+          ],
+          "total": {
+            "length": "50:38:26",
+            "sectors": 227876,
+            "size": 535964352,
+            "crc32": "a9bc5479"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-8101GP-00408-P1K   V",
+              "mastering_sid": "IFPI L237",
+              "toolstamp": "22",
+              "mould_sid": "IFPI4001"
+            },
+            {
+              "number": 2,
+              "mastering_code": "T-8101GP-00408-P2K   V",
+              "mastering_sid": "IFPI L237",
+              "toolstamp": "12, 13",
+              "mould_sid": "IFPI4011"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "D no Shokutaku (Japan) (Disc 2)",
+              "name": "D no Shokutaku (Disc 2)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "衝撃のインタラクティヴ・シネマ遂に登場！\n\n1997年ロサンゼルスの総合病院で大量殺人事件が発生した。犯人は同病院の病院長リクター・ハリス。今もなお、多数の入院患者を人質に取って病院内に立てこもっているため、手を出すことができない。そこへ現れる一人の女性、リクターの娘ローラ・ハリス。変貌した父の謎を突き止めるため、惨劇の舞台である病院に単身乗り込むのだが…"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "A shocking interactive cinema arrives at last!\n\nIn 1997, a mass murder took place at a general hospital in Los Angeles. The culprit is the hospital's director, Richter Harris. He is still holed up inside the hospital, holding many patients hostage, so no one can intervene. Then a lone woman appears: Richter's daughter, Laura Harris. To uncover the mystery of her transformed father, she goes alone into the hospital where the tragedy took place, but..."
+        }
+      ]
+    },
+    {
+      "label": "Satakore",
+      "content": "final",
+      "distribution": "rerelease",
+      "revision": "1.000",
+      "id": "T-8101G  V",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja-Latn",
+          "title": "D no Shokutaku"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-8124G"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1997-06-20"
+        }
+      ],
+      "disc_count": 2,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1995-07-06 00:29:38.00 +05:00",
+            "modification": "1995-07-06 00:29:38.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "53:11:73",
+              "sectors": 239398,
+              "size": 563064096,
+              "crc32": "dd6522fa",
+              "md5": "8ebabf2b1cd866eec3b9538b5b748df5",
+              "sha1": "ac553a14fb16ab6ad173f946c9b92752c751b56e"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:10:00",
+              "sectors": 750,
+              "size": 1764000,
+              "crc32": "82437320",
+              "md5": "e03343a8c9f1853d8af2f154b67e2dac",
+              "sha1": "8fd42dae3a71212cb64eb8eb2c7c4c8b037ebfbe"
+            }
+          ],
+          "total": {
+            "length": "53:21:73",
+            "sectors": 240148,
+            "size": 564828096,
+            "crc32": "925e2af5"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-8101GP-00407-P1K   V",
+              "mastering_sid": "IFPI L237",
+              "toolstamp": "12, 13",
+              "mould_sid": "IFPI4001"
+            },
+            {
+              "number": 2,
+              "mastering_code": "T-8101GP-00407-P2K   V",
+              "mastering_sid": "IFPI L237",
+              "toolstamp": "13, 14",
+              "mould_sid": "IFPI4011"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "D no Shokutaku (Japan) (Disc 1)",
+              "name": "D no Shokutaku (Disc 1)"
+            }
+          ]
+        },
+        {
+          "disc_number": 2,
+          "pvd": {
+            "creation": "1995-07-06 01:04:41.00 +05:00",
+            "modification": "1995-07-06 01:04:41.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "50:28:26",
+              "sectors": 227126,
+              "size": 534200352,
+              "crc32": "27f308e0",
+              "md5": "cb8a7087dbb9b765f4772d6b02ee9994",
+              "sha1": "79e928d28038a56785757187a2161e4f48ba270e"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:10:00",
+              "sectors": 750,
+              "size": 1764000,
+              "crc32": "82437320",
+              "md5": "e03343a8c9f1853d8af2f154b67e2dac",
+              "sha1": "8fd42dae3a71212cb64eb8eb2c7c4c8b037ebfbe"
+            }
+          ],
+          "total": {
+            "length": "50:38:26",
+            "sectors": 227876,
+            "size": 535964352,
+            "crc32": "a9bc5479"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-8101GP-00408-P1K   V",
+              "mastering_sid": "IFPI L237",
+              "toolstamp": "22",
+              "mould_sid": "IFPI4001"
+            },
+            {
+              "number": 2,
+              "mastering_code": "T-8101GP-00408-P2K   V",
+              "mastering_sid": "IFPI L237",
+              "toolstamp": "12, 13",
+              "mould_sid": "IFPI4011"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "D no Shokutaku (Japan) (Disc 2)",
+              "name": "D no Shokutaku (Disc 2)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "T-8106H-50",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "T-8106H-50 E"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Acclaim Entertainment"
+        },
+        {
+          "region": "fr",
+          "name": "Acclaim Entertainment"
+        },
+        {
+          "region": "de",
+          "name": "Acclaim Entertainment"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1996-03-08"
+        }
+      ],
+      "barcodes": [
+        "3 455198 200157"
+      ],
+      "disc_count": 2,
+      "media": [
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "53:51:04",
+              "sectors": 242329,
+              "size": 569957808,
+              "crc32": "911c58e5",
+              "md5": "daf861f628ef4f39b0deff074efa4047",
+              "sha1": "9c2dfb978365b7c0df7889cfc91031585f0a9aa3"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:09:74",
+              "sectors": 749,
+              "size": 1761648,
+              "crc32": "cbf819ab",
+              "md5": "37d7c40ae31cdef99f02015ad8f3ea99",
+              "sha1": "f5f9e63697fbbd6282de7196499f584bc3eb009c"
+            }
+          ],
+          "total": {
+            "length": "54:01:03",
+            "sectors": 243078,
+            "size": 571719456,
+            "crc32": "90f1a6e8"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-8106H-50E-1S",
+              "mastering_sid": "IFPI L433",
+              "toolstamp": "1/96 1SX1",
+              "mould_sid": "IFPI 7453"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "D (Europe) (Disc 1)",
+              "name": "D (Disc 1)"
+            }
+          ]
+        },
+        {
+          "disc_number": 2,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "50:30:13",
+              "sectors": 227263,
+              "size": 534522576,
+              "crc32": "5c2d4632",
+              "md5": "06a6030318b55e6ece5cff10bf26e434",
+              "sha1": "45e6744f05c5fcddb29aa0f4fbad120917ce54c2"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:09:74",
+              "sectors": 749,
+              "size": 1761648,
+              "crc32": "cbf819ab",
+              "md5": "37d7c40ae31cdef99f02015ad8f3ea99",
+              "sha1": "f5f9e63697fbbd6282de7196499f584bc3eb009c"
+            }
+          ],
+          "total": {
+            "length": "50:40:12",
+            "sectors": 228012,
+            "size": 536284224,
+            "crc32": "49220b00"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-8106H-50E-2S",
+              "mastering_sid": "IFPI L433",
+              "toolstamp": "1/96 2SA1"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "D (Europe) (Disc 2)",
+              "name": "D (Disc 2)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "A full moon rises over L.A. National Hospital. Inside - the father, a doctor gone mad... but why? Outside - the daughter... the innocent, the seeker. You are about to enter the darkness forever! With stunning computer-rendered 3-D graphics, D's descent into the dark pit of your soul is a tour-de-force of terrifying secrets and challenges."
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "T-8106H-50",
+      "regions": [
+        "fr"
+      ],
+      "product_numbers": [
+        {
+          "region": "fr",
+          "number": "T-8106H-50 F"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Acclaim Entertainment"
+        },
+        {
+          "region": "fr",
+          "name": "Acclaim Entertainment"
+        }
+      ],
+      "languages": [
+        "en",
+        "de"
+      ],
+      "barcodes": [
+        "3 455198 204858"
+      ],
+      "disc_count": 2,
+      "media": [
+        {
+          "disc_number": 1,
+          "volume_label": "D",
+          "pvd": {
+            "creation": "1995-12-01 11:42:20.00 +05:00",
+            "modification": "1995-12-01 11:42:20.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "53:59:19",
+              "sectors": 242944,
+              "size": 571404288,
+              "crc32": "fe3bf0d0",
+              "md5": "dd6924d73ac5ac28144601742dfcfdde",
+              "sha1": "c8cb4959da29b2445f3c9722a243eace2f9f31a7"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:09:74",
+              "sectors": 749,
+              "size": 1761648,
+              "crc32": "ee82af44",
+              "md5": "22af9210655d310f765e59c87e84582f",
+              "sha1": "c86b6c1b32ca5aa00c777ea24fc79a06c9146395"
+            }
+          ],
+          "total": {
+            "length": "54:09:18",
+            "sectors": 243693,
+            "size": 573165936,
+            "crc32": "f92031a3"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-8106H-50F-1S",
+              "mastering_sid": "IFPI L433",
+              "toolstamp": "1/96 1SA2",
+              "mould_sid": "IFPI 7453"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "D (France) (Disc 1)",
+              "name": "D (Disc 1)"
+            }
+          ]
+        },
+        {
+          "disc_number": 2,
+          "volume_label": "D",
+          "pvd": {
+            "creation": "1995-12-01 16:33:16.00 +05:00",
+            "modification": "1995-12-01 16:33:16.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "50:30:17",
+              "sectors": 227267,
+              "size": 534531984,
+              "crc32": "4bfe3cc9",
+              "md5": "c97d3a73789854babe51e9d16275f538",
+              "sha1": "facb4df9fb927443778d8aa3bb6f239173163c6d"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:09:74",
+              "sectors": 749,
+              "size": 1761648,
+              "crc32": "cbf819ab",
+              "md5": "37d7c40ae31cdef99f02015ad8f3ea99",
+              "sha1": "f5f9e63697fbbd6282de7196499f584bc3eb009c"
+            }
+          ],
+          "total": {
+            "length": "50:40:16",
+            "sectors": 228016,
+            "size": 536293632,
+            "crc32": "e033543f"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-8106H-50F-2S",
+              "mastering_sid": "IFPI L433",
+              "toolstamp": "1/96 1SA1",
+              "mould_sid": "IFPI 7457"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "D (France) (Disc 2)",
+              "name": "D (Disc 2)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "T-8106H-50",
+      "regions": [
+        "de"
+      ],
+      "product_numbers": [
+        {
+          "region": "de",
+          "number": "T-8106H-50 G"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Acclaim Entertainment"
+        },
+        {
+          "region": "de",
+          "name": "Acclaim Entertainment"
+        }
+      ],
+      "languages": [
+        "de"
+      ],
+      "release_dates": [
+        {
+          "region": "de",
+          "date": "1996-03-08"
+        }
+      ],
+      "barcodes": [
+        "3 455198 200256"
+      ],
+      "disc_count": 2,
+      "media": [
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "53:40:24",
+              "sectors": 241524,
+              "size": 568064448,
+              "crc32": "622f67ce",
+              "md5": "590ae7130c9a51a459b4bb6268e1e45e",
+              "sha1": "ef8ec9de9c9e852d9dc83e8050b313a3003e8e8e"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:09:74",
+              "sectors": 749,
+              "size": 1761648,
+              "crc32": "a8155a0a",
+              "md5": "0d15c020c154ce8bc0c5fa7e57eb7d66",
+              "sha1": "33fe3a4038269f6296a9cdd3b8f66f08f06f727d"
+            }
+          ],
+          "total": {
+            "length": "53:50:23",
+            "sectors": 242273,
+            "size": 569826096,
+            "crc32": "8be176c8"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-8106H-50G-1S",
+              "mastering_sid": "IFPI L433",
+              "toolstamp": "1/96 1SA1"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "D (Germany) (Disc 1)",
+              "name": "D (Disc 1)"
+            }
+          ]
+        },
+        {
+          "disc_number": 2,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "48:59:34",
+              "sectors": 220459,
+              "size": 518519568,
+              "crc32": "cedae18d",
+              "md5": "7137ba522a95405f640b54242d3754f3",
+              "sha1": "dc0b848b8295c2b8faf1678ee1e820092dc10dcd"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:09:74",
+              "sectors": 749,
+              "size": 1761648,
+              "crc32": "443735d0",
+              "md5": "0b289185a5d5c23dd1523589bf5ac269",
+              "sha1": "14800c69f2778287909e2cf395a0f548174e8f9c"
+            }
+          ],
+          "total": {
+            "length": "49:09:33",
+            "sectors": 221208,
+            "size": 520281216,
+            "crc32": "114d4e18"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-8106H-50G-2S",
+              "mastering_sid": "IFPI L433",
+              "toolstamp": "2/96 2SA3",
+              "mould_sid": "IFPI 7453"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "D (Germany) (Disc 2)",
+              "name": "D (Disc 2)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

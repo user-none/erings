@@ -1,0 +1,847 @@
+{
+  "title": "Space Jam",
+  "category": "Games",
+  "developer": "Sculptured Software",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 6,
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "K-A"
+    },
+    {
+      "system": "Sega",
+      "rating": "All"
+    },
+    {
+      "system": "ELSPA",
+      "rating": "3+"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6.5
+        }
+      ]
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 4.8181
+        }
+      ]
+    },
+    {
+      "source": "SSM JP",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 4
+        },
+        {
+          "score": 5
+        }
+      ]
+    },
+    {
+      "source": "SSM UK",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 53
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 60
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "T-8125H",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-8125H"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Acclaim Entertainment"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1996-11-26"
+        }
+      ],
+      "barcodes": [
+        "0 21481 82075 8"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "volume_label": "SPACE_JAM",
+          "pvd": {
+            "creation": "1996-10-27 00:00:00.00 +00:00",
+            "modification": "1996-10-27 00:00:00.00 +00:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "05:37:41",
+              "sectors": 25316,
+              "size": 59543232,
+              "crc32": "e868f6a1",
+              "md5": "2d8d28101c6bf0b850004f0e6750265b",
+              "sha1": "7173c726e1a7d9ed357c9f3e5bdfa21a5f8f484e"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:22:41",
+              "sectors": 10691,
+              "size": 25145232,
+              "crc32": "d9316327",
+              "md5": "bb55b34403cc387ebc1a65c9dac22329",
+              "sha1": "2a810235c6fe8f0df43d972101ae2abe7a3ee584"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:48:28",
+              "sectors": 12628,
+              "size": 29701056,
+              "crc32": "7298ff94",
+              "md5": "8c698199c9900573db919ec7999f4feb",
+              "sha1": "2c75fb305cb5f67f284381e36ce615f004ef601c"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:16:65",
+              "sectors": 14765,
+              "size": 34727280,
+              "crc32": "18ddc839",
+              "md5": "77a8579095acfa97f1b5437c17876104",
+              "sha1": "e82b351d6d0b5cca7795eaf0cadfe92210158005"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:38:46",
+              "sectors": 11896,
+              "size": 27979392,
+              "crc32": "9c88ebe4",
+              "md5": "fb1b63257c6514bc22b2b6dd82069ed9",
+              "sha1": "e82b8000dcc6c61b0d8c6e2012b9f2d7c0632ca2"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:15:09",
+              "sectors": 14634,
+              "size": 34419168,
+              "crc32": "040c4b76",
+              "md5": "ae70f55872488ff8b8f2baaaf7947f66",
+              "sha1": "f00031197e6577092e20cde7b89c4bdeba8ad23d"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:44:70",
+              "sectors": 7870,
+              "size": 18510240,
+              "crc32": "a60d56db",
+              "md5": "4baf1b5f0a8706b8372c49a8a011df18",
+              "sha1": "15dae2cc3b19894f491486fb7a3d6e4d757304a2"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:34:07",
+              "sectors": 7057,
+              "size": 16598064,
+              "crc32": "905e62a4",
+              "md5": "d9fc2a7c6155a8c45474e84fd3b189fb",
+              "sha1": "d672b0c9115a207a1b212df2e4a2ac6297a36d22"
+            },
+            {
+              "number": 9,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:15:11",
+              "sectors": 5636,
+              "size": 13255872,
+              "crc32": "8440711d",
+              "md5": "2a405434f765e73233549c21c164a5d0",
+              "sha1": "3f54a312cfbeedff4e7e2a2999a7d797c087812b"
+            },
+            {
+              "number": 10,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:43:28",
+              "sectors": 16753,
+              "size": 39403056,
+              "crc32": "c7d22bc1",
+              "md5": "b996e80831e08147e635a3f7bac64066",
+              "sha1": "7406adbc468a34e9c73431d11fb031a9cd7858bd"
+            },
+            {
+              "number": 11,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:43:28",
+              "sectors": 16753,
+              "size": 39403056,
+              "crc32": "966adf02",
+              "md5": "2f34aa369b36ef186b203a06ae2835ce",
+              "sha1": "a0dc53d3c3df78b9231f5ed612bfcbc32efa306c"
+            },
+            {
+              "number": 12,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:05:28",
+              "sectors": 4903,
+              "size": 11531856,
+              "crc32": "e35ca5be",
+              "md5": "eb45e45af7d8b1078355c2d8ae590e45",
+              "sha1": "545ad86862fdad7f0380e097e6d4c7d3ced7e733"
+            },
+            {
+              "number": 13,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:33:44",
+              "sectors": 7019,
+              "size": 16508688,
+              "crc32": "d951f3fd",
+              "md5": "41c8bb8e4f0fcf01f013d6e256874d70",
+              "sha1": "1f2d6c45d3fc3991694f021f3a877cfa79653fd6"
+            },
+            {
+              "number": 14,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:33:27",
+              "sectors": 7002,
+              "size": 16468704,
+              "crc32": "369aaeb4",
+              "md5": "ca4c249a6012c1565a8b40e5c3734893",
+              "sha1": "4c9eb60d530914be12fcd8ba7b850a69476f929b"
+            },
+            {
+              "number": 15,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:32:63",
+              "sectors": 6963,
+              "size": 16376976,
+              "crc32": "e4da0f6b",
+              "md5": "3be2650dbbec9481077d73a6decf7ae1",
+              "sha1": "4152d0db210c0cc63587d79844e40b818e6698f7"
+            },
+            {
+              "number": 16,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:41:62",
+              "sectors": 7637,
+              "size": 17962224,
+              "crc32": "14a2c51a",
+              "md5": "36fa7103b9f163a0430307a8dd5d496f",
+              "sha1": "55424786f0ff07e018faaef8db08202d4389f126"
+            }
+          ],
+          "total": {
+            "length": "39:26:73",
+            "sectors": 177523,
+            "size": 417534096,
+            "crc32": "aa939fa7"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "*1S*   T-8125H",
+              "mastering_sid": "IFPI L433",
+              "toolstamp": "B2"
+            },
+            {
+              "number": 2,
+              "mastering_code": "*2S*   T-8125H",
+              "mastering_sid": "IFPI L433",
+              "toolstamp": "A2"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Space Jam (USA)",
+              "name": "Space Jam"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "It's the ultimate pick-up game. Michael Jordan, Bugs Bunny, Porky Pig, Daffy Duck, and Lola Bunny vs. a mean team of outlandish alien Monstars! This is intergalactic hoops according to the Big Slam Theory! Extraterrestrial dunks! Anti-gravitational alley-oops! Stellar gameplay! And a bunch of mini-games overstuffed with wacky cartoon mayhem! Earth just wasn't big enough.\n\nSpace Jam!"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "T-8119G",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "スペース・ジャム"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-8119G"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Acclaim Japan"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1997-02-28"
+        }
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "volume_label": "SPACE_JAM",
+          "pvd": {
+            "creation": "1996-12-02 00:00:00.00 +00:00",
+            "modification": "1996-12-02 00:00:00.00 +00:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "05:38:28",
+              "sectors": 25378,
+              "size": 59689056,
+              "crc32": "566e1986",
+              "md5": "c7439660f0208701754084ff6cebcf78",
+              "sha1": "2263bce17b73fa6f6c1b8e4f8ef990e9a7c34722"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:22:41",
+              "sectors": 10691,
+              "size": 25145232,
+              "crc32": "39014a4d",
+              "md5": "9d3e13015719e770392e3e65571d2f83",
+              "sha1": "eeb14724b9b6bfa078db197ecbf791b404389359"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:48:28",
+              "sectors": 12628,
+              "size": 29701056,
+              "crc32": "b6e83636",
+              "md5": "bb92ce754614b030d03f27f404002919",
+              "sha1": "4c4e1e89d6eeeda4730c634eb680e01df91dc652"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:16:65",
+              "sectors": 14765,
+              "size": 34727280,
+              "crc32": "41b5f5be",
+              "md5": "033ea1444417aa6ed1a0f889623e3513",
+              "sha1": "13bd742c740e3c112a976c3519e2f7985b0a3d15"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:38:46",
+              "sectors": 11896,
+              "size": 27979392,
+              "crc32": "e4d6d22f",
+              "md5": "b1a97b6863dd7eb63ee4fd1d4e1b9c8d",
+              "sha1": "e8d6df26197e09427ad6bcd84d45ba14e7d56949"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:15:09",
+              "sectors": 14634,
+              "size": 34419168,
+              "crc32": "6781e03a",
+              "md5": "5ef5728f7b22b4a6c207890be02c799b",
+              "sha1": "21c3852f7fec4bd65bbce25f15baa1fb0e3a89b2"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:44:70",
+              "sectors": 7870,
+              "size": 18510240,
+              "crc32": "d34f9da0",
+              "md5": "1766a391535520bf894e50e45cd21a1f",
+              "sha1": "2e7d296d7374ba07859a3658e3ecece3e56c8aeb"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:34:07",
+              "sectors": 7057,
+              "size": 16598064,
+              "crc32": "bfe49755",
+              "md5": "df06958df733ffee6c074ad55865d7e7",
+              "sha1": "f1f94c2e2ee166f7e092387a69eb706e294004e7"
+            },
+            {
+              "number": 9,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:15:11",
+              "sectors": 5636,
+              "size": 13255872,
+              "crc32": "2737e0b8",
+              "md5": "5228ed0e28dfb3119449f77523a26e4d",
+              "sha1": "b614d8039449f26871ca6b9f8140e940d5b4394e"
+            },
+            {
+              "number": 10,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:43:28",
+              "sectors": 16753,
+              "size": 39403056,
+              "crc32": "05fdd5fe",
+              "md5": "7a17de3459fc2a684fd64c9f03c99868",
+              "sha1": "f284f44bcf4ddb6099dae1b4204c9529a80430b7"
+            },
+            {
+              "number": 11,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:43:28",
+              "sectors": 16753,
+              "size": 39403056,
+              "crc32": "a7e30fda",
+              "md5": "c09115522b2496ddf438c672bc405df6",
+              "sha1": "ce5e02e3194eb1f5fc81b9e9d98c62cfa4179051"
+            },
+            {
+              "number": 12,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:05:28",
+              "sectors": 4903,
+              "size": 11531856,
+              "crc32": "0f6b1c2d",
+              "md5": "863801b21a559a99abb61a21f90cf308",
+              "sha1": "4a5636ec685d4fd140aa2adcca9aab005bdbbc42"
+            },
+            {
+              "number": 13,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:33:44",
+              "sectors": 7019,
+              "size": 16508688,
+              "crc32": "d46bf4f9",
+              "md5": "2a50889f4fd92a8927c191997c7ca250",
+              "sha1": "b773ce70a3b1b2bfcd717410aac22115ee5fe5e6"
+            },
+            {
+              "number": 14,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:33:27",
+              "sectors": 7002,
+              "size": 16468704,
+              "crc32": "1183d66c",
+              "md5": "7e235cf891d2e2fe9ca5080991aaebe1",
+              "sha1": "a3a92b187e6c8e271d16ba002dd48978ff6933d3"
+            },
+            {
+              "number": 15,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:32:63",
+              "sectors": 6963,
+              "size": 16376976,
+              "crc32": "b8d2049a",
+              "md5": "73d72c52d5381f81beac357ea840d185",
+              "sha1": "2a6ad78df28becc242f2a45e48124584d5a7a147"
+            },
+            {
+              "number": 16,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:41:62",
+              "sectors": 7637,
+              "size": 17962224,
+              "crc32": "7ab5c19d",
+              "md5": "9ed617bcab067490d736894db1775395",
+              "sha1": "06d636d74cd85ed5d8e240a74eacb8a7733d5247"
+            }
+          ],
+          "total": {
+            "length": "39:27:60",
+            "sectors": 177585,
+            "size": 417679920,
+            "crc32": "b84fdc05"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-8119GP-01317   1MB2   C   72",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3914"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Space Jam (Japan)",
+              "name": "Space Jam"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "これぞ極めつけ、極上モノのゲーム登場！なんとあの、マイケル・ジョーダンとバックス・バニー、ポーキー・ピッグに、ダフィー・ダック、それからそれからローラ・バニーがチームを組んで、奇妙奇天烈なエイリアンモンスターチームと夢の対戦だ！ビッグスラムセオリーに則る銀河バスケットだ！地球外ダンクだ！反重力球技場だ、おおっと、星ぼしの輝くゲームプレイが始まった～！そのうえ、ハチャメチャなマンガでいっぱいのミニゲームも目白押し！こりゃもう、地球じゃ狭すぎる。でもって、スペースジャム！"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Here it is - the ultimate, top-quality game! Believe it or not, Michael Jordan teams up with Bugs Bunny, Porky Pig, Daffy Duck, and then Lola Bunny for a dream match against a bizarre team of alien monsters! It's galactic basketball by Big Slam Theory! Extraterrestrial dunks! An anti-gravity court - whoa, star-studded gameplay has begun! On top of that, there's a lineup of mini-games packed with zany cartoon fun! Earth is way too small for this. And so, Space Jam!"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.001",
+      "id": "T-8125H-50",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "T-8125H-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Acclaim Entertainment"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1997-03-14"
+        }
+      ],
+      "barcodes": [
+        "3 455198 207545"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "05:38:28",
+              "sectors": 25378,
+              "size": 59689056,
+              "crc32": "aaabf08f",
+              "md5": "0d003b93a3343aea79aa96184c3945e1",
+              "sha1": "bb763e1b8db01a2c28c9fb805e9efc50fded9aad"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:22:41",
+              "sectors": 10691,
+              "size": 25145232,
+              "crc32": "d9316327",
+              "md5": "bb55b34403cc387ebc1a65c9dac22329",
+              "sha1": "2a810235c6fe8f0df43d972101ae2abe7a3ee584"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:48:28",
+              "sectors": 12628,
+              "size": 29701056,
+              "crc32": "7298ff94",
+              "md5": "8c698199c9900573db919ec7999f4feb",
+              "sha1": "2c75fb305cb5f67f284381e36ce615f004ef601c"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:16:65",
+              "sectors": 14765,
+              "size": 34727280,
+              "crc32": "18ddc839",
+              "md5": "77a8579095acfa97f1b5437c17876104",
+              "sha1": "e82b351d6d0b5cca7795eaf0cadfe92210158005"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:38:46",
+              "sectors": 11896,
+              "size": 27979392,
+              "crc32": "9c88ebe4",
+              "md5": "fb1b63257c6514bc22b2b6dd82069ed9",
+              "sha1": "e82b8000dcc6c61b0d8c6e2012b9f2d7c0632ca2"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:15:09",
+              "sectors": 14634,
+              "size": 34419168,
+              "crc32": "d3e7acde",
+              "md5": "9a813a3134bbae6072c6e44ec9c2b94b",
+              "sha1": "12e62752bc4829d2f9825ef8617787b135fdff6e"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:44:70",
+              "sectors": 7870,
+              "size": 18510240,
+              "crc32": "a60d56db",
+              "md5": "4baf1b5f0a8706b8372c49a8a011df18",
+              "sha1": "15dae2cc3b19894f491486fb7a3d6e4d757304a2"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:34:07",
+              "sectors": 7057,
+              "size": 16598064,
+              "crc32": "905e62a4",
+              "md5": "d9fc2a7c6155a8c45474e84fd3b189fb",
+              "sha1": "d672b0c9115a207a1b212df2e4a2ac6297a36d22"
+            },
+            {
+              "number": 9,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:15:11",
+              "sectors": 5636,
+              "size": 13255872,
+              "crc32": "8440711d",
+              "md5": "2a405434f765e73233549c21c164a5d0",
+              "sha1": "3f54a312cfbeedff4e7e2a2999a7d797c087812b"
+            },
+            {
+              "number": 10,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:43:28",
+              "sectors": 16753,
+              "size": 39403056,
+              "crc32": "c7d22bc1",
+              "md5": "b996e80831e08147e635a3f7bac64066",
+              "sha1": "7406adbc468a34e9c73431d11fb031a9cd7858bd"
+            },
+            {
+              "number": 11,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:43:28",
+              "sectors": 16753,
+              "size": 39403056,
+              "crc32": "966adf02",
+              "md5": "2f34aa369b36ef186b203a06ae2835ce",
+              "sha1": "a0dc53d3c3df78b9231f5ed612bfcbc32efa306c"
+            },
+            {
+              "number": 12,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:05:28",
+              "sectors": 4903,
+              "size": 11531856,
+              "crc32": "e35ca5be",
+              "md5": "eb45e45af7d8b1078355c2d8ae590e45",
+              "sha1": "545ad86862fdad7f0380e097e6d4c7d3ced7e733"
+            },
+            {
+              "number": 13,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:33:44",
+              "sectors": 7019,
+              "size": 16508688,
+              "crc32": "d951f3fd",
+              "md5": "41c8bb8e4f0fcf01f013d6e256874d70",
+              "sha1": "1f2d6c45d3fc3991694f021f3a877cfa79653fd6"
+            },
+            {
+              "number": 14,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:33:27",
+              "sectors": 7002,
+              "size": 16468704,
+              "crc32": "369aaeb4",
+              "md5": "ca4c249a6012c1565a8b40e5c3734893",
+              "sha1": "4c9eb60d530914be12fcd8ba7b850a69476f929b"
+            },
+            {
+              "number": 15,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:32:63",
+              "sectors": 6963,
+              "size": 16376976,
+              "crc32": "e4da0f6b",
+              "md5": "3be2650dbbec9481077d73a6decf7ae1",
+              "sha1": "4152d0db210c0cc63587d79844e40b818e6698f7"
+            },
+            {
+              "number": 16,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:41:62",
+              "sectors": 7637,
+              "size": 17962224,
+              "crc32": "14a2c51a",
+              "md5": "36fa7103b9f163a0430307a8dd5d496f",
+              "sha1": "55424786f0ff07e018faaef8db08202d4389f126"
+            }
+          ],
+          "total": {
+            "length": "39:27:60",
+            "sectors": 177585,
+            "size": 417679920,
+            "crc32": "608cae7c"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "*9S*   T-8125H-50",
+              "mastering_sid": "IFPI L433",
+              "toolstamp": "A1"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Space Jam (Europe)",
+              "name": "Space Jam"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "It's the ultimate pick-up game. Michael Jordan, Bugs Bunny, Porky Pig, Daffy Duck, and Lola Bunny vs. a mean team of outlandish alien Monstars! This is intergalactic hoops according to the Big Slam Theory! Extraterrestrial dunks! Anti-gravitational alley-oops! Stellar gameplay! And a bunch of mini-games overstuffed with wacky cartoon mayhem! Earth just wasn't big enough. Space Jam!"
+        }
+      ]
+    }
+  ]
+}

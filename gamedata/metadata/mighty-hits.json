@@ -1,0 +1,735 @@
+{
+  "title": "Mighty Hits",
+  "category": "Games",
+  "developer": "Altron",
+  "genres": [
+    "Shooter"
+  ],
+  "max_players": 8,
+  "cooperative": true,
+  "age_ratings": [
+    {
+      "system": "ELSPA",
+      "rating": "3+"
+    },
+    {
+      "system": "Sega",
+      "rating": "All"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "SSM UK",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 67
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 63
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 62
+        }
+      ]
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 3
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6.3947
+        }
+      ]
+    },
+    {
+      "source": "SSM JP",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 6
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "MK-81087",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "MK81087-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1996-11"
+        }
+      ],
+      "barcodes": [
+        "4 974365 810870"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "09:56:26",
+              "sectors": 44726,
+              "size": 105195552,
+              "crc32": "be32f663",
+              "md5": "3f3658d5891a6eccc208cfc95eb6ab25",
+              "sha1": "2f823910640cd6f051c5ff739b16321f850b7fdd"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:09:59",
+              "sectors": 734,
+              "size": 1726368,
+              "crc32": "d388d870",
+              "md5": "dec8bafd7c923d7262ec9cce4a347fc9",
+              "sha1": "6b85aa7f165c7b9916cf319fdbaba2d7cfe76137"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:10:10",
+              "sectors": 760,
+              "size": 1787520,
+              "crc32": "9773fac3",
+              "md5": "61692941323e47d643dd7cacaa66e64c",
+              "sha1": "08f54570230c87c8b2b18f949b35a445b125f146"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:11:01",
+              "sectors": 826,
+              "size": 1942752,
+              "crc32": "902c378b",
+              "md5": "f10e8db94ca94331a97ebb5a997af9b7",
+              "sha1": "95628bc971805c347129cdf61311392867c3b077"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:02:02",
+              "sectors": 9152,
+              "size": 21525504,
+              "crc32": "d7a39357",
+              "md5": "39bf8bcddb7deba4082b6b37ff038f49",
+              "sha1": "8d21dd49b81aef23a9647e97b8ecaf43aeaf49a4"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:02:01",
+              "sectors": 9151,
+              "size": 21523152,
+              "crc32": "fb534b55",
+              "md5": "738ba08798d233edd3a3e43162eea620",
+              "sha1": "d4e6100b0133bd78c099353bda0e07cd3fa2051c"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:01:74",
+              "sectors": 9149,
+              "size": 21518448,
+              "crc32": "f24b7683",
+              "md5": "51e9fbd6ca95d524c4db66a19bf62907",
+              "sha1": "9e94eb331398b24eba89040b9a28e6034c725545"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:08:01",
+              "sectors": 601,
+              "size": 1413552,
+              "crc32": "4447cf71",
+              "md5": "1e1ff86779af0ba4367b501385cbed58",
+              "sha1": "86cf6b0237659f48444c48397d911eea9d2b8d8b"
+            },
+            {
+              "number": 9,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:22:01",
+              "sectors": 6151,
+              "size": 14467152,
+              "crc32": "db81ba7b",
+              "md5": "89e32e71b5851b9753caf82d96e12cb2",
+              "sha1": "f0f81b1c2ed21146863b1e63f197feddba22cb14"
+            },
+            {
+              "number": 10,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:22:01",
+              "sectors": 6151,
+              "size": 14467152,
+              "crc32": "1dd0efaf",
+              "md5": "5abb351635a6ccd688ef5986f7d6869f",
+              "sha1": "1609adb5ea4291caa4468d48c4cbcbb4e6d32176"
+            },
+            {
+              "number": 11,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:22:01",
+              "sectors": 6151,
+              "size": 14467152,
+              "crc32": "99788cdd",
+              "md5": "99a7bac7bd505ca9578040d49f0088fe",
+              "sha1": "2c7b5255dc48c9bbefdf461888ec3a36d2ea7516"
+            },
+            {
+              "number": 12,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:22:00",
+              "sectors": 6150,
+              "size": 14464800,
+              "crc32": "c13788ba",
+              "md5": "6dffc417c9bf58ed5fc7fd9c9a8986f7",
+              "sha1": "62803e97e3d01388f15d709c883625981a7842e5"
+            },
+            {
+              "number": 13,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:21:73",
+              "sectors": 6148,
+              "size": 14460096,
+              "crc32": "cf400b40",
+              "md5": "534c0d688258d34d28250d629ce7170d",
+              "sha1": "823f821f517b0ffddcd296bb6b2f580995d00235"
+            },
+            {
+              "number": 14,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:22:04",
+              "sectors": 6154,
+              "size": 14474208,
+              "crc32": "81b08146",
+              "md5": "1a74debb703996d859fa63320d27240b",
+              "sha1": "07d9c650d69d0677bfd03ce6c4a0e47bf12b476f"
+            },
+            {
+              "number": 15,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:22:01",
+              "sectors": 6151,
+              "size": 14467152,
+              "crc32": "16244aa4",
+              "md5": "3fe7f677ab45d18a537dc61bdc4dc8db",
+              "sha1": "f03976cfa6151017d4d8519846bee7f8f95d0b30"
+            },
+            {
+              "number": 16,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:22:00",
+              "sectors": 6150,
+              "size": 14464800,
+              "crc32": "ee4612a0",
+              "md5": "adc4610a11112a27d7ee5ea410ffb53e",
+              "sha1": "ec1f886fb2579b5cbeafcab3d19383e9f98c2287"
+            },
+            {
+              "number": 17,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:22:01",
+              "sectors": 6151,
+              "size": 14467152,
+              "crc32": "e9c79d28",
+              "md5": "42509632a1ac8ff9d88659e91e64546b",
+              "sha1": "4af71405a223619d26b098fcea71e7b62f9816ae"
+            },
+            {
+              "number": 18,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:21:69",
+              "sectors": 6144,
+              "size": 14450688,
+              "crc32": "34f236f4",
+              "md5": "563918b50bbe2224ce9776f5251d46a2",
+              "sha1": "5c620aa7a19b01aa6d85a24e8074b7f9691b0d5c"
+            },
+            {
+              "number": 19,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:22:01",
+              "sectors": 6151,
+              "size": 14467152,
+              "crc32": "1c009256",
+              "md5": "3c287d6aa293838e6157522fc71b684c",
+              "sha1": "fa46be2b214601524effdd7a2a31dd45729fe0a2"
+            },
+            {
+              "number": 20,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:22:01",
+              "sectors": 6151,
+              "size": 14467152,
+              "crc32": "16580ba5",
+              "md5": "55160957b2c76af5110c8000e3b34d05",
+              "sha1": "d3e44d49fdd2fcbc667862b53688aa38a0225ad2"
+            },
+            {
+              "number": 21,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:02:01",
+              "sectors": 9151,
+              "size": 21523152,
+              "crc32": "c48bf1cc",
+              "md5": "46bec6916b1a6d1d6141a6f59d86c5c1",
+              "sha1": "e90f3382ee651ea4995b1ed847af91bd94def39c"
+            },
+            {
+              "number": 22,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:02:01",
+              "sectors": 9151,
+              "size": 21523152,
+              "crc32": "0ad00357",
+              "md5": "8e7a5fe9992f367ead9176b0313026ee",
+              "sha1": "e850a83d91b1933690f4ce673b49564d3634c810"
+            }
+          ],
+          "total": {
+            "length": "37:09:29",
+            "sectors": 167204,
+            "size": 393263808,
+            "crc32": "df329961"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "MK-81087P-01136   A"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Mighty Hits (Europe)",
+              "name": "Mighty Hits"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "Grab your gun and step into a toybox shooting gallery packed with quick-fire challenges. Each stage sets a different task - pop balloons, chase bees, hit targets, ring bells and more - set among toy soldiers, sunflowers, clocks, trains and other playful scenes.\n\nPlay alone, or hold a tournament for up to eight players taking turns to see who has the sharpest aim.\n\n- A series of target-shooting stages\n- For 1 to 8 players in Tournament Mode\n- Compatible with the Virtua Gun and the Saturn mouse"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.002",
+      "id": "T-16604G",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "マイティ・ヒット"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-16604G"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Altron"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1996-10-18"
+        }
+      ],
+      "barcodes": [
+        "4 994964 115039"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "09:57:45",
+              "sectors": 44820,
+              "size": 105416640,
+              "crc32": "d05d61ba",
+              "md5": "00ac880b8f8315cd19cf6be5b8e1d0b6",
+              "sha1": "d18047a93c84c41785b894ed49fec7200b6571ef"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:09:59",
+              "sectors": 734,
+              "size": 1726368,
+              "crc32": "94936e56",
+              "md5": "95858d0f1b8a1eee29f9e5160ccecbec",
+              "sha1": "a40c2884fd100f6657ee331f915e2287f90bce41"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:10:10",
+              "sectors": 760,
+              "size": 1787520,
+              "crc32": "ad74fe4f",
+              "md5": "8a4f039db5ea18889ba2a23fea7cfcc6",
+              "sha1": "f7f00349245e8006d16a94c2f22d947f46a2ab15"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:11:01",
+              "sectors": 826,
+              "size": 1942752,
+              "crc32": "4898f603",
+              "md5": "6e556e430335be29161ad940b31b981d",
+              "sha1": "f342e5df45b3059e652dcb7940143f9dff44b5cb"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:02:02",
+              "sectors": 9152,
+              "size": 21525504,
+              "crc32": "1bd72d2a",
+              "md5": "94638c3cf1b45f5d9a03484d4dd5457e",
+              "sha1": "75363fb6abf62822c80702006662aebc0b875735"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:02:01",
+              "sectors": 9151,
+              "size": 21523152,
+              "crc32": "76d3998f",
+              "md5": "d962e49d420be71848dbd06732ca63d7",
+              "sha1": "606954104ce5c3a013b8a06b6652de77f3eaeb9a"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:01:74",
+              "sectors": 9149,
+              "size": 21518448,
+              "crc32": "5a79fba2",
+              "md5": "60f4371e647db884cafd103e415bc392",
+              "sha1": "ec3fea72a8978f4246ae807151ab3ef91e2ab218"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:08:01",
+              "sectors": 601,
+              "size": 1413552,
+              "crc32": "01251e85",
+              "md5": "413545d9ccc5faac143a3d83d2c46430",
+              "sha1": "753460e38b9b28fac5f74ecbba07242a5b5b7dca"
+            },
+            {
+              "number": 9,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:22:01",
+              "sectors": 6151,
+              "size": 14467152,
+              "crc32": "21e822b8",
+              "md5": "b38ff4a378c9f9e957e64696d6d9d5a5",
+              "sha1": "69333f20c6366d53de532cebdf03d4c246e3b133"
+            },
+            {
+              "number": 10,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:22:01",
+              "sectors": 6151,
+              "size": 14467152,
+              "crc32": "440c03dc",
+              "md5": "1aa36fbb283eb3977e2d46c58e26b1a1",
+              "sha1": "81b5d7a470ade27b293a872712720230278f41f5"
+            },
+            {
+              "number": 11,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:22:01",
+              "sectors": 6151,
+              "size": 14467152,
+              "crc32": "4c41323b",
+              "md5": "cd57ca17c13a30f3a0f312cb58d0026c",
+              "sha1": "6b8917e945aee5c50089e9656570d54df3925ac9"
+            },
+            {
+              "number": 12,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:22:00",
+              "sectors": 6150,
+              "size": 14464800,
+              "crc32": "2e0cca85",
+              "md5": "9651738278e431b444c5aadea546d4ea",
+              "sha1": "7fe7e83bfdb0dcc091bfb3839d856b49f51a160d"
+            },
+            {
+              "number": 13,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:21:73",
+              "sectors": 6148,
+              "size": 14460096,
+              "crc32": "86cd4312",
+              "md5": "774940bb07db4ea74131cc5df74c5889",
+              "sha1": "f49594fca3414efae854a259a4c56bb467a33675"
+            },
+            {
+              "number": 14,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:22:04",
+              "sectors": 6154,
+              "size": 14474208,
+              "crc32": "fc27e52a",
+              "md5": "7783e794b5a4b125bed6753cefe941d0",
+              "sha1": "c42a31d4549ff949c24e45b41aea7cf26d2d6e6a"
+            },
+            {
+              "number": 15,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:22:01",
+              "sectors": 6151,
+              "size": 14467152,
+              "crc32": "362205dd",
+              "md5": "bedcb7ab4145e0df9353e0dc2c4bfe73",
+              "sha1": "a66914425e0d648e9284d9593230ddd8e163ec3f"
+            },
+            {
+              "number": 16,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:22:00",
+              "sectors": 6150,
+              "size": 14464800,
+              "crc32": "39788acf",
+              "md5": "fc61d162dbde228bbb65300a0469d74e",
+              "sha1": "3eac64d0dec4264e97552b3ea5b769058ab181bd"
+            },
+            {
+              "number": 17,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:22:01",
+              "sectors": 6151,
+              "size": 14467152,
+              "crc32": "840d87f0",
+              "md5": "e09ba1c5cdb425dda0e7296925be77c0",
+              "sha1": "7e2c2b243694a8ed2a4983068163988c872c8263"
+            },
+            {
+              "number": 18,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:21:69",
+              "sectors": 6144,
+              "size": 14450688,
+              "crc32": "b95afc7c",
+              "md5": "f8faa0c4b85c8599df6ace4b7939de16",
+              "sha1": "978756073f2224f6a39c339d847ba9baeacf4440"
+            },
+            {
+              "number": 19,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:22:01",
+              "sectors": 6151,
+              "size": 14467152,
+              "crc32": "d3ed3a8f",
+              "md5": "3a6fd4f5b3dafc6ee25ceb3f2af8c0bb",
+              "sha1": "2adb8ceca0576aa18b9c1bb9145f92b380b2ca12"
+            },
+            {
+              "number": 20,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:22:01",
+              "sectors": 6151,
+              "size": 14467152,
+              "crc32": "131c1a4a",
+              "md5": "0d3582d03ea750b63c307dbe3b388353",
+              "sha1": "c2c2206cb670142c2f10f62fd426e802ee174742"
+            },
+            {
+              "number": 21,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:02:01",
+              "sectors": 9151,
+              "size": 21523152,
+              "crc32": "0594ba4f",
+              "md5": "3be5a0930f3ecb971618b1a4e53f5acb",
+              "sha1": "6fa263374139b712a36ebda347e4a22501ea13e5"
+            },
+            {
+              "number": 22,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:02:01",
+              "sectors": 9151,
+              "size": 21523152,
+              "crc32": "e1aef5d8",
+              "md5": "c77077a966e0cac30051a814f4165e41",
+              "sha1": "b2da4814d833a7ce1efb0512e113d0b404592d96"
+            }
+          ],
+          "total": {
+            "length": "37:10:48",
+            "sectors": 167298,
+            "size": 393484896,
+            "crc32": "fa504816"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-16604GP-01071   1M1   C   6X",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3925"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Mighty Hits (Japan)",
+              "name": "Mighty Hits"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "様々な種類のゲームを集めたガンシューティング、『マイティ ヒット』は、あなたの知力とセンスをどんどん試して行きます。破壊力、連射力、集中力、記憶力など色々な能力を使うゲームが登場します。腕に自信のあるあなたも、そうじゃないあなたも、プレイしてみましょう。"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Mighty Hits, a gun shooting game that collects many different kinds of games, will put your intelligence and sense to the test again and again. It features games that use a variety of abilities such as destructive power, rapid fire, concentration and memory. Whether you are confident in your skills or not, give it a try."
+        }
+      ]
+    }
+  ]
+}

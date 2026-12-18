@@ -1,0 +1,170 @@
+{
+  "title": "Madou Monogatari",
+  "category": "Games",
+  "developer": "Compile",
+  "genres": [
+    "Role-Playing"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "All"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 9.0759
+        }
+      ]
+    },
+    {
+      "source": "SSM JP",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.003",
+      "id": "T-6607G",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "魔導物語"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-6607G"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Compile"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1998-07-23"
+        }
+      ],
+      "barcodes": [
+        "4 988161 800461"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "12:42:18",
+              "sectors": 57168,
+              "size": 134459136,
+              "crc32": "b570613d",
+              "md5": "2c4b542fea2d1e830153a3411e1eb0f3",
+              "sha1": "a53f9154dc8263f451b73532992ce9dc04e99848"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:09:13",
+              "sectors": 5188,
+              "size": 12202176,
+              "crc32": "d1d3f112",
+              "md5": "24638f48ba392e25f08e66b5d2c54f42",
+              "sha1": "3559129ddcd0f465833d2af7b0647df248d3438f"
+            }
+          ],
+          "total": {
+            "length": "13:51:31",
+            "sectors": 62356,
+            "size": 146661312,
+            "crc32": "bbc3e5fa"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-6607GP-02336   1MB1   C   86",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3913"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Madou Monogatari (Japan)",
+              "name": "Madou Monogatari"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "みんなに優しいRPG"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "An RPG that's kind to everyone\n\nA grand adventure in the world of Puyo Puyo. The hero Ragnus sets out to defeat Yoggus but fails, and Yoggus's curse sends him into Arle's world. Soon afterward, strange creatures called Yogs begin appearing all over the land. Arle, together with Rulue, Carbuncle and the friends she meets along the way, sets out to stop the Yogs.\n\nExplore maze-like areas shown from an isometric viewpoint, solving light puzzles to open the way forward. Battles are viewed from the side, with the colorful cast moving lively on screen. Up to three companions can travel with you, while Carbuncle tags along and sometimes jumps into a fight on its own."
+        }
+      ]
+    }
+  ]
+}

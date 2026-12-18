@@ -1,0 +1,166 @@
+{
+  "title": "AI Igo",
+  "category": "Games",
+  "developer": "ISCO",
+  "genres": [
+    "Board Game"
+  ],
+  "max_players": 2,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "All"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 4
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6.7777
+        }
+      ]
+    },
+    {
+      "source": "SSM JP",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 8
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.003",
+      "id": "T-17601G",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ＡＩ囲碁"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-17601G"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "ASCII Something Good"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1997-07-11"
+        }
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "01:14:54",
+              "sectors": 5604,
+              "size": 13180608,
+              "crc32": "cdd79bc9",
+              "md5": "097a7413196626b25a0306dc7785f7d8",
+              "sha1": "a3005dd52e09464fab4e41dc7432de8bd9b6cdbe"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:12:11",
+              "sectors": 911,
+              "size": 2142672,
+              "crc32": "1aa0513b",
+              "md5": "294b9054ca0c57b9cb01b1bd94703b13",
+              "sha1": "0a1ee0627b1e5fc66c8e1e1fe84a249a5876f70c"
+            }
+          ],
+          "total": {
+            "length": "01:26:65",
+            "sectors": 6515,
+            "size": 15323280,
+            "crc32": "58c705e4"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-17601GP-01569   A",
+              "mould_sid": "IFPI 3Q0D"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "AI Igo (Japan)",
+              "name": "AI Igo"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "真の実力者と黒白つけたし\n\n複雑な戦況を論理的に分析し戦術を組み上げる左脳と、最善手を一瞬のひらめきで導きだす右脳。\n名人と冠される棋士は、この二つの能力に秀でることが求められます。\nそこでこの『AI囲碁』。\nコンピュータのもつ最大の強み「計算量」に加え、人間と同じ右脳・左脳を配した「AI（人工知能）」で「判断の質」を高めることに成功しました。\nまさに「生涯の碁敵」となる最強の一本です。"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Settle it in black and white against a true master\n\nA left brain that logically analyzes complex positions and builds tactics, and a right brain that finds the best move in a flash of inspiration. A player crowned Meijin must excel at both of these abilities. Enter \"AI Igo\". On top of the computer's greatest strength, \"calculation\", it succeeds in raising the \"quality of judgment\" with an \"AI (artificial intelligence)\" that has a right brain and left brain just like a human. It is truly the strongest title, a \"lifelong Go rival\"."
+        }
+      ]
+    }
+  ]
+}

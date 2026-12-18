@@ -1,0 +1,113 @@
+{
+  "title": "Pad Nifty",
+  "category": "Applications",
+  "developer": "Sega",
+  "max_players": 1,
+  "releases": [
+    {
+      "label": "Bundled with SegaSaturn Modem",
+      "content": "final",
+      "distribution": "bundle",
+      "revision": "1.007",
+      "id": "GS-7101",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "パッド・ニフティ"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "GS-7101"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1996-07-27"
+        }
+      ],
+      "barcodes": [
+        "4 974365 001278"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "volume_label": "PAD_NIFTY_V100",
+          "pvd": {
+            "creation": "1996-07-01 14:38:28.00 +05:00",
+            "modification": "1996-07-01 14:38:28.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "00:42:22",
+              "sectors": 3172,
+              "size": 7460544,
+              "crc32": "d9f5c53b",
+              "md5": "b5608f32cf99f3dea515019f96d7a4fd",
+              "sha1": "58732a22df46e6fcd3dd76d6dfcc387de74220aa"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:10:00",
+              "sectors": 750,
+              "size": 1764000,
+              "crc32": "82437320",
+              "md5": "e03343a8c9f1853d8af2f154b67e2dac",
+              "sha1": "8fd42dae3a71212cb64eb8eb2c7c4c8b037ebfbe"
+            }
+          ],
+          "total": {
+            "length": "00:52:22",
+            "sectors": 3922,
+            "size": 9224544,
+            "crc32": "3609107d"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "GS-7101P-00849-P1C   V",
+              "mastering_sid": "IFPI L231",
+              "toolstamp": "11",
+              "mould_sid": "IFPI 4011"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Pad Nifty (Japan)",
+              "name": "Pad Nifty"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "en",
+          "text": "Pad Nifty connects your Sega Saturn to NIFTY-Serve, the Japanese online service run by Fujitsu, using the Sega Saturn Modem and a telephone line.\n\nDeveloped by Fujitsu, it gives the service a graphical interface operated with the control pad. Service charges from NIFTY-Serve and telephone fees apply.\n\n- NIFTY-Serve access from the Sega Saturn\n- Graphical interface driven by the control pad\n- Requires the Sega Saturn Modem, a control pad and a phone line\n- Memory backup support"
+        }
+      ]
+    }
+  ]
+}

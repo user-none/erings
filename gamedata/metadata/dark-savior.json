@@ -1,0 +1,654 @@
+{
+  "title": "Dark Savior",
+  "category": "Games",
+  "developer": "Climax Entertainment",
+  "genres": [
+    "Action",
+    "Role-Playing"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "K-A"
+    },
+    {
+      "system": "ELSPA",
+      "rating": "11+"
+    },
+    {
+      "system": "Sega",
+      "rating": "All"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 3.5
+        },
+        {
+          "category": "Control",
+          "score": 4
+        },
+        {
+          "category": "FunFactor",
+          "score": 4
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.5
+        },
+        {
+          "score": 8.5
+        },
+        {
+          "score": 8.5
+        },
+        {
+          "score": 8
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "SSM UK",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 92
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 68
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 90
+        }
+      ]
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 6
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.9512
+        }
+      ]
+    },
+    {
+      "source": "SSM JP",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 8
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "MK-81304",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "MK81304-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1997-02-20"
+        }
+      ],
+      "barcodes": [
+        "4 974365 813048"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "10:44:19",
+              "sectors": 48319,
+              "size": 113646288,
+              "crc32": "ba43f47e",
+              "md5": "d69798707ae11506617deff847493207",
+              "sha1": "f620789ddec4023d24cf6f4f63072d847ab1e87b"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "24:53:32",
+              "sectors": 112007,
+              "size": 263440464,
+              "crc32": "e075a73d",
+              "md5": "1c0a3b23f9fbc2fd2830c23f8cb37b32",
+              "sha1": "b99b261a289f0f4484eba08ae65083fa3b27de69"
+            }
+          ],
+          "total": {
+            "length": "35:37:51",
+            "sectors": 160326,
+            "size": 377086752,
+            "crc32": "5e4d18ce"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "MK-81304P-01319   A   12345"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Dark Savior (Europe)",
+              "name": "Dark Savior"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "MK-81304",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "81304"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1996-12-12"
+        }
+      ],
+      "barcodes": [
+        "0 10086 81304 3"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "volume_label": "DARK_SAVIOR",
+          "pvd": {
+            "creation": "1996-11-19 13:52:54.00 +09:00",
+            "modification": "1996-11-19 13:52:57.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "11:08:50",
+              "sectors": 50150,
+              "size": 117952800,
+              "crc32": "58aa1325",
+              "md5": "9ceb6c099a1747e0ac22ad45913fe3fc",
+              "sha1": "d386d2a925c66111910c13cf3a06cde1274988d7"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "24:53:32",
+              "sectors": 112007,
+              "size": 263440464,
+              "crc32": "6ffe66f2",
+              "md5": "72b39816db6ae5196f5496323b8f8de3",
+              "sha1": "e1a1fb88d2eacde275f463c37c30551f2d0ead98"
+            }
+          ],
+          "total": {
+            "length": "36:02:07",
+            "sectors": 162157,
+            "size": 381393264,
+            "crc32": "9d718e56"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "*3S*   # 1008681304",
+              "mastering_sid": "IFPI L433",
+              "toolstamp": "A2"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Dark Savior (USA)",
+              "name": "Dark Savior"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Put on your thinking caps and prepare to battle fierce enemies! Assume the role of Garian, a sword wielding warrior in search of his escaped prisoner, Bilan. Discover hidden treasures as you explore amazing 3D environments while navigating through a series of mind-melting puzzles!\n\n- Over 300, free floating, action packed, 3D environments!\n- Astonishing, top rate scaling perspective!\n- Multitude of items and weapons to be found and utilized!\n- Killer, one-on-one, three round fighting sequences!"
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "id": "MK-81304",
+      "id_use": "retail",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1996-11-02",
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1996-11-02 19:45:48.00 +09:00",
+            "modification": "1996-11-02 19:45:51.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "11:11:51",
+              "sectors": 50376,
+              "size": 118484352,
+              "crc32": "dbbe0b1c",
+              "md5": "fc9a67706b8a72e690ea72ab13637c76",
+              "sha1": "7c03ae14e2eb300ed620588128731de32f48bc07"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:01:00",
+              "length": "24:52:34",
+              "sectors": 111934,
+              "size": 263268768,
+              "crc32": "c9194d23",
+              "md5": "3b75c936839b182c08329141cfb5d96d",
+              "sha1": "6bc10b33242e71984faf7c842f1041e0349f0326"
+            }
+          ],
+          "total": {
+            "length": "36:04:10",
+            "sectors": 162310,
+            "size": 381753120,
+            "crc32": "00a12e07"
+          },
+          "rings": [
+            {
+              "number": 1
+            },
+            {
+              "number": 1,
+              "additional_mould_text": "A6J13TI3"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Dark Savior (USA) (Beta) (1996-11-02)",
+              "name": "Dark Savior"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "T-22101G",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ダーク・セイバー"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-22101G"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Climax Entertainment"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1996-08-30"
+        }
+      ],
+      "barcodes": [
+        "4 511114 071108"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "11:08:20",
+              "sectors": 50120,
+              "size": 117882240,
+              "crc32": "de78209d",
+              "md5": "f2d871c8afa6defb4456e83807f4de07",
+              "sha1": "4e459190bc6e19691a38f5fa3708acae806b2aaa"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "25:40:05",
+              "sectors": 115505,
+              "size": 271667760,
+              "crc32": "a5dc8776",
+              "md5": "b56078b0f5fb333257108617f532d5cd",
+              "sha1": "8ccadbb40c020aca15625910e845f4fb60849813"
+            }
+          ],
+          "total": {
+            "length": "36:48:25",
+            "sectors": 165625,
+            "size": 389550000,
+            "crc32": "cc8b32e3"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-22101GP-01013-P1K   V",
+              "mastering_sid": "IFPI L237",
+              "toolstamp": "21",
+              "mould_sid": "IFPI 4011"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Dark Savior (Japan)",
+              "name": "Dark Savior"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "いま、立体冒険世界へ\n\nワールドがすべてフルポリゴンだから町も、城も、ダンジョンでも自由に視点を無段階に移動。.この視点グリグリ体験は一度プレイしたらやみつきだ。ロープレもいよいよグリグリ時代に突入する。\n\n「パラレルシナリオ」システムにより複数回のプレイが可能。最終ボスがいきなりオープニングで登場！！やっつけたら、その後の話はどうなる！？目的は！？敵は！？\n\n内藤寛、率いるクライマックス社がセガサターンのCPUをフルに使った超大作アクションロールプレイング。"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Now, into a three-dimensional world of adventure\n\nBecause the whole world is built from full polygons, you can move the viewpoint freely and smoothly in towns, castles and dungeons alike. Once you've tried this spin-the-camera experience, you'll be hooked. RPGs are finally entering the spin-the-camera era.\n\nThe \"Parallel Scenario\" system lets you play through multiple times. The final boss appears right in the opening!! If you beat him, what happens to the story after that!? What's the goal!? Who's the enemy!?\n\nA blockbuster action role-playing game from Climax, led by Kan Naito, that makes full use of the Sega Saturn's CPU."
+        }
+      ]
+    },
+    {
+      "label": "Taikenban",
+      "content": "demo",
+      "distribution": "not_for_sale",
+      "id": "T-22101G",
+      "id_use": "retail",
+      "regions": [
+        "jp"
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "610-6200"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "build_date": "1996-02-05",
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1996-02-05 04:36:53.00 +09:00",
+            "modification": "1996-02-05 04:37:05.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "01:41:61",
+              "sectors": 7636,
+              "size": 17959872,
+              "crc32": "9dfaeb9e",
+              "md5": "f302b28214155e80095096a8e5301778",
+              "sha1": "c2a58e86710f314feb9a88778fcd191908fc69ff"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:09:53",
+              "sectors": 728,
+              "size": 1712256,
+              "crc32": "7835adaa",
+              "md5": "2c9b11e90a0ac803efdbcf02f50d96ae",
+              "sha1": "2ef9201abd679429ad1a91d483d701aa7763d8c7"
+            }
+          ],
+          "total": {
+            "length": "01:51:39",
+            "sectors": 8364,
+            "size": 19672128,
+            "crc32": "f54c902c"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "610-6200P-00704-P1K   V",
+              "mastering_sid": "IFPI L237",
+              "toolstamp": "11",
+              "mould_sid": "IFPI4011"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Dark Savior (Japan) (Demo 1)",
+              "name": "Dark Savior"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Taikenban",
+      "content": "demo",
+      "distribution": "not_for_sale",
+      "id": "T-22101G",
+      "id_use": "retail",
+      "regions": [
+        "jp"
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "610-6297"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "build_date": "1996-04-09",
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1996-04-09 17:04:08.00 +09:00",
+            "modification": "1996-04-09 17:04:46.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "03:28:16",
+              "sectors": 15616,
+              "size": 36728832,
+              "crc32": "ca12a0b0",
+              "md5": "b3c10ea2716337ca13abbe762c29893e",
+              "sha1": "b621489e9373bddb690cafb39268e9b1a9842638"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:09:53",
+              "sectors": 728,
+              "size": 1712256,
+              "crc32": "7835adaa",
+              "md5": "2c9b11e90a0ac803efdbcf02f50d96ae",
+              "sha1": "2ef9201abd679429ad1a91d483d701aa7763d8c7"
+            }
+          ],
+          "total": {
+            "length": "03:37:69",
+            "sectors": 16344,
+            "size": 38441088,
+            "crc32": "6397228c"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "610-6297-P1K   V",
+              "mastering_sid": "IFPI L237",
+              "toolstamp": "11",
+              "mould_sid": "IFPI4011"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Dark Savior (Japan) (Demo 2)",
+              "name": "Dark Savior"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

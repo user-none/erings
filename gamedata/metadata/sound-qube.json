@@ -1,0 +1,155 @@
+{
+  "title": "Sound Qube",
+  "category": "Games",
+  "genres": [
+    "Puzzle"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "All"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 4
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.001",
+      "id": "T-4318G",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "サウンド・キューブ"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-4318G"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Human Entertainment"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1998-04-02"
+        }
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "00:54:21",
+              "sectors": 4071,
+              "size": 9574992,
+              "crc32": "32e2bd96",
+              "md5": "e137ea8ed72b4680e5f11fd7b64b2d0c",
+              "sha1": "872d1563f81a79dc5fad1192319d2ba5060082b8"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:22:00",
+              "sectors": 1650,
+              "size": 3880800,
+              "crc32": "9f0c72a9",
+              "md5": "a0504ac125aabae3312a9f61d0becd00",
+              "sha1": "eb8a96c9bd1358cc8606e099bad61762df07790a"
+            }
+          ],
+          "total": {
+            "length": "01:16:21",
+            "sectors": 5721,
+            "size": 13455792,
+            "crc32": "fb40f6d0"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-4318GP-02232   A",
+              "mould_sid": "IFPI 3Q0E"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Sound Qube (Japan)",
+              "name": "Sound Qube"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "答えは耳に聞け!\n\nS.Q～サウンド・キューブ～はこれまでにない全く新しいタイプの音感パズルゲーム。画面上のキューブ1つ1つに2種類のソナーを発射。キューブからハネ返ってくる音を聞き分けて制限時間内にキューブをバニッシュせよ!"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Let Your Ears Find the Answer!\n\nS.Q - Sound Qube - is a completely new type of sound-based puzzle game unlike anything before. Fire two kinds of sonar at each cube on the screen. Tell apart the sounds bouncing back from the cubes and make the cubes vanish within the time limit!"
+        }
+      ]
+    }
+  ]
+}

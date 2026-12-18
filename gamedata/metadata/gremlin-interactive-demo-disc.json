@@ -1,0 +1,191 @@
+{
+  "title": "Gremlin Interactive Demo Disc",
+  "category": "Demos",
+  "developer": "Gremlin Interactive",
+  "genres": [
+    "Compilation"
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "demo",
+      "distribution": "retail",
+      "revision": "1.002",
+      "id": "T-12313H",
+      "regions": [
+        "eu"
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Future Publishing"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1997"
+        }
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "08:13:42",
+              "sectors": 37017,
+              "size": 87063984,
+              "crc32": "89d3fc2c",
+              "md5": "ec1b3ea3d503dccdbcbd4c2901f19e98",
+              "sha1": "abfd8837e39e086516eb38a3d1e6bd68b089a36d"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:31:55",
+              "sectors": 20380,
+              "size": 47933760,
+              "crc32": "e94fcbc4",
+              "md5": "2f324dadaf8bbe12b7fbdf93a49347c2",
+              "sha1": "5d4de3fd3492102bb5cd47749c426f42ec688a12"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:02:69",
+              "sectors": 18219,
+              "size": 42851088,
+              "crc32": "5d176faf",
+              "md5": "097d07e54bd764a207662656d65ad2aa",
+              "sha1": "94968243fd782294594d7661ae7a6326afd51c10"
+            }
+          ],
+          "total": {
+            "length": "16:48:16",
+            "sectors": 75616,
+            "size": 177848832,
+            "crc32": "acbbe563"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-12313HP-01599   A   12345"
+            },
+            {
+              "number": 2,
+              "mastering_code": "T-12313HP-01599   B   12345"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Gremlin Interactive Demo Disc (Europe)",
+              "name": "Gremlin Interactive Demo Disc"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "A Sega Saturn cover disc devoted to three games from Gremlin Interactive.\n\n- Actua Soccer Club Edition (playable) - football featuring English Premiership clubs\n- Re-Loaded (playable) - a short taste of the top-down action sequel to Loaded\n- Hardcore 4x4 (video) - off-road racing with realistic physics"
+        }
+      ]
+    },
+    {
+      "label": "Bundled with Magazine",
+      "content": "demo",
+      "distribution": "bundle",
+      "revision": "1.002",
+      "id": "T-12313H",
+      "id_use": "retail",
+      "regions": [
+        "eu"
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Future Publishing"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1997-04-23",
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "08:13:42",
+              "sectors": 37017,
+              "size": 87063984,
+              "crc32": "89d3fc2c",
+              "md5": "ec1b3ea3d503dccdbcbd4c2901f19e98",
+              "sha1": "abfd8837e39e086516eb38a3d1e6bd68b089a36d"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:31:55",
+              "sectors": 20380,
+              "size": 47933760,
+              "crc32": "e94fcbc4",
+              "md5": "2f324dadaf8bbe12b7fbdf93a49347c2",
+              "sha1": "5d4de3fd3492102bb5cd47749c426f42ec688a12"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:02:69",
+              "sectors": 18219,
+              "size": 42851088,
+              "crc32": "5d176faf",
+              "md5": "097d07e54bd764a207662656d65ad2aa",
+              "sha1": "94968243fd782294594d7661ae7a6326afd51c10"
+            }
+          ],
+          "total": {
+            "length": "16:48:16",
+            "sectors": 75616,
+            "size": 177848832,
+            "crc32": "acbbe563"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-12313HP-01599   A   12345"
+            },
+            {
+              "number": 2,
+              "mastering_code": "T-12313HP-01599   B   12345"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Gremlin Interactive Demo Disc (Europe)",
+              "name": "Gremlin Interactive Demo Disc"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

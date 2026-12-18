@@ -1,0 +1,958 @@
+{
+  "title": "In the Hunt",
+  "category": "Games",
+  "developer": "SIMS",
+  "genres": [
+    "Shooter"
+  ],
+  "max_players": 2,
+  "cooperative": true,
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "K-A"
+    },
+    {
+      "system": "Sega",
+      "rating": "All"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Control",
+          "score": 3
+        },
+        {
+          "category": "FunFactor",
+          "score": 3
+        }
+      ]
+    },
+    {
+      "source": "SSM UK",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 76
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 68
+        }
+      ]
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 7
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.05
+        }
+      ]
+    },
+    {
+      "source": "SSM JP",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "T-10001G",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "T-10001H-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Kokopeli Digital Studios"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1996-06"
+        }
+      ],
+      "barcodes": [
+        "7 52919 48004 5"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1996-04-11 21:04:30.00 +05:00",
+            "modification": "1996-04-11 21:04:30.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "03:38:57",
+              "sectors": 16407,
+              "size": 38589264,
+              "crc32": "e0070648",
+              "md5": "c0aa43cede9f52f336fc17cefdcc9446",
+              "sha1": "fb04d052452124587f75b6996f2db701a727a354"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:16:50",
+              "sectors": 19250,
+              "size": 45276000,
+              "crc32": "8df9a186",
+              "md5": "cfff707b987d8a9621dea70add00337e",
+              "sha1": "1f22f056cc8a59511ad6dca24089a728f596f7ea"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:32:53",
+              "sectors": 15953,
+              "size": 37521456,
+              "crc32": "026cd931",
+              "md5": "773821d1cd44993c7de758cab266568b",
+              "sha1": "0e08c50835d6d0f9cdf8b64dc92292169a1f627f"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:19:27",
+              "sectors": 14952,
+              "size": 35167104,
+              "crc32": "d5b1fbc7",
+              "md5": "d002db2b79097dac06d2c45178b5288f",
+              "sha1": "a67f3d4e530edbb379fa9d17c298168edd3adea4"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:25:67",
+              "sectors": 19942,
+              "size": 46903584,
+              "crc32": "079955ec",
+              "md5": "703af37dfbf8d60cf1ea4928ee09fd9c",
+              "sha1": "389bd1a9761f94b1ac645276fa3f0abba8da583e"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:12:70",
+              "sectors": 14470,
+              "size": 34033440,
+              "crc32": "62acc8a7",
+              "md5": "4998889361c2473d54d69d0cc758862e",
+              "sha1": "189babd3245fbedc5e2fda4c265e8471fe75a09b"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:55:07",
+              "sectors": 8632,
+              "size": 20302464,
+              "crc32": "2fc2fbed",
+              "md5": "5858db97e376c9101e5ea1b986326ecf",
+              "sha1": "3cf13a6e0bb89f5360b2cfb3b5ef0af1bb3b7daa"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "05:00:40",
+              "sectors": 22540,
+              "size": 53014080,
+              "crc32": "7b41366a",
+              "md5": "ac1dd470091546a9d554934bfd30a942",
+              "sha1": "f4cdd2010496c52eb311428549e56ab32e866854"
+            },
+            {
+              "number": 9,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:08:01",
+              "sectors": 14101,
+              "size": 33165552,
+              "crc32": "a98ffb2a",
+              "md5": "026fda663f6878e51e4df3adf67587f1",
+              "sha1": "8c5401642832c10a94b5fc7bdbd7dc31bb9448f5"
+            },
+            {
+              "number": 10,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:58:22",
+              "sectors": 13372,
+              "size": 31450944,
+              "crc32": "391c13ff",
+              "md5": "077dc17607dd4812590064bf23472e31",
+              "sha1": "87b61dfaa006dbd677a3ddb7fe3720246c274b24"
+            },
+            {
+              "number": 11,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:05:50",
+              "sectors": 13925,
+              "size": 32751600,
+              "crc32": "73a0ea26",
+              "md5": "5a240c5de424f158716980367c347bd4",
+              "sha1": "1f20fd2ab6a5e7bb3e3a42f520937b48daa81d8a"
+            },
+            {
+              "number": 12,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:10:44",
+              "sectors": 18794,
+              "size": 44203488,
+              "crc32": "fa64dced",
+              "md5": "75a9004569af622b457950d68b7ad9e3",
+              "sha1": "05f733bca5eaa3daad0e808136d17673607a13b9"
+            },
+            {
+              "number": 13,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:18:68",
+              "sectors": 10418,
+              "size": 24503136,
+              "crc32": "e406f0e2",
+              "md5": "c096d4dbab842c1b4d7830fe998ae1d8",
+              "sha1": "8d69f33bcf940990796f87c254f72daa4ef300d0"
+            }
+          ],
+          "total": {
+            "length": "45:03:31",
+            "sectors": 202756,
+            "size": 476882112,
+            "crc32": "6b537a6f"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-10001HP-01018   B"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "In the Hunt (Europe)",
+              "name": "In the Hunt"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "Dive! Dive!\n\nYou're the captain of the latest, meanest, baddest attack sub in the sea. And it's a good thing too, 'cause you're gonna need every ounce of firepower you can muster to complete this mission!\n\nIt's time to load torpedoes and open launch bays. The enemy is at full mobilization. Get ready for the wildest underwater action yet.\n\nDown periscope and blow 'em to squid spit!\n\n- Full-screen arcade shooter\n- Simultaneous 2-Player, multi-level naval warfare\n- Hundreds of enemies to annihilate\n- Six battle zones to explore and conquer\n- Dozens of weapon combinations and powerups - Surface-to-air missiles, depth charges, supersonic torpedoes, floating mines and more"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "T-10001G",
+      "regions": [
+        "us"
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Kokopeli Digital Studios"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1996-06-04"
+        }
+      ],
+      "barcodes": [
+        "7 52919 48004 5"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1996-04-11 15:23:54.00 +05:00",
+            "modification": "1996-04-11 15:23:54.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "03:38:57",
+              "sectors": 16407,
+              "size": 38589264,
+              "crc32": "7483219b",
+              "md5": "594be492fc9a446ecd84e67c56a5874c",
+              "sha1": "d5f4ff4d3ed1d21410d6924883ee00a7c352f2dc"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:16:50",
+              "sectors": 19250,
+              "size": 45276000,
+              "crc32": "82d5e924",
+              "md5": "d9a3c474eb658ec14fcbb5ea6b8ce64f",
+              "sha1": "b702089360f53dab98fa1b7c66d4a184b94fc311"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:32:53",
+              "sectors": 15953,
+              "size": 37521456,
+              "crc32": "026cd931",
+              "md5": "773821d1cd44993c7de758cab266568b",
+              "sha1": "0e08c50835d6d0f9cdf8b64dc92292169a1f627f"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:19:27",
+              "sectors": 14952,
+              "size": 35167104,
+              "crc32": "d5b1fbc7",
+              "md5": "d002db2b79097dac06d2c45178b5288f",
+              "sha1": "a67f3d4e530edbb379fa9d17c298168edd3adea4"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:25:67",
+              "sectors": 19942,
+              "size": 46903584,
+              "crc32": "079955ec",
+              "md5": "703af37dfbf8d60cf1ea4928ee09fd9c",
+              "sha1": "389bd1a9761f94b1ac645276fa3f0abba8da583e"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:12:70",
+              "sectors": 14470,
+              "size": 34033440,
+              "crc32": "62acc8a7",
+              "md5": "4998889361c2473d54d69d0cc758862e",
+              "sha1": "189babd3245fbedc5e2fda4c265e8471fe75a09b"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:55:07",
+              "sectors": 8632,
+              "size": 20302464,
+              "crc32": "2fc2fbed",
+              "md5": "5858db97e376c9101e5ea1b986326ecf",
+              "sha1": "3cf13a6e0bb89f5360b2cfb3b5ef0af1bb3b7daa"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "05:00:40",
+              "sectors": 22540,
+              "size": 53014080,
+              "crc32": "7b41366a",
+              "md5": "ac1dd470091546a9d554934bfd30a942",
+              "sha1": "f4cdd2010496c52eb311428549e56ab32e866854"
+            },
+            {
+              "number": 9,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:08:01",
+              "sectors": 14101,
+              "size": 33165552,
+              "crc32": "a98ffb2a",
+              "md5": "026fda663f6878e51e4df3adf67587f1",
+              "sha1": "8c5401642832c10a94b5fc7bdbd7dc31bb9448f5"
+            },
+            {
+              "number": 10,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:58:22",
+              "sectors": 13372,
+              "size": 31450944,
+              "crc32": "391c13ff",
+              "md5": "077dc17607dd4812590064bf23472e31",
+              "sha1": "87b61dfaa006dbd677a3ddb7fe3720246c274b24"
+            },
+            {
+              "number": 11,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:05:50",
+              "sectors": 13925,
+              "size": 32751600,
+              "crc32": "73a0ea26",
+              "md5": "5a240c5de424f158716980367c347bd4",
+              "sha1": "1f20fd2ab6a5e7bb3e3a42f520937b48daa81d8a"
+            },
+            {
+              "number": 12,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:10:44",
+              "sectors": 18794,
+              "size": 44203488,
+              "crc32": "fa64dced",
+              "md5": "75a9004569af622b457950d68b7ad9e3",
+              "sha1": "05f733bca5eaa3daad0e808136d17673607a13b9"
+            },
+            {
+              "number": 13,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:18:68",
+              "sectors": 10418,
+              "size": 24503136,
+              "crc32": "8f1d6fa6",
+              "md5": "d64bbc7dfc33c4a492f6cbeaa4c1cce9",
+              "sha1": "8eca553f99730a7ac89b70dc88b0fc0e2034a7d3"
+            }
+          ],
+          "total": {
+            "length": "45:03:31",
+            "sectors": 202756,
+            "size": 476882112,
+            "crc32": "d64659c5"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "*1S*   T-10001H",
+              "mastering_sid": "IFPI L433",
+              "toolstamp": "X1"
+            },
+            {
+              "number": 2,
+              "mastering_code": "*2S*   T-10001H",
+              "mastering_sid": "IFPI L433",
+              "toolstamp": "A1"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "In the Hunt (USA)",
+              "name": "In the Hunt"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Dive! Dive!\n\nYou're the captain of the latest, meanest, baddest attack sub in the sea. And it's a good thing too, 'cause you're gonna need every ounce of firepower you can muster to complete this mission!\n\nIt's time to load torpedoes and open launch bays. The enemy is at full mobilization. Get ready for the wildest underwater action yet.\n\nDown periscope and blow 'em to squid spit!\n\n- Full-screen arcade shooter\n- Simultaneous 2-Player, multi-level naval warfare\n- Hundreds of enemies to annihilate\n- Six battle zones to explore and conquer\n- Dozens of weapon combinations and powerups - Surface-to-air missiles, depth charges, supersonic torpedoes, floating mines and more"
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "id": "T-10001G",
+      "id_use": "retail",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1996-04-11",
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1996-04-11 15:23:54.00 +05:00",
+            "modification": "1996-04-11 15:23:54.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "03:38:57",
+              "sectors": 16407,
+              "size": 38589264,
+              "crc32": "7483219b",
+              "md5": "594be492fc9a446ecd84e67c56a5874c",
+              "sha1": "d5f4ff4d3ed1d21410d6924883ee00a7c352f2dc"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:16:50",
+              "sectors": 19250,
+              "size": 45276000,
+              "crc32": "15a9eb4a",
+              "md5": "e4e01a2862dd2a13416f319fd8c8f251",
+              "sha1": "4ba12848d7762f2fc17c46b9a8c7ac802585ca27"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:32:53",
+              "sectors": 15953,
+              "size": 37521456,
+              "crc32": "026cd931",
+              "md5": "773821d1cd44993c7de758cab266568b",
+              "sha1": "0e08c50835d6d0f9cdf8b64dc92292169a1f627f"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:19:27",
+              "sectors": 14952,
+              "size": 35167104,
+              "crc32": "d5b1fbc7",
+              "md5": "d002db2b79097dac06d2c45178b5288f",
+              "sha1": "a67f3d4e530edbb379fa9d17c298168edd3adea4"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:25:67",
+              "sectors": 19942,
+              "size": 46903584,
+              "crc32": "079955ec",
+              "md5": "703af37dfbf8d60cf1ea4928ee09fd9c",
+              "sha1": "389bd1a9761f94b1ac645276fa3f0abba8da583e"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:12:70",
+              "sectors": 14470,
+              "size": 34033440,
+              "crc32": "62acc8a7",
+              "md5": "4998889361c2473d54d69d0cc758862e",
+              "sha1": "189babd3245fbedc5e2fda4c265e8471fe75a09b"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:55:07",
+              "sectors": 8632,
+              "size": 20302464,
+              "crc32": "2fc2fbed",
+              "md5": "5858db97e376c9101e5ea1b986326ecf",
+              "sha1": "3cf13a6e0bb89f5360b2cfb3b5ef0af1bb3b7daa"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "05:00:40",
+              "sectors": 22540,
+              "size": 53014080,
+              "crc32": "7b41366a",
+              "md5": "ac1dd470091546a9d554934bfd30a942",
+              "sha1": "f4cdd2010496c52eb311428549e56ab32e866854"
+            },
+            {
+              "number": 9,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:08:01",
+              "sectors": 14101,
+              "size": 33165552,
+              "crc32": "a98ffb2a",
+              "md5": "026fda663f6878e51e4df3adf67587f1",
+              "sha1": "8c5401642832c10a94b5fc7bdbd7dc31bb9448f5"
+            },
+            {
+              "number": 10,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:58:22",
+              "sectors": 13372,
+              "size": 31450944,
+              "crc32": "391c13ff",
+              "md5": "077dc17607dd4812590064bf23472e31",
+              "sha1": "87b61dfaa006dbd677a3ddb7fe3720246c274b24"
+            },
+            {
+              "number": 11,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:05:50",
+              "sectors": 13925,
+              "size": 32751600,
+              "crc32": "73a0ea26",
+              "md5": "5a240c5de424f158716980367c347bd4",
+              "sha1": "1f20fd2ab6a5e7bb3e3a42f520937b48daa81d8a"
+            },
+            {
+              "number": 12,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:10:44",
+              "sectors": 18794,
+              "size": 44203488,
+              "crc32": "fa64dced",
+              "md5": "75a9004569af622b457950d68b7ad9e3",
+              "sha1": "05f733bca5eaa3daad0e808136d17673607a13b9"
+            },
+            {
+              "number": 13,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:18:68",
+              "sectors": 10418,
+              "size": 24503136,
+              "crc32": "e406f0e2",
+              "md5": "c096d4dbab842c1b4d7830fe998ae1d8",
+              "sha1": "8d69f33bcf940990796f87c254f72daa4ef300d0"
+            }
+          ],
+          "total": {
+            "length": "45:03:31",
+            "sectors": 202756,
+            "size": 476882112,
+            "crc32": "f8bd1afe"
+          },
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "In the Hunt (USA) (Beta) (1996-04-11)",
+              "name": "In the Hunt"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.004",
+      "id": "T-15006G",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "海底大戦争"
+        },
+        {
+          "region": "jp",
+          "language": "ja-Latn",
+          "title": "Kaitei Daisensou"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-15006G"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Imagineer"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1995-12-15"
+        }
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1995-08-18 22:21:01.00 +05:00",
+            "modification": "1995-08-18 22:21:01.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "03:22:53",
+              "sectors": 15203,
+              "size": 35757456,
+              "crc32": "42e65f6e",
+              "md5": "827f5399b6164ca3244b40aa6a3ba9eb",
+              "sha1": "fe1a957a99d2072d3dbef30307a03db731e196c6"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:16:51",
+              "sectors": 19251,
+              "size": 45278352,
+              "crc32": "d78332b6",
+              "md5": "2140092f1b15876c6be3cae5c7e003c2",
+              "sha1": "f48bc9d550ee5500e01c8920261683ab909d2b76"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "03:32:53",
+              "sectors": 15953,
+              "size": 37521456,
+              "crc32": "6fc275d0",
+              "md5": "7332cb0267b9dfde026a3b5919bee227",
+              "sha1": "93050ce386ab428398c4636fadde1f97920ec9ba"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "03:19:27",
+              "sectors": 14952,
+              "size": 35167104,
+              "crc32": "2f79d521",
+              "md5": "27b413fbeaa0e4c6f7a295e360e5725c",
+              "sha1": "3b2bbb3c022b2ed0412ef32b20df3450291de6d9"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "04:25:67",
+              "sectors": 19942,
+              "size": 46903584,
+              "crc32": "71a29c27",
+              "md5": "54f449e0eb6799e158ed3fca9fd6adc1",
+              "sha1": "3b89411353bf3bd7a8cca351fd45be38843168e1"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "03:12:70",
+              "sectors": 14470,
+              "size": 34033440,
+              "crc32": "497f4342",
+              "md5": "9c65f4242b5237d5a39762e8ddd5710f",
+              "sha1": "b677cb75be55fb5e5fe28316e578a5c644e402de"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "01:55:07",
+              "sectors": 8632,
+              "size": 20302464,
+              "crc32": "435ba052",
+              "md5": "8b6c1192c2407ea2d516db9a20088430",
+              "sha1": "0e9ab87659f9a3d3e11621452477f65eebc597ec"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "05:00:40",
+              "sectors": 22540,
+              "size": 53014080,
+              "crc32": "3536efb4",
+              "md5": "70f77c1216eca8bc419d2ea6e2817d0a",
+              "sha1": "361f8454033199f939a27ef8ec94b2e0cba0e3af"
+            },
+            {
+              "number": 9,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "03:08:01",
+              "sectors": 14101,
+              "size": 33165552,
+              "crc32": "97132e47",
+              "md5": "76ecedc2792cb83558967234c8a3c056",
+              "sha1": "efa1809f85728147afbc07b281a6018698dbc68b"
+            },
+            {
+              "number": 10,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "02:58:22",
+              "sectors": 13372,
+              "size": 31450944,
+              "crc32": "e8c7dcf1",
+              "md5": "4a70a20620e8a4b12845b744e2c0e198",
+              "sha1": "0a008d6f1ea0d2e73e83ba27bd27abb79c312cec"
+            },
+            {
+              "number": 11,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "03:05:50",
+              "sectors": 13925,
+              "size": 32751600,
+              "crc32": "be9663a6",
+              "md5": "bcc5fa1b6a6ba1ac79f7acf6719d88bd",
+              "sha1": "4fbfeac262b31e661fba63acf8ec3bbd612785b9"
+            },
+            {
+              "number": 12,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "04:10:44",
+              "sectors": 18794,
+              "size": 44203488,
+              "crc32": "46ca5713",
+              "md5": "ba3019d9fb6d32b8014663206601a216",
+              "sha1": "45e1a90f7bcb5bd9f79f1c5ef1df6986c7d30075"
+            },
+            {
+              "number": 13,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "02:18:67",
+              "sectors": 10417,
+              "size": 24500784,
+              "crc32": "38e57794",
+              "md5": "6ac0d2486ef63c5ef5ab3d810bb0f743",
+              "sha1": "80063feddc12df849fc54928993dd0629d2cb82a"
+            }
+          ],
+          "total": {
+            "length": "44:47:27",
+            "sectors": 201552,
+            "size": 474050304,
+            "crc32": "8916a757"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-15006GP-00554-P1K   V",
+              "mastering_sid": "IFPI L237",
+              "toolstamp": "12"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Kaitei Daisensou (Japan)",
+              "name": "Kaitei Daisensou"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "我は行く。混沌たる蒼き深淵へ。\n\n1993年。ゲーセン野郎達のシューティング魂を熱く燃え上がらせたあのゲームが、今、ここに甦る!!目の前にあるもの全てを、片っ端からぶち壊せ!!さあ、みんなで海へいこー!!"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "I go forth. Into the chaotic blue abyss.\n\n1993. The game that set the shooting spirit of arcade regulars ablaze is now revived here!! Smash everything in front of you, one after another!! Now, everyone, let's go to the sea!!\n\nThe polar ice has melted and the flooded world is threatened by the Dark Anarchy Society, whose base holds a superweapon. Take command of the submarine Granvia and fight your way through the D.A.S. forces in this side-scrolling shooter, an arcade conversion of Irem's 1993 original.\n\nFire torpedoes straight ahead and missiles upward - or both at once - while bombs drop below you. Pick up items to upgrade both weapons, collect Treasure Balls for extra lives, and beat each stage boss before the timer runs out. The screen does not scroll on its own: push forward at your own pace, but there is no turning back.\n\n- 1 or 2 players at the same time, each with a submarine\n- Weapons behave differently at the surface and in the depths"
+        }
+      ]
+    }
+  ]
+}

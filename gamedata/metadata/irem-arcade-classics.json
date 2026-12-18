@@ -1,0 +1,171 @@
+{
+  "title": "Irem Arcade Classics",
+  "category": "Games",
+  "developer": "Irem",
+  "genres": [
+    "Compilation"
+  ],
+  "max_players": 2,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "All"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 4
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 3.9285
+        }
+      ]
+    },
+    {
+      "source": "SSM JP",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 4
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.006",
+      "id": "T-22403G",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "アイレム・アーケード・クラシックス"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-22403G"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "I'Max"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1996-04-26"
+        }
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1996-03-20 01:46:21.00 +05:00",
+            "modification": "1996-03-20 01:46:21.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "08:07:62",
+              "sectors": 36587,
+              "size": 86052624,
+              "crc32": "c3c12f09",
+              "md5": "f55faf852f46b7527e1b7d9d894edc19",
+              "sha1": "be86999b90afa694d67c3ba5f408e3af97676fe1"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:10:00",
+              "sectors": 750,
+              "size": 1764000,
+              "crc32": "cec161e5",
+              "md5": "c30078735eebd29de85fa8ef3d5d21e9",
+              "sha1": "957a160b8db265c9a07c85ba462aa608d6f2e0fc"
+            }
+          ],
+          "total": {
+            "length": "08:17:62",
+            "sectors": 37337,
+            "size": 87816624,
+            "crc32": "d5c7ebf8"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-22403GP-00765   1M1   C   64",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3912"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Irem Arcade Classics (Japan)",
+              "name": "Irem Arcade Classics"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "ゲームセンターの興奮が、いまここに甦る!"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "The Excitement of the Arcade Comes Back to Life Right Here!\n\nIrem Arcade Classics brings three Irem arcade games to one disc, for one or two players.\n\n- 10-Yard Fight: A full-on American football game. Drive down the field for the touchdown, where the timing of your passes decides the play.\n- Zippy Race: A high-speed motorcycle race across America from Los Angeles to the goal in New York. Weave through traffic, watch your fuel and show the cars who rules the road.\n- Spartan X: Fighting action at its most basic. Battle your way up through five floors, taking down enemies with punches, jump kicks, foot sweeps and more."
+        }
+      ]
+    }
+  ]
+}

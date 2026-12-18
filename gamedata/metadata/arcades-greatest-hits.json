@@ -1,0 +1,124 @@
+{
+  "title": "Arcade's Greatest Hits",
+  "category": "Games",
+  "developer": "Digital Eclipse Software",
+  "genres": [
+    "Compilation"
+  ],
+  "max_players": 2,
+  "cooperative": true,
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "K-A"
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "T-9703H",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-9703H"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Midway Home Entertainment"
+        }
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1996-12-23"
+        }
+      ],
+      "barcodes": [
+        "0 31719 20967 5"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "volume_label": "ARCADES_GREATEST_HITS",
+          "pvd": {
+            "creation": "1996-11-19 16:32:34.00 +05:00",
+            "modification": "1996-11-19 16:32:34.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "44:18:43",
+              "sectors": 199393,
+              "size": 468972336,
+              "crc32": "3aa72a8a",
+              "md5": "1abee358b25605cc5522a4b308c3459d",
+              "sha1": "d08f408addd228433ef68e22a04a1e5194bc4dd6"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:06:38",
+              "sectors": 488,
+              "size": 1147776,
+              "crc32": "15294c8f",
+              "md5": "37bf1ae0f39cbf5ca97245a519336375",
+              "sha1": "b9754a5579c15083f0617882bed75858c80c51e7"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "12:29:13",
+              "sectors": 56188,
+              "size": 132154176,
+              "crc32": "4692c5b5",
+              "md5": "bb4ddfce00cff55d8b76a99fc4c49c61",
+              "sha1": "9c2f8ba36ea63b532f1aabc5e05a2f99669caa1b"
+            }
+          ],
+          "total": {
+            "length": "56:54:19",
+            "sectors": 256069,
+            "size": 602274288,
+            "crc32": "fbef2e75"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "SATURNT9703H P1H",
+              "mastering_sid": "IFPI L238",
+              "toolstamp": "11, 12",
+              "mould_sid": "IFPI4111"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Arcade's Greatest Hits (USA)",
+              "name": "Arcade's Greatest Hits"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Bubbles\nChase down the dirty scum with your scouring bubble!\n\nDefender\nNavigate the defending vessel through enemy territory!\n\nDefender II\nAdded villains and features not found in Defender will give even the best Defender player a run for their money!\n\nJoust\nChallenge gladiators to a Joust match to the death!\n\nRobotron: 2084\nClash with a mutant force of robots to save the only remaining human family!\n\nSinistar\nOuterspace battle action using the coolest graphics of its time! Also includes voice synthesis!"
+        }
+      ]
+    }
+  ]
+}

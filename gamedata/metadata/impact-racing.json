@@ -1,0 +1,1004 @@
+{
+  "title": "Impact Racing",
+  "category": "Games",
+  "developer": "Funcom Dublin",
+  "genres": [
+    "Racing",
+    "Shooter"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "K-A"
+    },
+    {
+      "system": "ELSPA",
+      "rating": "11+"
+    },
+    {
+      "system": "Sega",
+      "rating": "All"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 3.5
+        },
+        {
+          "category": "Control",
+          "score": 3.5
+        },
+        {
+          "category": "FunFactor",
+          "score": 4
+        }
+      ]
+    },
+    {
+      "source": "SSM UK",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 85
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 80
+        }
+      ]
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 4
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.9
+        }
+      ]
+    },
+    {
+      "source": "SSM JP",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 4
+        },
+        {
+          "score": 5
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "T-8139H",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-8139H"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Acclaim Entertainment"
+        }
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1996-08-30"
+        }
+      ],
+      "barcodes": [
+        "0 21481 82089 5"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "0096-08-01 00:00:00.00 +00:00",
+            "modification": "0096-08-01 00:00:00.00 +00:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "04:29:58",
+              "sectors": 20233,
+              "size": 47588016,
+              "crc32": "d731035d",
+              "md5": "15d6885a93f0e16fd7cdc76744918277",
+              "sha1": "f779b93b1512ed6976d27ec93b62d18a2ad9a43d"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:35:12",
+              "sectors": 11637,
+              "size": 27370224,
+              "crc32": "d7c5a2b0",
+              "md5": "1066b673357bf9c51ef43dc0f143b0f2",
+              "sha1": "38013abc15c61790a7599d5529c7724c9a04b9e0"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:06:14",
+              "sectors": 13964,
+              "size": 32843328,
+              "crc32": "50c571ac",
+              "md5": "de0b6c6aa35aedd25256eaf77e3ea7ef",
+              "sha1": "cd0b7230c321ea459aa044255656e122ce9cf4ec"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "06:57:56",
+              "sectors": 31331,
+              "size": 73690512,
+              "crc32": "678fc43e",
+              "md5": "f0b44e3f282ff18326f638481fd756f9",
+              "sha1": "d1248751029964aa9ce9b95c02b691d7f484e359"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "06:21:39",
+              "sectors": 28614,
+              "size": 67300128,
+              "crc32": "24f79f22",
+              "md5": "932180fc1fc6042f54c2a88b85bb3a8e",
+              "sha1": "368b46199f95b516b9cd052ceaf0e2a8f47d41dd"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "05:06:69",
+              "sectors": 23019,
+              "size": 54140688,
+              "crc32": "d62ddb75",
+              "md5": "1a4150dbfbe0b4266e619c9c53ca8992",
+              "sha1": "b71757775281193d8fc00c993ccd4d6bac986407"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "06:15:25",
+              "sectors": 28150,
+              "size": 66208800,
+              "crc32": "1488cf75",
+              "md5": "e5e10e75ebbdbe4c77dca06866482ef3",
+              "sha1": "ee5d6b42f54f239c22b22a3923854a06fc45c8e2"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:14:16",
+              "sectors": 19066,
+              "size": 44843232,
+              "crc32": "d3b21f31",
+              "md5": "eaf3de4a7b5d550078879a6c528f343c",
+              "sha1": "4a664d087576a2bf5958e5b40a831f7260a141cf"
+            },
+            {
+              "number": 9,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:18:07",
+              "sectors": 19357,
+              "size": 45527664,
+              "crc32": "59f6a8c9",
+              "md5": "b1969ff3c31c94764aa3a842576457ef",
+              "sha1": "75f505812bc66e5c57a7be3f1c52e491959202f6"
+            },
+            {
+              "number": 10,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "05:55:15",
+              "sectors": 26640,
+              "size": 62657280,
+              "crc32": "f89e8cf9",
+              "md5": "cd561a3c7172696721fa0433f081d4e9",
+              "sha1": "bcadca4e0b89ccaeb9796747d2a1514a9f5ca245"
+            }
+          ],
+          "total": {
+            "length": "49:20:11",
+            "sectors": 222011,
+            "size": 522169872,
+            "crc32": "b141b337"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "*3S*   # T-8139H",
+              "mastering_sid": "IFPI L433",
+              "toolstamp": "A1"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Impact Racing (USA)",
+              "name": "Impact Racing"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "The future of racing - a super-leaded, ultraviolent highway nightmare that has speedfreaks burning rubber. You live fast. You die fast.\n\nCan you survive the 12 twisting tracks of the ultimate high-velocity death-race where you shoot first and overtake later? Pick up lasers, mines, firewalls, smart bombs, concussion missiles, and more! Then put the pedal through the floor and blow the competition into oblivion!\n\nIt's kill or be roadkill!"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "T-26806H08",
+      "regions": [
+        "kr"
+      ],
+      "product_numbers": [
+        {
+          "region": "kr",
+          "number": "T-26806H-08"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "kr",
+          "name": "JVC Musical Industries"
+        }
+      ],
+      "release_dates": [
+        {
+          "region": "kr",
+          "date": "1997-12"
+        }
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "volume_label": "IMPACT_RACING",
+          "pvd": {
+            "creation": "1997-09-21 20:58:05.00 +05:00",
+            "modification": "1997-09-21 20:58:05.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "04:20:27",
+              "sectors": 19527,
+              "size": 45927504,
+              "crc32": "2db4ad38",
+              "md5": "d83dd6b2908c5a7e7fcf510314874bb4",
+              "sha1": "7d27ced67cee2b30903121bf06be035d1609f20d"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:35:12",
+              "sectors": 11637,
+              "size": 27370224,
+              "crc32": "c7b9817c",
+              "md5": "c8991b118c2a522353ab9a82996c5b34",
+              "sha1": "c01658e4a983849af27976108f537e425be3a003"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:06:14",
+              "sectors": 13964,
+              "size": 32843328,
+              "crc32": "94ebf61e",
+              "md5": "def3a53c02f440c72643e127329b8efa",
+              "sha1": "0ce34365fc9b46fc0312dcb2e6433f7a623f43e3"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "06:57:56",
+              "sectors": 31331,
+              "size": 73690512,
+              "crc32": "305a62c7",
+              "md5": "ecc6f3952134d410bea1d5dc39b29a1a",
+              "sha1": "39b63ee0ba917b4eedeb99ced273e379f5cebeab"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "06:21:39",
+              "sectors": 28614,
+              "size": 67300128,
+              "crc32": "d2e4b19f",
+              "md5": "3876195fd6f605d5df287194b2f362e2",
+              "sha1": "ad29092eb191697c8471c5a689003dfbe4c53228"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "05:06:69",
+              "sectors": 23019,
+              "size": 54140688,
+              "crc32": "b5b7017c",
+              "md5": "fa0b60905f73d17674a7d5506edf1519",
+              "sha1": "afa5674772c810c28035a313e658576916e6e595"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "06:15:25",
+              "sectors": 28150,
+              "size": 66208800,
+              "crc32": "411c84dc",
+              "md5": "6467d0c53a6a813be6361841f2212ed8",
+              "sha1": "b4759c806b0fb0dfe7369d628bc3a533e8a26745"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:14:16",
+              "sectors": 19066,
+              "size": 44843232,
+              "crc32": "c6059ca8",
+              "md5": "3efc242625cb3dd3ad75f987b8906128",
+              "sha1": "4ba2427f63aae8fb66130b5d2e9f850a399442c9"
+            },
+            {
+              "number": 9,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:18:07",
+              "sectors": 19357,
+              "size": 45527664,
+              "crc32": "646989c6",
+              "md5": "7614fce249bfd4c6f063f96e79ad5464",
+              "sha1": "4d138aee8e6440001d3b6905065d282c0bfe6e72"
+            },
+            {
+              "number": 10,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "05:55:15",
+              "sectors": 26640,
+              "size": 62657280,
+              "crc32": "b0af0f94",
+              "md5": "33455186bfe55ff2fe2dd33d21328c28",
+              "sha1": "a935e3c251efc2fec2022256dea19d9b8b34faa8"
+            }
+          ],
+          "total": {
+            "length": "49:10:55",
+            "sectors": 221305,
+            "size": 520509360,
+            "crc32": "0f7a88e2"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-26806HP-01884   2MM1   C   7Y",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3913"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Impact Racing (Korea)",
+              "name": "Impact Racing"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "kr",
+          "language": "en",
+          "text": "The future of racing - a super-leaded, ultraviolent highway nightmare that has speedfreaks burning rubber. You live fast. You die fast.\n\nCan you survive the 12 twisting tracks of the ultimate high-velocity death-race where you shoot first and overtake later? Pick up lasers, mines, firewalls, smart bombs, concussion missiles, and more! Then put the pedal through the floor and blow the competition into oblivion!\n\nIt's kill or be roadkill!"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.200",
+      "id": "T-6010H-50",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "T-6010H-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "JVC Musical Industries Europe"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1996-07-05"
+        }
+      ],
+      "barcodes": [
+        "0 91191 00311 6"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "04:30:67",
+              "sectors": 20317,
+              "size": 47785584,
+              "crc32": "6695ae04",
+              "md5": "0e9fbd9edb239538b1787a75a16e15cb",
+              "sha1": "1fb5a0b902b8bdfb9aafa0b126c2fafb85e2ebd8"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:35:12",
+              "sectors": 11637,
+              "size": 27370224,
+              "crc32": "c9b15fc4",
+              "md5": "24bb074bc2d3ddbce3b415f2fc0ade96",
+              "sha1": "593500cf9b55e0860c046a5ba10bbe132d2272f1"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:06:14",
+              "sectors": 13964,
+              "size": 32843328,
+              "crc32": "50c571ac",
+              "md5": "de0b6c6aa35aedd25256eaf77e3ea7ef",
+              "sha1": "cd0b7230c321ea459aa044255656e122ce9cf4ec"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "06:57:56",
+              "sectors": 31331,
+              "size": 73690512,
+              "crc32": "678fc43e",
+              "md5": "f0b44e3f282ff18326f638481fd756f9",
+              "sha1": "d1248751029964aa9ce9b95c02b691d7f484e359"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "06:21:39",
+              "sectors": 28614,
+              "size": 67300128,
+              "crc32": "24f79f22",
+              "md5": "932180fc1fc6042f54c2a88b85bb3a8e",
+              "sha1": "368b46199f95b516b9cd052ceaf0e2a8f47d41dd"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "05:06:69",
+              "sectors": 23019,
+              "size": 54140688,
+              "crc32": "d62ddb75",
+              "md5": "1a4150dbfbe0b4266e619c9c53ca8992",
+              "sha1": "b71757775281193d8fc00c993ccd4d6bac986407"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "06:15:25",
+              "sectors": 28150,
+              "size": 66208800,
+              "crc32": "1488cf75",
+              "md5": "e5e10e75ebbdbe4c77dca06866482ef3",
+              "sha1": "ee5d6b42f54f239c22b22a3923854a06fc45c8e2"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:14:16",
+              "sectors": 19066,
+              "size": 44843232,
+              "crc32": "d3b21f31",
+              "md5": "eaf3de4a7b5d550078879a6c528f343c",
+              "sha1": "4a664d087576a2bf5958e5b40a831f7260a141cf"
+            },
+            {
+              "number": 9,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:18:07",
+              "sectors": 19357,
+              "size": 45527664,
+              "crc32": "59f6a8c9",
+              "md5": "b1969ff3c31c94764aa3a842576457ef",
+              "sha1": "75f505812bc66e5c57a7be3f1c52e491959202f6"
+            },
+            {
+              "number": 10,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "05:55:15",
+              "sectors": 26640,
+              "size": 62657280,
+              "crc32": "71acd444",
+              "md5": "b43f32e86b56cba40acf61ce0e9a86a9",
+              "sha1": "1dccf0d6f9627fc8f331af998dd021a44fd017f3"
+            }
+          ],
+          "total": {
+            "length": "49:21:20",
+            "sectors": 222095,
+            "size": 522367440,
+            "crc32": "8b18ea28"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-6010HP-01159   A"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Impact Racing (Europe)",
+              "name": "Impact Racing"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "Your route to survival is to destroy anything that gets in the way.\n\n- 12 challenging tracks with hairpin curves, gut wrenching jumps and high speed blasts.\n- Each car has its own unique speed, handling, skidding, braking and gameplay tactics.\n- Weapon power-ups include laser cannon double-up, heat seeking missiles, powerful land mines, awesome fire walls and the ultimate smart bomb.\n\nSo plug yourself into Impact Racing, get tooled up and dispense of your Road Rampage."
+        }
+      ]
+    },
+    {
+      "label": "Playable Demonstration Disk",
+      "content": "demo",
+      "distribution": "not_for_sale",
+      "id": "T-6010H-50",
+      "id_use": "retail",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "T-6012H-50"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1996-10-04",
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "04:30:68",
+              "sectors": 20318,
+              "size": 47787936,
+              "crc32": "9155e8d9",
+              "md5": "111fcdf46536ccbb69ec97ae5dcc4c25",
+              "sha1": "56e9bde3f84f8114f8faf4e6b74fab237ae94a73"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:35:12",
+              "sectors": 11637,
+              "size": 27370224,
+              "crc32": "8a070403",
+              "md5": "af5fa5b6041f0d86ecbafa58f8c3c4a8",
+              "sha1": "06f410382103eae3964d7a7ca9a6a87371c5ca46"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:06:14",
+              "sectors": 13964,
+              "size": 32843328,
+              "crc32": "50c571ac",
+              "md5": "de0b6c6aa35aedd25256eaf77e3ea7ef",
+              "sha1": "cd0b7230c321ea459aa044255656e122ce9cf4ec"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "06:57:56",
+              "sectors": 31331,
+              "size": 73690512,
+              "crc32": "678fc43e",
+              "md5": "f0b44e3f282ff18326f638481fd756f9",
+              "sha1": "d1248751029964aa9ce9b95c02b691d7f484e359"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "06:21:39",
+              "sectors": 28614,
+              "size": 67300128,
+              "crc32": "24f79f22",
+              "md5": "932180fc1fc6042f54c2a88b85bb3a8e",
+              "sha1": "368b46199f95b516b9cd052ceaf0e2a8f47d41dd"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "05:06:69",
+              "sectors": 23019,
+              "size": 54140688,
+              "crc32": "d62ddb75",
+              "md5": "1a4150dbfbe0b4266e619c9c53ca8992",
+              "sha1": "b71757775281193d8fc00c993ccd4d6bac986407"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "06:15:25",
+              "sectors": 28150,
+              "size": 66208800,
+              "crc32": "1488cf75",
+              "md5": "e5e10e75ebbdbe4c77dca06866482ef3",
+              "sha1": "ee5d6b42f54f239c22b22a3923854a06fc45c8e2"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:14:16",
+              "sectors": 19066,
+              "size": 44843232,
+              "crc32": "d3b21f31",
+              "md5": "eaf3de4a7b5d550078879a6c528f343c",
+              "sha1": "4a664d087576a2bf5958e5b40a831f7260a141cf"
+            },
+            {
+              "number": 9,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:18:07",
+              "sectors": 19357,
+              "size": 45527664,
+              "crc32": "59f6a8c9",
+              "md5": "b1969ff3c31c94764aa3a842576457ef",
+              "sha1": "75f505812bc66e5c57a7be3f1c52e491959202f6"
+            },
+            {
+              "number": 10,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "05:55:15",
+              "sectors": 26640,
+              "size": 62657280,
+              "crc32": "71acd444",
+              "md5": "b43f32e86b56cba40acf61ce0e9a86a9",
+              "sha1": "1dccf0d6f9627fc8f331af998dd021a44fd017f3"
+            }
+          ],
+          "total": {
+            "length": "49:21:21",
+            "sectors": 222096,
+            "size": 522369792,
+            "crc32": "88f6b26e"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "610-6445P-01152   C"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Impact Racing (Europe) (Demo)",
+              "name": "Impact Racing"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.002",
+      "id": "T-7307G",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "インパクト・レーシング"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-7307G"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Coconuts Japan Entertainment"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1997-06-06"
+        }
+      ],
+      "barcodes": [
+        "4 953507 970450"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "04:20:27",
+              "sectors": 19527,
+              "size": 45927504,
+              "crc32": "813d50f4",
+              "md5": "bd252ab0703d22e0c99c1c761519f907",
+              "sha1": "0830658450c78aa19856031133e16317e902f7a3"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:35:12",
+              "sectors": 11637,
+              "size": 27370224,
+              "crc32": "d7c5a2b0",
+              "md5": "1066b673357bf9c51ef43dc0f143b0f2",
+              "sha1": "38013abc15c61790a7599d5529c7724c9a04b9e0"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:06:14",
+              "sectors": 13964,
+              "size": 32843328,
+              "crc32": "50c571ac",
+              "md5": "de0b6c6aa35aedd25256eaf77e3ea7ef",
+              "sha1": "cd0b7230c321ea459aa044255656e122ce9cf4ec"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "06:57:56",
+              "sectors": 31331,
+              "size": 73690512,
+              "crc32": "678fc43e",
+              "md5": "f0b44e3f282ff18326f638481fd756f9",
+              "sha1": "d1248751029964aa9ce9b95c02b691d7f484e359"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "06:21:39",
+              "sectors": 28614,
+              "size": 67300128,
+              "crc32": "24f79f22",
+              "md5": "932180fc1fc6042f54c2a88b85bb3a8e",
+              "sha1": "368b46199f95b516b9cd052ceaf0e2a8f47d41dd"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "05:06:69",
+              "sectors": 23019,
+              "size": 54140688,
+              "crc32": "d62ddb75",
+              "md5": "1a4150dbfbe0b4266e619c9c53ca8992",
+              "sha1": "b71757775281193d8fc00c993ccd4d6bac986407"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "06:15:25",
+              "sectors": 28150,
+              "size": 66208800,
+              "crc32": "1488cf75",
+              "md5": "e5e10e75ebbdbe4c77dca06866482ef3",
+              "sha1": "ee5d6b42f54f239c22b22a3923854a06fc45c8e2"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:14:16",
+              "sectors": 19066,
+              "size": 44843232,
+              "crc32": "d3b21f31",
+              "md5": "eaf3de4a7b5d550078879a6c528f343c",
+              "sha1": "4a664d087576a2bf5958e5b40a831f7260a141cf"
+            },
+            {
+              "number": 9,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:18:07",
+              "sectors": 19357,
+              "size": 45527664,
+              "crc32": "59f6a8c9",
+              "md5": "b1969ff3c31c94764aa3a842576457ef",
+              "sha1": "75f505812bc66e5c57a7be3f1c52e491959202f6"
+            },
+            {
+              "number": 10,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "05:55:15",
+              "sectors": 26640,
+              "size": 62657280,
+              "crc32": "71acd444",
+              "md5": "b43f32e86b56cba40acf61ce0e9a86a9",
+              "sha1": "1dccf0d6f9627fc8f331af998dd021a44fd017f3"
+            }
+          ],
+          "total": {
+            "length": "49:10:55",
+            "sectors": 221305,
+            "size": 520509360,
+            "crc32": "cea6de50"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-7307GP-01512   A",
+              "mould_sid": "IFPI 3Q01"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Impact Racing (Japan)",
+              "name": "Impact Racing"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "このレース最後に勝ち残るのは誰だ！？\n\nレースゲームのスピード感とシューティングゲームの爽快感が同時に体感できる！視界に入るライバルマシンを手当たり次第に爆破し、素早くアイテムを取りながらタイムリミット内にゴールを目指せ！！"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Who will be the last one standing in this race!?\n\nExperience the speed of a racing game and the thrill of a shooting game at the same time! Blow up every rival machine that comes into view, quickly grab items, and aim for the goal within the time limit!!"
+        }
+      ]
+    }
+  ]
+}

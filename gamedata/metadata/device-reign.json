@@ -1,0 +1,168 @@
+{
+  "title": "Device Reign",
+  "category": "Games",
+  "developer": "Starlight Marry",
+  "genres": [
+    "Adventure",
+    "Role-Playing",
+    "Strategy"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "All"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 5
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 9.0588
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.001",
+      "id": "T-27810G",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "デバイス・レイン"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-27810G"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Media Works"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1999-02-25"
+        }
+      ],
+      "barcodes": [
+        "4 942330 612316"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "55:41:71",
+              "sectors": 250646,
+              "size": 589519392,
+              "crc32": "19ffe4a3",
+              "md5": "cad2c5fc05202d272124322f125aa7b1",
+              "sha1": "2bcf8a72ce7f900cb31c8a04fa692ca4b061b7e8"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:22:01",
+              "sectors": 1651,
+              "size": 3883152,
+              "crc32": "3887ea8d",
+              "md5": "b7c49297732ff5733094a65a3d2ddbbb",
+              "sha1": "4769b09f46dd46e154492fc698d62906a4356856"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "05:07:03",
+              "sectors": 23028,
+              "size": 54161856,
+              "crc32": "46fec1b7",
+              "md5": "b993decbf4061a59e3103e09f7b85450",
+              "sha1": "c000aedf770547247ccb857ea0bcfab32ecb5778"
+            }
+          ],
+          "total": {
+            "length": "61:11:00",
+            "sectors": 275325,
+            "size": 647564400,
+            "crc32": "f5b943e3"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-27810GP-02512-P2K   V",
+              "mastering_sid": "IFPI L237",
+              "toolstamp": "11",
+              "mould_sid": "IFPI 4011"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Device Reign (Japan)",
+              "name": "Device Reign"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "ドラマティックなストーリーと共にシミュレーションバトルが展開する！\n\n●ドラマティックなイベントが展開される、アドベンチャー画面。\n●半リアルタイムで行われる、本格的シミュレーションバトル。\n●オーパスの組み合わせにより、200種以上におよぶ戦闘効果が発生！"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Simulation battles unfold together with a dramatic story!\n\n- Adventure screens where dramatic events unfold.\n- Full-fledged simulation battles played in semi-real time.\n- Combining Opuses produces more than 200 different battle effects!"
+        }
+      ]
+    }
+  ]
+}

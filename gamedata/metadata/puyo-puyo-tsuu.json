@@ -1,0 +1,402 @@
+{
+  "title": "Puyo Puyo Tsuu",
+  "category": "Games",
+  "developer": "Bits Laboratory",
+  "genres": [
+    "Puzzle"
+  ],
+  "max_players": 2,
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 7
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.6847
+        }
+      ]
+    },
+    {
+      "source": "SSM JP",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.200",
+      "id": "T-6601G",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ぷよぷよ通"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-6601G"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Compile"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1995-10-27"
+        }
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "volume_label": "PUYO_PUYO_TSU____",
+          "pvd": {
+            "creation": "1995-09-30 00:19:09.00 -09:00",
+            "modification": "1995-09-30 00:19:09.00 -09:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "57:18:15",
+              "sectors": 257865,
+              "size": 606498480,
+              "crc32": "3f966f9d",
+              "md5": "ffc09ff9b8be1e96b8440ce7fcefea89",
+              "sha1": "7dcbc65efc9d356e8216061c2cda5a71b40e291f"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:10:00",
+              "sectors": 750,
+              "size": 1764000,
+              "crc32": "cec161e5",
+              "md5": "c30078735eebd29de85fa8ef3d5d21e9",
+              "sha1": "957a160b8db265c9a07c85ba462aa608d6f2e0fc"
+            }
+          ],
+          "total": {
+            "length": "57:28:15",
+            "sectors": 258615,
+            "size": 608262480,
+            "crc32": "2e81d401"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-6601GP-00504   1MM1   C   5X",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3922"
+            },
+            {
+              "number": 2,
+              "mastering_code": "T-6601GP-00504   4M1   C   75   9   X   87",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3905"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Puyo Puyo Tsuu (Japan) (1M, 4M)",
+              "name": "Puyo Puyo Tsuu"
+            }
+          ]
+        },
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1995-09-30 00:19:09.00 -09:00",
+            "modification": "1995-09-30 00:19:09.00 -09:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "57:18:15",
+              "sectors": 257865,
+              "size": 606498480,
+              "crc32": "3f966f9d",
+              "md5": "ffc09ff9b8be1e96b8440ce7fcefea89",
+              "sha1": "7dcbc65efc9d356e8216061c2cda5a71b40e291f"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:10:00",
+              "sectors": 750,
+              "size": 1764000,
+              "crc32": "e968e794",
+              "md5": "58a7d1a759f9f8b6bf26195efe2a9441",
+              "sha1": "4314f1500bfb5610aee15f70db9e6f950b7258d9"
+            }
+          ],
+          "total": {
+            "length": "57:28:15",
+            "sectors": 258615,
+            "size": 608262480,
+            "crc32": "09285270"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-6601GP-00504   3M2   C   5X",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3907"
+            },
+            {
+              "number": 2,
+              "mastering_code": "T-6601GP-00504   3MB1   C   5X",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3905"
+            },
+            {
+              "number": 3,
+              "mastering_code": "T-6601GP-00504   3MB3   C   71   5",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3902"
+            },
+            {
+              "number": 4,
+              "mastering_code": "T-6601GP-00504   3MM1   C   5X",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3905"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Puyo Puyo Tsuu (Japan) (3M)",
+              "name": "Puyo Puyo Tsuu"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "輪をかけて通\n\n輪をかけてヴァージョン・アップ!漫才デモ・初心者モードが新登場!\n\n輪をかけて響く熱唱!!田中勝己の熱いメッセージ「ずっと/そばに/いるよ」他1曲を収録!\n\n輪をかけて興奮のライブ!!第1回マスターズ大会のライブ・シーンを再現!"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Tsu, taken up a notch\n\nUpgraded even further! Manzai comedy demos and a beginner mode make their debut!\n\nEven more stirring vocals!! Includes Katsumi Tanaka's heartfelt message \"Zutto/Soba ni/Iru yo\" plus one more song!\n\nEven more exciting live action!! Recreates the live scenes from the 1st Masters Tournament!\n\nPairs of colored Puyo fall into your well. Link four or more of the same color to pop them, and set off chain reactions to drop garbage Puyo on your rival, or use your own chains to cancel the garbage headed your way. In the main game Arle climbs the Dark Prince's tower, beating a challenger on each floor, and two players can go head-to-head.\n\nThe beginner mode, Renshuu mode, pits Arle against four new opponents, while Tsuu mode has her take on every character in turn. All of the characters are voiced.\n\n- 1 or 2 players\n- New opponents Incubus, Scylla, Lycanthrope and Cockatrice"
+        }
+      ]
+    },
+    {
+      "label": "Satakore",
+      "content": "final",
+      "distribution": "rerelease",
+      "revision": "1.200",
+      "id": "T-6601G",
+      "regions": [
+        "jp"
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-6604G"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1997-06-20"
+        }
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "volume_label": "PUYO_PUYO_TSU____",
+          "pvd": {
+            "creation": "1995-09-30 00:19:09.00 -09:00",
+            "modification": "1995-09-30 00:19:09.00 -09:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "57:18:15",
+              "sectors": 257865,
+              "size": 606498480,
+              "crc32": "3f966f9d",
+              "md5": "ffc09ff9b8be1e96b8440ce7fcefea89",
+              "sha1": "7dcbc65efc9d356e8216061c2cda5a71b40e291f"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:10:00",
+              "sectors": 750,
+              "size": 1764000,
+              "crc32": "cec161e5",
+              "md5": "c30078735eebd29de85fa8ef3d5d21e9",
+              "sha1": "957a160b8db265c9a07c85ba462aa608d6f2e0fc"
+            }
+          ],
+          "total": {
+            "length": "57:28:15",
+            "sectors": 258615,
+            "size": 608262480,
+            "crc32": "2e81d401"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-6601GP-00504   1MM1   C   5X",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3922"
+            },
+            {
+              "number": 2,
+              "mastering_code": "T-6601GP-00504   4M1   C   75   9   X   87",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3905"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Puyo Puyo Tsuu (Japan) (1M, 4M)",
+              "name": "Puyo Puyo Tsuu"
+            }
+          ]
+        },
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1995-09-30 00:19:09.00 -09:00",
+            "modification": "1995-09-30 00:19:09.00 -09:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "57:18:15",
+              "sectors": 257865,
+              "size": 606498480,
+              "crc32": "3f966f9d",
+              "md5": "ffc09ff9b8be1e96b8440ce7fcefea89",
+              "sha1": "7dcbc65efc9d356e8216061c2cda5a71b40e291f"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:10:00",
+              "sectors": 750,
+              "size": 1764000,
+              "crc32": "e968e794",
+              "md5": "58a7d1a759f9f8b6bf26195efe2a9441",
+              "sha1": "4314f1500bfb5610aee15f70db9e6f950b7258d9"
+            }
+          ],
+          "total": {
+            "length": "57:28:15",
+            "sectors": 258615,
+            "size": 608262480,
+            "crc32": "09285270"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-6601GP-00504   3M2   C   5X",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3907"
+            },
+            {
+              "number": 2,
+              "mastering_code": "T-6601GP-00504   3MB1   C   5X",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3905"
+            },
+            {
+              "number": 3,
+              "mastering_code": "T-6601GP-00504   3MB3   C   71   5",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3902"
+            },
+            {
+              "number": 4,
+              "mastering_code": "T-6601GP-00504   3MM1   C   5X",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3905"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Puyo Puyo Tsuu (Japan) (3M)",
+              "name": "Puyo Puyo Tsuu"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "unassigned_barcodes": [
+    "4 988161 700921"
+  ]
+}

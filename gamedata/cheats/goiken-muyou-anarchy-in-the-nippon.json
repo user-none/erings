@@ -1,0 +1,39 @@
+{
+  "master_codes": [
+    {
+      "ids": [
+        "T-28902G"
+      ],
+      "code": "F6000914 C305\nB6002800 0000"
+    }
+  ],
+  "sets": [
+    {
+      "ids": [
+        "T-28902G"
+      ],
+      "action_replay": [
+        {
+          "name": "Unlimited Time",
+          "code": "160456FB 06DD"
+        },
+        {
+          "name": "(Player 1) Unlimited Energy",
+          "code": "160423CC 00C8"
+        },
+        {
+          "name": "(Player 2) Unlimited Energy",
+          "code": "16042A8C 00C8"
+        },
+        {
+          "name": "(Player 1) No Energy",
+          "code": "160423CC 0000"
+        },
+        {
+          "name": "(Player 2) No Energy",
+          "code": "16042A8C 0000"
+        }
+      ]
+    }
+  ]
+}

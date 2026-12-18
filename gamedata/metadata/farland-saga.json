@@ -1,0 +1,169 @@
+{
+  "title": "Farland Saga",
+  "category": "Games",
+  "developer": "Technical Group Laboratory",
+  "genres": [
+    "Role-Playing",
+    "Strategy"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "All"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 4
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.7209
+        }
+      ]
+    },
+    {
+      "source": "SSM JP",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 7
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.060",
+      "id": "T-32507G",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ファーランドサーガ"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-32507G"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Technical Group Laboratory"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1998-01-29"
+        }
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "28:27:50",
+              "sectors": 128075,
+              "size": 301232400,
+              "crc32": "89195b94",
+              "md5": "946b18cd25ca78468dedf577ff92b88c",
+              "sha1": "907fe0fca3d0a8ff58813b2ffb88309b5e903bf9"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:22:00",
+              "sectors": 1650,
+              "size": 3880800,
+              "crc32": "9f0c72a9",
+              "md5": "a0504ac125aabae3312a9f61d0becd00",
+              "sha1": "eb8a96c9bd1358cc8606e099bad61762df07790a"
+            }
+          ],
+          "total": {
+            "length": "28:49:50",
+            "sectors": 129725,
+            "size": 305113200,
+            "crc32": "14c6dbf4"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-32507GP-02063-P1K   V",
+              "mastering_sid": "IFPI L237",
+              "toolstamp": "12",
+              "mould_sid": "IFPI 4011"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Farland Saga (Japan)",
+              "name": "Farland Saga"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "共存か。支配か。\n\n人のあやまちが破壊を生むのか。部族の悲しみが戦いを巻き起こすのか。そして、戦いの果て少年は何を見るのか。戦略性に溢れた3Dフィールドと美しいグラフィックが魅力のシミュレーションRPG、ここに登場。"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Coexistence, or domination?\n\nDo human mistakes give birth to destruction? Does the sorrow of the tribes stir up war? And what will the boy see at the end of the fighting? A simulation RPG featuring 3D fields full of strategy and beautiful graphics arrives here."
+        }
+      ]
+    }
+  ]
+}

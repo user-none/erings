@@ -1,0 +1,627 @@
+{
+  "title": "Hyper 3-D Pinball",
+  "category": "Games",
+  "developer": "NMS Software",
+  "genres": [
+    "Pinball"
+  ],
+  "max_players": 4,
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "K-A"
+    },
+    {
+      "system": "ELSPA",
+      "rating": "3+"
+    },
+    {
+      "system": "Sega",
+      "rating": "All"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 2.5
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Control",
+          "score": 3.5
+        },
+        {
+          "category": "FunFactor",
+          "score": 3
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 8.5
+        },
+        {
+          "score": 8.5
+        },
+        {
+          "score": 8
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.75
+        }
+      ]
+    },
+    {
+      "source": "SSM UK",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 89
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 77
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 84
+        }
+      ]
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 5
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.3333
+        }
+      ]
+    },
+    {
+      "source": "SSM JP",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 8
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "T-7015H",
+      "regions": [
+        "eu"
+      ],
+      "titles": [
+        {
+          "region": "eu",
+          "language": "en",
+          "title": "Tilt!"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "T-7015H-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Virgin Interactive Entertainment"
+        }
+      ],
+      "languages": [
+        "en",
+        "fr",
+        "de"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1996-09-06"
+        }
+      ],
+      "barcodes": [
+        "5 028587 080098"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1996-08-07 14:54:50.00 +05:00",
+            "modification": "1996-08-07 14:54:50.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "07:12:69",
+              "sectors": 32469,
+              "size": 76367088,
+              "crc32": "699d5615",
+              "md5": "f0261958b7dbf90d92edc1f5d2b5b66e",
+              "sha1": "cf699613f28f14c24ce112b0a2a00c8c59dd36e9"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:17:60",
+              "sectors": 10335,
+              "size": 24307920,
+              "crc32": "845c3b9d",
+              "md5": "06c8b1dbcc5b41f4b4189b40f217137d",
+              "sha1": "9757a0073d4e073c164be601d0fed753ba770fc2"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:07:53",
+              "sectors": 9578,
+              "size": 22527456,
+              "crc32": "3676a38b",
+              "md5": "31c6e82f005882e7d053c642853cdb40",
+              "sha1": "e6fd187bf6e801325734477d4806f44d9a5e2976"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:43:64",
+              "sectors": 12289,
+              "size": 28903728,
+              "crc32": "2a7d97d3",
+              "md5": "65a4dc8cadeee72ed77169d1f93b7971",
+              "sha1": "2ecbc739d0b4e326517b8d6598c028d052996f83"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:04:41",
+              "sectors": 9341,
+              "size": 21970032,
+              "crc32": "f0282cd6",
+              "md5": "56b8b1bbaa7d7e1065c7ca60693c5da5",
+              "sha1": "5d7a1ca64f045de96da7531f1ab935318e90e79c"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:15:70",
+              "sectors": 10195,
+              "size": 23978640,
+              "crc32": "187dbe97",
+              "md5": "688ac2cd023db93a2d84c2f46475d091",
+              "sha1": "b785513641896092600d1cccf6586ad8197d50b0"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:12:04",
+              "sectors": 9904,
+              "size": 23294208,
+              "crc32": "fda340e5",
+              "md5": "f4c761209d98b73913c4a6444b29c50a",
+              "sha1": "ae3dbc37323dd0795cb2acd2635ea8e9155309eb"
+            }
+          ],
+          "total": {
+            "length": "20:54:61",
+            "sectors": 94111,
+            "size": 221349072,
+            "crc32": "bdc978b0"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-7015HP-01049   A"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Tilt! (Europe) (En,Fr,De)",
+              "name": "Tilt!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "T-7015H",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-7015H"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Virgin Interactive Entertainment"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1996-11-20"
+        }
+      ],
+      "barcodes": [
+        "0 52145 89002 2"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1996-09-13 14:27:38.00 +05:00",
+            "modification": "1996-09-13 14:27:38.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "07:00:43",
+              "sectors": 31543,
+              "size": 74189136,
+              "crc32": "37eae1e2",
+              "md5": "d965722f2d61a43d37bc22f678c3813f",
+              "sha1": "f3772b3191cc7efdb868dd868a771931dc8ff18a"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:17:58",
+              "sectors": 10333,
+              "size": 24303216,
+              "crc32": "619261fb",
+              "md5": "7f2c7b3235a7da35bda3f7b6f1342381",
+              "sha1": "cc93264946acf527aff07ddeac6afdc6516da013"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:02",
+              "length": "02:07:55",
+              "sectors": 9580,
+              "size": 22532160,
+              "crc32": "1a14befd",
+              "md5": "c2476188148d850e59b529a30402e961",
+              "sha1": "4593987be0977ed77de98c1f3f139fe2a91e1d0c"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:43:62",
+              "sectors": 12287,
+              "size": 28899024,
+              "crc32": "1d5bf3d7",
+              "md5": "963037a41a9db2e7b23ef8471010181a",
+              "sha1": "b87d63bd619932a864312a4a4521d64ea32f602a"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:02",
+              "length": "02:04:43",
+              "sectors": 9343,
+              "size": 21974736,
+              "crc32": "c08739eb",
+              "md5": "fc909bcb30d1ae42d945b04d6b2d833d",
+              "sha1": "5a5cec51827d54d8c533daf0a54e4e27a167f2c0"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:15:70",
+              "sectors": 10195,
+              "size": 23978640,
+              "crc32": "4d65166a",
+              "md5": "ab8947b375de6dbb1ffbd41661b7e230",
+              "sha1": "bc517c9ddb4c9dbe05aa6d6b50e9c61893e8a534"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:12:05",
+              "sectors": 9905,
+              "size": 23296560,
+              "crc32": "0baf7ee3",
+              "md5": "22b8f38f0d32e46f26cba91e3f936749",
+              "sha1": "0a6d617b5f5426d233eab4a35f4a3a7ef185280e"
+            }
+          ],
+          "total": {
+            "length": "20:42:36",
+            "sectors": 93186,
+            "size": 219173472,
+            "crc32": "29e54ad1"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "SATURNT7015H P1H",
+              "mastering_sid": "IFPI L238",
+              "toolstamp": "22",
+              "mould_sid": "IFPI4111"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Hyper 3-D Pinball (USA)",
+              "name": "Hyper 3-D Pinball"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "This is 3-D Pinball, baby.\n\nIt's a whole new world and a whole new way of looking at it.\n\nMake like a giant from a cozy top-down view or get microscopic in a 3-D earthquaking trip that sucks you in one end and shoots you out the other. Right down into a rocketing, head-rattlin' shotgun ride of pure screaming speed. Better learn the flipper mambo fast or it's game over.\n\nThese balls and bumpers have got arcade smarts and they're not letting anything slide by without a fight. Hold on tight. This sensory freak-out's jumping with creepy graveyards, dark fantasylands and rat-tat-tat gangsters in not four, not five, but six completely different table-shaking, electro-bumping, ramp-raging worlds.\n\nDon't forget to pack your fingers. You're gonna need 'em.\n\nIncludes six finger-blistering tables featuring:\n- Hyper-realistic controls and kinetic ball movement based on actual pinball machine physics - with three-angle bumping for the utmost realism\n- The only CD-ROM pinball arcade simulation with a full-blown, completely 3-D environment - all rendered on Silicon Graphics systems for eye-popping, mind-blowing action\n- Nail home jackpots, sling shots, skill shots, roll-overs and kickbacks as you navigate each table's sweet spots, traps and tricks to a rockin' sensurround soundtrack for a full-on arcade voyage\n- Top-down or three-quarter view gives you action your way\n- Whiz through jet bumpers, multiple ramps, ramp targets, double return lanes, super spinners, combination bonuses, multiple multi-ball options, hidden areas, dot matrix screens, video modes and much more"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "T-7007G",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ハイパー３Ｄピンボール"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "title": "Hyper 3D Pinball"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-7007G"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Virgin Interactive Entertainment"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1997-01-17"
+        }
+      ],
+      "barcodes": [
+        "4 940062 800063"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1996-11-25 13:16:07.00 +05:00",
+            "modification": "1996-11-25 13:16:07.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "07:00:64",
+              "sectors": 31564,
+              "size": 74238528,
+              "crc32": "c850ed62",
+              "md5": "a2980fe20b748a1a0d33b5a5958a8ecb",
+              "sha1": "a68557cf43eea4ac5e398ebaeb2ec4c79fbc592b"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:17:60",
+              "sectors": 10335,
+              "size": 24307920,
+              "crc32": "bcf3459c",
+              "md5": "65c808400ac46bc00c75b90e5ae27bdd",
+              "sha1": "538288702203cddf34adfec6ce9c2d59a33cc61e"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:07:53",
+              "sectors": 9578,
+              "size": 22527456,
+              "crc32": "7d422caa",
+              "md5": "bfebbbd1c8adb2af2222ddccefd9abf3",
+              "sha1": "b063568be90a01ac6a9c1e9e24fe8231d3c1643f"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:43:64",
+              "sectors": 12289,
+              "size": 28903728,
+              "crc32": "2a7d97d3",
+              "md5": "65a4dc8cadeee72ed77169d1f93b7971",
+              "sha1": "2ecbc739d0b4e326517b8d6598c028d052996f83"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:04:41",
+              "sectors": 9341,
+              "size": 21970032,
+              "crc32": "f0282cd6",
+              "md5": "56b8b1bbaa7d7e1065c7ca60693c5da5",
+              "sha1": "5d7a1ca64f045de96da7531f1ab935318e90e79c"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:15:70",
+              "sectors": 10195,
+              "size": 23978640,
+              "crc32": "187dbe97",
+              "md5": "688ac2cd023db93a2d84c2f46475d091",
+              "sha1": "b785513641896092600d1cccf6586ad8197d50b0"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:12:04",
+              "sectors": 9904,
+              "size": 23294208,
+              "crc32": "fda340e5",
+              "md5": "f4c761209d98b73913c4a6444b29c50a",
+              "sha1": "ae3dbc37323dd0795cb2acd2635ea8e9155309eb"
+            }
+          ],
+          "total": {
+            "length": "20:42:56",
+            "sectors": 93206,
+            "size": 219220512,
+            "crc32": "b6c65b24"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-7007GP-01295   A",
+              "mould_sid": "IFPI 3Q0C"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Hyper 3D Pinball (Japan)",
+              "name": "Hyper 3D Pinball"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "・本物も顔負けの超本格派3Dピンボールゲーム!\n・個性あふれる6台のテーブルに挑戦できる!\n・ナッジなどのテクニックを駆使してハイスコアを狙え!\n・本物そっくりの迫力のCGムービーが楽しめる!"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "- A truly authentic 3D pinball game that puts the real thing to shame!\n- Take on 6 tables, each full of personality!\n- Go for a high score using techniques like nudging!\n- Enjoy powerful CG movies just like the real thing!"
+        }
+      ]
+    }
+  ]
+}

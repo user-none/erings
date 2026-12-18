@@ -1,0 +1,779 @@
+{
+  "title": "NHL 97",
+  "category": "Games",
+  "developer": "Visual Concepts Entertainment",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 8,
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "K-A"
+    },
+    {
+      "system": "ELSPA",
+      "rating": "3+"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Control",
+          "score": 4
+        },
+        {
+          "category": "FunFactor",
+          "score": 4.5
+        }
+      ]
+    },
+    {
+      "source": "SSM UK",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 84
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 87
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 86
+        }
+      ]
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.4666
+        }
+      ]
+    },
+    {
+      "source": "SSM JP",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 7
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "T-5016H",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "T-5016H-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Electronic Arts"
+        },
+        {
+          "region": "de",
+          "name": "Electronic Arts"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1996-12-06"
+        }
+      ],
+      "barcodes": [
+        "5 030935 010602"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "37:28:69",
+              "sectors": 168669,
+              "size": 396709488,
+              "crc32": "d816172e",
+              "md5": "853064e12e77681fec17a66d77cc3eb6",
+              "sha1": "a2eeeaf1fb3e9048d5b420a6b562cbeff3800a70"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:42:34",
+              "sectors": 12184,
+              "size": 28656768,
+              "crc32": "aa6c8045",
+              "md5": "389f1d5d9b1d6d2da9b9563904c02f34",
+              "sha1": "07693c22368d165bb21664180903d4ccfce4777b"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:02",
+              "length": "02:34:43",
+              "sectors": 11593,
+              "size": 27266736,
+              "crc32": "b2fb2980",
+              "md5": "9e582b6d73f831d4d3ec84b200aeab2b",
+              "sha1": "f2cd57d2725e537795e506aad64d622445a2962d"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:02",
+              "length": "02:21:05",
+              "sectors": 10580,
+              "size": 24884160,
+              "crc32": "d1d89eef",
+              "md5": "ccb66f2f1a125ed14a64dfcb5e052ed0",
+              "sha1": "cb00d22691b215b652e8f23199092d501ce67167"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:13:73",
+              "sectors": 14548,
+              "size": 34216896,
+              "crc32": "23270e3d",
+              "md5": "b642f296da2bb218be39aa56cda52db7",
+              "sha1": "544656bd08065498f6a69c57cc210bb61e4ff4e3"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:19:12",
+              "sectors": 1437,
+              "size": 3379824,
+              "crc32": "9b2646ba",
+              "md5": "83e681d8e35827ba107c975607eaed75",
+              "sha1": "c64455c1196ef793b87c17b26116d314aa45a2ee"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:02:02",
+              "length": "00:21:35",
+              "sectors": 1610,
+              "size": 3786720,
+              "crc32": "8b718a78",
+              "md5": "a4bf0a20b57be535aab30bdc98023884",
+              "sha1": "b607489229a4e86761c3d794c9219974b9e6a199"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:02:02",
+              "length": "01:55:66",
+              "sectors": 8691,
+              "size": 20441232,
+              "crc32": "0c804104",
+              "md5": "6b302fc5462010006ed0c79d837978c6",
+              "sha1": "ba837b61f13456a4661c633c825db33569b09132"
+            }
+          ],
+          "total": {
+            "length": "50:57:37",
+            "sectors": 229312,
+            "size": 539341824,
+            "crc32": "b8414c29"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T5016H50 P1H",
+              "mastering_sid": "IFPI L238",
+              "toolstamp": "12"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "NHL 97 (Europe)",
+              "name": "NHL 97"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "T-5016H",
+      "regions": [
+        "de"
+      ],
+      "product_numbers": [
+        {
+          "region": "de",
+          "number": "T-5016H-18"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Electronic Arts"
+        },
+        {
+          "region": "de",
+          "name": "Electronic Arts"
+        }
+      ],
+      "languages": [
+        "de"
+      ],
+      "release_dates": [
+        {
+          "region": "de",
+          "date": "1996"
+        }
+      ],
+      "barcodes": [
+        "5 030932 010605"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1996-12-12 14:03:34.00 +05:00",
+            "modification": "1996-12-12 14:03:34.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "37:29:17",
+              "sectors": 168692,
+              "size": 396763584,
+              "crc32": "34b7fb79",
+              "md5": "b17535f8b29a8c8fbdc27a6037379ccf",
+              "sha1": "6527984dc97e9b49f14e5707e215858b903a17d1"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:42:34",
+              "sectors": 12184,
+              "size": 28656768,
+              "crc32": "f11bf80b",
+              "md5": "d033befdd0cef6638296943f8f3f308c",
+              "sha1": "2023b0d93f547eb4c467791b936a74fafeb1f839"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:02",
+              "length": "02:34:45",
+              "sectors": 11595,
+              "size": 27271440,
+              "crc32": "0380c1fc",
+              "md5": "af534777338496f6c216445539bd6085",
+              "sha1": "163a60b89b00465216edcabfe58c7bfe7363b3f9"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:21:03",
+              "sectors": 10578,
+              "size": 24879456,
+              "crc32": "b13b1a3c",
+              "md5": "289ebd49c5bf5f9f0b45a280b2653fef",
+              "sha1": "79625cb58f26b177a8abd4afc982b70cee5f4059"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:13:73",
+              "sectors": 14548,
+              "size": 34216896,
+              "crc32": "5be3ec16",
+              "md5": "2b8cef2b200973befc20167df4ce3ca1",
+              "sha1": "f419f9d0c16ac4ad5138c2270e02ebbe7482a95c"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:19:14",
+              "sectors": 1439,
+              "size": 3384528,
+              "crc32": "2e155a09",
+              "md5": "7bfbae7eac9e5a75797c5a1c022909f1",
+              "sha1": "537428dafb18875ddde0c70f51ff8b8d88a73df4"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:21:35",
+              "sectors": 1610,
+              "size": 3786720,
+              "crc32": "4b5c92fa",
+              "md5": "15944728abf454c87397bdabc15cd970",
+              "sha1": "d464073ce215fcea637a88b1ea19e81471b07d86"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:55:64",
+              "sectors": 8689,
+              "size": 20436528,
+              "crc32": "358c3c87",
+              "md5": "21c3c3de43ead8cf7873cf3e45286a0e",
+              "sha1": "2bb6c8d698ce64022e1804e346808fd656ce8275"
+            }
+          ],
+          "total": {
+            "length": "50:57:60",
+            "sectors": 229335,
+            "size": 539395920,
+            "crc32": "4d341573"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T5016H18 P1H",
+              "mastering_sid": "IFPI L238",
+              "toolstamp": "13",
+              "mould_sid": "IFPI 4111"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "NHL 97 (Germany)",
+              "name": "NHL 97"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "T-5016H",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-5016H"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Electronic Arts"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1996-12-04"
+        }
+      ],
+      "barcodes": [
+        "0 14633 07666 0"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1996-10-18 21:55:32.00 +05:00",
+            "modification": "1996-10-18 21:55:32.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "37:28:68",
+              "sectors": 168668,
+              "size": 396707136,
+              "crc32": "e1d773ed",
+              "md5": "d81522d9c25c183395e52bf36bca1c54",
+              "sha1": "b3cba348da79061fd88ada5fe7aaf443d27ab883"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:42:36",
+              "sectors": 12186,
+              "size": 28661472,
+              "crc32": "3462cdb6",
+              "md5": "32ecd2ae9b6dd9430effcaa90fdf2606",
+              "sha1": "fdc6057ea9dc592ab5a9f0592ac3038228d05ad2"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:34:43",
+              "sectors": 11593,
+              "size": 27266736,
+              "crc32": "bcf1d96e",
+              "md5": "91cf2f064fa3f843a95604ef3e14416b",
+              "sha1": "b872a353ff1795dd2573e90da3b669b9d4643ec3"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:21:01",
+              "sectors": 10576,
+              "size": 24874752,
+              "crc32": "1b1aa05e",
+              "md5": "511d8bb5673f75815cbfba4455d6c471",
+              "sha1": "12b5d5057668e86aaf51ef602b8d830e5f45e952"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:02",
+              "length": "03:13:73",
+              "sectors": 14548,
+              "size": 34216896,
+              "crc32": "c119eba3",
+              "md5": "7ac56d2c5e573be67ad0a39fb2db6918",
+              "sha1": "22b5b4b6b7607e30a04c517771e4c52bc6d9f8d7"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:02",
+              "length": "00:19:16",
+              "sectors": 1441,
+              "size": 3389232,
+              "crc32": "50615e18",
+              "md5": "3e84c361c7aaa09d738eaba03da3dfcc",
+              "sha1": "7fd4994f83f4e18ded9abb15b07fedc73d0fc415"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:21:35",
+              "sectors": 1610,
+              "size": 3786720,
+              "crc32": "8ea9e86f",
+              "md5": "a849ee76e5be2b7e9b5324587e157a7b",
+              "sha1": "c048ad09f3e3b665a0d43f29f4d594a6dbbb4655"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:55:64",
+              "sectors": 8689,
+              "size": 20436528,
+              "crc32": "fc56aecc",
+              "md5": "78ec856e1664cee1ba6a3c21e19ab249",
+              "sha1": "f600be11b83a801a972a1ea7728ee64d5dbaaf43"
+            }
+          ],
+          "total": {
+            "length": "50:57:36",
+            "sectors": 229311,
+            "size": 539339472,
+            "crc32": "f546f3b7"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "SATURNT5016H P3H",
+              "mastering_sid": "IFPI L238",
+              "toolstamp": "12",
+              "mould_sid": "IFPI4111"
+            },
+            {
+              "number": 2,
+              "mastering_code": "SATURNT5016H P4H",
+              "mastering_sid": "IFPI L238",
+              "toolstamp": "12",
+              "mould_sid": "IFPI 4111"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "NHL 97 (USA)",
+              "name": "NHL 97"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "If It's in the Game, It's in the Game\n\nFeatures\n\nNHL Hockey\n- More than 650 players\n- All 26 teams\n- East and West All-Star teams\n- Player names and numbers on jerseys\n- Create and trade players\n- Updated trades, ratings, rosters\n\nLegendary Gameplay\n- 17 signature moves from the NHL's best - Modano's deke, Gilmour's drop pass, Roenick's backhand spin\n- 9 camera angles to play in\n- Season and playoff modes\n- Track stats - compile team and player stats\n- 3-D polygon players - motion captured from an NHL player"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "T-10620G",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ＮＨＬ ９７"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-10620G"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Electronic Arts Victor"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1997-07-11"
+        }
+      ],
+      "barcodes": [
+        "4 938833 004413"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "37:28:58",
+              "sectors": 168658,
+              "size": 396683616,
+              "crc32": "06bb5593",
+              "md5": "d7a5090bee0dc05b6bc29c7ab9855c4e",
+              "sha1": "c9d9059018076ebebe005184a93c5eb4b6d0fc76"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:42:37",
+              "sectors": 12187,
+              "size": 28663824,
+              "crc32": "414407e5",
+              "md5": "ee67cbf291deab834390d363a9cc1b7d",
+              "sha1": "6955e15507bc940ab4ba5c0f702d20a68ba304be"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "02:34:43",
+              "sectors": 11593,
+              "size": 27266736,
+              "crc32": "c9a0d545",
+              "md5": "306153d953b04cb140d98c51ed316def",
+              "sha1": "7690bc621d95acc5324b19a4029643f021951bda"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "02:21:03",
+              "sectors": 10578,
+              "size": 24879456,
+              "crc32": "88b1a2f5",
+              "md5": "f76bfc1fa7fd6b81658f3be87268f4ed",
+              "sha1": "7902186d5f08277027ce5bcf19663bce0591f1e1"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "03:13:73",
+              "sectors": 14548,
+              "size": 34216896,
+              "crc32": "fad6ee32",
+              "md5": "8ec3d27b32cab5edd8f0ddbc40e5c226",
+              "sha1": "6f52c65d3e05bd933108cf20939acec38c99f41e"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:19:14",
+              "sectors": 1439,
+              "size": 3384528,
+              "crc32": "d28ee7ed",
+              "md5": "615e84f8d1560fb651d4a78c8e876650",
+              "sha1": "81405170bcb0b96beff66008fffccfb623ffa36c"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:21:35",
+              "sectors": 1610,
+              "size": 3786720,
+              "crc32": "d4fe4bd7",
+              "md5": "304d0c9a60294458b62c2b7f24f32604",
+              "sha1": "ecd62291b158c7e440eebc46f832a251115f9900"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "01:55:62",
+              "sectors": 8687,
+              "size": 20431824,
+              "crc32": "e4d35d77",
+              "md5": "62a049b31e5918ac8a59b656cddfdaa5",
+              "sha1": "af62414202b7414f0ca1b0174be7c31b623f1fec"
+            }
+          ],
+          "total": {
+            "length": "50:57:25",
+            "sectors": 229300,
+            "size": 539313600,
+            "crc32": "532fcfab"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-10620G-P1K   V",
+              "mastering_sid": "IFPI L237",
+              "toolstamp": "11",
+              "mould_sid": "IFPI 4011"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "NHL 97 (Japan)",
+              "name": "NHL 97"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "NEW FEATURES\n◆総勢650名以上の選手が、すべて実名で登場。所属チームもそのままに再現されています。\n◆最新のオールスターチームももちろん登場。画面に登場する選手のユニフォームには背番号や選手名まで描かれています。\n◆ポリゴングラフィックで描かれた選手の動作は、プロと同じアクションが簡単な操作でリアルに再現できるようになっています。試合中に起こる乱闘も操作可能です。\n◆実際と同じスケジュールで転戦するシーズンモードを搭載。\n◆マルチターミナル6を使えば、同時に8人までのプレイが可能です。"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "New Features\n- Over 650 players in all appear under their real names, with their teams recreated exactly as they are.\n- The latest All-Star teams are of course included. The uniforms of the players on screen even show their numbers and names.\n- Player movements drawn with polygon graphics let you realistically recreate the same actions as the pros with simple controls. You can even control the fights that break out during a game.\n- Includes a Season Mode where you battle through the same schedule as the real thing.\n- With the Multi Terminal 6, up to 8 players can play at once."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,270 @@
+{
+  "title": "Haunted Casino",
+  "category": "Games",
+  "developer": "Societa Daikanyama",
+  "genres": [
+    "Adventure",
+    "Casino"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "X"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 4
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6.423
+        }
+      ]
+    },
+    {
+      "source": "SSM JP",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 4
+        },
+        {
+          "score": 6
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.003",
+      "id": "T-21902G V",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ホーンテッド・カジノ"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-21902G"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Societa Daikanyama"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1996-09-27"
+        }
+      ],
+      "barcodes": [
+        "4 947431 969130"
+      ],
+      "disc_count": 3,
+      "media": [
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "62:38:65",
+              "sectors": 281915,
+              "size": 663064080,
+              "crc32": "a2ae4068",
+              "md5": "0c993dd231673ec66fcfbbac612c53d7",
+              "sha1": "51204a361a53248a52cb69ae6baa44768e03785a"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:10:00",
+              "sectors": 750,
+              "size": 1764000,
+              "crc32": "82437320",
+              "md5": "e03343a8c9f1853d8af2f154b67e2dac",
+              "sha1": "8fd42dae3a71212cb64eb8eb2c7c4c8b037ebfbe"
+            }
+          ],
+          "total": {
+            "length": "62:48:65",
+            "sectors": 282665,
+            "size": 664828080,
+            "crc32": "ec563bf6"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-21902GP-01058-P1C   V",
+              "mastering_sid": "IFPI L231",
+              "toolstamp": "11",
+              "mould_sid": "IFPI 4011"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Haunted Casino (Japan) (Disc A)",
+              "name": "Haunted Casino (Disc A)"
+            }
+          ]
+        },
+        {
+          "disc_number": 2,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "58:16:48",
+              "sectors": 262248,
+              "size": 616807296,
+              "crc32": "2b952d0c",
+              "md5": "4724a306ec460dd079814de159630595",
+              "sha1": "67095813b11450299410972ec78511786ebb19b8"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:10:00",
+              "sectors": 750,
+              "size": 1764000,
+              "crc32": "82437320",
+              "md5": "e03343a8c9f1853d8af2f154b67e2dac",
+              "sha1": "8fd42dae3a71212cb64eb8eb2c7c4c8b037ebfbe"
+            }
+          ],
+          "total": {
+            "length": "58:26:48",
+            "sectors": 262998,
+            "size": 618571296,
+            "crc32": "f8a48d87"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-21902GP-01059-P1K   V",
+              "mastering_sid": "IFPI L237",
+              "toolstamp": "12",
+              "mould_sid": "IFPI 4011"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Haunted Casino (Japan) (Disc B)",
+              "name": "Haunted Casino (Disc B)"
+            }
+          ]
+        },
+        {
+          "disc_number": 3,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "60:35:60",
+              "sectors": 272685,
+              "size": 641355120,
+              "crc32": "d4be20d1",
+              "md5": "8639cbd61d0e6e6adf88f0a5c65d6287",
+              "sha1": "c48cd1c1682551f15def9805d2499bd91b13e236"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:10:00",
+              "sectors": 750,
+              "size": 1764000,
+              "crc32": "82437320",
+              "md5": "e03343a8c9f1853d8af2f154b67e2dac",
+              "sha1": "8fd42dae3a71212cb64eb8eb2c7c4c8b037ebfbe"
+            }
+          ],
+          "total": {
+            "length": "60:45:60",
+            "sectors": 273435,
+            "size": 643119120,
+            "crc32": "bf4e0942"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-21902GP-01060-P1K   V",
+              "mastering_sid": "IFPI L237",
+              "toolstamp": "12",
+              "mould_sid": "IFPI 4011"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Haunted Casino (Japan) (Disc C)",
+              "name": "Haunted Casino (Disc C)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "最後の18禁ソフト。最後のエロス。ここでは、これ以上お見せできません。"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "The last 18+ software. The last of eros. Here, we can't show you any more than this.\n\nHaunted Casino is an adult card and table game set in a mansion run by witches who prey on men. You walk the halls through full-motion video, guided by the bat-like servant Babel, while suits of armor seem to watch your every step and the remains of those who lost their souls lie in coffins.\n\nYour stake is your own soul, paid out as soul coins. Sit down with the demonic dealers - mermaid, harpy, cat and dragon among them - at blackjack, poker, roulette and Hell or Heaven. Every time a dealer loses she sheds another piece of clothing, and taking all her coins seals her into a card. Clear every table on a floor to earn the key to the next, and climb all three floors toward the queen of the casino.\n\n- Dealer artwork drawn in 32,000 colors\n- 3D sound that whispers right at your ear\n- Projection room for viewing defeated dealers\n- Three discs, one floor of the mansion on each"
+        }
+      ]
+    }
+  ]
+}

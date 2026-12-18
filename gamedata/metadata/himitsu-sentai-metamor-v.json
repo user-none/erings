@@ -1,0 +1,175 @@
+{
+  "title": "Himitsu Sentai Metamor V",
+  "category": "Games",
+  "developer": "Feycraft",
+  "genres": [
+    "Visual Novel"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "All"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 9.4493
+        }
+      ]
+    },
+    {
+      "source": "SSM JP",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 9
+        },
+        {
+          "score": 8
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.001",
+      "id": "T-29005G",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ひみつ戦隊メタモルⅤ"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-29005G"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Mainichi Communications"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1998-04-23"
+        }
+      ],
+      "barcodes": [
+        "4 515978 000250"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1997-02-18 00:01:00.00 +00:00",
+            "modification": "1997-02-18 00:01:00.00 +00:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "60:30:48",
+              "sectors": 272298,
+              "size": 640444896,
+              "crc32": "e6947e98",
+              "md5": "2f349e46af78c6f9446a450a4ddd51b1",
+              "sha1": "101a4a500a631d38faa3719c33cda28db63d02a5"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:28:03",
+              "sectors": 2103,
+              "size": 4946256,
+              "crc32": "8ed9edce",
+              "md5": "de5d0e0e55f19123c0d70771203eaf2a",
+              "sha1": "21b151c9dc245defc676f7386645582baefc9fd1"
+            }
+          ],
+          "total": {
+            "length": "60:58:51",
+            "sectors": 274401,
+            "size": 645391152,
+            "crc32": "c24637d8"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-29005GP-02215-P1K   V",
+              "mastering_sid": "IFPI L237",
+              "toolstamp": "11",
+              "mould_sid": "IFPI 4011"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Himitsu Sentai Metamor V (Japan)",
+              "name": "Himitsu Sentai Metamor V"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "地球の平和は私たちが守る\n成長ヒロイン、メタモルファイブ参上\n\n■信頼値で決まるマルチエンディング方式\n■TVアニメ形式の全6話構成\n■新会話システム、ALIS搭載\n■キーワードを組み合わせるロジックバトル\n■3万2千色による美麗な戦闘シーン"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "We will protect the peace of the Earth. The growing heroines, Metamor Five, are here!\n\n- A multi-ending system determined by trust values\n- Six episodes in total, structured like a TV anime\n- Equipped with ALIS, a new conversation system\n- Logic battles where you combine keywords\n- Beautiful battle scenes in 32,000 colors"
+        }
+      ]
+    }
+  ]
+}

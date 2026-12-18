@@ -1,0 +1,194 @@
+{
+  "title": "Gakkou no Kaidan",
+  "category": "Games",
+  "developer": "Japan Media Programming",
+  "genres": [
+    "Adventure",
+    "Horror"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "All"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 7
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 3.1778
+        }
+      ]
+    },
+    {
+      "source": "SSM JP",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 4
+        },
+        {
+          "score": 3
+        },
+        {
+          "score": 3
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "GS-9026",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "学校の怪談"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "GS-9026"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1995-07-14"
+        }
+      ],
+      "barcodes": [
+        "4 974365 090265"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1995-05-19 17:41:13.00 +05:00",
+            "modification": "1995-05-19 17:41:13.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "47:39:04",
+              "sectors": 214429,
+              "size": 504337008,
+              "crc32": "052f66e1",
+              "md5": "efc943831c9c85c5029bd87d1b51fc38",
+              "sha1": "e14a80005bc534a53194f844eb00259d750c2dd4"
+            },
+            {
+              "number": 2,
+              "type": "Data/Mode 2",
+              "pregap": "00:03:00",
+              "length": "00:41:13",
+              "sectors": 3088,
+              "size": 7262976,
+              "crc32": "8ec67650",
+              "md5": "aefb6cee0b498b89d17b8aa783a5979e",
+              "sha1": "b69a3760d95b9f11f00d850999ee86cd84205e5c"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:08:19",
+              "sectors": 619,
+              "size": 1455888,
+              "crc32": "a9c1c007",
+              "md5": "a75109b597f1438fc5efa1debbec0bea",
+              "sha1": "1e7a5fa4d8e7a0a66887c93be8a56e5014043c0b"
+            }
+          ],
+          "total": {
+            "length": "48:28:36",
+            "sectors": 218136,
+            "size": 513055872,
+            "crc32": "e4969c2e"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "GS-9026P-00362-P2K   V",
+              "mastering_sid": "IFPI L237",
+              "toolstamp": "21",
+              "mould_sid": "IFPI4011"
+            },
+            {
+              "number": 2,
+              "mastering_code": "GS-9026P-00362-P3K   V",
+              "mastering_sid": "IFPI L237",
+              "toolstamp": "11",
+              "mould_sid": "IFPI4011"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Gakkou no Kaidan (Japan)",
+              "name": "Gakkou no Kaidan"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "ある夏の夜、お化けを封じ込めていた封印が破られた。\n\n解き放たれたお化けたちが、小学校の旧校舎で大騒ぎ！"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "One summer night, the seal that had imprisoned the ghosts was broken.\n\nThe released ghosts run riot in the old building of an elementary school!\n\nGakkou no Kaidan is a point-and-click horror adventure based on the film of the same name, using live-action footage from the movie. Explore the dark classrooms and corridors of the old school building seen through an ornate frame with watching eyes, and choose actions such as sniffing the air as you investigate the ghostly goings-on.\n\n- 1 player\n- Shuttle Mouse support\n- Memory backup support"
+        }
+      ]
+    }
+  ]
+}

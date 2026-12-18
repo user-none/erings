@@ -1,0 +1,866 @@
+{
+  "title": "The Mansion of Hidden Souls",
+  "category": "Games",
+  "developer": "System Sacom",
+  "genres": [
+    "Adventure"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "K-A"
+    },
+    {
+      "system": "ELSPA",
+      "rating": "3+"
+    },
+    {
+      "system": "Sega",
+      "rating": "All"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 3.5
+        },
+        {
+          "category": "Sound",
+          "score": 3.5
+        },
+        {
+          "category": "Control",
+          "score": 4
+        },
+        {
+          "category": "FunFactor",
+          "score": 3
+        }
+      ]
+    },
+    {
+      "source": "SSM UK",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 69
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 59
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 63
+        }
+      ]
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 8
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6.2741
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.006",
+      "id": "MK-81012",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "81012"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1995-11-02"
+        }
+      ],
+      "barcodes": [
+        "0 10086 81012 7"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "volume_label": "YUMEMI",
+          "pvd": {
+            "creation": "1995-09-19 14:57:40.00 +05:00",
+            "modification": "1995-09-19 14:57:40.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "41:48:45",
+              "sectors": 188145,
+              "size": 442517040,
+              "crc32": "61a3b618",
+              "md5": "19e187d32fd94ef825a440647b7c1f10",
+              "sha1": "747bc47cd974f0688815b40a45bda6be9df98051"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:09:74",
+              "sectors": 749,
+              "size": 1761648,
+              "crc32": "443735d0",
+              "md5": "0b289185a5d5c23dd1523589bf5ac269",
+              "sha1": "14800c69f2778287909e2cf395a0f548174e8f9c"
+            }
+          ],
+          "total": {
+            "length": "41:58:44",
+            "sectors": 188894,
+            "size": 444278688,
+            "crc32": "99775a85"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "1008681012",
+              "mastering_sid": "IFPI L433",
+              "toolstamp": "10/95 3SA2"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Mansion of Hidden Souls, The (USA)",
+              "name": "The Mansion of Hidden Souls"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "There is something very ominous about this mansion. Apparitions, faceless voices and Tarot cards hold the key to the mansion's mysteries. What took place here? What happened to the people that lived here? Only you can uncover the truth... if you dare!\n\n- What is fact? What is fiction? The truth may lie in the cards.\n- Roam the rooms of the seemingly deserted mansion searching for clues to the past.\n- Don't let the apparitions frighten you. They need your help...and you need theirs."
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.009",
+      "id": "MK-81012",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "MK81012-05"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        },
+        {
+          "region": "de",
+          "name": "Sega Europe"
+        },
+        {
+          "region": "es",
+          "name": "Sega Europe"
+        },
+        {
+          "region": "fr",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1995-11"
+        }
+      ],
+      "barcodes": [
+        "4 974365 655013"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1995-09-14 14:05:40.00 +05:00",
+            "modification": "1995-09-14 14:05:40.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "41:50:41",
+              "sectors": 188291,
+              "size": 442860432,
+              "crc32": "f71df106",
+              "md5": "cc41ebe447a0abccde1dc49d0708750a",
+              "sha1": "b8b19c2a72b1ae07bcccd5edf4b191805ea2d119"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:01",
+              "length": "00:10:01",
+              "sectors": 751,
+              "size": 1766352,
+              "crc32": "99f0bd49",
+              "md5": "ac1048e7273f42234d5f33cece52fa19",
+              "sha1": "595500a688e40a3e3fcc8b8afbf898fdb55755ad"
+            }
+          ],
+          "total": {
+            "length": "42:00:42",
+            "sectors": 189042,
+            "size": 444626784,
+            "crc32": "5e34df7f"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_sid": "IFPI L433",
+              "toolstamp": "MK-81012P-500   10/95 1SA1"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Mansion of Hidden Souls, The (Europe) (1S)",
+              "name": "The Mansion of Hidden Souls"
+            }
+          ]
+        },
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1995-09-14 14:05:40.00 +05:00",
+            "modification": "1995-09-14 14:05:40.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "41:50:41",
+              "sectors": 188291,
+              "size": 442860432,
+              "crc32": "f71df106",
+              "md5": "cc41ebe447a0abccde1dc49d0708750a",
+              "sha1": "b8b19c2a72b1ae07bcccd5edf4b191805ea2d119"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:01",
+              "length": "00:10:01",
+              "sectors": 751,
+              "size": 1766352,
+              "crc32": "bc8a0ba6",
+              "md5": "a141d136eedf987beefa182483e104b1",
+              "sha1": "4833fe874220bb1914f0eda9db78e6eb9f799ba9"
+            }
+          ],
+          "total": {
+            "length": "42:00:42",
+            "sectors": 189042,
+            "size": 444626784,
+            "crc32": "7b4e6990"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "MK-81012P-500   4S",
+              "mastering_sid": "IFPI L433",
+              "toolstamp": "11/95 4SA2",
+              "mould_sid": "IFPI 7457"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Mansion of Hidden Souls, The (Europe) (4S)",
+              "name": "The Mansion of Hidden Souls"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.009",
+      "id": "MK-81012",
+      "regions": [
+        "de"
+      ],
+      "titles": [
+        {
+          "region": "de",
+          "language": "de",
+          "title": "Mystery Mansion: Das Haus der verlorenen Seelen"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "de",
+          "number": "MK81012-18"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        },
+        {
+          "region": "de",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "de"
+      ],
+      "release_dates": [
+        {
+          "region": "de",
+          "date": "1995"
+        }
+      ],
+      "barcodes": [
+        "4 974365 655044"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "42:08:00",
+              "sectors": 189600,
+              "size": 445939200,
+              "crc32": "a22ccb19",
+              "md5": "da06b292c4765d00fd1c5dfa5cd4d391",
+              "sha1": "3092afe0280cf6fee8e12e8d96c16d5342b299c7"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:10:00",
+              "sectors": 750,
+              "size": 1764000,
+              "crc32": "53edaa5a",
+              "md5": "1ca68d46780185a8156838f9ca9830e5",
+              "sha1": "a3025d5cd7fe5b1636bc769f7fc4e580bc926d20"
+            }
+          ],
+          "total": {
+            "length": "42:18:00",
+            "sectors": 190350,
+            "size": 447703200,
+            "crc32": "1fb051da"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "MK-81012P-501 11/95 3SA1"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Mystery Mansion - Das Haus der verlorenen Seelen (Germany)",
+              "name": "Mystery Mansion: Das Haus der verlorenen Seelen"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.010",
+      "id": "MK-81012",
+      "regions": [
+        "fr"
+      ],
+      "titles": [
+        {
+          "region": "fr",
+          "language": "fr",
+          "title": "Le Manoir des Ames Perdues"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "fr",
+          "number": "MK81012-09"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        },
+        {
+          "region": "fr",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "fr"
+      ],
+      "release_dates": [
+        {
+          "region": "fr",
+          "date": "1995"
+        }
+      ],
+      "barcodes": [
+        "4 974365 655037"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1995-09-28 10:54:47.00 +05:00",
+            "modification": "1995-09-28 10:54:47.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "42:17:60",
+              "sectors": 190335,
+              "size": 447667920,
+              "crc32": "42e507f0",
+              "md5": "8c16865971db1a403a1f414e8029649f",
+              "sha1": "614c367718d257a0fdd9984fb55ea2c684ba1933"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:10:01",
+              "sectors": 751,
+              "size": 1766352,
+              "crc32": "a3803a7a",
+              "md5": "d67dbb943abb1a9440489f04c31c50bc",
+              "sha1": "1217bd07ace3c0c17794cc9cdf9fb6817ef27199"
+            }
+          ],
+          "total": {
+            "length": "42:27:61",
+            "sectors": 191086,
+            "size": 449434272,
+            "crc32": "42442e9b"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "MK81012P513 P1H",
+              "mastering_sid": "IFPI L238",
+              "toolstamp": "23"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Manoir des Ames Perdues, Le (France)",
+              "name": "Le Manoir des Ames Perdues"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.011",
+      "id": "MK-81012",
+      "regions": [
+        "es"
+      ],
+      "titles": [
+        {
+          "region": "es",
+          "language": "es",
+          "title": "La Mansión de las Almas Ocultas"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "es",
+          "number": "MK81012-06"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        },
+        {
+          "region": "es",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "es"
+      ],
+      "release_dates": [
+        {
+          "region": "es",
+          "date": "1995"
+        }
+      ],
+      "barcodes": [
+        "4 974365 655020"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "43:05:00",
+              "sectors": 193875,
+              "size": 455994000,
+              "crc32": "28b75138",
+              "md5": "9d7e11b2f958b06cea2e106e55bc3c1e",
+              "sha1": "9007b2b2a19a2f298537ba0185e1c111c529df9d"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:10:01",
+              "sectors": 751,
+              "size": 1766352,
+              "crc32": "53ea99c0",
+              "md5": "9e5321dc6ccb70d2e4eb4b65f6fab75f",
+              "sha1": "057dfe8cc1c3b707198479067e9232d0100f0660"
+            }
+          ],
+          "total": {
+            "length": "43:15:01",
+            "sectors": 194626,
+            "size": 457760352,
+            "crc32": "a748e9e5"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "MK81012P517 P1H",
+              "mastering_sid": "IFPI L238",
+              "toolstamp": "11"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Mansion de las Almas Ocultas, La (Spain)",
+              "name": "La Mansión de las Almas Ocultas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "GS-9005",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "真説・夢見館 扉の奥に誰かが…"
+        },
+        {
+          "region": "jp",
+          "language": "ja-Latn",
+          "title": "Shinsetsu Yumemi Yakata: Tobira no Oku ni Dareka ga..."
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "GS-9005"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1994-12-02"
+        }
+      ],
+      "barcodes": [
+        "4 974365 090050"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1994-11-11 15:44:22.00 +05:00",
+            "modification": "1994-11-11 15:44:22.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "44:02:01",
+              "sectors": 198151,
+              "size": 466051152,
+              "crc32": "15865aef",
+              "md5": "7f595f4e63beded0e88fd8d691cba56e",
+              "sha1": "e45b70cbd9dffc90cfa4dcf35cf1b032ca60aa9f"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:01",
+              "length": "00:10:01",
+              "sectors": 751,
+              "size": 1766352,
+              "crc32": "5fc7c6f4",
+              "md5": "da1497a0038763e82e93393876285dda",
+              "sha1": "2859a73e1dafa5a54afb38371c5cfac192417a90"
+            }
+          ],
+          "total": {
+            "length": "44:12:02",
+            "sectors": 198902,
+            "size": 467817504,
+            "crc32": "fa4103f3"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "GS-9005P-00268A   1M6   C   4Y",
+              "mould_sid": "IFPI 3905"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Shinsetsu Yumemi Yakata - Tobira no Oku ni Dareka ga... (Japan) (Rev A) (1M)",
+              "name": "Shinsetsu Yumemi Yakata: Tobira no Oku ni Dareka ga..."
+            }
+          ]
+        },
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1994-11-11 15:44:22.00 +05:00",
+            "modification": "1994-11-11 15:44:22.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "44:02:01",
+              "sectors": 198151,
+              "size": 466051152,
+              "crc32": "15865aef",
+              "md5": "7f595f4e63beded0e88fd8d691cba56e",
+              "sha1": "e45b70cbd9dffc90cfa4dcf35cf1b032ca60aa9f"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:01",
+              "length": "00:10:01",
+              "sectors": 751,
+              "size": 1766352,
+              "crc32": "7b6e96af",
+              "md5": "d7ca057f9d2a80fbc41be6409ac8dee5",
+              "sha1": "c3fb252a2888bb4d4c6f9e1942403d710bbcf8a5"
+            }
+          ],
+          "total": {
+            "length": "44:12:02",
+            "sectors": 198902,
+            "size": 467817504,
+            "crc32": "dee853a8"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "GS-9005P-00268A   2A2   C   4Y",
+              "mould_sid": "IFPI 3901"
+            },
+            {
+              "number": 2,
+              "mastering_code": "GS-9005P-00268A   2B2   C   4Y"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Shinsetsu Yumemi Yakata - Tobira no Oku ni Dareka ga... (Japan) (Rev A) (2A, 2B)",
+              "name": "Shinsetsu Yumemi Yakata: Tobira no Oku ni Dareka ga..."
+            }
+          ]
+        },
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "44:02:00",
+              "sectors": 198150,
+              "size": 466048800,
+              "crc32": "0089a213",
+              "md5": "9f495af6dc872fa0e6b5299a58d9b80a",
+              "sha1": "778d052ce4421784917054d22f0a6828d2efe67d"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:02",
+              "length": "00:10:02",
+              "sectors": 752,
+              "size": 1768704,
+              "crc32": "24f3cb50",
+              "md5": "f58eca43c0b628a1c8f0d5ec6b90e537",
+              "sha1": "49dff948aae0642c91d172101770dbb641700461"
+            }
+          ],
+          "total": {
+            "length": "44:12:02",
+            "sectors": 198902,
+            "size": 467817504,
+            "crc32": "a72e7615"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "GS-9005P-00268A   5MS1   C   78",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3911"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Shinsetsu Yumemi Yakata - Tobira no Oku ni Dareka ga... (Japan) (Rev A) (5M)",
+              "name": "Shinsetsu Yumemi Yakata: Tobira no Oku ni Dareka ga..."
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "今宵…血で染まった如き赤い満月に照らされて「夢見館」は再び目覚める。\n\n光を放つ聖なる使者は災いと共に現れる。満月は災いを呼び魅入られし者は蝶となる。"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Tonight... lit by a red full moon as if stained with blood, the \"Yumemi Mansion\" awakens once more.\n\nThe holy messenger who radiates light appears together with calamity. The full moon summons calamity, and those who are bewitched become butterflies.\n\nOn a night of a blood-red moon, Jun is summoned to the Yumemi Mansion by its Elder, who fears the moon is a bad omen. Jun can see the souls of the residents, who have left the outside world to live in the mansion as butterflies, and must unravel their messages to uncover the danger that threatens to destroy it.\n\nThis first-person adventure lets you move through the mansion's rooms and halls, examine objects and collect items. Guided by Mike, one of the mansion's souls, you talk with the ghostly residents, answer them yes or no, and learn their pasts to solve their problems and reveal the mystery.\n\n- 1 player\n- Normal and Easy modes\n- Memory backup support"
+        }
+      ]
+    }
+  ]
+}

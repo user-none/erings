@@ -1,0 +1,577 @@
+{
+  "title": "Skeleton Warriors",
+  "category": "Games",
+  "developer": "Neversoft Entertainment",
+  "genres": [
+    "Action",
+    "Platform"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "K-A"
+    },
+    {
+      "system": "ELSPA",
+      "rating": "3+"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4.5
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Control",
+          "score": 4
+        },
+        {
+          "category": "FunFactor",
+          "score": 4
+        }
+      ]
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.001",
+      "id": "T-13204H",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-13204 H"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Playmates Interactive Entertainment"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1996-06-05"
+        }
+      ],
+      "barcodes": [
+        "7 96298 06621 6"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1996-02-04 19:29:48.00 +05:00",
+            "modification": "1996-02-04 19:29:48.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "11:34:49",
+              "sectors": 52099,
+              "size": 122536848,
+              "crc32": "815bba36",
+              "md5": "803b191c587f911e61f16b212364f5b4",
+              "sha1": "53ab6941ba373baf88a760cc3a824b9f9542e7f2"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "01:56:63",
+              "sectors": 8763,
+              "size": 20610576,
+              "crc32": "1a0787ba",
+              "md5": "d56163494c705d4ea61fc990ff5b276e",
+              "sha1": "d8158832284bd9424f835071a1651d54b8c088fe"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "02:10:45",
+              "sectors": 9795,
+              "size": 23037840,
+              "crc32": "1b9f2b3f",
+              "md5": "23d787cb616bcd371e6d2aa186e07867",
+              "sha1": "14bef2b09bd5f376f7eea0df3e7a7a1ea9378984"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "02:09:62",
+              "sectors": 9737,
+              "size": 22901424,
+              "crc32": "1aae85cf",
+              "md5": "921f18284516b46c8f7ae52ee3662e26",
+              "sha1": "b1d8c513abf277822d12cd46625e398b81b6f3e1"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "02:09:41",
+              "sectors": 9716,
+              "size": 22852032,
+              "crc32": "7144742e",
+              "md5": "510ec23a276006e678f3fe780a5f0c97",
+              "sha1": "ab41d2705ab7fb119c3aca1bc692a289657f4b9c"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "02:07:18",
+              "sectors": 9543,
+              "size": 22445136,
+              "crc32": "9628c99c",
+              "md5": "d63a7c9415937940fcf44eecd92a0122",
+              "sha1": "17cefae6c5d57932a3e5cfb6731ad2cb4f10be0f"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "02:09:38",
+              "sectors": 9713,
+              "size": 22844976,
+              "crc32": "5241e9d4",
+              "md5": "da0b2b1a501eea9ded8f3a0b099285fe",
+              "sha1": "26c86f9ab8c61ceb07f1c12a672d6e7afe4767a6"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "02:04:37",
+              "sectors": 9337,
+              "size": 21960624,
+              "crc32": "6df6ac54",
+              "md5": "ed7338fdf73e2ee4bb6a6e8cb7cf2fda",
+              "sha1": "c5cd73f2afcef7ab0da57241f2ab2c2dde7c9e6c"
+            },
+            {
+              "number": 9,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "02:58:58",
+              "sectors": 13408,
+              "size": 31535616,
+              "crc32": "e38e3318",
+              "md5": "7ccb9e212d411a5a96cd40ff7c1221b0",
+              "sha1": "c89c8935acc63fbecc0ad90a85d8928c604a84f5"
+            },
+            {
+              "number": 10,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "02:32:12",
+              "sectors": 11412,
+              "size": 26841024,
+              "crc32": "7f2b58ee",
+              "md5": "1efa9946a3fcca5d77aac31739403c4f",
+              "sha1": "d14563562c0626027b68c7337851c44de0ee84d2"
+            },
+            {
+              "number": 11,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "02:13:22",
+              "sectors": 9997,
+              "size": 23512944,
+              "crc32": "4dda5c17",
+              "md5": "45f831435b0ad84405c4ef9fe183d63b",
+              "sha1": "0741d60e771512b7ff71a5d3bd9e5b5b91b9976f"
+            },
+            {
+              "number": 12,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "02:09:11",
+              "sectors": 9686,
+              "size": 22781472,
+              "crc32": "1b5f8db5",
+              "md5": "d4d1a0810cbc59e1b704162280a06d64",
+              "sha1": "0aa47dfceb851cc1ff90b843ea81247fa68ec65b"
+            },
+            {
+              "number": 13,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "02:32:46",
+              "sectors": 11446,
+              "size": 26920992,
+              "crc32": "61a3b2a4",
+              "md5": "d1088a74c5a261ca916ecabd626b0c63",
+              "sha1": "0e489e5d1e23965f99382c1dac6ea4a649301f78"
+            },
+            {
+              "number": 14,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "02:09:74",
+              "sectors": 9749,
+              "size": 22929648,
+              "crc32": "7f1a8190",
+              "md5": "721d141d994983a3396c67f8e282873d",
+              "sha1": "68b2664082b820863dc55a13e6cd403b3274838e"
+            },
+            {
+              "number": 15,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "02:08:43",
+              "sectors": 9643,
+              "size": 22680336,
+              "crc32": "d3d8c44a",
+              "md5": "3414156d05e0e8371cbd8e84213a0dd3",
+              "sha1": "7dfa44e5db096cf299c6b1b1b500af4d62432f6f"
+            },
+            {
+              "number": 16,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "02:07:14",
+              "sectors": 9539,
+              "size": 22435728,
+              "crc32": "2e0855b4",
+              "md5": "1a9bbd488f178d6bf205c4bbac0aa8ab",
+              "sha1": "c87e59fe3e4ed49fea5fb935977744762d610da3"
+            },
+            {
+              "number": 17,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "02:16:48",
+              "sectors": 10248,
+              "size": 24103296,
+              "crc32": "a6f04d63",
+              "md5": "6944ba4cb10e332fb2d545ace04a8fcc",
+              "sha1": "3cedbd0ef0683447bc692cd6025c43bf1e7c3a42"
+            }
+          ],
+          "total": {
+            "length": "47:31:06",
+            "sectors": 213831,
+            "size": 502930512,
+            "crc32": "06f29ef6"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "*2S*   T-13204-H1",
+              "mastering_sid": "IFPI L433",
+              "toolstamp": "A3"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Skeleton Warriors (USA)",
+              "name": "Skeleton Warriors"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Pray You're Dreaming\n\nHis sword slices the air inches from your face. You realize his next furious swing could mean your death. His size, his power, his savage strength are stunning. You can barely breathe, let alone fight, in the face of the evil Baron Dark and his Skeleton Legion. As Prince Lightstar, you alone are the final defense against the terrifying skeletal brigade. This is no easy task, for Baron Dark holds half of the mighty Lightstar Crystal. With it, he can change anyone with an evil heart into an evil Skeleton slave. You must stalk him... you must conquer him... you must not return without the Crystal. You need to put the forces of good and evil back in balance. If you fail... you and your once-peaceful world will pay.\n\n- Fully rendered 3-D characters and full-motion video sequences plunge you into an impressive fantasy environment\n- 100 vicious enemies await you in 20 savage levels - think you can handle it?\n- Soar through an amazing 3-D rendered world on a skybike, with enemies swarming relentlessly above and below\n- The smoothest character animations you've ever seen!\n- CD-quality soundtrack by Tommy Tallarico"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "T-7018H-50",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "T-7018H-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Playmates Interactive Entertainment"
+        }
+      ],
+      "languages": [
+        "en",
+        "fr",
+        "de",
+        "it",
+        "es"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1996-09-04"
+        }
+      ],
+      "barcodes": [
+        "5 028587 080357"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "11:35:10",
+              "sectors": 52135,
+              "size": 122621520,
+              "crc32": "0a443a36",
+              "md5": "1e6851ab2a344fd7240bd0366ca0d7cf",
+              "sha1": "d088c6cbb1bb5806f39eeb50ebb19676a152e097"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:54:61",
+              "sectors": 8611,
+              "size": 20253072,
+              "crc32": "a4830d74",
+              "md5": "82eb3522546bc4a77578718f80181ad1",
+              "sha1": "8ef7d9930abf826bc6986f44a31fee9f8e1a38d4"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:08:43",
+              "sectors": 9643,
+              "size": 22680336,
+              "crc32": "3f19c09e",
+              "md5": "ffaee2eb20578db45e17aee5a600c330",
+              "sha1": "cc2cfbe125a90d65d193662970f991aa454a4315"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:07:60",
+              "sectors": 9585,
+              "size": 22543920,
+              "crc32": "f7007c5c",
+              "md5": "99770441001d5c71d6be0413be24c9e9",
+              "sha1": "232b6eb51fe9d8f6fb5583c983ac838bc94aa886"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:07:39",
+              "sectors": 9564,
+              "size": 22494528,
+              "crc32": "48d9e55c",
+              "md5": "9ec367662984efff17bbdacd066a7247",
+              "sha1": "7c8b783378fa7e9b7300ad45267feda98fa0e583"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:05:16",
+              "sectors": 9391,
+              "size": 22087632,
+              "crc32": "5510d0bd",
+              "md5": "1f2327dfbe2f820bbd83766bc367bbff",
+              "sha1": "69308adbe55a353bba20bab339c8449316ab7c81"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:07:36",
+              "sectors": 9561,
+              "size": 22487472,
+              "crc32": "439119a6",
+              "md5": "9e289f7b25dd4ef007667a0050c4e54f",
+              "sha1": "beb296d9afd41527d2dc2033bf97bb9b5ac702b7"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:02:35",
+              "sectors": 9185,
+              "size": 21603120,
+              "crc32": "ad3e146e",
+              "md5": "f16e77da36dd27fcdbbe45dfa2dae273",
+              "sha1": "34a4b5089329b5378cd98fa92638c9f666e84ac8"
+            },
+            {
+              "number": 9,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:56:56",
+              "sectors": 13256,
+              "size": 31178112,
+              "crc32": "a6408bba",
+              "md5": "cb4997deac07e25a21b10db8cd210029",
+              "sha1": "4d30b08234c7cfbf325c78da02e30377673f353e"
+            },
+            {
+              "number": 10,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:30:10",
+              "sectors": 11260,
+              "size": 26483520,
+              "crc32": "f5c68758",
+              "md5": "4ccf2fb2970f26df84165b8a1af1d8fb",
+              "sha1": "0c3589dc8e51b9bc564278ae7a8e9f1d0cce4b24"
+            },
+            {
+              "number": 11,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:11:20",
+              "sectors": 9845,
+              "size": 23155440,
+              "crc32": "480fc50b",
+              "md5": "89677289e1428a8f75afbb564e988e63",
+              "sha1": "2d6e3e2ff4a2f4061c29469e85258ec947e4c6fb"
+            },
+            {
+              "number": 12,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:07:09",
+              "sectors": 9534,
+              "size": 22423968,
+              "crc32": "1c47a796",
+              "md5": "08764453459ff3bc087a747bd22f107c",
+              "sha1": "86714c027776a30b35ea0b0b22b0ef6683e97ca3"
+            },
+            {
+              "number": 13,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:30:44",
+              "sectors": 11294,
+              "size": 26563488,
+              "crc32": "440f43de",
+              "md5": "155fe65361f36311cfb027443c13a8ba",
+              "sha1": "83a7f107cff2c68ed63aee80a5ad1348a13cb176"
+            },
+            {
+              "number": 14,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:07:72",
+              "sectors": 9597,
+              "size": 22572144,
+              "crc32": "47e2e9f4",
+              "md5": "8744a2c6083f75087e6ae0fdb1901273",
+              "sha1": "a992f8e86942d86c7c3e85171637b437c1342ece"
+            },
+            {
+              "number": 15,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:06:41",
+              "sectors": 9491,
+              "size": 22322832,
+              "crc32": "439608e5",
+              "md5": "da09d84c6465ef2763e4ec22e48768e9",
+              "sha1": "fc1a4f097978a51fe0bf4ac986f7b92acdee133e"
+            },
+            {
+              "number": 16,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:05:12",
+              "sectors": 9387,
+              "size": 22078224,
+              "crc32": "1c96953b",
+              "md5": "0606cd62e7369808253381411eb58284",
+              "sha1": "488248abe88cca385d3c9cca5697f0433ea2f3bc"
+            },
+            {
+              "number": 17,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:16:47",
+              "sectors": 10247,
+              "size": 24100944,
+              "crc32": "45c1fee1",
+              "md5": "7d88ae992eb4f10edcdfa1a64fc76763",
+              "sha1": "b52c0ec65c67da2d4b4b460c45e3fe80ba0cad8b"
+            }
+          ],
+          "total": {
+            "length": "47:01:11",
+            "sectors": 211586,
+            "size": 497650272,
+            "crc32": "d71920ee"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-7018HP-00982   A"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Skeleton Warriors (Europe) (En,Fr,De,Es,It)",
+              "name": "Skeleton Warriors"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "As Prince Lightstar, you alone are the final defense against the terrifying skeletal brigade. This is no easy task, for Baron Dark holds half of the mighty Lightstar Crystal. With it, he can change anyone with an evil heart into an evil Skeleton slave. You must stalk him... you must conquer him... you must not return without the Crystal. If you fall... you and your once peaceful world will pay.\n\n- Fully rendered 3-D characters and full motion video sequences\n- 100 vicious enemies await you in 21 savage levels."
+        }
+      ]
+    }
+  ]
+}

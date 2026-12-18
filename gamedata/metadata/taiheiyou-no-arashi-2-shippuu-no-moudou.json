@@ -1,0 +1,166 @@
+{
+  "title": "Taiheiyou no Arashi 2: Shippuu no Moudou",
+  "category": "Games",
+  "developer": "SIMS",
+  "genres": [
+    "Strategy"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "All"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 4
+        },
+        {
+          "score": 7
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.6271
+        }
+      ]
+    },
+    {
+      "source": "SSM JP",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 7
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Shokai Gentei Premium Box",
+      "content": "final",
+      "distribution": "edition",
+      "revision": "1.003",
+      "id": "T-15018G",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "太平洋の嵐２ ～疾風の艨艟～"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-15024G"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Imagineer"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1997-06-13"
+        }
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "50:12:11",
+              "sectors": 225911,
+              "size": 531342672,
+              "crc32": "a944ac6e",
+              "md5": "dd96effe10ab662d4b5eb1587cc8c907",
+              "sha1": "a9d10c56e39d1f11a98d2b757666709081ab6e52"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:00:44",
+              "sectors": 9044,
+              "size": 21271488,
+              "crc32": "2a79c16e",
+              "md5": "a983cb5825a43e63f32302a0f5255c9d",
+              "sha1": "b83ea93c4f92a44e8d5cbab2f3bab21c63afba02"
+            }
+          ],
+          "total": {
+            "length": "52:12:55",
+            "sectors": 234955,
+            "size": 552614160,
+            "crc32": "013a1993"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-15018GP-01558   A",
+              "mould_sid": "IFPI 3Q07"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Taiheiyou no Arashi 2 - Shippuu no Moudou (Japan)",
+              "name": "Taiheiyou no Arashi 2: Shippuu no Moudou"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "「戦艦大和」が「零戦」が3Dポリゴンと実写ムービーで鮮やかに蘇った！\n\n史実に即した膨大な戦力・兵器データベースにより、伝説の「ミッドウェー海戦」等をシミュレート。\n\n正確にモデリングされた「3Dポリゴン兵器」と「実写」を織り交ぜた迫力の戦闘イベントが臨場感を盛り上げる。"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "The \"Battleship Yamato\" and the \"Zero\" vividly revived in 3D polygons and live-action movies!\n\nWith a vast, historically accurate database of forces and weapons, simulate the legendary \"Battle of Midway\" and more.\n\nPowerful battle events that combine precisely modeled \"3D polygon weapons\" with \"live action\" heighten the sense of being there."
+        }
+      ]
+    }
+  ]
+}

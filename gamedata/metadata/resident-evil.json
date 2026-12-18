@@ -1,0 +1,447 @@
+{
+  "title": "Resident Evil",
+  "category": "Games",
+  "developer": "Nextech",
+  "genres": [
+    "Action",
+    "Horror"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "M"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 5
+        },
+        {
+          "category": "Sound",
+          "score": 5
+        },
+        {
+          "category": "Control",
+          "score": 4
+        },
+        {
+          "category": "FunFactor",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 8.5
+        },
+        {
+          "score": 9
+        },
+        {
+          "score": 6.5
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 9
+        }
+      ]
+    },
+    {
+      "source": "SSM UK",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 94
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 83
+        }
+      ]
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 8
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.6999
+        }
+      ]
+    },
+    {
+      "source": "SSM JP",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 8
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.002",
+      "id": "T-1221H",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-1221H"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Capcom Entertainment"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1997-10-01"
+        }
+      ],
+      "barcodes": [
+        "0 13388 22010 6"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "volume_label": "RESIDENT_EVIL",
+          "pvd": {
+            "creation": "1997-08-04 14:56:16.00 +05:00",
+            "modification": "1997-08-04 14:56:16.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "55:17:66",
+              "sectors": 248841,
+              "size": 585274032,
+              "crc32": "f712365e",
+              "md5": "ffe9b7018da54b90dc6ab9f948b12ed8",
+              "sha1": "c7af9583f864feaf353ca447bad0092e5982d6b5"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:07:03",
+              "sectors": 528,
+              "size": 1241856,
+              "crc32": "5b3cd13b",
+              "md5": "066d61602d8f2dfd753c0cff42cdd689",
+              "sha1": "5984cb02b2f7dbbf6e627726467c9c24ff0a88da"
+            }
+          ],
+          "total": {
+            "length": "55:24:69",
+            "sectors": 249369,
+            "size": 586515888,
+            "crc32": "b4ad9edd"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "*1S*   T-1221H   B",
+              "mastering_sid": "IFPI L434",
+              "toolstamp": "B3"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Resident Evil (USA)",
+              "name": "Resident Evil"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Face Your Fears\n\nThe horror masterpiece tears into the Sega Saturn to lead you into the ultimate experience of suspense and terror.\n\nDare to enter the world of Resident Evil, where nothing is as it seems. Fight for your life as you encounter the by-products of insane bio-tech experiments gone out of control. Battle blood-thirsty zombies, mutant beasts, monstrous serpents and other horrific creatures. With unprecedented 3D environments, intense action, ominous music and a fascinating plot, the nightmare is alive!\n\n- Face unstoppable zombies, monstrous spiders, mutated snakes and other unknown horrors\n- Explore hundreds of rooms, secret underground lairs, the garden and guest houses to solve mind-bending mysteries and discover fascinating secrets\n- Unprecedented, detail-intense 3-D environments\n- Cinematic camera angles and realistic polygon characters\n- Features an all-new monster and a hidden shooting mode available only in this release!"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.002",
+      "id": "MK-81092",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "MK8109250"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1997-09-11"
+        }
+      ],
+      "barcodes": [
+        "4 974365 810924"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "volume_label": "RESIDENT_EVIL",
+          "pvd": {
+            "creation": "1997-08-05 23:40:13.00 +05:00",
+            "modification": "1997-08-05 23:40:13.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "55:17:66",
+              "sectors": 248841,
+              "size": 585274032,
+              "crc32": "195dba98",
+              "md5": "2bd6c275274f596e3c8a0ff650e11b8c",
+              "sha1": "886c0c470359e8070a92493db1c85ba0b36b3a24"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:07:03",
+              "sectors": 528,
+              "size": 1241856,
+              "crc32": "5b3cd13b",
+              "md5": "066d61602d8f2dfd753c0cff42cdd689",
+              "sha1": "5984cb02b2f7dbbf6e627726467c9c24ff0a88da"
+            }
+          ],
+          "total": {
+            "length": "55:24:69",
+            "sectors": 249369,
+            "size": 586515888,
+            "crc32": "b17cd71d"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "MK-81092P-01812   A   12345"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Resident Evil (Europe)",
+              "name": "Resident Evil"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "A series of gory attacks in the area surrounding a remote biotech lab brings in your Special Tactics and Rescue Squad to investigate. There are puzzles to solve, traps to disarm and mysteries to uncover while trying to avoid a blood-bath with the freaks of nature that populate the mansion. Each lurking horror you survive will bring you closer to the source of the Resident Evil."
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.002",
+      "id": "T-1219G",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "バイオ ハザード"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "title": "Bio Hazard"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-1219G"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Capcom"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1997-07-25"
+        }
+      ],
+      "barcodes": [
+        "4 976219 155922"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "volume_label": "BIO_HAZARD",
+          "pvd": {
+            "creation": "1997-06-23 20:02:51.00 +05:00",
+            "modification": "1997-06-23 20:02:51.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "55:57:02",
+              "sectors": 251777,
+              "size": 592179504,
+              "crc32": "f86350c7",
+              "md5": "2be37eec06826af04e74cd16aafb646e",
+              "sha1": "0e6910ce695e263cdd7e7354690bfe67afc18315"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:22:00",
+              "sectors": 1650,
+              "size": 3880800,
+              "crc32": "9f0c72a9",
+              "md5": "a0504ac125aabae3312a9f61d0becd00",
+              "sha1": "eb8a96c9bd1358cc8606e099bad61762df07790a"
+            }
+          ],
+          "total": {
+            "length": "56:19:02",
+            "sectors": 253427,
+            "size": 596060304,
+            "crc32": "ac746d7e"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-1219GP-01713-P1C   V",
+              "mastering_sid": "IFPI L231",
+              "toolstamp": "22, 23, 31, 21",
+              "mould_sid": "IFPI4011"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Bio Hazard (Japan)",
+              "name": "Bio Hazard"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "血塗られた館で繰り広げられる戦慄のサバイバル！\n襲いかかる絶望的な恐怖の中であなたは何を見るのか！？\n\n- グロテスクな怪物をポリゴンでリアルに表現。緻密な動きが恐怖を演出する！\n- ショッキングでリアルなサウンドが高める臨場感！\n- 館に隠された様々な仕掛けと謎があなたの前に立ちはだかる！\n- 選んだ主人公によって変化するストーリー。無事仲間とともに脱出なるか！"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "A terrifying survival unfolding in a blood-soaked mansion! Amid the despairing horror that assails you, what will you see!?\n\n- Grotesque monsters realistically rendered in polygons. Their detailed movements create the horror!\n- Shocking, realistic sound heightens the sense of presence!\n- All kinds of traps and puzzles hidden in the mansion stand in your way!\n- A story that changes depending on the main character you choose. Will you escape safely with your companions!?"
+        }
+      ]
+    }
+  ]
+}

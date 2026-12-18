@@ -1,0 +1,1477 @@
+{
+  "title": "Mystaria: The Realms of Lore",
+  "category": "Games",
+  "developer": "Sega Enterprises",
+  "genres": [
+    "Role-Playing",
+    "Strategy"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "K-A"
+    },
+    {
+      "system": "ELSPA",
+      "rating": "3+"
+    },
+    {
+      "system": "Sega",
+      "rating": "All"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 3.5
+        },
+        {
+          "category": "Control",
+          "score": 4
+        },
+        {
+          "category": "FunFactor",
+          "score": 3.5
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 7.5
+        },
+        {
+          "score": 8.5
+        },
+        {
+          "score": 8
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.25
+        }
+      ]
+    },
+    {
+      "source": "SSM UK",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 80
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 82
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 90
+        }
+      ]
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 9
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.4405
+        }
+      ]
+    },
+    {
+      "source": "SSM JP",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "MK-81300",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "MK81300-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1996-01-26"
+        }
+      ],
+      "barcodes": [
+        "4 974365 813000"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1995-11-01 10:55:01.00 +05:00",
+            "modification": "1995-11-01 10:55:01.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "16:46:63",
+              "sectors": 75513,
+              "size": 177606576,
+              "crc32": "692fc1c4",
+              "md5": "04b3c4a3acd64bcaf6be4d5ba43c8a74",
+              "sha1": "e76e3a63a43d3b379a5c51999f6704f715c9ec65"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:52:15",
+              "sectors": 8415,
+              "size": 19792080,
+              "crc32": "95a7a03f",
+              "md5": "c04911083a27b76c46df77aa9e57e75d",
+              "sha1": "d179e0762665b0dd87f4c07d9653d5961c87b30e"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:36:56",
+              "sectors": 2756,
+              "size": 6482112,
+              "crc32": "25e938a3",
+              "md5": "f5f0bdba6cbb67296049197ba67b6a3f",
+              "sha1": "72b76f828d980d9de9f3fa13c01c2769c960158d"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:30:58",
+              "sectors": 6808,
+              "size": 16012416,
+              "crc32": "808a5c24",
+              "md5": "9aa0aea70fd9e36a91fe1b205e48d981",
+              "sha1": "beb655c481187755599b378e1e6e1c6f163277b4"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:10:25",
+              "sectors": 18775,
+              "size": 44158800,
+              "crc32": "7cb6ad76",
+              "md5": "b2a9fed27b5f8a6a4b6ed65c41f9fce4",
+              "sha1": "07fcf42536182caf57c185bbc82009c2b9c29918"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "05:08:59",
+              "sectors": 23159,
+              "size": 54469968,
+              "crc32": "86367c20",
+              "md5": "26a22342ee920cb07bd0d9371c53efd0",
+              "sha1": "32437ae2c0ffbe9d52377162ef2e355091f5c866"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:06:61",
+              "sectors": 14011,
+              "size": 32953872,
+              "crc32": "7dff837d",
+              "md5": "095371805d0ccac293c256d3bfa30a93",
+              "sha1": "499c5a89dca730a25cd893b0b4267587b67574c1"
+            }
+          ],
+          "total": {
+            "length": "33:12:37",
+            "sectors": 149437,
+            "size": 351475824,
+            "crc32": "d6236645"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "MK-81300P-00573   B"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Mystaria - The Realms of Lore (Europe)",
+              "name": "Mystaria: The Realms of Lore"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "Oldeland, once a land of peace and serenity, is now embroiled in turmoil. The evil Lord Bane and his ruthless band of marauders have overtaken the four kingdoms that rule this land. Now you must rely on the special powers of a Prince, a Ninja, a Priestess, a Lion man, an Archer and others to reclaim your kingdoms and regain control of this beautiful land you once called your own!\n\n- 3-D graphics plus changing views and perspectives pull you into the action!\n- Characters gain experience and special moves as you battle nearly 50 different warriors.\n- Use strategic vantage points, over 150 methods of attack, and a vast array of spells in your quest to conquer the evil Lord Bane."
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "MK-81300",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "81300"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1995-12-27"
+        }
+      ],
+      "barcodes": [
+        "0 10086 81300 5"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1995-10-26 14:50:57.00 +05:00",
+            "modification": "1995-10-26 14:50:57.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "16:46:63",
+              "sectors": 75513,
+              "size": 177606576,
+              "crc32": "cfc53fb6",
+              "md5": "fd981b8f1271856c4b9473483033eac8",
+              "sha1": "94c77b4e196a7a18fb3175290171575febde7880"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:52:13",
+              "sectors": 8413,
+              "size": 19787376,
+              "crc32": "747f9edf",
+              "md5": "db3efce092d2db0ac68cf512acc35604",
+              "sha1": "d65f92fcc6faa5844307ab01b3933f78a040a744"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:02",
+              "length": "00:36:58",
+              "sectors": 2758,
+              "size": 6486816,
+              "crc32": "7892d751",
+              "md5": "9bc54baf0e74660d8ef07e62f9d0075e",
+              "sha1": "23e2bb56c39816f64c245fefdfbc15012efac244"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:30:58",
+              "sectors": 6808,
+              "size": 16012416,
+              "crc32": "49e7f8f3",
+              "md5": "5a1f91ab2fddcac3b56b7d4f1ec986d1",
+              "sha1": "bc42f45156960b698d3fb9d44c1048740bffc954"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:10:25",
+              "sectors": 18775,
+              "size": 44158800,
+              "crc32": "0f691617",
+              "md5": "de8a576970527ca7a200599014c86c92",
+              "sha1": "63eda2f59fe47bee8088af241c6dc6fe26ba42e6"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "05:08:59",
+              "sectors": 23159,
+              "size": 54469968,
+              "crc32": "aab2c1c9",
+              "md5": "e119137015a41b50ec896504d7000dec",
+              "sha1": "1aec96fe55b8caf7beb4ccca4291563e87e7a951"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:06:62",
+              "sectors": 14012,
+              "size": 32956224,
+              "crc32": "3763f5cd",
+              "md5": "f14c2ddd2a7426aaabb9a2913c44f7d5",
+              "sha1": "7e351fd0f045d65541aa8a8b12d11149ab43e22a"
+            }
+          ],
+          "total": {
+            "length": "33:12:38",
+            "sectors": 149438,
+            "size": 351478176,
+            "crc32": "88935408"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "SATURN81300 P1H",
+              "mastering_sid": "IFPI L238",
+              "toolstamp": "12",
+              "mould_sid": "IFPI 4111"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Mystaria - The Realms of Lore (USA)",
+              "name": "Mystaria: The Realms of Lore"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "id": "MK-81300",
+      "id_use": "retail",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1995-09-21",
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1995-09-21 14:51:03.00 +05:00",
+            "modification": "1995-09-21 14:51:03.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "16:46:70",
+              "sectors": 75520,
+              "size": 177623040,
+              "crc32": "95c29670",
+              "md5": "fe9a727ffff940ab7133cac1931fb823",
+              "sha1": "9686b4f9294de34697fa1e9c4c1a723bda0f2c1b"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:00:00",
+              "length": "01:52:15",
+              "sectors": 8415,
+              "size": 19792080,
+              "crc32": "5ee80978",
+              "md5": "fc9deeb3d56dca81b963d8881a019a10",
+              "sha1": "fc271356aa7ba201ce4d6ba2956826f0b9a2a323"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:00:00",
+              "length": "00:36:56",
+              "sectors": 2756,
+              "size": 6482112,
+              "crc32": "d9656dea",
+              "md5": "76afaec910683d67b85209953d69f707",
+              "sha1": "6b9ec853d50ff347051951da4fef9160002bfa55"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:00:00",
+              "length": "01:30:58",
+              "sectors": 6808,
+              "size": 16012416,
+              "crc32": "0cdf3ddd",
+              "md5": "78310d7f0f95aa4537a473083996cb6c",
+              "sha1": "8cc465d5aaaedd27e6cb790f6cca01e85597b958"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:00:00",
+              "length": "04:10:25",
+              "sectors": 18775,
+              "size": 44158800,
+              "crc32": "e54d6d2e",
+              "md5": "b9fd590f74742ffbe98da0e02cc9d5f1",
+              "sha1": "3326f210cc7a5bb47e79b85441e169c0f8b3c9a9"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:00:00",
+              "length": "05:08:59",
+              "sectors": 23159,
+              "size": 54469968,
+              "crc32": "1f6dfe44",
+              "md5": "b07988cff17eaefddff28f358fedd238",
+              "sha1": "7cc1007ffe53a36920182d0e441a79990109f4d8"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:00:00",
+              "length": "03:04:61",
+              "sectors": 13861,
+              "size": 32601072,
+              "crc32": "3d9f9c8a",
+              "md5": "c35d79ac43a2ce37878df91344e90731",
+              "sha1": "65c4d4852de5419a8c1d314e854608388e02e972"
+            }
+          ],
+          "total": {
+            "length": "33:10:44",
+            "sectors": 149294,
+            "size": 351139488,
+            "crc32": "d6550e07"
+          },
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Mystaria - The Realms of Lore (USA) (Beta) (1995-09-21)",
+              "name": "Mystaria: The Realms of Lore"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "id": "MK-81300",
+      "id_use": "retail",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1995-10-26",
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1995-11-03 11:59:50.00 +05:00",
+            "modification": "1995-11-03 11:59:50.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "16:44:60",
+              "sectors": 75360,
+              "size": 177246720,
+              "crc32": "224a87bb",
+              "md5": "e2e867f82a0f87cfab35080981af8107",
+              "sha1": "c717bada1c01def3941e8a885aa8fd81151878fa"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:00:00",
+              "length": "01:54:15",
+              "sectors": 8565,
+              "size": 20144880,
+              "crc32": "d66df321",
+              "md5": "0b6f707be4d982d3a8ad3b39462408f5",
+              "sha1": "b2b07b0459246e2b501ad3054f484defd76896a9"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:00:00",
+              "length": "00:38:56",
+              "sectors": 2906,
+              "size": 6834912,
+              "crc32": "c6087142",
+              "md5": "7b70771329bf52f99536bf8da9cdc03c",
+              "sha1": "90f103373e6f66374635c975b6a52ca948039048"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:00:00",
+              "length": "01:32:58",
+              "sectors": 6958,
+              "size": 16365216,
+              "crc32": "47123264",
+              "md5": "98304955ccce30fee1496b71bd4d6751",
+              "sha1": "88f9e602bd446f37ceaf1514ec5da1ac3855f5f9"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:00:00",
+              "length": "04:12:25",
+              "sectors": 18925,
+              "size": 44511600,
+              "crc32": "7aa19184",
+              "md5": "df0252c47a2d8bd630ddc57f814e6be4",
+              "sha1": "5a574c2a88cd1a13a3b9d0c61f490f4cc67a5153"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:00:00",
+              "length": "05:10:59",
+              "sectors": 23309,
+              "size": 54822768,
+              "crc32": "da1c2fa7",
+              "md5": "adc3a34084d05840e4c0e7d44f0b5051",
+              "sha1": "792ed079992c8f035ab80b87f1a77cffd5a90df6"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:00:00",
+              "length": "03:04:61",
+              "sectors": 13861,
+              "size": 32601072,
+              "crc32": "4c5f858a",
+              "md5": "2615052d104c120fb48d0e9392f181a4",
+              "sha1": "64b4523c49775fccafd113e3023be5ca12373ad8"
+            }
+          ],
+          "total": {
+            "length": "33:18:34",
+            "sectors": 149884,
+            "size": 352527168,
+            "crc32": "e3fb1cfd"
+          },
+          "rings": [
+            {
+              "number": 1
+            },
+            {
+              "number": 1,
+              "additional_mould_text": "5I05TA1"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Mystaria - The Realms of Lore (USA) (Beta) (1995-10-26)",
+              "name": "Mystaria: The Realms of Lore"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "GS-9021",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "リグロード・サーガ"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "title": "Riglordsaga"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "GS-9021"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1995-07-21"
+        }
+      ],
+      "barcodes": [
+        "4 974365 090210"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1995-05-11 19:57:01.00 +05:00",
+            "modification": "1995-05-11 19:57:01.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "16:45:53",
+              "sectors": 75428,
+              "size": 177406656,
+              "crc32": "9a5e51fb",
+              "md5": "4270c76f0492f0fc1cfec2254724f597",
+              "sha1": "17e65814e5a8d8843b58c8a1191fea9109df1731"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "01:52:14",
+              "sectors": 8414,
+              "size": 19789728,
+              "crc32": "2aad5283",
+              "md5": "929fd7933c29dc819a3e4f1b4f490e11",
+              "sha1": "8539b8a183100d1ec39b1e4a471c738b16a64393"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:36:56",
+              "sectors": 2756,
+              "size": 6482112,
+              "crc32": "6e230e81",
+              "md5": "4c290633621052e28a186378f6ae3dc0",
+              "sha1": "a30fa8aaf0b265644416b88b51e42fd545316d83"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:30:58",
+              "sectors": 6808,
+              "size": 16012416,
+              "crc32": "58b50661",
+              "md5": "0a2ad03826a16a1dcfbb785ae458b2b5",
+              "sha1": "e5c67beefbcdab97a14a50aa5eea6ba775979e81"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:10:25",
+              "sectors": 18775,
+              "size": 44158800,
+              "crc32": "5d2f9396",
+              "md5": "270eecc8c9a15b9a8c0caae107024021",
+              "sha1": "a6c4054068c0e91c28413f692f650b918c30e5c6"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "05:08:59",
+              "sectors": 23159,
+              "size": 54469968,
+              "crc32": "cb55201c",
+              "md5": "a24e8a43a6392dce905526622bcfa0a9",
+              "sha1": "79052009be5389982f9017d59c7b7cbc9a861f30"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:06:61",
+              "sectors": 14011,
+              "size": 32953872,
+              "crc32": "e60d95f8",
+              "md5": "07d04e71c1f8de85c15d1da20fd4857b",
+              "sha1": "5b11400e0190a18a76f101ce52699f3c142eb7e2"
+            }
+          ],
+          "total": {
+            "length": "33:11:26",
+            "sectors": 149351,
+            "size": 351273552,
+            "crc32": "f911a5a4"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "GS-9021P-00344   1MM1   C   56",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3905"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Riglordsaga (Japan) (Made in Japan) (1M)",
+              "name": "Riglordsaga"
+            }
+          ]
+        },
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1995-05-11 19:57:01.00 +05:00",
+            "modification": "1995-05-11 19:57:01.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "16:45:53",
+              "sectors": 75428,
+              "size": 177406656,
+              "crc32": "9a5e51fb",
+              "md5": "4270c76f0492f0fc1cfec2254724f597",
+              "sha1": "17e65814e5a8d8843b58c8a1191fea9109df1731"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "01:52:14",
+              "sectors": 8414,
+              "size": 19789728,
+              "crc32": "2ea04c98",
+              "md5": "213d671eec283286ed7143e5ecf40de4",
+              "sha1": "7ca3fc6dc9ad26403e2be576044b9ad281f0bc3a"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:36:56",
+              "sectors": 2756,
+              "size": 6482112,
+              "crc32": "07079e1a",
+              "md5": "f9617c6641f0e0417934828dc5d3876d",
+              "sha1": "82b58743084043429653c3adcf99249bac6a8e30"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:30:58",
+              "sectors": 6808,
+              "size": 16012416,
+              "crc32": "3fdb7272",
+              "md5": "fc91cd06bb49ee45caf9c67c94fdd582",
+              "sha1": "c4d63171c800f452c5b406e6daee982837bacd45"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:10:25",
+              "sectors": 18775,
+              "size": 44158800,
+              "crc32": "1f039931",
+              "md5": "76947324862187f6a0e5acedff3126f2",
+              "sha1": "8d7c91c43bdf01219e81e335ac9479605551593c"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "05:08:59",
+              "sectors": 23159,
+              "size": 54469968,
+              "crc32": "eea6cc87",
+              "md5": "90b6ef48850dfd846a0d2f55278c596d",
+              "sha1": "13cddbbaac3c21bf765ae888684198666ab8f4c2"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:06:61",
+              "sectors": 14011,
+              "size": 32953872,
+              "crc32": "a35a349f",
+              "md5": "eac9b3173d2cf49f48fa26c0d7f50602",
+              "sha1": "a6e7f7d5f4b3a0a097d3f7ac5126f08ca320d02b"
+            }
+          ],
+          "total": {
+            "length": "33:11:26",
+            "sectors": 149351,
+            "size": 351273552,
+            "crc32": "1ec5f772"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "GS-9021P-00344   4M1   C   57",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3901"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Riglordsaga (Japan) (Made in Japan) (4M)",
+              "name": "Riglordsaga"
+            }
+          ]
+        },
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1995-05-11 19:57:01.00 +05:00",
+            "modification": "1995-05-11 19:57:01.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "16:45:53",
+              "sectors": 75428,
+              "size": 177406656,
+              "crc32": "9a5e51fb",
+              "md5": "4270c76f0492f0fc1cfec2254724f597",
+              "sha1": "17e65814e5a8d8843b58c8a1191fea9109df1731"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "01:52:14",
+              "sectors": 8414,
+              "size": 19789728,
+              "crc32": "7b5f199b",
+              "md5": "cce283fca02ace0d33de7357cd1b07b0",
+              "sha1": "2c11a1541335dc7f578c459fc77f38c97f6795f0"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:36:56",
+              "sectors": 2756,
+              "size": 6482112,
+              "crc32": "d7a6dfb0",
+              "md5": "eef663e7adaab5e09ca6eb81f6a7a76d",
+              "sha1": "c086e0d9eb89707c5f7abf063ef41f5418a9e218"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:30:58",
+              "sectors": 6808,
+              "size": 16012416,
+              "crc32": "843ab96f",
+              "md5": "32e9a7e24368983b81085f90add1ee63",
+              "sha1": "be46ac55f86a2967ce7fd6c5a7df04282b70a37e"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:10:25",
+              "sectors": 18775,
+              "size": 44158800,
+              "crc32": "a745607e",
+              "md5": "9f9a3c3b07f3308cb2ef8ee333fab4d2",
+              "sha1": "2af8994bf87d828b95a34a27461fdb02171f8421"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "05:08:59",
+              "sectors": 23159,
+              "size": 54469968,
+              "crc32": "aab2c1c9",
+              "md5": "e119137015a41b50ec896504d7000dec",
+              "sha1": "1aec96fe55b8caf7beb4ccca4291563e87e7a951"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:06:61",
+              "sectors": 14011,
+              "size": 32953872,
+              "crc32": "ba147da9",
+              "md5": "42cd5e3a1a27c8c9f2c347772fbe6d7c",
+              "sha1": "b119172527781f6dcf427b3a9a9c784094038326"
+            }
+          ],
+          "total": {
+            "length": "33:11:26",
+            "sectors": 149351,
+            "size": 351273552,
+            "crc32": "a1641b1e"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "toolstamp": "GS-9021P-344   6/95 1SC7"
+            },
+            {
+              "number": 2,
+              "toolstamp": "GS-9021P-344   6/95 1SD6"
+            },
+            {
+              "number": 3,
+              "toolstamp": "GS-9021P-344   6/95 1SB4"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Riglordsaga (Japan) (Made in U.S.A.) (1S)",
+              "name": "Riglordsaga"
+            }
+          ]
+        },
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1995-05-11 19:57:01.00 +05:00",
+            "modification": "1995-05-11 19:57:01.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "16:45:53",
+              "sectors": 75428,
+              "size": 177406656,
+              "crc32": "9a5e51fb",
+              "md5": "4270c76f0492f0fc1cfec2254724f597",
+              "sha1": "17e65814e5a8d8843b58c8a1191fea9109df1731"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "01:52:14",
+              "sectors": 8414,
+              "size": 19789728,
+              "crc32": "dfdaf708",
+              "md5": "b909eaf1f9a0e964232413e59b016dd1",
+              "sha1": "e3c20870ce6f15b78e3b8918a5320555953067ed"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:36:56",
+              "sectors": 2756,
+              "size": 6482112,
+              "crc32": "b41021be",
+              "md5": "47138cbd414b09784779f0257b33b003",
+              "sha1": "32f6115ec71e3b4af0296f95256541950c36a79d"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:30:58",
+              "sectors": 6808,
+              "size": 16012416,
+              "crc32": "3b877bd7",
+              "md5": "3d98143a83e32d7dbc48547c38030189",
+              "sha1": "9ec6fdfa7d10c6cde7cea4f4d0882e2182d4be23"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:10:25",
+              "sectors": 18775,
+              "size": 44158800,
+              "crc32": "fc1366f2",
+              "md5": "174048c8a9f46f83ef7eb0b9096b0e61",
+              "sha1": "e277c32ca2882af03076229a7b41d7d8d42b39e4"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "05:08:59",
+              "sectors": 23159,
+              "size": 54469968,
+              "crc32": "4026d5fe",
+              "md5": "34c93fe33ccb34e9bc2d937712e6307d",
+              "sha1": "df8c6b59b4c1f796ec478a8f4b38d40b21e69222"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:06:61",
+              "sectors": 14011,
+              "size": 32953872,
+              "crc32": "8f2dd185",
+              "md5": "81de14f4c4a5cd84426c1dca0f0561f8",
+              "sha1": "fe1f06e7747ae9a9aba5cf602f299543179749b8"
+            }
+          ],
+          "total": {
+            "length": "33:11:26",
+            "sectors": 149351,
+            "size": 351273552,
+            "crc32": "063ca8fd"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "toolstamp": "GS-9021P-344   6/95 4SB2"
+            },
+            {
+              "number": 2,
+              "toolstamp": "GS-9021P-344   6/95 4SB3"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Riglordsaga (Japan) (Made in U.S.A.) (4S)",
+              "name": "Riglordsaga"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "リグロードの地に伝わりし『伝説』に導かれ、アーサーたちの戦いの扉が今、開かれる…"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Guided by the \"legend\" handed down in the land of Riglord, the door to Arthur and his companions' battle now opens...\n\nArthur, prince of the kingdom of Queensland, finds himself branded a rebel when his mother the queen falls under an evil lord's spell. With his companions he fights to win back his homeland and free its people.\n\nIn this tactical RPG, battles play out turn by turn on 3D grid battlefields, some with several levels. Move each party member and then attack, defend, cast spells or use items. Missions may ask you to rout the enemy, reach a goal or slip past foes. Characters learn new techniques through inspiration as they fight, and the techniques they favor shape the ones that come next. Gather a band of heroes, and switch the camera viewpoint freely during battle.\n\n- 1 player\n- Memory backup support"
+        }
+      ]
+    },
+    {
+      "label": "Mihonban",
+      "content": "sample",
+      "distribution": "not_for_sale",
+      "id": "GS-9021",
+      "id_use": "retail",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "en",
+          "title": "Riglordsaga"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "SGS-9021"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "build_date": "1995-05-01",
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1995-05-30 10:21:42.00 +05:00",
+            "modification": "1995-05-30 10:21:42.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "16:50:28",
+              "sectors": 75778,
+              "size": 178229856,
+              "crc32": "1498ec9e",
+              "md5": "1aae8e9cee557341c5a1f701ac95d3b3",
+              "sha1": "62b32e62ebe844c7895ec70de7b910f9aaa85016"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "01:52:14",
+              "sectors": 8414,
+              "size": 19789728,
+              "crc32": "e0d63d82",
+              "md5": "c42770dd9356636241984b95b7f0d37c",
+              "sha1": "3a7df135174aa06fac4f6dd7c21119fd9e403868"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:36:56",
+              "sectors": 2756,
+              "size": 6482112,
+              "crc32": "68594398",
+              "md5": "02d79d1bc719546d2cb2c17512d4a9d1",
+              "sha1": "fa83408af627d23838f332887ad9bf63f8639901"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:30:58",
+              "sectors": 6808,
+              "size": 16012416,
+              "crc32": "e54d4d1a",
+              "md5": "3d3b507f0d34701327e465194ecff4e7",
+              "sha1": "187af6a79aecadd3a78e6d2416bb92508ea1e081"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:10:25",
+              "sectors": 18775,
+              "size": 44158800,
+              "crc32": "7f4c598c",
+              "md5": "a16705c41b1fe8a22d31cd3b3f22cbd5",
+              "sha1": "c8983e81cfd9d722d781b01625f0c94e10a2ce2c"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "05:08:59",
+              "sectors": 23159,
+              "size": 54469968,
+              "crc32": "55026d63",
+              "md5": "5a772bdfbebf96b60156e8b425c0527e",
+              "sha1": "c151e5b0236ed6ac52eba3d737b50df4b1ea7aeb"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:06:61",
+              "sectors": 14011,
+              "size": 32953872,
+              "crc32": "144d2b0a",
+              "md5": "f80e6436287cb175582a0b5488dbfb85",
+              "sha1": "01d609b62c99be954e36b26b3dc2b5b8f6f97641"
+            }
+          ],
+          "total": {
+            "length": "33:16:01",
+            "sectors": 149701,
+            "size": 352096752,
+            "crc32": "de65c246"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "610-6036P-00387   1M2   C   56",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3927"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Riglordsaga (Japan) (Demo)",
+              "name": "Riglordsaga"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "MK-81303",
+      "regions": [
+        "us"
+      ],
+      "titles": [
+        {
+          "region": "us",
+          "language": "en",
+          "title": "Blazing Heroes"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "81303"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1996-09-15"
+        }
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "16:58:30",
+              "sectors": 76380,
+              "size": 179645760,
+              "crc32": "a9026495",
+              "md5": "1b672dc4ec5ac44ec7fea6dfb0344311",
+              "sha1": "6ece3db5c631de0c8cdf627f4e9078b3871f2fd2"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:52:15",
+              "sectors": 8415,
+              "size": 19792080,
+              "crc32": "95a7a03f",
+              "md5": "c04911083a27b76c46df77aa9e57e75d",
+              "sha1": "d179e0762665b0dd87f4c07d9653d5961c87b30e"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:36:56",
+              "sectors": 2756,
+              "size": 6482112,
+              "crc32": "25e938a3",
+              "md5": "f5f0bdba6cbb67296049197ba67b6a3f",
+              "sha1": "72b76f828d980d9de9f3fa13c01c2769c960158d"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:30:58",
+              "sectors": 6808,
+              "size": 16012416,
+              "crc32": "808a5c24",
+              "md5": "9aa0aea70fd9e36a91fe1b205e48d981",
+              "sha1": "beb655c481187755599b378e1e6e1c6f163277b4"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:07:01",
+              "sectors": 526,
+              "size": 1237152,
+              "crc32": "0ecfb684",
+              "md5": "b7543cfbdf56cf0e0c684be7eacbbe32",
+              "sha1": "a3b988b06aa284f4b707a92e8dd8b768e3d7e097"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:07:01",
+              "sectors": 526,
+              "size": 1237152,
+              "crc32": "0ecfb684",
+              "md5": "b7543cfbdf56cf0e0c684be7eacbbe32",
+              "sha1": "a3b988b06aa284f4b707a92e8dd8b768e3d7e097"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:07:01",
+              "sectors": 526,
+              "size": 1237152,
+              "crc32": "0ecfb684",
+              "md5": "b7543cfbdf56cf0e0c684be7eacbbe32",
+              "sha1": "a3b988b06aa284f4b707a92e8dd8b768e3d7e097"
+            }
+          ],
+          "total": {
+            "length": "21:19:12",
+            "sectors": 95937,
+            "size": 225643824,
+            "crc32": "00e20ebe"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "*1S*   1008681303",
+              "mastering_sid": "IFPI L433",
+              "toolstamp": "A1",
+              "mould_sid": "IFPI 7453"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Blazing Heroes (USA)",
+              "name": "Blazing Heroes"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Oldeland, once a land of peace and serenity, is now embroiled in turmoil. The evil Lord Bane and his ruthless band of marauders have overtaken the four kingdoms that rule this land. Now you must rely on the special powers of a Prince, a Ninja, a Priestess, a Lion man, an Archer and others to reclaim your kingdoms and regain control of this beautiful land you once called your own!\n\n- 3-D graphics plus changing views and perspectives pull you into the action!\n- Characters gain experience and special moves as you battle nearly 50 different warriors.\n- Use strategic vantage points, over 150 methods of attack, and a vast array of spells in your quest to conquer the evil Lord Bane."
+        }
+      ]
+    }
+  ]
+}

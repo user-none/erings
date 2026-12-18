@@ -7,25 +7,25 @@ package gamedata
 import "embed"
 
 // Metadata holds one JSON file per title under metadata/, named by the
-// product number read from the disc's IP header, for example
-// metadata/GS-9001.json.
+// game key, a slug made from the title, for example
+// metadata/virtua-fighter.json. The product numbers read from the disc's
+// IP header are in the title's releases.
 //
 //go:embed metadata/*.json
 var Metadata embed.FS
 
 // Cheats holds one JSON file per title under cheats/, named by the same
-// product number as the title's metadata file, for example
-// cheats/GS-9001.json. Each file has the title's serial, the Action
-// Replay master code when one is known, and the cheats as name and code
-// pairs, one address and value pair per code line.
+// game key as the title's metadata file. Each file has the master codes
+// and the cheats in sets, each set with the game IDs and CRC-32s of the
+// builds it applies to (see content.GameCheats).
 //
 //go:embed cheats/*.json
 var Cheats embed.FS
 
-// Rumbles holds the .erumble rumble files under rumbles/, named by the same
-// product number as the title's metadata file, for example
-// rumbles/T-14310G.erumble. A file for one disc of a multi-disc title adds
-// the disc number, for example rumbles/T-1219H.disc2.erumble.
+// Rumbles holds the .erumble rumble files under rumbles/, one per game,
+// named by the same game key as the game's metadata file, for example
+// rumbles/bulk-slash.erumble. A file's variant statements name the builds
+// of the game it applies to.
 //
 //go:embed rumbles/*.erumble
 var Rumbles embed.FS

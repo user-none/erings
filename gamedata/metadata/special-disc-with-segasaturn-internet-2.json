@@ -1,0 +1,102 @@
+{
+  "title": "Special Disc with SegaSaturn Internet 2",
+  "category": "Applications",
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "All"
+    }
+  ],
+  "releases": [
+    {
+      "label": "Hibaihin",
+      "content": "final",
+      "distribution": "not_for_sale",
+      "revision": "1.020",
+      "id": "T-31303G",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ＳＰＥＣＩＡＬ ＤＩＳＣ ｗｉｔｈ ＳＥＧＡＳＡＴＵＲＮ インターネット２"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-31303G"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Aplix"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1997"
+        }
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "15:10:48",
+              "sectors": 68298,
+              "size": 160636896,
+              "crc32": "18dfe36b",
+              "md5": "4596c2581878bf2bddce4d257f5b9a48",
+              "sha1": "e270c099f95768fce64cb0c32972bc957f9e7e31"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:10:00",
+              "sectors": 750,
+              "size": 1764000,
+              "crc32": "82437320",
+              "md5": "e03343a8c9f1853d8af2f154b67e2dac",
+              "sha1": "8fd42dae3a71212cb64eb8eb2c7c4c8b037ebfbe"
+            }
+          ],
+          "total": {
+            "length": "15:20:48",
+            "sectors": 69048,
+            "size": 162400896,
+            "crc32": "9ed87371"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-31303GP-01537-P1K   V",
+              "mastering_sid": "IFPI L237",
+              "toolstamp": "11",
+              "mould_sid": "IFPI 4011"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Special Disc with SegaSaturn Internet 2 (Japan)",
+              "name": "Special Disc with SegaSaturn Internet 2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

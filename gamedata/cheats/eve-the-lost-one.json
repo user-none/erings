@@ -1,0 +1,23 @@
+{
+  "master_codes": [
+    {
+      "ids": [
+        "T-15035G"
+      ],
+      "code": "F6000924 FFFF\nB6000B00 0000"
+    }
+  ],
+  "sets": [
+    {
+      "ids": [
+        "T-15035G"
+      ],
+      "action_replay": [
+        {
+          "name": "Skip to the Ending Press L + R",
+          "code": "D6000BD4 0023\n16000BD4 FFFF"
+        }
+      ]
+    }
+  ]
+}

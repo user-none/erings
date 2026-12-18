@@ -1,0 +1,56 @@
+{
+  "master_codes": [
+    {
+      "ids": [
+        "MK-81306"
+      ],
+      "code": "F6000924 FFFF"
+    },
+    {
+      "ids": [
+        "T-33101G"
+      ],
+      "code": "F6000924 FFFF"
+    }
+  ],
+  "sets": [
+    {
+      "ids": [
+        "MK-81306"
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Money",
+          "code": "16021882 FFFF"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-33101G"
+      ],
+      "action_replay": [
+        {
+          "name": "Unlimited Health for Main Hero",
+          "code": "160206E0 03EF"
+        },
+        {
+          "name": "High Stat for Main Hero",
+          "code": "160206F0 03EF"
+        },
+        {
+          "name": "Unlimited Health for Melody (Yellow And Green Healer)",
+          "code": "160207AC 03E7"
+        },
+        {
+          "name": "High Stat for Melody",
+          "code": "160207BC 03E7"
+        },
+        {
+          "name": "Unlimited Money",
+          "code": "160217B0 000F\n160217B2 423F"
+        }
+      ]
+    }
+  ]
+}

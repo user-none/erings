@@ -1,0 +1,842 @@
+{
+  "title": "WWF WrestleMania: The Arcade Game",
+  "category": "Games",
+  "developer": "Sculptured Software",
+  "genres": [
+    "Fighting",
+    "Sports"
+  ],
+  "max_players": 2,
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "K-A"
+    },
+    {
+      "system": "Sega",
+      "rating": "All"
+    },
+    {
+      "system": "ELSPA",
+      "rating": "11+"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4.5
+        },
+        {
+          "category": "Sound",
+          "score": 4.5
+        },
+        {
+          "category": "Control",
+          "score": 4.5
+        },
+        {
+          "category": "FunFactor",
+          "score": 4.5
+        }
+      ]
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6.5
+        }
+      ]
+    },
+    {
+      "source": "SSM JP",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 5
+        }
+      ]
+    },
+    {
+      "source": "SSM UK",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 86
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 67
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 80
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.001",
+      "id": "T-8112H",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-8112H"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Acclaim Entertainment"
+        }
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1996-05-30"
+        }
+      ],
+      "barcodes": [
+        "0 21481 82039 0"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1994-11-11 00:00:00.00 +09:00",
+            "modification": "1996-04-29 17:20:40.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "02:46:04",
+              "sectors": 12454,
+              "size": 29291808,
+              "crc32": "116b6dd2",
+              "md5": "d01239c495fbcbe3fcee731d4b4cda98",
+              "sha1": "191071c83b74ba53fca2e04a09f0f0e5d845264c"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "09:05:00",
+              "sectors": 40875,
+              "size": 96138000,
+              "crc32": "39527371",
+              "md5": "52e357e1def5d1aa5947806d5644a456",
+              "sha1": "e42ffc9368081cad220317073a13c26e0f0c1b5b"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:02:00",
+              "sectors": 4650,
+              "size": 10936800,
+              "crc32": "35c8fc27",
+              "md5": "e4d4b754497076da794605917543e19b",
+              "sha1": "aca8d49351f352292f474ed9463f1cab61a2c367"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "05:02:00",
+              "sectors": 22650,
+              "size": 53272800,
+              "crc32": "7c8b325f",
+              "md5": "420caeb2697a69aa1bc926ce399b932a",
+              "sha1": "3e6fd73dc2a4337617ddfd56eec8887d8990d48b"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "05:02:00",
+              "sectors": 22650,
+              "size": 53272800,
+              "crc32": "e70d4e86",
+              "md5": "7df8262986166026da9ee0bb6c7f5ca9",
+              "sha1": "5f24652af73d557c5682b4a71c68dcd09a84ed75"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "05:02:00",
+              "sectors": 22650,
+              "size": 53272800,
+              "crc32": "5fd8843b",
+              "md5": "73387e9c7f70c8c7de24a02b9f633fba",
+              "sha1": "c3b0b510088578c4f49c94442144c785f6acd08f"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "05:02:00",
+              "sectors": 22650,
+              "size": 53272800,
+              "crc32": "0417387e",
+              "md5": "0ec3b0e59eb0a7a2ca470d0d4a7e6dc0",
+              "sha1": "80c08b7da7ff07d46410c98335bc4aacb64bb851"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "05:02:00",
+              "sectors": 22650,
+              "size": 53272800,
+              "crc32": "819a7a42",
+              "md5": "2b1524d72252847ca2692990df712ff8",
+              "sha1": "0a02912ae22c54998dff0cee3039d2fca6dce2c9"
+            },
+            {
+              "number": 9,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "05:02:00",
+              "sectors": 22650,
+              "size": 53272800,
+              "crc32": "ec2479aa",
+              "md5": "8efde3788adf3cd1c119f2954bf10cb5",
+              "sha1": "3d0a90f55c9695c36d3bf6babca8b2a5f3d60065"
+            },
+            {
+              "number": 10,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "05:02:00",
+              "sectors": 22650,
+              "size": 53272800,
+              "crc32": "bc429a87",
+              "md5": "1fb02fb4287d8664f4a59e4a3a2d3177",
+              "sha1": "a902915768708844ee8c3e62bc2098e1f4e6aaa0"
+            },
+            {
+              "number": 11,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "05:02:00",
+              "sectors": 22650,
+              "size": 53272800,
+              "crc32": "6071ebc0",
+              "md5": "accb64d95b3ec4708187d9f04f488887",
+              "sha1": "da695156f3e3d675a3d3b747034e954c0da8a860"
+            },
+            {
+              "number": 12,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:03:59",
+              "sectors": 13784,
+              "size": 32419968,
+              "crc32": "e1b36241",
+              "md5": "ea6520cf1aaaa4090ef4f4096343aa18",
+              "sha1": "c3ba8b72a9cd2fea1dd133425fd0c1b736c517bf"
+            },
+            {
+              "number": 13,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:02:00",
+              "sectors": 4650,
+              "size": 10936800,
+              "crc32": "5c7cb63e",
+              "md5": "08dbdafa555d2519ce67485ed396cb10",
+              "sha1": "ae05b93f37b0f67d812d2cd64eb0079fa14e95b2"
+            }
+          ],
+          "total": {
+            "length": "57:14:63",
+            "sectors": 257613,
+            "size": 605905776,
+            "crc32": "8383b4b8"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "*5S*   T-8112H",
+              "mastering_sid": "IFPI L433",
+              "toolstamp": "X1"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "WWF WrestleMania - The Arcade Game (USA)",
+              "name": "WWF WrestleMania: The Arcade Game"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Take WWF wrestling to the extreme with intense action straight from the arcade smash! It's in-your-face mayhem with punishing head-to-head and team matchups and grueling World and International title bouts! Pummel your senses with devastating new moves and authentic play-by-play commentary from Vince McMahon! No pain, no game!"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.001",
+      "id": "T-8112G",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ＷＷＦレッスルマニア ～ジ・アーケード・ゲーム～"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-8112G"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Acclaim Japan"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1996-08-09"
+        }
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "02:46:08",
+              "sectors": 12458,
+              "size": 29301216,
+              "crc32": "0fd541f4",
+              "md5": "168895f2a18be27edd8b24f94323a4e2",
+              "sha1": "97a4c503b284b63ae50278fc16c49c64a2b69ac1"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "09:05:00",
+              "sectors": 40875,
+              "size": 96138000,
+              "crc32": "a5b3351a",
+              "md5": "dc89f4e6638ae091f9ebe9ce42e74cfc",
+              "sha1": "5ff8ce8a780ef2f2ec1fba9d3ae20eb7f83293a6"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:02:00",
+              "sectors": 4650,
+              "size": 10936800,
+              "crc32": "2225b9e1",
+              "md5": "5063a9caacc0b8c300f96b5b5273a6f7",
+              "sha1": "089274703a42733e8355287627df3a4ce9d54748"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "05:02:00",
+              "sectors": 22650,
+              "size": 53272800,
+              "crc32": "83a2823d",
+              "md5": "e3d0b97c37f291f9b1e50f901ad85d5c",
+              "sha1": "bd96f6dbfa6d59af50f2b0bc54e16d03fadb6aa9"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "05:02:00",
+              "sectors": 22650,
+              "size": 53272800,
+              "crc32": "25162ee9",
+              "md5": "2df2986e0492ecc9e30c20f9a9037d8b",
+              "sha1": "3b60be7cbc2c1f5d749eeb28c0e3ab39f8676e79"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "05:02:00",
+              "sectors": 22650,
+              "size": 53272800,
+              "crc32": "0907b52b",
+              "md5": "5678adccb161e63b45383f454ff28c32",
+              "sha1": "aba72284e30721f7745fa0d7992be4168d0c23f4"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "05:02:00",
+              "sectors": 22650,
+              "size": 53272800,
+              "crc32": "ceacd829",
+              "md5": "c21b9a848b1d3f6eb9e4f98b2eee6b31",
+              "sha1": "c0fe902618979881be7d81cf13165cdfdb39b59a"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "05:02:00",
+              "sectors": 22650,
+              "size": 53272800,
+              "crc32": "20560b71",
+              "md5": "a7009208c1a3e28eeef000c57809abb8",
+              "sha1": "c27686dca60db15ad78aa2936c2e523e990c54fe"
+            },
+            {
+              "number": 9,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "05:02:00",
+              "sectors": 22650,
+              "size": 53272800,
+              "crc32": "bf33c01a",
+              "md5": "764d4a9448d2ebb956752843cbcda7cc",
+              "sha1": "894c8f67a8295d36c3677eafbaba498ae1770995"
+            },
+            {
+              "number": 10,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "05:02:00",
+              "sectors": 22650,
+              "size": 53272800,
+              "crc32": "5ef0e886",
+              "md5": "3502f01d721ae514047ed626aebfb9fc",
+              "sha1": "b07b6c61f6c8fa6f4d7d471b2ea7c34488d237e3"
+            },
+            {
+              "number": 11,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "05:02:00",
+              "sectors": 22650,
+              "size": 53272800,
+              "crc32": "2698ce54",
+              "md5": "a662ba5988b0a7313003ddcb79c612cb",
+              "sha1": "01b3c54d7ce5381002320628502e83f52330f059"
+            },
+            {
+              "number": 12,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:03:59",
+              "sectors": 13784,
+              "size": 32419968,
+              "crc32": "2f55e026",
+              "md5": "1571b00ff8cba15ecc0f4919f36d3f79",
+              "sha1": "5605700801bf0db20fa3b489c4dc8b1ba3c92313"
+            },
+            {
+              "number": 13,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:02:00",
+              "sectors": 4650,
+              "size": 10936800,
+              "crc32": "cf69d765",
+              "md5": "f085b7535b5a8cf74b401004bf7589f9",
+              "sha1": "0664a8567f378c4013d0203853dc119733ae9107"
+            }
+          ],
+          "total": {
+            "length": "57:14:67",
+            "sectors": 257617,
+            "size": 605915184,
+            "crc32": "f124e2ca"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-8112GP-00896   1MM1   C   67",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3905"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "WWF WrestleMania - The Arcade Game (Japan)",
+              "name": "WWF WrestleMania: The Arcade Game"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "アーケード界からとんでもない奴らがやってきた！強烈なアクション！究極の興奮！！衝撃の一発はほんのあいさつがわりだ。タッグマッチや恐怖の世界タイトルが、君を待っている！圧倒的なムーブメントと正真正銘マクマーホンの実況放送で君はもうリングの上だ！"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Some outrageous guys have arrived from the arcade world! Intense action! Ultimate excitement!! A crushing blow is just their way of saying hello. Tag matches and the fearsome world title are waiting for you! With overwhelming movement and genuine play-by-play commentary from McMahon, you're already in the ring!"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.001",
+      "id": "T-8112H-50",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "T-8112H-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Acclaim Entertainment"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1996-06-28"
+        }
+      ],
+      "barcodes": [
+        "3 455198 203912"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "volume_label": "WWF4",
+          "pvd": {
+            "creation": "1994-05-20 00:00:00.00 +09:00",
+            "modification": "1996-05-20 21:49:44.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "02:46:04",
+              "sectors": 12454,
+              "size": 29291808,
+              "crc32": "c989fe54",
+              "md5": "9c5345d7565e12b80243ab5edeb5dbbc",
+              "sha1": "3463dcbf3cf144519572195b4caf771b2faa61f9"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "09:05:00",
+              "sectors": 40875,
+              "size": 96138000,
+              "crc32": "fa279406",
+              "md5": "ba0f275473cbae75f7720bf0e6e29a35",
+              "sha1": "323402ab1901f65c29b205cfc701b75890144ba8"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:02:00",
+              "sectors": 4650,
+              "size": 10936800,
+              "crc32": "35c8fc27",
+              "md5": "e4d4b754497076da794605917543e19b",
+              "sha1": "aca8d49351f352292f474ed9463f1cab61a2c367"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "05:02:00",
+              "sectors": 22650,
+              "size": 53272800,
+              "crc32": "7c8b325f",
+              "md5": "420caeb2697a69aa1bc926ce399b932a",
+              "sha1": "3e6fd73dc2a4337617ddfd56eec8887d8990d48b"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "05:02:00",
+              "sectors": 22650,
+              "size": 53272800,
+              "crc32": "e70d4e86",
+              "md5": "7df8262986166026da9ee0bb6c7f5ca9",
+              "sha1": "5f24652af73d557c5682b4a71c68dcd09a84ed75"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "05:02:00",
+              "sectors": 22650,
+              "size": 53272800,
+              "crc32": "5fd8843b",
+              "md5": "73387e9c7f70c8c7de24a02b9f633fba",
+              "sha1": "c3b0b510088578c4f49c94442144c785f6acd08f"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "05:02:00",
+              "sectors": 22650,
+              "size": 53272800,
+              "crc32": "0417387e",
+              "md5": "0ec3b0e59eb0a7a2ca470d0d4a7e6dc0",
+              "sha1": "80c08b7da7ff07d46410c98335bc4aacb64bb851"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "05:02:00",
+              "sectors": 22650,
+              "size": 53272800,
+              "crc32": "819a7a42",
+              "md5": "2b1524d72252847ca2692990df712ff8",
+              "sha1": "0a02912ae22c54998dff0cee3039d2fca6dce2c9"
+            },
+            {
+              "number": 9,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "05:02:00",
+              "sectors": 22650,
+              "size": 53272800,
+              "crc32": "ec2479aa",
+              "md5": "8efde3788adf3cd1c119f2954bf10cb5",
+              "sha1": "3d0a90f55c9695c36d3bf6babca8b2a5f3d60065"
+            },
+            {
+              "number": 10,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "05:02:00",
+              "sectors": 22650,
+              "size": 53272800,
+              "crc32": "bc429a87",
+              "md5": "1fb02fb4287d8664f4a59e4a3a2d3177",
+              "sha1": "a902915768708844ee8c3e62bc2098e1f4e6aaa0"
+            },
+            {
+              "number": 11,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "05:02:00",
+              "sectors": 22650,
+              "size": 53272800,
+              "crc32": "6071ebc0",
+              "md5": "accb64d95b3ec4708187d9f04f488887",
+              "sha1": "da695156f3e3d675a3d3b747034e954c0da8a860"
+            },
+            {
+              "number": 12,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:03:59",
+              "sectors": 13784,
+              "size": 32419968,
+              "crc32": "e1b36241",
+              "md5": "ea6520cf1aaaa4090ef4f4096343aa18",
+              "sha1": "c3ba8b72a9cd2fea1dd133425fd0c1b736c517bf"
+            },
+            {
+              "number": 13,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:02:00",
+              "sectors": 4650,
+              "size": 10936800,
+              "crc32": "3ff83e06",
+              "md5": "d36011f6e72046ee6a4e4c052468e4ec",
+              "sha1": "1e5d8fc2a72938882ee53469d954fdf7d9cc37a3"
+            }
+          ],
+          "total": {
+            "length": "57:14:63",
+            "sectors": 257613,
+            "size": 605905776,
+            "crc32": "6a7e1244"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "*5S*   T-8112H-50",
+              "mastering_sid": "IFPI L433",
+              "toolstamp": "A1",
+              "mould_sid": "IFPI 7453"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "WWF WrestleMania - The Arcade Game (Europe)",
+              "name": "WWF WrestleMania: The Arcade Game"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "Take WWF wrestling to the extreme with intense action straight from the arcade smash! It's in-your-face mayhem with punishing head-to-head and team match ups. No pain, no game!\n\nStep into the ring as one of eight digitized WWF superstars: Doink, Razor Ramon, Yokozuna, Lex Luger, Shawn Michaels, Bret \"Hit Man\" Hart, The Undertaker and Bam Bam Bigelow. Matches play like a fighting game, mixing punches, kicks, slams, reversals and turnbuckle dives with outrageous signature moves, and you need two pins to win.\n\n- Fight for the Intercontinental and WWF Championships against handicap odds of up to 3-on-1\n- Battle head to head with a friend, or team up to win the tag team title\n- Fill the combo meter to unleash punishing combos\n- Commentary from Vince McMahon and Jerry Lawler"
+        }
+      ]
+    },
+    {
+      "label": "Demo",
+      "content": "demo",
+      "id": "T-99901G",
+      "id_use": "placeholder",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "T-8112H-50"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1995-04-18",
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "01:35:40",
+              "sectors": 7165,
+              "size": 16852080,
+              "crc32": "b0aa0570",
+              "md5": "d3585cd695e16de407e051b2fc0908b5",
+              "sha1": "9e28acdc8fab06a2bc80c9364fb0ebe11eac3d70"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:00:00",
+              "length": "01:00:00",
+              "sectors": 4500,
+              "size": 10584000,
+              "crc32": "8a3c0eb3",
+              "md5": "27ed39dc200aac74dd3e674abc912956",
+              "sha1": "8e295f81995dad278f9fc4f7f85531c5fd111cae"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:00:00",
+              "length": "01:00:00",
+              "sectors": 4500,
+              "size": 10584000,
+              "crc32": "b0d4a023",
+              "md5": "d9581f82abf4fc3ba5896841c9a4a488",
+              "sha1": "c8f2d87998063e2e2570ccf0317981b14638fd8b"
+            }
+          ],
+          "total": {
+            "length": "03:35:40",
+            "sectors": 16165,
+            "size": 38020080,
+            "crc32": "6ebd6557"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "ACCLAIM GAME SAMPLE   A"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "WWF WrestleMania - The Arcade Game (Europe) (Demo)",
+              "name": "WWF WrestleMania: The Arcade Game"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

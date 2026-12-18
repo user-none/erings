@@ -1,0 +1,176 @@
+{
+  "title": "Yellow Brick Road",
+  "category": "Games",
+  "genres": [
+    "Adventure"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "All"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 4
+        },
+        {
+          "score": 4
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 5
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 3.4
+        }
+      ]
+    },
+    {
+      "source": "SSM JP",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5
+        },
+        {
+          "score": 4
+        },
+        {
+          "score": 4
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.300",
+      "id": "T-8109G",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "イエロー・ブリック・ロード"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-8109G"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Acclaim Japan"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1996-08-30"
+        }
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1996-07-25 17:13:54.00 +05:00",
+            "modification": "1996-07-25 17:13:54.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "48:32:72",
+              "sectors": 218472,
+              "size": 513846144,
+              "crc32": "08396284",
+              "md5": "b56387a719ddd8bc95f38e2fe3ee254c",
+              "sha1": "ed756f468e4134fbbd9143e62c92fe1c9e955ab6"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:10:00",
+              "sectors": 750,
+              "size": 1764000,
+              "crc32": "a1aba98b",
+              "md5": "bcfae1cfecac5be5f71bcf8666bf8a4d",
+              "sha1": "08881d1fa860443b7b4f613e05da08685dd95345"
+            }
+          ],
+          "total": {
+            "length": "48:42:72",
+            "sectors": 219222,
+            "size": 515610144,
+            "crc32": "01b67af3"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-8109GP-00985   3MB1   C   68",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3925"
+            },
+            {
+              "number": 2,
+              "mastering_code": "T-8109GP-00985   3MM1   C   68",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3925"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Yellow Brick Road (Japan) (3M)",
+              "name": "Yellow Brick Road"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "黄色いレンガの道の向こうに、もうひとつのオズの国がある…\n\n『オズの魔法使い』のキャラクターたちがコンピュータ・グラフィックスで登場！まったく新しいタイプの3Dアドベンチャー・ゲーム、それが『イエロー・ブリック・ロード』です。プレイヤーは、ティンマンやライオンと力を合わせ、エメラルド宮殿に捕らわれたかかし男を助けにいきます。あちこちに仕掛けられたトラップをクリアし、襲いかかる敵を倒して、仲間たちと一緒にエメラルド宮殿の奥へと進むうち、ついに解きあかされるオズの秘密とは…？"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Beyond the yellow brick road lies another Land of Oz...\n\nThe characters of \"The Wizard of Oz\" appear in computer graphics! A completely new type of 3D adventure game - that is \"Yellow Brick Road.\" The player joins forces with the Tin Man and the Lion and sets out to rescue the Scarecrow, who has been captured in the Emerald Palace. Clear the traps set everywhere, defeat the enemies that attack you, and advance with your companions deep into the Emerald Palace - what is the secret of Oz that is finally revealed...?"
+        }
+      ]
+    }
+  ]
+}

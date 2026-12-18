@@ -1,0 +1,172 @@
+{
+  "title": "Game no Tatsujin 2",
+  "category": "Games",
+  "developer": "Oxford Softworks",
+  "genres": [
+    "Board Game",
+    "Compilation"
+  ],
+  "max_players": 2,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "All"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 7
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6.4864
+        }
+      ]
+    },
+    {
+      "source": "SSM JP",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.006",
+      "id": "T-1509G",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ゲームの達人２"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-1509G"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sunsoft"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1996-03-15"
+        }
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1996-01-30 14:02:46.00 +05:00",
+            "modification": "1996-01-30 14:02:46.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "01:38:66",
+              "sectors": 7416,
+              "size": 17442432,
+              "crc32": "2854e568",
+              "md5": "247560785f76c20f5f0a07db27637e50",
+              "sha1": "f183486770dc68c649a1f3874c1fcd067e68ab27"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:20:63",
+              "sectors": 15063,
+              "size": 35428176,
+              "crc32": "482d9950",
+              "md5": "c84bd1a82de62eeda55bd70e5133fb2a",
+              "sha1": "bb638dde24d2fabecb083d6fecda9c101664f2ec"
+            }
+          ],
+          "total": {
+            "length": "04:59:54",
+            "sectors": 22479,
+            "size": 52870608,
+            "crc32": "e4587428"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-1509GP-00625   1M2   C   62",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3907"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Game no Tatsujin 2 (Japan)",
+              "name": "Game no Tatsujin 2"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "テーブルゲームの集大成 遂に登場。"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "The culmination of table games, finally here.\n\nGame no Tatsujin 2 gathers seven classic table games on one disc: shogi, go, renju, mahjong, chess, Place (a Reversi-style disc-flipping game) and backgammon. Pick a game and play against a computer opponent at your chosen level, or challenge a friend.\n\n- Seven games in one\n- 1 or 2 players\n- Shuttle Mouse compatible\n- Memory backup"
+        }
+      ]
+    }
+  ]
+}

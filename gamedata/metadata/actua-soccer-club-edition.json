@@ -1,0 +1,119 @@
+{
+  "title": "Actua Soccer: Club Edition",
+  "category": "Games",
+  "developer": "Gremlin Interactive",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 2,
+  "age_ratings": [
+    {
+      "system": "ELSPA",
+      "rating": "3+"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "SSM UK",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 70
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.100",
+      "id": "T-12305H",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "T-12305H-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Gremlin Interactive"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1997-06"
+        }
+      ],
+      "barcodes": [
+        "5 013658 085430"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "15:48:59",
+              "sectors": 71159,
+              "size": 167365968,
+              "crc32": "9aca8e86",
+              "md5": "84a5429e4640c3b57052e08f5d1fe486",
+              "sha1": "e811622b21b1b37cc0e0c50c5bc7154d99b58ac7"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:13:57",
+              "sectors": 10032,
+              "size": 23595264,
+              "crc32": "ffa7cd61",
+              "md5": "ac87136463c095032f4944d19a4f2e83",
+              "sha1": "64a84a503ad3515215fc9819052b4556099aec21"
+            }
+          ],
+          "total": {
+            "length": "18:02:41",
+            "sectors": 81191,
+            "size": 190961232,
+            "crc32": "73bca765"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-12305HP-01630   A   12345"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Actua Soccer - Club Edition (Europe)",
+              "name": "Actua Soccer: Club Edition"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "You can now play as your favourite Premier League team in your quest to lift the championship trophy. Choose your line-up from the latest squads and play through the entire season. With new live commentary from football's finest, Barry Davies, Actua Soccer Club Edition is as close to real league action as you can get."
+        }
+      ]
+    }
+  ]
+}

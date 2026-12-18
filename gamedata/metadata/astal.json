@@ -1,0 +1,450 @@
+{
+  "title": "Astal",
+  "category": "Games",
+  "developer": "Sega Enterprises",
+  "genres": [
+    "Action",
+    "Platform"
+  ],
+  "max_players": 2,
+  "cooperative": true,
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "K-A"
+    },
+    {
+      "system": "Sega",
+      "rating": "All"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 4.5
+        },
+        {
+          "category": "Control",
+          "score": 3.5
+        },
+        {
+          "category": "FunFactor",
+          "score": 4
+        }
+      ]
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.75
+        }
+      ]
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 5
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.3452
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.003",
+      "id": "MK-81019",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "81019"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1995-08-15"
+        }
+      ],
+      "barcodes": [
+        "0 10086 81019 6"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1995-06-06 13:00:00.00 +09:00",
+            "modification": "1995-06-06 13:00:00.00 +09:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "58:09:02",
+              "sectors": 261677,
+              "size": 615464304,
+              "crc32": "bdbd50f7",
+              "md5": "b89c9cc616ea75adb44314bdd74e2121",
+              "sha1": "7c287746fc175e9cca51a4150084f877357443b7"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "02:01:00",
+              "sectors": 9075,
+              "size": 21344400,
+              "crc32": "f8831d83",
+              "md5": "7024b4f0be0d1181abcdea53d5ce58cc",
+              "sha1": "5f893c65d2a4d682b109231d3a8d3476ec9175a9"
+            }
+          ],
+          "total": {
+            "length": "60:10:02",
+            "sectors": 270752,
+            "size": 636808704,
+            "crc32": "d8b4f16b"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "toolstamp": "1008681019   6/95 1SA1"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Astal (USA) (1S)",
+              "name": "Astal"
+            }
+          ]
+        },
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1995-06-06 13:00:00.00 +09:00",
+            "modification": "1995-06-06 13:00:00.00 +09:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "58:09:02",
+              "sectors": 261677,
+              "size": 615464304,
+              "crc32": "bdbd50f7",
+              "md5": "b89c9cc616ea75adb44314bdd74e2121",
+              "sha1": "7c287746fc175e9cca51a4150084f877357443b7"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "02:01:00",
+              "sectors": 9075,
+              "size": 21344400,
+              "crc32": "a6b3bc29",
+              "md5": "4f7a8762fbb85b75650223ece2b4c08a",
+              "sha1": "83f30a99e2e4c14a8985551def0537d25c76547b"
+            }
+          ],
+          "total": {
+            "length": "60:10:02",
+            "sectors": 270752,
+            "size": 636808704,
+            "crc32": "868450c1"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "toolstamp": "1008681019   7/95 2SA3"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Astal (USA) (2S)",
+              "name": "Astal"
+            }
+          ]
+        },
+        {
+          "disc_number": 1,
+          "volume_label": "ASTAL",
+          "pvd": {
+            "creation": "1995-06-06 13:00:00.00 +09:00",
+            "modification": "1995-06-06 13:00:00.00 +09:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "58:09:02",
+              "sectors": 261677,
+              "size": 615464304,
+              "crc32": "bdbd50f7",
+              "md5": "b89c9cc616ea75adb44314bdd74e2121",
+              "sha1": "7c287746fc175e9cca51a4150084f877357443b7"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "02:01:00",
+              "sectors": 9075,
+              "size": 21344400,
+              "crc32": "9150261e",
+              "md5": "108df46aa0a263084446aca0daf907ed",
+              "sha1": "3dd75ec95902a25f5c03c600e64b822410d60949"
+            }
+          ],
+          "total": {
+            "length": "60:10:02",
+            "sectors": 270752,
+            "size": 636808704,
+            "crc32": "b167caf6"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_sid": "IFPI L433",
+              "toolstamp": "1008681019   8/95 3SA3",
+              "mould_sid": "IFPI 7451"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Astal (USA) (3S)",
+              "name": "Astal"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Astal's world, Quartilia, is a mystical world much different from Earth. Everything in this beautiful land was created from a handful of jewels by the goddess Antowas. Even Astal and Leda, the girl Astal loves, were created from jewels.\n\nBut within the surreal beauty of Astal's world evil lurks as the demon Jerado will stop at nothing to take over Quartilia!\n\nAstal must use quick thinking, special moves and his tremendous strength in his desperate search for Leda..."
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.006",
+      "id": "GS-9019",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "輝水晶伝説アスタル"
+        },
+        {
+          "region": "jp",
+          "language": "ja-Latn",
+          "title": "Kisuishou Densetsu Astal"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "GS-9019"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1995-04-28"
+        }
+      ],
+      "barcodes": [
+        "4 974365 090197"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1995-03-27 18:00:00.00 +09:00",
+            "modification": "1995-03-27 18:00:00.00 +09:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "57:15:10",
+              "sectors": 257635,
+              "size": 605957520,
+              "crc32": "5888089a",
+              "md5": "9d4a3d16ff7e4ee7d6344eb5229f782a",
+              "sha1": "23fbf6a661481fdaa6d20bb002bfc671fb365324"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "02:01:00",
+              "sectors": 9075,
+              "size": 21344400,
+              "crc32": "f8831d83",
+              "md5": "7024b4f0be0d1181abcdea53d5ce58cc",
+              "sha1": "5f893c65d2a4d682b109231d3a8d3476ec9175a9"
+            }
+          ],
+          "total": {
+            "length": "59:16:10",
+            "sectors": 266710,
+            "size": 627301920,
+            "crc32": "af9d6bf4"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "GS-9019P-00317   1M1   C   54",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3905"
+            },
+            {
+              "number": 2,
+              "mastering_code": "GS-9019P-00317   4M4   C   78"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Kisuishou Densetsu Astal (Japan) (1M, 4M)",
+              "name": "Kisuishou Densetsu Astal"
+            }
+          ]
+        },
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "57:15:10",
+              "sectors": 257635,
+              "size": 605957520,
+              "crc32": "5888089a",
+              "md5": "9d4a3d16ff7e4ee7d6344eb5229f782a",
+              "sha1": "23fbf6a661481fdaa6d20bb002bfc671fb365324"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "02:01:00",
+              "sectors": 9075,
+              "size": 21344400,
+              "crc32": "e1e38bf1",
+              "md5": "32edcb9040c411331d71ab49a4bfb0c4",
+              "sha1": "8f1dcba0d1e328d0a1602a9c3bab013ca9368512"
+            }
+          ],
+          "total": {
+            "length": "59:16:10",
+            "sectors": 266710,
+            "size": 627301920,
+            "crc32": "b6fdfd86"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "GS-9019P-00317   3A1   C   54",
+              "mastering_sid": "IFPI L223"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Kisuishou Densetsu Astal (Japan) (3A)",
+              "name": "Kisuishou Densetsu Astal"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "アスタル、君の使命はレダを守ること！\n\nレダがガイストにさらわれた！それを月から見ていたアスタルは怒りの力で封印を破り、再びクォータリアに降り立った。"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Astal, your mission is to protect Leda!\n\nLeda has been kidnapped by Geist! Astal, who watched it happen from the moon, broke his seal with the power of his rage and descended once again to Quartilia."
+        }
+      ]
+    }
+  ]
+}

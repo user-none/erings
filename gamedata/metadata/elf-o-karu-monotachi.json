@@ -1,0 +1,494 @@
+{
+  "title": "Elf o Karu Monotachi",
+  "category": "Games",
+  "developer": "Altron",
+  "genres": [
+    "Adventure"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "All"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 4.253
+        }
+      ]
+    },
+    {
+      "source": "SSM JP",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 6
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.001",
+      "id": "T-16605G",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "エルフを狩るモノたち"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-16605G"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Altron"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1997-04-25"
+        }
+      ],
+      "barcodes": [
+        "4 994964 115046"
+      ],
+      "disc_count": 2,
+      "media": [
+        {
+          "disc_number": 1,
+          "volume_label": "THOSE_WHO_HUNT_ELVES",
+          "pvd": {
+            "creation": "1997-03-18 02:29:59.00 -09:00",
+            "modification": "1997-03-18 02:29:59.00 -09:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "35:27:65",
+              "sectors": 159590,
+              "size": 375355680,
+              "crc32": "0bcbe41c",
+              "md5": "e50662411efa57dde366a77aa4fb9b6d",
+              "sha1": "4a9aa94d71cc2f4c8afb659f88043f354cc6f5b7"
+            },
+            {
+              "number": 2,
+              "type": "Data/Mode 2",
+              "pregap": "00:04:00",
+              "length": "11:33:67",
+              "sectors": 52042,
+              "size": 122402784,
+              "crc32": "3bbeb13e",
+              "md5": "6403f32d088f913d2063a828706f4ddc",
+              "sha1": "7fe1aeabfc220fc569da878ebe4e8251b8b24629"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:22:00",
+              "sectors": 1650,
+              "size": 3880800,
+              "crc32": "9f0c72a9",
+              "md5": "a0504ac125aabae3312a9f61d0becd00",
+              "sha1": "eb8a96c9bd1358cc8606e099bad61762df07790a"
+            }
+          ],
+          "total": {
+            "length": "47:23:57",
+            "sectors": 213282,
+            "size": 501639264,
+            "crc32": "5649eb43"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-16605GP-01528-P1C   V",
+              "mastering_sid": "IFPI L231",
+              "toolstamp": "12",
+              "mould_sid": "IFPI4011"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Elf o Karu Monotachi (Japan) (Disc 1)",
+              "name": "Elf o Karu Monotachi (Disc 1)"
+            }
+          ]
+        },
+        {
+          "disc_number": 2,
+          "volume_label": "THOSE_WHO_HUNT_ELVES_OMAKE",
+          "pvd": {
+            "creation": "1997-03-16 21:30:55.00 -09:00",
+            "modification": "1997-03-16 21:30:55.00 -09:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "09:34:04",
+              "sectors": 43054,
+              "size": 101263008,
+              "crc32": "fc1c9214",
+              "md5": "d59195a1d26ddaca47ec2129891ee66f",
+              "sha1": "9d8b674dcf80e7ec96b9c8fbb792f56a76a71dd7"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:26:28",
+              "sectors": 19978,
+              "size": 46988256,
+              "crc32": "62047fb7",
+              "md5": "764c5d81b777db8776a08202a2ff80e1",
+              "sha1": "da55b614da6d2910ecf8890d908701b738af83dc"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:12:72",
+              "sectors": 972,
+              "size": 2286144,
+              "crc32": "f5ed9adf",
+              "md5": "46415e5abbd1551c13432a933b3fd41c",
+              "sha1": "d219011ad2ea422ee0a2d0bc8a3828c833e2e031"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:11:71",
+              "sectors": 896,
+              "size": 2107392,
+              "crc32": "a4faec55",
+              "md5": "82a69a98f96672ef4626fe45d9b1aef5",
+              "sha1": "f59616a352168bec132b8e9f9a02900fc1dc0909"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:14:62",
+              "sectors": 1112,
+              "size": 2615424,
+              "crc32": "6cdb17f9",
+              "md5": "a1fd978020fe2e28b548a3c09e9a5c55",
+              "sha1": "4bdeb85281145ba6cc7efcd5d92d55de14587bf2"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:16:02",
+              "sectors": 1202,
+              "size": 2827104,
+              "crc32": "63d12383",
+              "md5": "0e1aed26a9d6df041c7ad715d8a35a74",
+              "sha1": "8be1921cb259ec49d615355c8cda720d6806437e"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:14:04",
+              "sectors": 1054,
+              "size": 2479008,
+              "crc32": "8a9fe842",
+              "md5": "b2fef9a3b16262949bac3f3b761ad503",
+              "sha1": "cdce8952cc0374ab2f7c3faf85a267823d6555ce"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "12:59:16",
+              "sectors": 58441,
+              "size": 137453232,
+              "crc32": "c0308115",
+              "md5": "a893113d4d87cc16cde195a91a232d1d",
+              "sha1": "e5ad69f823a5ae4a65cad565c390d98d02d49ac8"
+            },
+            {
+              "number": 9,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:13:25",
+              "sectors": 1000,
+              "size": 2352000,
+              "crc32": "60b83ba8",
+              "md5": "00a16c3dae508388a659e97ece8a3ced",
+              "sha1": "038918da41452878bf51808ad43e7ce78089f576"
+            },
+            {
+              "number": 10,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:11:43",
+              "sectors": 868,
+              "size": 2041536,
+              "crc32": "bae6fcb4",
+              "md5": "bbf0e9fadfe5044d48fe0e8ffca365e6",
+              "sha1": "12ba38348fb3dc2f164cca64b594177eb710ba04"
+            },
+            {
+              "number": 11,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:14:44",
+              "sectors": 1094,
+              "size": 2573088,
+              "crc32": "2c3f626d",
+              "md5": "af48d51077f3e402b2a337f0102228ca",
+              "sha1": "49d3cc1b38e920a77a6c0fd61170b72928542fa6"
+            },
+            {
+              "number": 12,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:12:59",
+              "sectors": 959,
+              "size": 2255568,
+              "crc32": "abb9c5f9",
+              "md5": "b0bd5be379f82270dc829d6509c2326f",
+              "sha1": "667fcf72b206d047bc77f13d4163bddf5af34a28"
+            },
+            {
+              "number": 13,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:10:52",
+              "sectors": 802,
+              "size": 1886304,
+              "crc32": "56fb3188",
+              "md5": "780da377635eac9e25fd6ac53e2b04fc",
+              "sha1": "d7e06024a45bf5844c911964be598476affa7a86"
+            },
+            {
+              "number": 14,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "03:59:52",
+              "sectors": 17977,
+              "size": 42281904,
+              "crc32": "3789b9ca",
+              "md5": "73b689d511382770c2308e391c74d8b6",
+              "sha1": "ff1ef7392724f6d4fc793e7d628ea028896db924"
+            },
+            {
+              "number": 15,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:08:25",
+              "sectors": 625,
+              "size": 1470000,
+              "crc32": "93783b72",
+              "md5": "4983f4349ac40733164046a7255ceef6",
+              "sha1": "def838bb7d2b4eccccc0343338b5cc167f9eeac9"
+            },
+            {
+              "number": 16,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:10:20",
+              "sectors": 770,
+              "size": 1811040,
+              "crc32": "e61602a1",
+              "md5": "9c923514a01e4cf3e13e382b9138de79",
+              "sha1": "7648ecbb7aa757217680cec88487184213628ac4"
+            },
+            {
+              "number": 17,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:09:19",
+              "sectors": 694,
+              "size": 1632288,
+              "crc32": "08e0f9de",
+              "md5": "74466a1a49b06eed9ffcbcd39491a607",
+              "sha1": "3adc708e48d2348a9f3885c51c7b3c0813f4c361"
+            },
+            {
+              "number": 18,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:09:61",
+              "sectors": 736,
+              "size": 1731072,
+              "crc32": "b5b3aba0",
+              "md5": "37962ad62d4a667f4a4a14a5863169da",
+              "sha1": "3694c9acb7a9c5d4862fe3dbbfa1eebdd9a41152"
+            },
+            {
+              "number": 19,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:08:07",
+              "sectors": 607,
+              "size": 1427664,
+              "crc32": "95d2f2d7",
+              "md5": "e5d807344cde9a76c40600ef9f5101fc",
+              "sha1": "69229d2ea234373acaac4367b2152a5ebac72c6d"
+            },
+            {
+              "number": 20,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "03:24:48",
+              "sectors": 15348,
+              "size": 36098496,
+              "crc32": "82d6aace",
+              "md5": "d48a77d4645b1c22baed7a577d62acb8",
+              "sha1": "1c2e40f8ff86d2bd9c5d4a87d3bd8c275a5764c3"
+            },
+            {
+              "number": 21,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:13:36",
+              "sectors": 1011,
+              "size": 2377872,
+              "crc32": "9e4ba6e7",
+              "md5": "8a1578693e01b93b17e239033938ac27",
+              "sha1": "a96fb1bc6f154aeab3946189e04ea9aba9c12cb9"
+            },
+            {
+              "number": 22,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:10:52",
+              "sectors": 802,
+              "size": 1886304,
+              "crc32": "1570420e",
+              "md5": "80d488b4ab81d0e335e5b4f894ed3b08",
+              "sha1": "d40b6d7a3dc6355db0494dca5827a22a267cb3d5"
+            },
+            {
+              "number": 23,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:13:01",
+              "sectors": 976,
+              "size": 2295552,
+              "crc32": "7a476dc6",
+              "md5": "5af1bf4d7cabdad930453e17b705a190",
+              "sha1": "63593d94f3353d794a8d9d819cf4e2000ef048c7"
+            },
+            {
+              "number": 24,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:21:45",
+              "sectors": 1620,
+              "size": 3810240,
+              "crc32": "fc1b7bd3",
+              "md5": "7a537c02ebf3f1393287abd879c8c82d",
+              "sha1": "f5eec3bee7584a140f5979c7dbd762e8bc12ff8a"
+            },
+            {
+              "number": 25,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:16:54",
+              "sectors": 1254,
+              "size": 2949408,
+              "crc32": "c3eb74a4",
+              "md5": "4994358a73566b5cd4a03f4e98310e06",
+              "sha1": "9f136b7c5a045d11e7cc1f68e7c603bb54831a5d"
+            }
+          ],
+          "total": {
+            "length": "38:38:02",
+            "sectors": 173852,
+            "size": 408899904,
+            "crc32": "849e4edc"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-16605GP-01529-P3K   V",
+              "mastering_sid": "IFPI L237",
+              "toolstamp": "12",
+              "mould_sid": "IFPI4011"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Elf o Karu Monotachi (Japan) (Disc 2) (Omake Disc)",
+              "name": "Elf o Karu Monotachi (Disc 2) (Omake Disc)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "人気アニメ「エルフを狩るモノたち」がセガサターンに登場。\n今度はゲームで脱がせまくり！"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "The popular anime \"Elf o Karu Monotachi\" comes to the Sega Saturn. This time, strip them all in the game!\n\nThis command-selection adventure is based on the anime and features character designs by Keiji Goto. Stranded in a fantasy world, karate fighter Junpei, actress Airi and tank-driving Ritsuko must hunt for the scattered pieces of a spell that can send them home to Japan - and the fragments are marked on the skin of elves. Choose Look, Talk, Use and Move commands to explore and question the locals, and the characters answer your actions with lines and reactions of their own.\n\n- Plenty of animated movies and event scenes\n- A voice cast of 24, with story elements made just for the game\n- Two discs, memory backup save"
+        }
+      ]
+    }
+  ]
+}

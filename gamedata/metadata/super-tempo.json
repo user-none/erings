@@ -1,0 +1,180 @@
+{
+  "title": "Super Tempo",
+  "category": "Games",
+  "genres": [
+    "Action",
+    "Platform"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "All"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 7
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6.8913
+        }
+      ]
+    },
+    {
+      "source": "SSM JP",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 5
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.103",
+      "id": "T-26413G",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "スーパー・テンポ"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-26413G"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Media Quest"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1998-04-29"
+        }
+      ],
+      "barcodes": [
+        "4 902931 950422"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "06:11:21",
+              "sectors": 27846,
+              "size": 65493792,
+              "crc32": "fb45ee73",
+              "md5": "c99185b36312de4faed74200538d7705",
+              "sha1": "9612dd14908e70491794a050a3c14b75aa540f0f"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:37:08",
+              "sectors": 2783,
+              "size": 6545616,
+              "crc32": "cf48570f",
+              "md5": "afb3d51e408ca17a4ff1f061bf8ee1d4",
+              "sha1": "4376631753f593afe58669df192f43313343b5e1"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:10:65",
+              "sectors": 14315,
+              "size": 33668880,
+              "crc32": "6a1eb070",
+              "md5": "a8d3bb38b5f44c94148b85bcf689e1d6",
+              "sha1": "47e4fe9300b0f7e59a4b4f91b1bc516e55acb39a"
+            }
+          ],
+          "total": {
+            "length": "09:59:19",
+            "sectors": 44944,
+            "size": 105708288,
+            "crc32": "0cb656d2"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-26413GP-01918   A",
+              "mould_sid": "IFPI 3Q09"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Super Tempo (Japan)",
+              "name": "Super Tempo"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "さあ、うわさのテンポ＆ケイティといっしょに大冒険にでよう\n\n■バカバカしく笑えるアクション\n■絶妙のゲームバランス\n■なんと、業界初！？ヴォイスSEモード\n■シューティング／ミニゲームもあるよ"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Come on, set off on a great adventure with the much-talked-about Tempo & Katy\n\n- Ridiculously funny action\n- Exquisite game balance\n- Believe it or not, an industry first!? Voice SE mode\n- There are shooting and mini-games too"
+        }
+      ]
+    }
+  ]
+}

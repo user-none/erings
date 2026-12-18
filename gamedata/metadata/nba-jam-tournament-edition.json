@@ -1,0 +1,580 @@
+{
+  "title": "NBA Jam: Tournament Edition",
+  "category": "Games",
+  "developer": "Iguana UK",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 4,
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "K-A"
+    },
+    {
+      "system": "Sega",
+      "rating": "All"
+    },
+    {
+      "system": "ELSPA",
+      "rating": "3+"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 8
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.4
+        }
+      ]
+    },
+    {
+      "source": "SSM JP",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 5
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 87
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 90
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "T-8102H",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-8102H"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Acclaim Entertainment"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1995-11-10"
+        }
+      ],
+      "barcodes": [
+        "0 21481 82012 3"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "11:07:34",
+              "sectors": 50059,
+              "size": 117738768,
+              "crc32": "ce53c150",
+              "md5": "0b0d85c3ede75eb4409619d3af26368f",
+              "sha1": "d8f1d7994e179a3e2090413f4a5ed88b891b5b00"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "01:46:33",
+              "sectors": 7983,
+              "size": 18776016,
+              "crc32": "864cdabe",
+              "md5": "9e2213d0125162e7ae366006225c94fd",
+              "sha1": "04106ad40fd7cb3c81bb382ed9ce344c69c1197f"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:38:71",
+              "sectors": 7421,
+              "size": 17454192,
+              "crc32": "3ebb2be5",
+              "md5": "4ab1bcabdcce4ebd8ebcd727b3d97db6",
+              "sha1": "72f303a5fb7e3ff27c0cf4b84d4f6f106d9fc6f4"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:23:33",
+              "sectors": 6258,
+              "size": 14718816,
+              "crc32": "04f22369",
+              "md5": "e58997d6c78e88e701590fb2d05c385d",
+              "sha1": "0de81e84203e6dc5b9ec0b619c3cac2938602ff2"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:35:17",
+              "sectors": 7142,
+              "size": 16797984,
+              "crc32": "38c62350",
+              "md5": "c2bbed761f18b98870d12bb2266938bb",
+              "sha1": "79f85f85c5d1cd8ca55c22e15b7a0959a9f7e018"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "06:06:34",
+              "sectors": 27484,
+              "size": 64642368,
+              "crc32": "6b7056d5",
+              "md5": "90d16f31d090aa5e336ed1790b53e746",
+              "sha1": "a70238a382256aede875f6ce9510f2f1f68aa389"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "05:56:69",
+              "sectors": 26769,
+              "size": 62960688,
+              "crc32": "e2bef6f2",
+              "md5": "5bc45fa8273bfc848c90977d10dac264",
+              "sha1": "4b4cf3b7d6c6779f10e1813a77e1436261ec3406"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "05:32:13",
+              "sectors": 24913,
+              "size": 58595376,
+              "crc32": "6f41955d",
+              "md5": "317b00bcea9dcc6aaa525e2953e1b354",
+              "sha1": "a06f54f293c52b6ee28e38f8a08a3c93eb245cf3"
+            }
+          ],
+          "total": {
+            "length": "35:07:04",
+            "sectors": 158029,
+            "size": 371684208,
+            "crc32": "f37d8bea"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_sid": "IFPI L433",
+              "toolstamp": "T-8102H   10/95 3SA2",
+              "mould_sid": "IFPI 7453"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "NBA Jam - Tournament Edition (USA) (3S)",
+              "name": "NBA Jam: Tournament Edition"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Your state-of-the-art system demands a state-of-the-art NBA Jam TE - and this is it! Arcade-quality player scaling! Updated player rosters! Actual player heads! Want more? We've got all-new secret characters! Monster-jamming stereo music and authentic arcade sound F/X - including voice calls for individual players! NBA Jam TE... pump it up!\n\nFeatures\n- Player scaling just like the arcade\n- Incredible stereo sound\n- Baby, Giant and Big Head modes\n- Secret players and codes\n- Bigger players\n- Over 120 NBA stars\n- 9 point shots from the Hot Spots\n- Super Jam Power-ups\n- Updated player roster\n- Rookie and All-Star teams\n- 3-5 players per team\n- Same team match-ups\n- Substitutions after every quarter\n- Tournament mode\n- 5-speed juice mode\n- Injuries and fatigue factor\n- 8 player attributes\n- Auto save with memory cartridge\n\nOver 120 NBA Stars - Rookie and All-Star Teams"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "T-8102G",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ＮＢＡジャム トーナメント・エディション"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-8102G"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Acclaim Entertainment"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1995-12-01"
+        }
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1995-11-02 12:02:42.00 +05:00",
+            "modification": "1995-11-02 12:02:42.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "11:07:28",
+              "sectors": 50053,
+              "size": 117724656,
+              "crc32": "3dd0801e",
+              "md5": "7ca0535191f2c176afc2d6fb4beec512",
+              "sha1": "d0cc763d1490db7e7face22c60f4bf5514b29995"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "01:46:33",
+              "sectors": 7983,
+              "size": 18776016,
+              "crc32": "d3ff5854",
+              "md5": "e5ed06e9c8176dbab4f7838523f758d5",
+              "sha1": "ddbda25478fda008136310c663bc374a049a2e6c"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:38:71",
+              "sectors": 7421,
+              "size": 17454192,
+              "crc32": "c1d26b7f",
+              "md5": "ee04aa9896b16e418fd1b3d346292cc7",
+              "sha1": "a08e33c3177503b4abc0bd1d69b3fcca3c91b77f"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:23:33",
+              "sectors": 6258,
+              "size": 14718816,
+              "crc32": "a1240519",
+              "md5": "97ce8e67e671d844eee4f0ebcf665c8c",
+              "sha1": "89c74821eeb9da27029d5e632ade142d9f21d47d"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:35:17",
+              "sectors": 7142,
+              "size": 16797984,
+              "crc32": "117fe72e",
+              "md5": "207717398f0097fe5bb60281abbdfbf6",
+              "sha1": "618f523a31a14fd3403d226413a5bebb0c95a93a"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "06:06:34",
+              "sectors": 27484,
+              "size": 64642368,
+              "crc32": "4ab91c25",
+              "md5": "662c8a24421ad07680fcd722dccbf511",
+              "sha1": "00b19723c7431f6e3c551387c11c5b5884b29c4b"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "05:56:69",
+              "sectors": 26769,
+              "size": 62960688,
+              "crc32": "f44ab21e",
+              "md5": "c6435d77ff60798f86a77381f459d1b6",
+              "sha1": "c6a6566c8d9f1a703ebe6738214f782585cc94ce"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "05:32:13",
+              "sectors": 24913,
+              "size": 58595376,
+              "crc32": "afdb28c6",
+              "md5": "37aa2e44fdf4c196a4355b8e96c1080a",
+              "sha1": "16cf9065eb5284d1b92e791e39220b0000034685"
+            }
+          ],
+          "total": {
+            "length": "35:06:73",
+            "sectors": 158023,
+            "size": 371670096,
+            "crc32": "704f7bd4"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_sid": "IFPI L433",
+              "toolstamp": "T-8102G   11/95 4SA1"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "NBA Jam - Tournament Edition (Japan) (4S)",
+              "name": "NBA Jam: Tournament Edition"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "豪快エアーバトルで\nNBAの頂点に君臨せよ。\n\n120人のNBAプレイヤーがパワーアップ！\n超臨場感で繰り広げられるスーパープレー！\nダミーやフェイクそしてスーパーダンク\nNBAオールスターが激突する2on2の過激な空中戦！\nこれは、もはやボールを持った格闘技だ！"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Reign at the top of the NBA in thrilling air battles.\n\n120 NBA players, powered up! Super plays unfold with an incredible sense of presence! Dummies, fakes and super dunks - a fierce 2-on-2 aerial battle where NBA All-Stars clash! This is no longer basketball, it's a fighting game with a ball!"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "T-8102H-50",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "T-8102H-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Acclaim Entertainment"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1995-12"
+        }
+      ],
+      "barcodes": [
+        "3 455198 201222"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "11:07:34",
+              "sectors": 50059,
+              "size": 117738768,
+              "crc32": "1a47070c",
+              "md5": "90f52d850f347d0658fbbffbf97d6027",
+              "sha1": "078e9dbb0b76dd2dccf91dd9029fb011c7fc822c"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "01:46:33",
+              "sectors": 7983,
+              "size": 18776016,
+              "crc32": "864cdabe",
+              "md5": "9e2213d0125162e7ae366006225c94fd",
+              "sha1": "04106ad40fd7cb3c81bb382ed9ce344c69c1197f"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:38:71",
+              "sectors": 7421,
+              "size": 17454192,
+              "crc32": "3ebb2be5",
+              "md5": "4ab1bcabdcce4ebd8ebcd727b3d97db6",
+              "sha1": "72f303a5fb7e3ff27c0cf4b84d4f6f106d9fc6f4"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:23:33",
+              "sectors": 6258,
+              "size": 14718816,
+              "crc32": "04f22369",
+              "md5": "e58997d6c78e88e701590fb2d05c385d",
+              "sha1": "0de81e84203e6dc5b9ec0b619c3cac2938602ff2"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:35:17",
+              "sectors": 7142,
+              "size": 16797984,
+              "crc32": "38c62350",
+              "md5": "c2bbed761f18b98870d12bb2266938bb",
+              "sha1": "79f85f85c5d1cd8ca55c22e15b7a0959a9f7e018"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "06:06:34",
+              "sectors": 27484,
+              "size": 64642368,
+              "crc32": "6b7056d5",
+              "md5": "90d16f31d090aa5e336ed1790b53e746",
+              "sha1": "a70238a382256aede875f6ce9510f2f1f68aa389"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "05:56:69",
+              "sectors": 26769,
+              "size": 62960688,
+              "crc32": "e2bef6f2",
+              "md5": "5bc45fa8273bfc848c90977d10dac264",
+              "sha1": "4b4cf3b7d6c6779f10e1813a77e1436261ec3406"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "05:32:13",
+              "sectors": 24913,
+              "size": 58595376,
+              "crc32": "6f41955d",
+              "md5": "317b00bcea9dcc6aaa525e2953e1b354",
+              "sha1": "a06f54f293c52b6ee28e38f8a08a3c93eb245cf3"
+            }
+          ],
+          "total": {
+            "length": "35:07:04",
+            "sectors": 158029,
+            "size": 371684208,
+            "crc32": "69ebdc23"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-8102H-50 5S",
+              "mastering_sid": "IFPI L433",
+              "toolstamp": "11/95 5SA1"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "NBA Jam - Tournament Edition (Europe)",
+              "name": "NBA Jam: Tournament Edition"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "Over 120 NBA Stars - Rookie and All-Star Teams\n\nYour state-of-the-art system demands a state-of-the-art NBA Jam TE - and this is it! Arcade-quality player scaling! Updated player rosters! Actual player heads! Want more? We've got all-new secret characters! Monster-jamming stereo music and authentic arcade sound F/X - including voice calls for individual players! NBA Jam TE... pump it up!"
+        }
+      ]
+    }
+  ]
+}

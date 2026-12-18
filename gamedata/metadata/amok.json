@@ -1,0 +1,646 @@
+{
+  "title": "Amok",
+  "category": "Games",
+  "developer": "Lemon",
+  "genres": [
+    "Shooter"
+  ],
+  "max_players": 2,
+  "cooperative": true,
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "T"
+    },
+    {
+      "system": "ELSPA",
+      "rating": "15+"
+    },
+    {
+      "system": "Sega",
+      "rating": "All"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 3
+        },
+        {
+          "category": "Sound",
+          "score": 2.5
+        },
+        {
+          "category": "Control",
+          "score": 3.5
+        },
+        {
+          "category": "FunFactor",
+          "score": 3
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 7.5
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.75
+        }
+      ]
+    },
+    {
+      "source": "SSM UK",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 90
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 78
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 88
+        }
+      ]
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 6
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.9166
+        }
+      ]
+    },
+    {
+      "source": "SSM JP",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 5
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.003",
+      "id": "MK-81064",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "MK81064-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "nl",
+        "en",
+        "fr",
+        "de",
+        "it",
+        "es"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1997-03-06"
+        }
+      ],
+      "barcodes": [
+        "4 974365 810641"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "03:31:03",
+              "sectors": 15828,
+              "size": 37227456,
+              "crc32": "1bc96a2b",
+              "md5": "b28b6710ad0317b439c660ca406f1379",
+              "sha1": "e267dfdfc8ad6b12387accbc60e458f13419e482"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "08:05:16",
+              "sectors": 36391,
+              "size": 85591632,
+              "crc32": "a0af1c81",
+              "md5": "c784616975e29731c8ff4ac92f5eb0ba",
+              "sha1": "91aaa5a6885e3a17c86013424d28f56b34ec64b5"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "07:04:01",
+              "sectors": 31801,
+              "size": 74795952,
+              "crc32": "c8dc7754",
+              "md5": "defa0612896aa4b470b38fc420081c3b",
+              "sha1": "5a4ae3f6646be60b16d7b83d7d75267732cf5b3b"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "06:28:41",
+              "sectors": 29141,
+              "size": 68539632,
+              "crc32": "d3f87621",
+              "md5": "dbdc32d332be80c2e873e8948f1160e6",
+              "sha1": "75fa5424164318f2cd39c1d53bbd0d18079ea515"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "07:14:53",
+              "sectors": 32603,
+              "size": 76682256,
+              "crc32": "63cb0045",
+              "md5": "3d631192f7eab698d09185e775b1a0f9",
+              "sha1": "2b170e888e9ee9eda56f89c7bac464e88c1c65da"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "06:10:50",
+              "sectors": 27800,
+              "size": 65385600,
+              "crc32": "d397713c",
+              "md5": "5475fb9f4b332fa16e135c4b6c155d7c",
+              "sha1": "3fef0d4224e146985d4510bf05484945154302b4"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "08:25:64",
+              "sectors": 37939,
+              "size": 89232528,
+              "crc32": "92778222",
+              "md5": "b8ed130b360b31f0e75fa503e88ac7a9",
+              "sha1": "82a044dff02da7b4a6bb659877835c178cf7a5d9"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "08:05:30",
+              "sectors": 36405,
+              "size": 85624560,
+              "crc32": "dacc1c48",
+              "md5": "c74657e02a3923da7b962e1f4e3a4a39",
+              "sha1": "857659ba474f09acc5b5c493cf922f60ee713710"
+            }
+          ],
+          "total": {
+            "length": "55:05:33",
+            "sectors": 247908,
+            "size": 583079616,
+            "crc32": "e760f18c"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "MK-81064P-01141   A   12345"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Amok (Europe) (En,Fr,De,Es,It,Nl)",
+              "name": "Amok"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.010",
+      "id": "MK-81064",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "81064"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1997-01-17"
+        }
+      ],
+      "barcodes": [
+        "0 10086 81064 6"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "volume_label": "AMOK",
+          "pvd": {
+            "creation": "1996-11-06 12:00:00.00 +00:00",
+            "modification": "1996-12-13 07:52:08.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "03:31:03",
+              "sectors": 15828,
+              "size": 37227456,
+              "crc32": "ec3bfc10",
+              "md5": "4c2b33726a51287dfbca1931f3f95010",
+              "sha1": "bfc53f49c4cdc671a08e0c343310763dd4be25b0"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "08:05:16",
+              "sectors": 36391,
+              "size": 85591632,
+              "crc32": "a0af1c81",
+              "md5": "c784616975e29731c8ff4ac92f5eb0ba",
+              "sha1": "91aaa5a6885e3a17c86013424d28f56b34ec64b5"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "07:04:01",
+              "sectors": 31801,
+              "size": 74795952,
+              "crc32": "c8dc7754",
+              "md5": "defa0612896aa4b470b38fc420081c3b",
+              "sha1": "5a4ae3f6646be60b16d7b83d7d75267732cf5b3b"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "06:28:41",
+              "sectors": 29141,
+              "size": 68539632,
+              "crc32": "d3f87621",
+              "md5": "dbdc32d332be80c2e873e8948f1160e6",
+              "sha1": "75fa5424164318f2cd39c1d53bbd0d18079ea515"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "07:14:53",
+              "sectors": 32603,
+              "size": 76682256,
+              "crc32": "63cb0045",
+              "md5": "3d631192f7eab698d09185e775b1a0f9",
+              "sha1": "2b170e888e9ee9eda56f89c7bac464e88c1c65da"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "06:10:50",
+              "sectors": 27800,
+              "size": 65385600,
+              "crc32": "d397713c",
+              "md5": "5475fb9f4b332fa16e135c4b6c155d7c",
+              "sha1": "3fef0d4224e146985d4510bf05484945154302b4"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "08:25:64",
+              "sectors": 37939,
+              "size": 89232528,
+              "crc32": "92778222",
+              "md5": "b8ed130b360b31f0e75fa503e88ac7a9",
+              "sha1": "82a044dff02da7b4a6bb659877835c178cf7a5d9"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "08:05:30",
+              "sectors": 36405,
+              "size": 85624560,
+              "crc32": "dacc1c48",
+              "md5": "c74657e02a3923da7b962e1f4e3a4a39",
+              "sha1": "857659ba474f09acc5b5c493cf922f60ee713710"
+            }
+          ],
+          "total": {
+            "length": "55:05:33",
+            "sectors": 247908,
+            "size": 583079616,
+            "crc32": "e838de73"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "*3S*   1008681064",
+              "mastering_sid": "IFPI L433",
+              "toolstamp": "A1"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Amok (USA)",
+              "name": "Amok"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "The War's Not Over!\n\nYou've been the hero. Saved more worlds than you can count...\n\nNow it's time to unleash your destructive tendencies and play mercenary in a game guaranteed to plunge you into the depths of Hell. Pilot a futuristic land crawler and a high-tech underwater sub through a series of missions based on destroying everything in sight.\n\n- Complete weapons systems and HUD display will keep you locked, loaded and ready for more\n- Do battle with over 40 different enemies from Scuba Grunt Soldiers to Spiked Guhu fish\n- Two-player split screen action! Go head-to-head against a friend or ravage the Grunts as a team\n- Secret areas available in all 9 missions\n- Full range of over 12 power-ups"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.007",
+      "id": "T-7637G",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "アモック"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-7637G"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Koei"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1997-06-20"
+        }
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1996-11-06 12:00:00.00 +00:00",
+            "modification": "1997-04-18 19:44:45.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "02:14:44",
+              "sectors": 10094,
+              "size": 23741088,
+              "crc32": "098989a5",
+              "md5": "ce071aa36331d195c8d20130ca5b50e0",
+              "sha1": "ac11e1d8a41d7ebda05e122bb9c4e20d9f3cfcda"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "08:05:16",
+              "sectors": 36391,
+              "size": 85591632,
+              "crc32": "f998bda9",
+              "md5": "f987f0ebf69947dc26cbfa1e3fb6d808",
+              "sha1": "e9fbdf71c5a86cf5464f0b9e221f7ab254c4c2a1"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "07:04:01",
+              "sectors": 31801,
+              "size": 74795952,
+              "crc32": "8cd1bbd6",
+              "md5": "c82aac54c142c60c2e34e7a02212218b",
+              "sha1": "222cfc2132e63050b680b7b184e67f59dd989ea6"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "06:28:41",
+              "sectors": 29141,
+              "size": 68539632,
+              "crc32": "83209c52",
+              "md5": "822415d8bf45c4ed626286f6af472692",
+              "sha1": "7980d16868b881cc2a6f71738fb5660f9e51ba5b"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "07:14:53",
+              "sectors": 32603,
+              "size": 76682256,
+              "crc32": "1fefe2d8",
+              "md5": "84f169bde9066aaccd50c53615323db0",
+              "sha1": "e76a724f005180d7c168bed826f906a3bb644a00"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "06:10:50",
+              "sectors": 27800,
+              "size": 65385600,
+              "crc32": "bd9599f9",
+              "md5": "02c9520f39ab6e89e6493cfb06287e64",
+              "sha1": "ffeb986af1760ff2b65154bdb1af4a27a1761fef"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "08:25:64",
+              "sectors": 37939,
+              "size": 89232528,
+              "crc32": "6eea659e",
+              "md5": "10681166aa4cd43adeaf7e559dc4ad6c",
+              "sha1": "643ab198b3d155b80d8de58f7fc2aeba12178517"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "08:05:30",
+              "sectors": 36405,
+              "size": 85624560,
+              "crc32": "0f7d48e9",
+              "md5": "9fad98020815edf57b54e09a61cb7a61",
+              "sha1": "0cd3ad55c0a50a8297273e2a7786899599529033"
+            }
+          ],
+          "total": {
+            "length": "53:48:74",
+            "sectors": 242174,
+            "size": 569593248,
+            "crc32": "2e18a893"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-7637GP-01613   1M2   C   75",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3912"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Amok (Japan)",
+              "name": "Amok"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "惑星AMOK――そこは、明日なき戦場だ。\n\n半世紀にも及ぶ戦争が終わり、つかの間の平和が訪れていた惑星アモック。\nだが、その陰で戦いの火は依然としてくすぶり続けていた――\nプレイヤーたるあなたは傭兵として様々な任務を命じられる。\n発電所の爆破、囚人の救出、地雷の除去……\nバトルウォーカーを駆使し、反射神経と判断力で、敵の襲撃を打ち破り、任務の遂行をめざせ！"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Planet AMOK - a battlefield with no tomorrow.\n\nA war lasting half a century has ended, and a brief peace has come to the planet Amok. But in its shadow, the fires of war still smolder... As the player, you are a mercenary ordered to carry out a variety of missions. Blowing up a power plant, rescuing prisoners, clearing mines... Make full use of your Battle Walker, crush the enemy's attacks with your reflexes and judgment, and accomplish your missions!"
+        }
+      ]
+    }
+  ]
+}

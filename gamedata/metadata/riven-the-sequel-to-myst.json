@@ -1,0 +1,820 @@
+{
+  "title": "Riven: The Sequel to Myst",
+  "category": "Games",
+  "developer": "Cyan Productions",
+  "genres": [
+    "Adventure"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "ELSPA",
+      "rating": "3+"
+    },
+    {
+      "system": "Sega",
+      "rating": "All"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "SSM UK",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 92
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 71
+        }
+      ]
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.8974
+        }
+      ]
+    },
+    {
+      "source": "SSM JP",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 9
+        },
+        {
+          "score": 8
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.003",
+      "id": "MK-81801",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "MK81801-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1998-05-15"
+        }
+      ],
+      "barcodes": [
+        "4 974365 818012"
+      ],
+      "disc_count": 4,
+      "media": [
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "45:26:08",
+              "sectors": 204458,
+              "size": 480885216,
+              "crc32": "4f4bee54",
+              "md5": "ed0ab03bcab7bddf39a9e6f6f42c1c62",
+              "sha1": "f75684d37208698911ee6796c446ad52b78d5054"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:16:12",
+              "sectors": 1212,
+              "size": 2850624,
+              "crc32": "c39b86f8",
+              "md5": "aac299029b1991e567c4b2c48b794be3",
+              "sha1": "4af18512e75f89c31f830d113cd449120df82ab5"
+            }
+          ],
+          "total": {
+            "length": "45:42:20",
+            "sectors": 205670,
+            "size": 483735840,
+            "crc32": "f77b73cb"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "MK-81801E-0013   A   12345"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Riven - The Sequel to Myst (Europe) (Disc 1)",
+              "name": "Riven: The Sequel to Myst (Disc 1)"
+            }
+          ]
+        },
+        {
+          "disc_number": 2,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "45:42:60",
+              "sectors": 205710,
+              "size": 483829920,
+              "crc32": "8cd26ab0",
+              "md5": "89020905b5423480d5793305d9aa7d2a",
+              "sha1": "5598f0a541e662a64ee98629da096a48a19a2a21"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:16:12",
+              "sectors": 1212,
+              "size": 2850624,
+              "crc32": "c39b86f8",
+              "md5": "aac299029b1991e567c4b2c48b794be3",
+              "sha1": "4af18512e75f89c31f830d113cd449120df82ab5"
+            }
+          ],
+          "total": {
+            "length": "45:58:72",
+            "sectors": 206922,
+            "size": 486680544,
+            "crc32": "06747609"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "MK-81801E-0024   A   12345"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Riven - The Sequel to Myst (Europe) (Disc 2)",
+              "name": "Riven: The Sequel to Myst (Disc 2)"
+            }
+          ]
+        },
+        {
+          "disc_number": 3,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "43:16:18",
+              "sectors": 194718,
+              "size": 457976736,
+              "crc32": "0a7e6ea3",
+              "md5": "23a574eafd7e50bbf78e33aed695b2ec",
+              "sha1": "bdec6981a44c4155795bb9abc56432a2c10cd847"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:16:12",
+              "sectors": 1212,
+              "size": 2850624,
+              "crc32": "c39b86f8",
+              "md5": "aac299029b1991e567c4b2c48b794be3",
+              "sha1": "4af18512e75f89c31f830d113cd449120df82ab5"
+            }
+          ],
+          "total": {
+            "length": "43:32:30",
+            "sectors": 195930,
+            "size": 460827360,
+            "crc32": "2c87c668"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "MK-81801E-0025   A   12345",
+              "mould_sid": "IFPI 3T01"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Riven - The Sequel to Myst (Europe) (Disc 3)",
+              "name": "Riven: The Sequel to Myst (Disc 3)"
+            }
+          ]
+        },
+        {
+          "disc_number": 4,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "37:14:66",
+              "sectors": 167616,
+              "size": 394232832,
+              "crc32": "4e9269a1",
+              "md5": "734ccf73a69de9fd9c7016e4c9543f06",
+              "sha1": "ccc4695b6cfb58181e1d86555545ced2d8a7c8f4"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:16:12",
+              "sectors": 1212,
+              "size": 2850624,
+              "crc32": "c39b86f8",
+              "md5": "aac299029b1991e567c4b2c48b794be3",
+              "sha1": "4af18512e75f89c31f830d113cd449120df82ab5"
+            }
+          ],
+          "total": {
+            "length": "37:31:03",
+            "sectors": 168828,
+            "size": 397083456,
+            "crc32": "be2b4199"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "MK-81801E-0026   A   12345",
+              "mould_sid": "IFPI 3T05"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Riven - The Sequel to Myst (Europe) (Disc 4)",
+              "name": "Riven: The Sequel to Myst (Disc 4)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "Prepare yourself for Riven, the much anticipated sequel to Myst. Enter a world where secrets lie hidden at every turn and nothing is as it seems. You must summon every spark of intelligence and intuition if you are to learn the truth about this troubled land and its inhabitants. You must let Riven become your world - before an entire world is lost."
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "MK-8180145",
+      "regions": [
+        "br"
+      ],
+      "titles": [
+        {
+          "region": "br",
+          "language": "pt",
+          "title": "Riven: A Sequência de Myst"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "br",
+          "number": "MK-81801-45"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "br",
+          "name": "Enix"
+        }
+      ],
+      "languages": [
+        "pt"
+      ],
+      "release_dates": [
+        {
+          "region": "br",
+          "date": "1998-04-08"
+        }
+      ],
+      "barcodes": [
+        "7 891196 191541"
+      ],
+      "disc_count": 4,
+      "media": [
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "45:22:58",
+              "sectors": 204208,
+              "size": 480297216,
+              "crc32": "74730dbd",
+              "md5": "f89f176e02d86063c6185e6c66ba34f7",
+              "sha1": "7d033a09bfb43ed49a4b5211b670dd488d2ce9bb"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:16:12",
+              "sectors": 1212,
+              "size": 2850624,
+              "crc32": "c39b86f8",
+              "md5": "aac299029b1991e567c4b2c48b794be3",
+              "sha1": "4af18512e75f89c31f830d113cd449120df82ab5"
+            }
+          ],
+          "total": {
+            "length": "45:38:70",
+            "sectors": 205420,
+            "size": 483147840,
+            "crc32": "a0d51c53"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "MK-81801P-02414-P1K   V",
+              "mastering_sid": "IFPI L237",
+              "toolstamp": "11",
+              "mould_sid": "IFPI 4011"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Riven - A Sequencia de Myst (Brazil) (Disc 1)",
+              "name": "Riven: A Sequência de Myst (Disc 1)"
+            }
+          ]
+        },
+        {
+          "disc_number": 2,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "45:42:17",
+              "sectors": 205667,
+              "size": 483728784,
+              "crc32": "92f4bf49",
+              "md5": "9c47c350a829469567a45643d5571c79",
+              "sha1": "64709467b021a667a9cecb1167c24bcd5ea764bc"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:16:12",
+              "sectors": 1212,
+              "size": 2850624,
+              "crc32": "c39b86f8",
+              "md5": "aac299029b1991e567c4b2c48b794be3",
+              "sha1": "4af18512e75f89c31f830d113cd449120df82ab5"
+            }
+          ],
+          "total": {
+            "length": "45:58:29",
+            "sectors": 206879,
+            "size": 486579408,
+            "crc32": "93ca6e04"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "MK-81801P-02415-P2K   V",
+              "mastering_sid": "IFPI L237",
+              "toolstamp": "11",
+              "mould_sid": "IFPI 4011"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Riven - A Sequencia de Myst (Brazil) (Disc 2)",
+              "name": "Riven: A Sequência de Myst (Disc 2)"
+            }
+          ]
+        },
+        {
+          "disc_number": 3,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "43:15:50",
+              "sectors": 194675,
+              "size": 457875600,
+              "crc32": "8455a14f",
+              "md5": "e5625e05c4e386ddf906bb3c8644188d",
+              "sha1": "daa5e2515d1cf33e5b10a4d789361b704e1007b5"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:16:12",
+              "sectors": 1212,
+              "size": 2850624,
+              "crc32": "c39b86f8",
+              "md5": "aac299029b1991e567c4b2c48b794be3",
+              "sha1": "4af18512e75f89c31f830d113cd449120df82ab5"
+            }
+          ],
+          "total": {
+            "length": "43:31:62",
+            "sectors": 195887,
+            "size": 460726224,
+            "crc32": "2f2162f9"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "MK-81801P-05416-P3W   V",
+              "mastering_sid": "IFPI L244",
+              "mould_sid": "IFPI 4011"
+            },
+            {
+              "number": 2,
+              "mastering_code": "MK-81801P-05416-P4W   V",
+              "mastering_sid": "IFPI L244"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Riven - A Sequencia de Myst (Brazil) (Disc 3)",
+              "name": "Riven: A Sequência de Myst (Disc 3)"
+            }
+          ]
+        },
+        {
+          "disc_number": 4,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "37:05:22",
+              "sectors": 166897,
+              "size": 392541744,
+              "crc32": "317ff550",
+              "md5": "6a41c4f0af1437e7887bcbafbb7bba61",
+              "sha1": "714b8a00e2d11806d1385d6878baa3dc486d5e87"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:16:12",
+              "sectors": 1212,
+              "size": 2850624,
+              "crc32": "29eb8e80",
+              "md5": "761e697e5723164bfb270aac52a077f1",
+              "sha1": "8591886dca20f342937378969f1c43fe4560aa23"
+            }
+          ],
+          "total": {
+            "length": "37:21:34",
+            "sectors": 168109,
+            "size": 395392368,
+            "crc32": "13ba7498"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "MK-81801P-02417-P1K   V",
+              "mastering_sid": "IFPI L237",
+              "toolstamp": "11",
+              "mould_sid": "IFPI 4011"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Riven - A Sequencia de Myst (Brazil) (Disc 4)",
+              "name": "Riven: A Sequência de Myst (Disc 4)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "br",
+          "language": "en",
+          "text": "Enter a world of singular beauty, torn by conflicts hundreds of years old... where secrets hide on every side... and nothing is what it seems. You must search. You must explore. You must join all your intelligence to your intuition. Only then will you learn the truth about this place and its inhabitants. Let Riven be your world... before it disappears completely."
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.002",
+      "id": "T-35503G",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "リヴン ～ザ・シークェル・トゥー・ミスト～"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-35503G"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Enix"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1998-04-09"
+        }
+      ],
+      "disc_count": 4,
+      "media": [
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "49:22:10",
+              "sectors": 222160,
+              "size": 522520320,
+              "crc32": "f4c5b0d2",
+              "md5": "d9416fc59058dd85271c04a915832704",
+              "sha1": "44de1fc7f287f9fb2d8b1d83ccc3f22eeca62a63"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:10:00",
+              "sectors": 750,
+              "size": 1764000,
+              "crc32": "82437320",
+              "md5": "e03343a8c9f1853d8af2f154b67e2dac",
+              "sha1": "8fd42dae3a71212cb64eb8eb2c7c4c8b037ebfbe"
+            }
+          ],
+          "total": {
+            "length": "49:32:10",
+            "sectors": 222910,
+            "size": 524284320,
+            "crc32": "2f382ba9"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-35503GP-02180-P1K   V",
+              "mastering_sid": "IFPI L237",
+              "toolstamp": "12",
+              "mould_sid": "IFPI 4011"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Riven - The Sequel to Myst (Japan) (Disc 1)",
+              "name": "Riven: The Sequel to Myst (Disc 1)"
+            }
+          ]
+        },
+        {
+          "disc_number": 2,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "46:11:45",
+              "sectors": 207870,
+              "size": 488910240,
+              "crc32": "d4223c9c",
+              "md5": "90dfe7db9352a10c09c36f8a455e058e",
+              "sha1": "25cf4900ccf2ad711b241556342bfe98fa79da9e"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:10:00",
+              "sectors": 750,
+              "size": 1764000,
+              "crc32": "82437320",
+              "md5": "e03343a8c9f1853d8af2f154b67e2dac",
+              "sha1": "8fd42dae3a71212cb64eb8eb2c7c4c8b037ebfbe"
+            }
+          ],
+          "total": {
+            "length": "46:21:45",
+            "sectors": 208620,
+            "size": 490674240,
+            "crc32": "4a5f674a"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-35503GP-02181-P1C   V",
+              "mastering_sid": "IFPI L231",
+              "toolstamp": "12",
+              "mould_sid": "IFPI 4011"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Riven - The Sequel to Myst (Japan) (Disc 2)",
+              "name": "Riven: The Sequel to Myst (Disc 2)"
+            }
+          ]
+        },
+        {
+          "disc_number": 3,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "43:42:71",
+              "sectors": 196721,
+              "size": 462687792,
+              "crc32": "5d5831c3",
+              "md5": "73c174766d3030a96ca3dd15b496a0d6",
+              "sha1": "e86064cd4a96990417be022da007e0ddda934bb0"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:10:00",
+              "sectors": 750,
+              "size": 1764000,
+              "crc32": "82437320",
+              "md5": "e03343a8c9f1853d8af2f154b67e2dac",
+              "sha1": "8fd42dae3a71212cb64eb8eb2c7c4c8b037ebfbe"
+            }
+          ],
+          "total": {
+            "length": "43:52:71",
+            "sectors": 197471,
+            "size": 464451792,
+            "crc32": "28944b37"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-35503GP-02182-P1C   V",
+              "mastering_sid": "IFPI L231",
+              "toolstamp": "11",
+              "mould_sid": "IFPI 4011"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Riven - The Sequel to Myst (Japan) (Disc 3)",
+              "name": "Riven: The Sequel to Myst (Disc 3)"
+            }
+          ]
+        },
+        {
+          "disc_number": 4,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "38:11:13",
+              "sectors": 171838,
+              "size": 404162976,
+              "crc32": "57ce3c1c",
+              "md5": "3ba3562839b8a6a79ae4010ed98c7a0c",
+              "sha1": "50ffdbadaf5d1e1922f64c19d09f720d1d6ef4e0"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:10:00",
+              "sectors": 750,
+              "size": 1764000,
+              "crc32": "82437320",
+              "md5": "e03343a8c9f1853d8af2f154b67e2dac",
+              "sha1": "8fd42dae3a71212cb64eb8eb2c7c4c8b037ebfbe"
+            }
+          ],
+          "total": {
+            "length": "38:21:13",
+            "sectors": 172588,
+            "size": 405926976,
+            "crc32": "0002451b"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-35503GP-02183-P1K   V",
+              "mastering_sid": "IFPI L237",
+              "toolstamp": "11",
+              "mould_sid": "IFPI 4011"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Riven - The Sequel to Myst (Japan) (Disc 4)",
+              "name": "Riven: The Sequel to Myst (Disc 4)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "待ち望んだ謎がここにある\n\nリヴンの未知なる世界を旅し、多くの謎を解き明かすうちに前作ミストの世界や物語も明らかになる。\n\n私が最も恐れていることが現実のものとなってしまった。そのダメージは私が想像していたよりもはるかに広範囲におよんでいる。まだ時間があるうちに行動を起こさねばならない。誰かを見つけ出さなければ・・・・。リヴンに送り込む誰かを・・・。"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "The Long-Awaited Mysteries Are Here\n\nAs you journey through the unknown world of Riven and unravel its many mysteries, the world and story of the previous game, Myst, will also be revealed.\n\nWhat I feared most has become reality. The damage extends far wider than I had imagined. I must act while there is still time. I must find someone... someone to send into Riven..."
+        }
+      ]
+    }
+  ]
+}

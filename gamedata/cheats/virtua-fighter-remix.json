@@ -1,0 +1,92 @@
+{
+  "master_codes": [
+    {
+      "ids": [
+        "MK-81023"
+      ],
+      "code": "F6000914 C305\nB6002800 0000"
+    },
+    {
+      "ids": [
+        "MK-8102350"
+      ],
+      "code": "F6000914 C305\nB6002800 0000"
+    }
+  ],
+  "sets": [
+    {
+      "ids": [
+        "MK-81023"
+      ],
+      "action_replay": [
+        {
+          "name": "(Player 1) Unlimited Energy",
+          "code": "16092072 00A0"
+        },
+        {
+          "name": "(Player 1) 25% Energy",
+          "code": "D6092072 00A0\n16092072 0028"
+        },
+        {
+          "name": "(Player 1) 50% Energy",
+          "code": "D6092072 00A0\n16092072 0050"
+        },
+        {
+          "name": "(Player 1) 75% Energy",
+          "code": "D6092072 00A0\n16092072 0078"
+        },
+        {
+          "name": "(Player 1) No Energy",
+          "code": "D6092072 00A0\n16092072 0000"
+        },
+        {
+          "name": "(Player 1) Die In One Hit",
+          "code": "D6092072 00A0\n16092072 0010"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "MK-81023",
+        "MK-8102350"
+      ],
+      "action_replay": [
+        {
+          "name": "Play Bonus Level",
+          "code": "1609EA90 0909"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "MK-8102350"
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Energy P1",
+          "code": "16092072 00A0"
+        },
+        {
+          "name": "25% Energy P1",
+          "code": "D6092072 00A0\n16092072 0028"
+        },
+        {
+          "name": "50% Energy P1",
+          "code": "D6092072 00A0\n16092072 0050"
+        },
+        {
+          "name": "75% Energy P1",
+          "code": "D6092072 00A0\n16092072 0078"
+        },
+        {
+          "name": "No Energy P1",
+          "code": "D6092072 00A0\n16092072 0000"
+        },
+        {
+          "name": "1-Hit Death P1",
+          "code": "D6092072 00A0\n16092072 0010"
+        }
+      ]
+    }
+  ]
+}

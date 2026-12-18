@@ -1,0 +1,441 @@
+{
+  "title": "BlackFire",
+  "category": "Games",
+  "developer": "NovaLogic",
+  "genres": [
+    "Flight Simulator",
+    "Shooter"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "K-A"
+    },
+    {
+      "system": "Sega",
+      "rating": "All"
+    },
+    {
+      "system": "ELSPA",
+      "rating": "11+"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6.475
+        }
+      ]
+    },
+    {
+      "source": "SSM JP",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 5
+        }
+      ]
+    },
+    {
+      "source": "SSM UK",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 75
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 70
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.032",
+      "id": "MK-81003",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "81003"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1995-10-17"
+        }
+      ],
+      "barcodes": [
+        "0 10086 81003 5"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1995-08-31 15:13:16.00 +05:00",
+            "modification": "1995-08-31 15:13:16.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "33:53:36",
+              "sectors": 152511,
+              "size": 358705872,
+              "crc32": "4b372388",
+              "md5": "6342c7c4c40c709862cbea25821b2eb1",
+              "sha1": "452ebf5130e88893d906b7424a2f5d3be15bc621"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "03:13:17",
+              "sectors": 14492,
+              "size": 34085184,
+              "crc32": "3f32b1f2",
+              "md5": "80bf2d9bdf0168164b14dd16a1323e0f",
+              "sha1": "9caacb5e8587eb638074c91666519b7ea9a529bf"
+            }
+          ],
+          "total": {
+            "length": "37:06:53",
+            "sectors": 167003,
+            "size": 392791056,
+            "crc32": "54d11ca1"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_sid": "IFPI L433",
+              "toolstamp": "1008681003   9/95 2SB2"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "BlackFire (USA) (2S)",
+              "name": "BlackFire"
+            }
+          ]
+        },
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1995-08-31 15:13:16.00 +05:00",
+            "modification": "1995-08-31 15:13:16.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "33:53:36",
+              "sectors": 152511,
+              "size": 358705872,
+              "crc32": "4b372388",
+              "md5": "6342c7c4c40c709862cbea25821b2eb1",
+              "sha1": "452ebf5130e88893d906b7424a2f5d3be15bc621"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "03:13:17",
+              "sectors": 14492,
+              "size": 34085184,
+              "crc32": "d8cad492",
+              "md5": "016c493db6b5754750d1e0adbe4f6f7b",
+              "sha1": "12cd8de92e17186faeba60bb774589a3811ff5f7"
+            }
+          ],
+          "total": {
+            "length": "37:06:53",
+            "sectors": 167003,
+            "size": 392791056,
+            "crc32": "b32979c1"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_sid": "IFPI L433",
+              "toolstamp": "1008681003   10/95 3SA5"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "BlackFire (USA) (3S)",
+              "name": "BlackFire"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Are you ready to accept this mission?\n\nYou're a crack helicopter pilot doing battle with a take-no-prisoners enemy. The only catch is that these guys are outfitting their weapons with alien technology. You don't stand a chance unless you fly and fight like there's no tomorrow - and if your aim's off, there might not be!\n\n- This fast moving 3-D helicopter game puts you in dangerous, enemy terrain while battling in wild fire fights.\n- 15 levels of heavy artillery and hard-flying helicopter simulation.\n- 360-degree combat action lets you take on the enemy in any direction."
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.001",
+      "id": "T-7003G",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ブラックファイアー"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-7003G"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Virgin Interactive Entertainment"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1995-12-22"
+        }
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1995-11-04 14:04:12.00 +05:00",
+            "modification": "1995-11-04 14:04:12.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "33:51:12",
+              "sectors": 152337,
+              "size": 358296624,
+              "crc32": "0ebcce73",
+              "md5": "d917f1f61f7856d7de0cbb4dfb42a74d",
+              "sha1": "73fb7f2dd471559f86b97dace15d5fb404963d9d"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:13:19",
+              "sectors": 14494,
+              "size": 34089888,
+              "crc32": "94d5ba9e",
+              "md5": "6a8d2a33965cb34004b0b0583b416471",
+              "sha1": "559e58ab1f0d7f35b05812b8650af7ba4b903f32"
+            }
+          ],
+          "total": {
+            "length": "37:04:31",
+            "sectors": 166831,
+            "size": 392386512,
+            "crc32": "5906ded9"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-7003GP-00581-P1K   V",
+              "mastering_sid": "IFPI L237",
+              "toolstamp": "11",
+              "mould_sid": "IFPI 4001"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "BlackFire (Japan)",
+              "name": "BlackFire"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "迫真の戦闘ヘリ3Dシューティング!ついに登場!!\n\n「“ギデオンの剣”を名乗る武装テロリスト集団をせん滅せよ!」平和を守るスペシャルフォースチーム“ブラック ファイアー”に新たなる指令が下った。敵は今までとは違う!かつての戦友と未知なる兵器の数々なのだ!!今、最強ヘリ・AH-210“ブラックファイアー”が平和を賭けた戦いに挑む!!"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "A realistic combat helicopter 3D shooter! Finally here!!\n\n\"Wipe out the armed terrorist group calling itself the 'Sword of Gideon'!\" A new order has come down to \"Black Fire\", the special forces team that keeps the peace. This enemy is unlike any before! It's former comrades-in-arms and an array of unknown weapons!! Now the mightiest helicopter, the AH-210 \"Black Fire\", takes on a battle with peace at stake!!"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "T-7011H-50",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "T-7011H-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Virgin Interactive Entertainment"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1996-06-28"
+        }
+      ],
+      "barcodes": [
+        "5 028587 080388"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1996-04-08 15:15:25.00 +05:00",
+            "modification": "1996-04-08 15:15:25.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "33:53:44",
+              "sectors": 152519,
+              "size": 358724688,
+              "crc32": "2b793ac8",
+              "md5": "795e31405ddb7c092820e24d9f6c3613",
+              "sha1": "7d1a3eb1023257bc28121b30ade49e94005f3b5c"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:13:19",
+              "sectors": 14494,
+              "size": 34089888,
+              "crc32": "37e82c71",
+              "md5": "ae4ad62c22a5a45ac3197fafc3e2132c",
+              "sha1": "eda7bc3e990babd912d89efc1687e6846ead5574"
+            }
+          ],
+          "total": {
+            "length": "37:06:63",
+            "sectors": 167013,
+            "size": 392814576,
+            "crc32": "05bc934d"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-7011HP-00835   A"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "BlackFire (Europe)",
+              "name": "BlackFire"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "Are you ready to accept this mission?\n\nYou're a crack helicopter pilot doing battle with a take-no-prisoners enemy. The only catch is that these guys are outfitting their weapons with alien technology. You don't stand a chance unless you fly and fight like there's no tomorrow - and if your aim's off, there might not be!\n\n- This fast moving 3-D helicopter game puts you in dangerous, enemy terrain while battling in wild fire fights.\n- 15 levels of heavy artillery and hard-flying helicopter simulation.\n- 360-degree combat action lets you take on the enemy in any direction."
+        }
+      ]
+    }
+  ]
+}

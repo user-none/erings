@@ -1,0 +1,207 @@
+{
+  "title": "The Star Bowling",
+  "category": "Games",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 2,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "All"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5
+        },
+        {
+          "score": 4
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 5
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 4
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.001",
+      "id": "T-21804G",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ザ・スター・ボーリング"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-21804G"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Aroma"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1997-11-13"
+        }
+      ],
+      "barcodes": [
+        "4 995515 971098"
+      ],
+      "disc_count": 2,
+      "media": [
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "32:25:41",
+              "sectors": 145916,
+              "size": 343194432,
+              "crc32": "2dff0442",
+              "md5": "c966b5aa5fdbbfe69e64e7bb50014088",
+              "sha1": "b28c5bdf60512c84a9d1ffe2fe88feeea723e4c7"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:22:00",
+              "sectors": 1650,
+              "size": 3880800,
+              "crc32": "7bfa94f5",
+              "md5": "284b3445edd7c6ea1a26b1e42b16a199",
+              "sha1": "49d76acd80e797d4349a95cfeb85ed3ef09c76c2"
+            }
+          ],
+          "total": {
+            "length": "32:47:41",
+            "sectors": 147566,
+            "size": 347075232,
+            "crc32": "d0893738"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-21804GP-01851   1MM1   C   79",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3902"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Star Bowling, The (Japan) (Disc 1)",
+              "name": "The Star Bowling (Disc 1)"
+            }
+          ]
+        },
+        {
+          "disc_number": 2,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "13:30:56",
+              "sectors": 60806,
+              "size": 143015712,
+              "crc32": "168590c5",
+              "md5": "e5a4c63d26e11ed56e6e281e1468aa61",
+              "sha1": "71626b990af1dd0194261d78f1426cf283f80757"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:22:00",
+              "sectors": 1650,
+              "size": 3880800,
+              "crc32": "7367dccc",
+              "md5": "2a04ef040f77dcff5900186b0e571695",
+              "sha1": "f8e27f1e4c71295adbb816d432672cba9f331b8e"
+            }
+          ],
+          "total": {
+            "length": "13:52:56",
+            "sectors": 62456,
+            "size": 146896512,
+            "crc32": "9411b5aa"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-21804GP-01852   1MM1   C   79",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3907"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Star Bowling, The (Japan) (Disc 2)",
+              "name": "The Star Bowling (Disc 2)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "- 女の子5人の中から1人を選びトーナメント優勝をめざす、ストーリーモード。\n- ストーリーモードをクリアすると、使用可能な多彩なレーン。\n- 8種類の異なるボールから選択可能。\n- トレーニングモード他、2人対戦も搭載。"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "- A story mode where you choose one of five girls and aim to win the tournament.\n- A variety of lanes become available when you clear the story mode.\n- Choose from 8 different kinds of balls.\n- Includes a training mode and more, plus two-player versus play."
+        }
+      ]
+    }
+  ]
+}

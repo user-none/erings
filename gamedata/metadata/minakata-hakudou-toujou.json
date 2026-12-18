@@ -1,0 +1,250 @@
+{
+  "title": "Minakata Hakudou Toujou",
+  "category": "Games",
+  "developer": "Thinking Rabbit",
+  "genres": [
+    "Adventure"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "All"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.8571
+        }
+      ]
+    },
+    {
+      "source": "SSM JP",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 8
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "T-14414G",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "南方珀堂登場"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-14414G"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Atlus"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1997-08-07"
+        }
+      ],
+      "barcodes": [
+        "4 984995 800141"
+      ],
+      "disc_count": 2,
+      "media": [
+        {
+          "disc_number": 1,
+          "volume_label": "MINAKATA_HAKUDOU_TOUZYOU",
+          "pvd": {
+            "creation": "1997-06-21 20:17:31.00 +05:00",
+            "modification": "1997-06-21 20:17:31.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "41:19:73",
+              "sectors": 185998,
+              "size": 437467296,
+              "crc32": "74402367",
+              "md5": "163ee14008a2a1066d3776fcf545c5a6",
+              "sha1": "72229e201d161047f017c4a3a9ec3fab2e0aa934"
+            },
+            {
+              "number": 2,
+              "type": "Data/Mode 2",
+              "pregap": "00:03:00",
+              "length": "06:36:26",
+              "sectors": 29726,
+              "size": 69915552,
+              "crc32": "c922a49c",
+              "md5": "4def696868f6d680a7b31cfe3740412d",
+              "sha1": "9f5cf8a32c01b983ccfee6cf1bec5991a69617e5"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:22:00",
+              "sectors": 1650,
+              "size": 3880800,
+              "crc32": "7d3b5d47",
+              "md5": "6fc1ac84461b72e2c4b21cb04f98409f",
+              "sha1": "9acc11b1fb2fe0f024486b2c1ccb2ec0e7baa84a"
+            }
+          ],
+          "total": {
+            "length": "48:18:24",
+            "sectors": 217374,
+            "size": 511263648,
+            "crc32": "7dfa271d"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-14414GP-01721   2MM1   C   77",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3925"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Minakata Hakudou Toujou (Japan) (Disc 1) (2M)",
+              "name": "Minakata Hakudou Toujou (Disc 1)"
+            }
+          ]
+        },
+        {
+          "disc_number": 2,
+          "volume_label": "MINAKATA_HAKUDOU_TOUZYOU",
+          "pvd": {
+            "creation": "1997-06-21 20:17:16.00 -09:00",
+            "modification": "1997-06-21 20:17:16.00 -09:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "31:24:42",
+              "sectors": 141342,
+              "size": 332436384,
+              "crc32": "2d6aa833",
+              "md5": "b86fb7b195039eae4a70374b957deb0a",
+              "sha1": "6205882279530bd3cb76de25fe056b5ebc79b998"
+            },
+            {
+              "number": 2,
+              "type": "Data/Mode 2",
+              "pregap": "00:03:00",
+              "length": "03:36:54",
+              "sectors": 16254,
+              "size": 38229408,
+              "crc32": "626fd5ed",
+              "md5": "7fc4d2371218194218f016eb66a2be0d",
+              "sha1": "594a4ea32e815f931398dadb396d01186ff8b19c"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:22:00",
+              "sectors": 1650,
+              "size": 3880800,
+              "crc32": "8b3d5dce",
+              "md5": "8caf2ce92089f803f7fa05e2e4b4c3f1",
+              "sha1": "d032b23e4349fd9efb20dae6218ca4e0ffe22d0d"
+            }
+          ],
+          "total": {
+            "length": "35:23:21",
+            "sectors": 159246,
+            "size": 374546592,
+            "crc32": "e2bbbdfa"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-14414GP-01723   1MB1   C   77",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3902"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Minakata Hakudou Toujou (Japan) (Disc 2)",
+              "name": "Minakata Hakudou Toujou (Disc 2)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "1本のビデオテープ…謎を解く鍵はそこにある。\n\n業界初！動く人形が繰り広げる本格推理アドベンチャーゲーム登場！！\n\n新システム『アームチェアディティクティブ』で事件を解決せよ！\n\n画面上に潜む「謎」に挑戦せよ！"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "One videotape... the key to solving the mystery lies there.\n\nAn industry first! A full-fledged mystery adventure game played out by moving dolls has arrived!!\n\nSolve the case with the new \"Armchair Detective\" system!\n\nTake on the \"mysteries\" hidden on the screen!"
+        }
+      ]
+    }
+  ]
+}

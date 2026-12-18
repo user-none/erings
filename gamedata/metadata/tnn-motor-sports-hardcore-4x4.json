@@ -1,0 +1,647 @@
+{
+  "title": "TNN Motor Sports HardCore 4X4",
+  "category": "Games",
+  "developer": "Gremlin Interactive",
+  "genres": [
+    "Racing"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "K-A"
+    },
+    {
+      "system": "ELSPA",
+      "rating": "3+"
+    },
+    {
+      "system": "Sega",
+      "rating": "All"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 3
+        },
+        {
+          "category": "Sound",
+          "score": 3.5
+        },
+        {
+          "category": "Control",
+          "score": 2.5
+        },
+        {
+          "category": "FunFactor",
+          "score": 2.5
+        }
+      ]
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        }
+      ]
+    },
+    {
+      "source": "SSM UK",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 76
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 53
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 84
+        }
+      ]
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 3
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 5
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6.5
+        }
+      ]
+    },
+    {
+      "source": "SSM JP",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 4
+        },
+        {
+          "score": 5
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.002",
+      "id": "T-13703H",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-13703H"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "American Softworks"
+        }
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1996-12-20"
+        }
+      ],
+      "barcodes": [
+        "7 29627 72002 2"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1995-10-20 00:00:00.00 +00:00",
+            "modification": "1996-10-05 00:00:00.00 +00:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "03:51:56",
+              "sectors": 17381,
+              "size": 40880112,
+              "crc32": "e4c4c47c",
+              "md5": "17260c8510de3615c297acef06e02412",
+              "sha1": "ab9e55b861761f5f562df0216b538dee1c9c7a83"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:16:50",
+              "sectors": 14750,
+              "size": 34692000,
+              "crc32": "7288eb17",
+              "md5": "fa738f8a8244a900b8a3330b83bbf815",
+              "sha1": "6679be4331f854da6de34bb07635b22b6e122ba1"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:43:57",
+              "sectors": 21282,
+              "size": 50055264,
+              "crc32": "43d8f3ee",
+              "md5": "382f7ff5fa29954e1697cade1847f629",
+              "sha1": "74ddd77f78f69086fee365e99ba86cec4bc8d3af"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:09:12",
+              "sectors": 18687,
+              "size": 43951824,
+              "crc32": "4db99d68",
+              "md5": "7d6505350be27873ddc8468c2a4f4681",
+              "sha1": "e43fd1069c6b5e1a63a474e79af31389e7b03546"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:31:55",
+              "sectors": 20380,
+              "size": 47933760,
+              "crc32": "e94fcbc4",
+              "md5": "2f324dadaf8bbe12b7fbdf93a49347c2",
+              "sha1": "5d4de3fd3492102bb5cd47749c426f42ec688a12"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:03:53",
+              "sectors": 18278,
+              "size": 42989856,
+              "crc32": "c46c1229",
+              "md5": "547da093489ff66968890a1671208876",
+              "sha1": "a08357a43e3f314a2c0dd373c666ea308d9ab3b9"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:24:45",
+              "sectors": 15345,
+              "size": 36091440,
+              "crc32": "a8c0ffa5",
+              "md5": "ff7d9127a33ead2546a8f1b235fc20a5",
+              "sha1": "d7a762238316307248e944d16fce5f5f8e68874c"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:04:04",
+              "sectors": 18304,
+              "size": 43051008,
+              "crc32": "d2e0735c",
+              "md5": "ed5f623de986d6394eb435714d1bdeb4",
+              "sha1": "80294c788616ab404e3edd95c1079a74992a3e44"
+            }
+          ],
+          "total": {
+            "length": "32:05:32",
+            "sectors": 144407,
+            "size": 339645264,
+            "crc32": "41476b16"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "*1S*   T-13703H",
+              "mastering_sid": "IFPI L433",
+              "toolstamp": "A1",
+              "mould_sid": "IFPI 7457"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "TNN Motor Sports HardCore 4X4 (USA)",
+              "name": "TNN Motor Sports HardCore 4X4"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "You'll Need Tough Studs and Big Bolts...\n\nGet bent over six radical terrains.\n\nWhite knuckle driving and extreme weather conditions\n\nRampage your rig with actual four wheel independent suspension and real vehicle motion.\n\nGut wrenching multiple views with hard-rocking adrenaline-pumping music.\n\nMaxx out your truck, crunch the fenders, and kiss your competition, but don't drive it into the ground."
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.001",
+      "id": "T-12303H",
+      "regions": [
+        "eu"
+      ],
+      "titles": [
+        {
+          "region": "eu",
+          "language": "en",
+          "title": "Hardcore 4x4"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "T-12303H-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Gremlin Interactive"
+        }
+      ],
+      "languages": [
+        "en",
+        "fr",
+        "de"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1996-11"
+        }
+      ],
+      "barcodes": [
+        "5 013658 085218"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "volume_label": "HARDCORE_4X4",
+          "pvd": {
+            "creation": "1995-10-20 00:00:00.00 +00:00",
+            "modification": "1996-10-05 00:00:00.00 +00:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "03:27:00",
+              "sectors": 15525,
+              "size": 36514800,
+              "crc32": "b26cdf91",
+              "md5": "46cd1c363d6b49db2dd07f737d39efe1",
+              "sha1": "37c0604f91bcf9450c283129ece58d2a9a119251"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:16:50",
+              "sectors": 14750,
+              "size": 34692000,
+              "crc32": "7288eb17",
+              "md5": "fa738f8a8244a900b8a3330b83bbf815",
+              "sha1": "6679be4331f854da6de34bb07635b22b6e122ba1"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:43:57",
+              "sectors": 21282,
+              "size": 50055264,
+              "crc32": "43d8f3ee",
+              "md5": "382f7ff5fa29954e1697cade1847f629",
+              "sha1": "74ddd77f78f69086fee365e99ba86cec4bc8d3af"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:09:12",
+              "sectors": 18687,
+              "size": 43951824,
+              "crc32": "4db99d68",
+              "md5": "7d6505350be27873ddc8468c2a4f4681",
+              "sha1": "e43fd1069c6b5e1a63a474e79af31389e7b03546"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:31:55",
+              "sectors": 20380,
+              "size": 47933760,
+              "crc32": "e94fcbc4",
+              "md5": "2f324dadaf8bbe12b7fbdf93a49347c2",
+              "sha1": "5d4de3fd3492102bb5cd47749c426f42ec688a12"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:03:53",
+              "sectors": 18278,
+              "size": 42989856,
+              "crc32": "c46c1229",
+              "md5": "547da093489ff66968890a1671208876",
+              "sha1": "a08357a43e3f314a2c0dd373c666ea308d9ab3b9"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:24:45",
+              "sectors": 15345,
+              "size": 36091440,
+              "crc32": "a8c0ffa5",
+              "md5": "ff7d9127a33ead2546a8f1b235fc20a5",
+              "sha1": "d7a762238316307248e944d16fce5f5f8e68874c"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:04:04",
+              "sectors": 18304,
+              "size": 43051008,
+              "crc32": "26008b05",
+              "md5": "a4ffabaeeb0d81db49c980f197b3ee95",
+              "sha1": "2c4614a6ed40dafc6eae20b4919b73e4b82c9363"
+            }
+          ],
+          "total": {
+            "length": "31:40:51",
+            "sectors": 142551,
+            "size": 335279952,
+            "crc32": "ec1d2e3e"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-12303HP-01178   A"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Hardcore 4x4 (Europe) (En,Fr,De)",
+              "name": "Hardcore 4x4"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "In a run-down and dangerous area, your opponents use every trick imaginable to force you out of the race... Your adrenaline level shoots up as you drive across six of the most run-down off-road tracks and have to rely completely on your wits and your skills to stay in the race... You will break into a sweat as you fight your way through daring skids and spins...\n\n...But what of it - after all, you are facing the greatest challenge of your life."
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.001",
+      "id": "T-4313G",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "デカ４駆 ～タフ・ザ・トラック～"
+        },
+        {
+          "region": "jp",
+          "language": "ja-Latn",
+          "title": "Deka 4-ku: Tough the Truck"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-4313G"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Human Entertainment"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1997-05-02"
+        }
+      ],
+      "barcodes": [
+        "4 959143 850125"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1995-10-20 00:00:00.00 +00:00",
+            "modification": "1996-10-05 00:00:00.00 +00:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "04:10:45",
+              "sectors": 18795,
+              "size": 44205840,
+              "crc32": "0094f30b",
+              "md5": "7807d1ea0c622656eb2632f732e13b54",
+              "sha1": "ce2ed046cfc0ac3547dd0cc17e756f1735f1e780"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:16:51",
+              "sectors": 14751,
+              "size": 34694352,
+              "crc32": "449022d7",
+              "md5": "bd3f71305de4697a58192d30c3db9130",
+              "sha1": "647919e0f40a66a819b7e2fdd7a3b8ad40874458"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "04:43:57",
+              "sectors": 21282,
+              "size": 50055264,
+              "crc32": "c40ec668",
+              "md5": "a53ff2b1e125a910bcd3be2830d78759",
+              "sha1": "e1bede9e97ce7689a85accaab482de2b5ce07fcd"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "04:09:12",
+              "sectors": 18687,
+              "size": 43951824,
+              "crc32": "6bd17a87",
+              "md5": "46d4aa530988650f78288599d110230c",
+              "sha1": "860a897a4e405f8232deddd18e5aa7b08ed513ce"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "04:31:55",
+              "sectors": 20380,
+              "size": 47933760,
+              "crc32": "48f6ca7d",
+              "md5": "0fdbd1af8c23587085f38b0a52702967",
+              "sha1": "a25f2acbc2746f679e2bca85bbfbaf858d5539ad"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "04:03:53",
+              "sectors": 18278,
+              "size": 42989856,
+              "crc32": "f20a5da4",
+              "md5": "6da1d1f83557d27b59cbcdc129bece27",
+              "sha1": "0bf13f5caec48111f7a1d35d1dd7d3792afb14ac"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "03:24:45",
+              "sectors": 15345,
+              "size": 36091440,
+              "crc32": "70b1e641",
+              "md5": "c56ed85b3eaf479c15fd9889bd09f887",
+              "sha1": "bfb03bc58ef4e19c887285c323928a7d52d73e25"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "04:04:03",
+              "sectors": 18303,
+              "size": 43048656,
+              "crc32": "ff4e4964",
+              "md5": "b75dee33c62e9e80a18ef94bb67aacbf",
+              "sha1": "3470f521692f2e4eeafd8112ebb6366e5a3a4d3c"
+            }
+          ],
+          "total": {
+            "length": "32:24:21",
+            "sectors": 145821,
+            "size": 342970992,
+            "crc32": "6d68ce4a"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-4313GP-01510-P2K   V",
+              "mastering_sid": "IFPI L237",
+              "toolstamp": "11",
+              "mould_sid": "IFPI4011"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Deka 4-ku - Tough the Truck (Japan)",
+              "name": "Deka 4-ku: Tough the Truck"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "乗り物酔い注意?!\n\nいま人気の4WDが本格レースゲームとして、セガサターンに登場!"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Watch Out for Motion Sickness?!\n\nThe 4WD vehicles that are so popular right now arrive on the Sega Saturn as a full-fledged racing game!\n\nGet behind the wheel of a hulking four-wheel-drive truck and race rival drivers over rough off-road courses. Steep forest trails, desert tracks and snowy roads throw your truck up and down hills, and each vehicle's independent suspension reacts to every bump, so you feel the terrain as you charge toward the finish line. Switch camera views to get closer to the action while a commentator calls the race.\n\n- A lineup of distinctive 4WD trucks with their own handling\n- Six courses across forest, desert and snow\n- Realistic vehicle behavior and road surfaces"
+        }
+      ]
+    }
+  ]
+}

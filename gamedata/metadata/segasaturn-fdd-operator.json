@@ -1,0 +1,106 @@
+{
+  "title": "SegaSaturn FDD Operator",
+  "category": "Applications",
+  "releases": [
+    {
+      "label": "Bundled with SegaSaturn FDD",
+      "content": "final",
+      "distribution": "bundle",
+      "revision": "1.003",
+      "id": "610-6276",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "セガサターン ＦＤＤオペレーター"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "HSS-0128"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1996-07-27"
+        }
+      ],
+      "barcodes": [
+        "4 974365 001285"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "00:06:16",
+              "sectors": 466,
+              "size": 1096032,
+              "crc32": "da8f11ad",
+              "md5": "f57f486d96cf52fbc890374668161e52",
+              "sha1": "6c1465696319d5667c4a079eea1222cbec236af4"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:22:00",
+              "sectors": 1650,
+              "size": 3880800,
+              "crc32": "9f0c72a9",
+              "md5": "a0504ac125aabae3312a9f61d0becd00",
+              "sha1": "eb8a96c9bd1358cc8606e099bad61762df07790a"
+            }
+          ],
+          "total": {
+            "length": "00:28:16",
+            "sectors": 2116,
+            "size": 4976832,
+            "crc32": "d4103a25"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "610-6276P-00041-P1C   V",
+              "mastering_sid": "IFPI L231",
+              "toolstamp": "12",
+              "mould_sid": "IFPI 4011"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "SegaSaturn FDD Operator (Japan)",
+              "name": "SegaSaturn FDD Operator"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "en",
+          "text": "A data management utility for the Saturn Floppy Disk Drive, supplied on CD-ROM with the drive. With it you can copy and move save files between the console's internal memory, a backup memory cartridge and 3.5-inch floppy disks.\n\nEach double-sided floppy appears as two separate storage areas, giving far more room than the internal memory or a cartridge. The utility runs from the disc, so it must be booted on its own rather than alongside a game."
+        }
+      ]
+    }
+  ]
+}

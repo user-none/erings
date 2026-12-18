@@ -1,0 +1,101 @@
+{
+  "master_codes": [
+    {
+      "ids": [
+        "T-18701G"
+      ],
+      "code": "F60119C4 C305"
+    },
+    {
+      "ids": [
+        "T-8137H-50"
+      ],
+      "code": "F6000924 C305\nB6002800 0000"
+    },
+    {
+      "ids": [
+        "T-8137H"
+      ],
+      "code": "F6000924 C305\nB6002800 0000"
+    }
+  ],
+  "sets": [
+    {
+      "ids": [
+        "T-18701G"
+      ],
+      "action_replay": [
+        {
+          "name": "Unlimited Energy for Player 1",
+          "code": "16036A14 00FF"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-8137H-50"
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Health P1",
+          "code": "160377F0 0064"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-8137H"
+      ],
+      "action_replay": [
+        {
+          "name": "(Player 1) Unlimited Health",
+          "code": "160377F8 0064"
+        },
+        {
+          "name": "(Player 2) Unlimited Health",
+          "code": "160378F8 0064"
+        },
+        {
+          "name": "(Player 1) No Health",
+          "code": "160377F8 0000"
+        },
+        {
+          "name": "(Player 2) No Health",
+          "code": "160378F8 0000"
+        },
+        {
+          "name": "(Player 1) 25% Energy",
+          "code": "D60377F8 0064\n160377F8 0019"
+        },
+        {
+          "name": "(Player 1) 50% Energy",
+          "code": "D60377F8 0064\n160377F8 0032"
+        },
+        {
+          "name": "(Player 1) 75% Energy",
+          "code": "D60377F8 0064\n160377F8 004B"
+        },
+        {
+          "name": "(Player 2) 25% Energy",
+          "code": "D60378F8 0064\n160378F8 0019"
+        },
+        {
+          "name": "(Player 2) 50% Energy",
+          "code": "D60378F8 0064\n160378F8 0032"
+        },
+        {
+          "name": "(Player 2) 75% Energy",
+          "code": "D60378F8 0064\n160478F8 004B"
+        },
+        {
+          "name": "(Player 1) Dies In One Shot",
+          "code": "D60377F8 0064\n160377F8 0001"
+        },
+        {
+          "name": "(Player 2) Dies In One Shot",
+          "code": "D60378F8 0064\n160378F8 0001"
+        }
+      ]
+    }
+  ]
+}

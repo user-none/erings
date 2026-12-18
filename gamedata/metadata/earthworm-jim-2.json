@@ -1,0 +1,821 @@
+{
+  "title": "Earthworm Jim 2",
+  "category": "Games",
+  "developer": "Screaming Pink",
+  "genres": [
+    "Platform",
+    "Shooter"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "K-A"
+    },
+    {
+      "system": "Sega",
+      "rating": "All"
+    },
+    {
+      "system": "ELSPA",
+      "rating": "3+"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4.5
+        },
+        {
+          "category": "Sound",
+          "score": 4.5
+        },
+        {
+          "category": "Control",
+          "score": 4
+        },
+        {
+          "category": "FunFactor",
+          "score": 4
+        }
+      ]
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.25
+        }
+      ]
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 9
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.0434
+        }
+      ]
+    },
+    {
+      "source": "SSM JP",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 7
+        }
+      ]
+    },
+    {
+      "source": "SSM UK",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 72
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 76
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 70
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "T-13203H",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-13203H"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Playmates Interactive Entertainment"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1996-05-16"
+        }
+      ],
+      "barcodes": [
+        "7 96298 06714 5"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1996-03-18 16:24:36.00 +05:00",
+            "modification": "1996-03-18 16:24:36.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "02:49:02",
+              "sectors": 12677,
+              "size": 29816304,
+              "crc32": "5fdaa32a",
+              "md5": "db132b4513ab55877f29af796b4161b1",
+              "sha1": "82827d1c11855b931ccaf20f856e11dee49fcfdb"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:02:36",
+              "sectors": 9186,
+              "size": 21605472,
+              "crc32": "b96f93b9",
+              "md5": "c9dfe09adcfc7747565cfbb79def11a0",
+              "sha1": "4e0966438d39ee8a24ad2b03e26775910f4b7933"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:07:07",
+              "sectors": 9532,
+              "size": 22419264,
+              "crc32": "be0f2312",
+              "md5": "3dc7bff64ff35e2483112e646341b8ce",
+              "sha1": "c78cb8a3e3c8e02a90644d786b025ce09aa86781"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:52:38",
+              "sectors": 8438,
+              "size": 19846176,
+              "crc32": "265061b5",
+              "md5": "d679d2fba3d48d8bfd453c5fc28e294e",
+              "sha1": "379b25fb8e828b216b9fafae5f897ceb767eff19"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:21:19",
+              "sectors": 6094,
+              "size": 14333088,
+              "crc32": "c01e8b18",
+              "md5": "4645b21c371865d715c4427232522a1f",
+              "sha1": "9d2d785cadfa8ccaa5d724ae2f81e3335b9323cb"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "05:37:07",
+              "sectors": 25282,
+              "size": 59463264,
+              "crc32": "7fa5eb56",
+              "md5": "476356b7314e0b197f5ab2e202d39ac6",
+              "sha1": "a44ad5ff87da135d1e17f73a68e86500360f4a86"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "06:18:65",
+              "sectors": 28415,
+              "size": 66832080,
+              "crc32": "602267bd",
+              "md5": "4ad2fc8742f982c8fa78a1dbebdb0ab7",
+              "sha1": "936b93fe543adc70d6bf6e0eaed4c99c2ee0ad3c"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:47:68",
+              "sectors": 8093,
+              "size": 19034736,
+              "crc32": "c474dd0f",
+              "md5": "9cf2017ff0a5f9169c5583ac9c24abc7",
+              "sha1": "ab81d8861f948236f78b9d8a163a35d840994e8a"
+            },
+            {
+              "number": 9,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:53:08",
+              "sectors": 12983,
+              "size": 30536016,
+              "crc32": "82febb94",
+              "md5": "0026a4a534b66a0486f7cb8178741d67",
+              "sha1": "48d467654d37834d7358b7e7504ed1ecc114c6a6"
+            },
+            {
+              "number": 10,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:27:57",
+              "sectors": 11082,
+              "size": 26064864,
+              "crc32": "0b45108d",
+              "md5": "a0e6711c68159c85e9caae85d9ef389e",
+              "sha1": "67606aa0e0af2dce13399523f793dce3863454a2"
+            },
+            {
+              "number": 11,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "05:39:48",
+              "sectors": 25473,
+              "size": 59912496,
+              "crc32": "31f2f760",
+              "md5": "02cc6fbf0727d26b7d5330eae6438057",
+              "sha1": "67ba10c2b80520208cd4fdba8126ee33f7aab44d"
+            },
+            {
+              "number": 12,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:45:05",
+              "sectors": 3380,
+              "size": 7949760,
+              "crc32": "f1eeca28",
+              "md5": "bee50be07ef2995ea52fecbcb58c9204",
+              "sha1": "8752d089fbbdefcdcc1130b22cbc3f6481c325fe"
+            },
+            {
+              "number": 13,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:38:49",
+              "sectors": 2899,
+              "size": 6818448,
+              "crc32": "e03f0ee0",
+              "md5": "fcf50f502e0cb8784efc66b23839a7fa",
+              "sha1": "25642a279c436ebd43d2e81496913f1f4ba99cad"
+            },
+            {
+              "number": 14,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:09:66",
+              "sectors": 5241,
+              "size": 12326832,
+              "crc32": "85837fe4",
+              "md5": "4fed8148bfa3fb20843b6253bfea1083",
+              "sha1": "bc10bb76054d7aa3d2d127453cc82401789964ea"
+            }
+          ],
+          "total": {
+            "length": "37:30:25",
+            "sectors": 168775,
+            "size": 396958800,
+            "crc32": "e6c21d05"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-13203H01   *1S*   MADE IN USA",
+              "mastering_sid": "IFPIL433",
+              "toolstamp": "X1"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Earthworm Jim 2 (USA)",
+              "name": "Earthworm Jim 2"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Two Times the Action! Two Times the Adventure!\n\nTwo headlines are enough! Too cool for words, but here goes:\n\nPrincess What's-Her-Name has been udderly abducted by the monarch wanna-be, Psy-Crow for a one-way ride to Lost Vegas! Join Jim on his madcap chase across the galaxy as he looks for his love in all the wrong places. Saving cows, thwarting lawyers and outsmarting Psy-Crow are all in a day's work for the super-powered worm. Are you up to the challenge? Can you handle the awesome new weapons? Excellent! Then stop reading this. Take it right up to the front counter and try it at home!\n\nLotsa Bullets\n- Over 7 new weapons to choose from! Guns, guns, guns, guns!\n- 10 wickedly warped levels with all-new highly-rendered backgrounds!\n- Digital audio soundtrack that'll keep your toes tappin' while you're busy zappin'!\n- Uses patented Animotion II and Silicon Graphics 3D characters!\n- Returning favorite characters; Princess What's-Her-Name, Psy-Crow, Peter Puppy, Bob the Goldfish, and several new villains as well!\n- See Jim in disguise as a blind cave salamander (no, really... we're not kidding on this one!)\n- Passcode system allows you to rejoin the action where you left off!\n- Whip, run, jump, fly, and Snott swing your way to victory!"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.001",
+      "id": "T-10304G",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "アースワーム・ジム２"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-10304G"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Takara"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1996-11-11"
+        }
+      ],
+      "barcodes": [
+        "4 904880 134182"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "02:49:10",
+              "sectors": 12685,
+              "size": 29835120,
+              "crc32": "727ad733",
+              "md5": "afae4d6c6e1390e5b678975754b48ba0",
+              "sha1": "fd23450d179dbd6fda8981eda949909320694c4f"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:01",
+              "length": "02:04:37",
+              "sectors": 9337,
+              "size": 21960624,
+              "crc32": "ed47fb75",
+              "md5": "e76b73670b24eef7b4da96360a7c4746",
+              "sha1": "73d0e2cd42097715495d0493e0c2f3599b563921"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:00:00",
+              "length": "02:07:07",
+              "sectors": 9532,
+              "size": 22419264,
+              "crc32": "9829839b",
+              "md5": "72d386c6311b9fc4fcc3009a114e81bf",
+              "sha1": "cbe842585f6105d825ef2c7b8597e3e407327413"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:00:00",
+              "length": "01:52:38",
+              "sectors": 8438,
+              "size": 19846176,
+              "crc32": "a14428a2",
+              "md5": "e9e0901f5f1f8fffcdba2fb3fcc858d9",
+              "sha1": "ca0a1b40a45ee7eb245922e2f7a7bcc658edd986"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:00:00",
+              "length": "01:21:19",
+              "sectors": 6094,
+              "size": 14333088,
+              "crc32": "458d85dc",
+              "md5": "86b4e457e13f559f7eb1cc04fb0f9232",
+              "sha1": "012c299a5e77a9eda8a8884a06b6ccf69343770c"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:00:00",
+              "length": "05:37:07",
+              "sectors": 25282,
+              "size": 59463264,
+              "crc32": "c7e388c5",
+              "md5": "e12f7e5e2377155bedd92eda1357c82e",
+              "sha1": "0d5f3e25879fd370f3eecf8780d3396a1e5d5668"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:00:00",
+              "length": "06:18:65",
+              "sectors": 28415,
+              "size": 66832080,
+              "crc32": "0ef8f740",
+              "md5": "c2e0f137204d8e83e523e49b54ddbecc",
+              "sha1": "42b7acefbd1b1034ce28692c4719cfd51da9362f"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:00:00",
+              "length": "01:47:68",
+              "sectors": 8093,
+              "size": 19034736,
+              "crc32": "441b1a48",
+              "md5": "c6cfdc5422ca6a853e8e9774cd37db42",
+              "sha1": "936889433a623c37f9cdbc88eacb81defb8ebb6e"
+            },
+            {
+              "number": 9,
+              "type": "Audio",
+              "pregap": "00:00:00",
+              "length": "02:53:08",
+              "sectors": 12983,
+              "size": 30536016,
+              "crc32": "a957395d",
+              "md5": "0e9559b76c7f6134a23649cfd168add3",
+              "sha1": "81cb9a5dd32e11e4a8bc4c5b3dab608ac1a4e142"
+            },
+            {
+              "number": 10,
+              "type": "Audio",
+              "pregap": "00:00:00",
+              "length": "02:27:57",
+              "sectors": 11082,
+              "size": 26064864,
+              "crc32": "7048c430",
+              "md5": "35a42773dc432fc87f7eac0ebd8cf19a",
+              "sha1": "77f1b69fe96451d466bdc5bd6dc18f4520be1d79"
+            },
+            {
+              "number": 11,
+              "type": "Audio",
+              "pregap": "00:00:00",
+              "length": "05:39:48",
+              "sectors": 25473,
+              "size": 59912496,
+              "crc32": "b5ea5a92",
+              "md5": "7838f118fd0b61143e538bcf8610b4de",
+              "sha1": "40685cdf98815c4d557013b37b0de1aba02a1982"
+            },
+            {
+              "number": 12,
+              "type": "Audio",
+              "pregap": "00:00:00",
+              "length": "00:45:05",
+              "sectors": 3380,
+              "size": 7949760,
+              "crc32": "8fe706ea",
+              "md5": "f6ba2e2a39785eadf890ee20f7209a65",
+              "sha1": "d8651faad32165f83833dd498ad2efdac5360259"
+            },
+            {
+              "number": 13,
+              "type": "Audio",
+              "pregap": "00:00:00",
+              "length": "00:38:49",
+              "sectors": 2899,
+              "size": 6818448,
+              "crc32": "5c6b86b8",
+              "md5": "cf76eadbeafaa02cb8594c27c98009e7",
+              "sha1": "207eb0315a4ea422e2a56eb5308571dbd9f00fa8"
+            },
+            {
+              "number": 14,
+              "type": "Audio",
+              "pregap": "00:00:00",
+              "length": "01:07:66",
+              "sectors": 5091,
+              "size": 11974032,
+              "crc32": "902f4d98",
+              "md5": "7eeff3c5df93d83d5908acf65984da3f",
+              "sha1": "4cf9df7c95ca3a8dd34b68e7d43b15086b09ff18"
+            }
+          ],
+          "total": {
+            "length": "37:30:34",
+            "sectors": 168784,
+            "size": 396979968,
+            "crc32": "3cfa9d51"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-10304GP-00971   2M2   C   6X",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3904"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Earthworm Jim 2 (Japan) (2M)",
+              "name": "Earthworm Jim 2"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "２倍のアクション！２倍のアドベンチャー！\n\nつまり、そういうこと！でももう少しだけご説明...\n\n支配者の座を狙うサイクロウは、お名前ナンテーノ姫をさらって、ラスベガスを目指しています！ジムは彼の愛をかけ、ふたりを追います。銀河から銀河へと。雌牛を救い、弁護士に阻まれ、サイクロウの裏をかく...スーパーパワーミミズの一日には終わりがありませんえっ？やってみたいって？この恐怖に満ちた武器の数々をこなせるの？すばらしい！じゃ、今すぐ読むのをやめて、レジでお金払って、さっさとお家に帰ってやってみな！\n\n武器も充実！\n・選べる武器は７つ以上！銃、銃、銃、そして銃だ！\n・さまざまなドラマが展開。１０のトンデモナイ世界にワープ！\n・デジタルオーディオサウンドトラック搭載！もうじっとなんかしてられない！\n・クセになるアニメーション、そしてシリコングラフィック３Ｄキャラクター！\n・あのキャラクターたちが帰ってきた。お名前ナンテーノ姫、サイクロウ、ピーターパピー、そしてボブ・ザ・ゴールドフィッシュ、新入りも続々登場！\n・ジムの変装に注目！洞窟のサンショウウオだ。（本当だ、ウソじゃない！）\n・パスコードシステム採用。いつでもどこでも、お好きなところへ！\n・ムチ、走る、ジャンプ、飛ぶ、そしてスノットスイングが、君を勝利へと導く！"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Twice the action! Twice the adventure!\n\nIn other words, that's the deal! But let us explain just a little more...\n\nPsy-Crow, who is after the seat of power, has kidnapped Princess What's-Her-Name and is heading for Las Vegas! Jim chases the two of them, with his love on the line. From galaxy to galaxy. Saving cows, getting blocked by lawyers, outwitting Psy-Crow... A super-powered earthworm's day never ends. What? You want to try it? Can you handle this fearsome array of weapons? Wonderful! Then stop reading right now, pay at the register, and hurry home to play it!\n\nPlenty of weapons too!\n- Over 7 weapons to choose from! Guns, guns, guns, and more guns!\n- All kinds of drama unfolds. Warp to 10 outrageous worlds!\n- Digital audio soundtrack! You won't be able to sit still!\n- Addictive animation, and Silicon Graphics 3D characters!\n- Those characters are back: Princess What's-Her-Name, Psy-Crow, Peter Puppy and Bob the Goldfish, with newcomers appearing one after another!\n- Check out Jim's disguise! He's a cave salamander. (Really, no lie!)\n- Password system. Go anywhere you like, anytime!\n- Whipping, running, jumping, flying and snot swinging will lead you to victory!"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.004",
+      "id": "T-7019H-50",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "T-7019H-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Virgin Interactive Entertainment"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1996-10"
+        }
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "02:49:30",
+              "sectors": 12705,
+              "size": 29882160,
+              "crc32": "37c284b0",
+              "md5": "357222c0326c81f6bc18cf5512353403",
+              "sha1": "deea3289048f1731999b8eab420e34ae7ca5d62c"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:02:36",
+              "sectors": 9186,
+              "size": 21605472,
+              "crc32": "e5c41b6f",
+              "md5": "d15b1cf6fc8987dcf4ffcdb94452281e",
+              "sha1": "1ff0cf95d81abe77e602ec875d68a8a5bb7ed73e"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:07:07",
+              "sectors": 9532,
+              "size": 22419264,
+              "crc32": "be0f2312",
+              "md5": "3dc7bff64ff35e2483112e646341b8ce",
+              "sha1": "c78cb8a3e3c8e02a90644d786b025ce09aa86781"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:52:38",
+              "sectors": 8438,
+              "size": 19846176,
+              "crc32": "265061b5",
+              "md5": "d679d2fba3d48d8bfd453c5fc28e294e",
+              "sha1": "379b25fb8e828b216b9fafae5f897ceb767eff19"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:21:19",
+              "sectors": 6094,
+              "size": 14333088,
+              "crc32": "c01e8b18",
+              "md5": "4645b21c371865d715c4427232522a1f",
+              "sha1": "9d2d785cadfa8ccaa5d724ae2f81e3335b9323cb"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "05:37:07",
+              "sectors": 25282,
+              "size": 59463264,
+              "crc32": "7fa5eb56",
+              "md5": "476356b7314e0b197f5ab2e202d39ac6",
+              "sha1": "a44ad5ff87da135d1e17f73a68e86500360f4a86"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "06:18:65",
+              "sectors": 28415,
+              "size": 66832080,
+              "crc32": "602267bd",
+              "md5": "4ad2fc8742f982c8fa78a1dbebdb0ab7",
+              "sha1": "936b93fe543adc70d6bf6e0eaed4c99c2ee0ad3c"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:47:68",
+              "sectors": 8093,
+              "size": 19034736,
+              "crc32": "c474dd0f",
+              "md5": "9cf2017ff0a5f9169c5583ac9c24abc7",
+              "sha1": "ab81d8861f948236f78b9d8a163a35d840994e8a"
+            },
+            {
+              "number": 9,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:53:08",
+              "sectors": 12983,
+              "size": 30536016,
+              "crc32": "82febb94",
+              "md5": "0026a4a534b66a0486f7cb8178741d67",
+              "sha1": "48d467654d37834d7358b7e7504ed1ecc114c6a6"
+            },
+            {
+              "number": 10,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:27:57",
+              "sectors": 11082,
+              "size": 26064864,
+              "crc32": "0b45108d",
+              "md5": "a0e6711c68159c85e9caae85d9ef389e",
+              "sha1": "67606aa0e0af2dce13399523f793dce3863454a2"
+            },
+            {
+              "number": 11,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "05:39:48",
+              "sectors": 25473,
+              "size": 59912496,
+              "crc32": "31f2f760",
+              "md5": "02cc6fbf0727d26b7d5330eae6438057",
+              "sha1": "67ba10c2b80520208cd4fdba8126ee33f7aab44d"
+            },
+            {
+              "number": 12,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:45:05",
+              "sectors": 3380,
+              "size": 7949760,
+              "crc32": "f1eeca28",
+              "md5": "bee50be07ef2995ea52fecbcb58c9204",
+              "sha1": "8752d089fbbdefcdcc1130b22cbc3f6481c325fe"
+            },
+            {
+              "number": 13,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:38:49",
+              "sectors": 2899,
+              "size": 6818448,
+              "crc32": "e03f0ee0",
+              "md5": "fcf50f502e0cb8784efc66b23839a7fa",
+              "sha1": "25642a279c436ebd43d2e81496913f1f4ba99cad"
+            },
+            {
+              "number": 14,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:09:66",
+              "sectors": 5241,
+              "size": 12326832,
+              "crc32": "7d2ad689",
+              "md5": "79229b618715f8007c5e077e23e7fdb2",
+              "sha1": "98492e3a46d4002f97d563549f09cc0dfa998bf4"
+            }
+          ],
+          "total": {
+            "length": "37:30:53",
+            "sectors": 168803,
+            "size": 397024656,
+            "crc32": "bd9793ca"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-7019HP-01116 A"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Earthworm Jim 2 (Europe)",
+              "name": "Earthworm Jim 2"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "Two Times the Fun! Two Times the Excitement!\n\nFrom Evil the Cat's 'Circus of the Scars' to the planet of Meat, join Jim on a madcap chase across the galaxy. Saving cows, thwarting lawyers and outsmarting Psy-Crow are all in a day's work for Jim.\n\nAre you up to the challenge? Can you handle the awesome new weapons? Then stop reading this. Take it up to the front counter and try it at home! Trust no one, play it yourself...or eat dirt!\n\nThe fun stuff\n- Over 5 new weapons to choose from!\n- Whip, run, jump, fly, and Snott swing your way to victory!\n- Returning favorite characters; Princess What's-Her-Name, Psy-Crow, Peter Puppy, Bob the Goldfish, and several new villains as well!"
+        }
+      ]
+    }
+  ]
+}

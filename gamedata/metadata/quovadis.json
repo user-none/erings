@@ -1,0 +1,175 @@
+{
+  "title": "QuoVadis",
+  "category": "Games",
+  "developer": "Glams",
+  "genres": [
+    "Strategy"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "All"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 3
+        },
+        {
+          "score": 4
+        },
+        {
+          "score": 6
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6.8818
+        }
+      ]
+    },
+    {
+      "source": "SSM JP",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 6
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.050",
+      "id": "T-17401G V",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "クォヴァディス"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-17401G"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Glams"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1995-12-21"
+        }
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1995-09-28 00:16:00.00 +09:00",
+            "modification": "1995-11-02 03:34:38.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "50:54:44",
+              "sectors": 229094,
+              "size": 538829088,
+              "crc32": "afce694e",
+              "md5": "30be178e4173cc85988f92dac6daf465",
+              "sha1": "7d3fdf1fee51cf70f915bf31e58178e6e08a8523"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:10:00",
+              "sectors": 750,
+              "size": 1764000,
+              "crc32": "cec161e5",
+              "md5": "c30078735eebd29de85fa8ef3d5d21e9",
+              "sha1": "957a160b8db265c9a07c85ba462aa608d6f2e0fc"
+            }
+          ],
+          "total": {
+            "length": "51:04:44",
+            "sectors": 229844,
+            "size": 540593088,
+            "crc32": "86f51a5a"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-17401GP-00547   1M1   C   5Y",
+              "mastering_sid": "IFPI L223"
+            },
+            {
+              "number": 2,
+              "mastering_code": "T-17401GP-00547   1MB1   C   5Y",
+              "mastering_sid": "IFPI L223"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "QuoVadis (Japan)",
+              "name": "QuoVadis"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "なぜ、親友同士が戦わなければならないのか……\n\n緑川光、國府田マリ子、椎名へきる、根谷美智子など、豪華声優陣による合計70分以上のナレーションを収録!!\nリアルな戦闘シーンを演じる、2Dアニメーション＆3D･CGを採用!!\n最新技術のデジタルムービーを駆使した、シネマサイズのアニメーションを収録!!"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Why must best friends fight each other...\n\nIncludes over 70 minutes of narration in total by a lavish cast of voice actors including Hikaru Midorikawa, Mariko Kouda, Hekiru Shiina and Michiko Neya!! Uses 2D animation & 3D CG to stage realistic battle scenes!! Includes cinema-size animation made with the latest digital movie technology!!\n\nQuoVadis is a science fiction strategy RPG with character designs by Haruhiko Mikimoto. A century after a treaty brought peace to the galaxy, young Hal Balanchine trains at an officers' academy, hoping to serve the alliance that keeps that peace - until events set friends against one another. Story scenes alternate with turn-based fleet battles on an isometric map, where you command up to eight starships of different types, guard your flagship, choose formations, and trade beam and missile fire as Hal rises from ship captain toward the top of the fleet.\n\n- Fleets move at the same time on the battle map, so maneuvering against the enemy matters\n- Intermissions packed with information to plan your next move\n- Memory backup save"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,201 @@
+{
+  "title": "Kakinoki Shougi",
+  "category": "Games",
+  "developer": "ASCII",
+  "genres": [
+    "Board Game"
+  ],
+  "max_players": 2,
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 8
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6.8679
+        }
+      ]
+    },
+    {
+      "source": "SSM JP",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "T-2104G",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "柿木将棋"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-2104G"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "ASCII"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1995-04-14"
+        }
+      ],
+      "barcodes": [
+        "4 988606 100828"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1995-02-05 00:00:00.00 +09:00",
+            "modification": "1995-02-27 14:12:38.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "00:16:39",
+              "sectors": 1239,
+              "size": 2914128,
+              "crc32": "34af47a4",
+              "md5": "5d6097a3845f2eba932994312bd6a23b",
+              "sha1": "3f80081a65ab93d55e73dd2f29f32eb96d11cf82"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:32:05",
+              "sectors": 6905,
+              "size": 16240560,
+              "crc32": "9246c112",
+              "md5": "9d50f7ffc058303d8e481b03fae3e3aa",
+              "sha1": "c9c068ff44651970658743671bd68497267a6f89"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "05:37:23",
+              "sectors": 25298,
+              "size": 59500896,
+              "crc32": "832f6bb5",
+              "md5": "0cd60de1739be64256d85a09f46e3bc4",
+              "sha1": "4c0afc6ce706b1e23f95f9cf92d93bd838d7fb72"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "05:06:08",
+              "sectors": 22958,
+              "size": 53997216,
+              "crc32": "29f83c38",
+              "md5": "cd443e8cb7b2c563046c1d7fbf3ee9e9",
+              "sha1": "5852205dfd756d6b68fcaafaf487100c819d8263"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:59:43",
+              "sectors": 22468,
+              "size": 52844736,
+              "crc32": "4cd19422",
+              "md5": "52fd8c6af25ac6371c2c7c6187f7c87f",
+              "sha1": "3151660686167d7f1f0e41c9c15912fff8ca9693"
+            }
+          ],
+          "total": {
+            "length": "17:31:43",
+            "sectors": 78868,
+            "size": 185497536,
+            "crc32": "488bdad5"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-2104GP-00302   1MM1   C   53",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3901"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Kakinoki Shougi (Japan)",
+              "name": "Kakinoki Shougi"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "初心者の方の為のヘルプ機能、上級者の方の為の棋譜再現機能、その他、盤面編集機能や詰将棋解答機能など、豊富な機能を搭載！"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Packed with a wealth of features: a help function for beginners, a game record replay function for advanced players, and also a board editing function, a tsume shogi solving function and more!"
+        }
+      ]
+    }
+  ]
+}

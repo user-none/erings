@@ -1,0 +1,177 @@
+{
+  "title": "Baroque",
+  "category": "Games",
+  "developer": "Sting Entertainment",
+  "genres": [
+    "Action",
+    "Horror",
+    "Role-Playing"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "All"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 9.0518
+        }
+      ]
+    },
+    {
+      "source": "SSM JP",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 10
+        },
+        {
+          "score": 6
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.004",
+      "id": "T-33901G",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "バロック"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-33901G"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Entertainment Software Publishing"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1998-05-21"
+        }
+      ],
+      "barcodes": [
+        "4 933438 001003"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1998-04-10 00:19:27.00 +05:00",
+            "modification": "1998-04-10 00:19:27.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "38:49:62",
+              "sectors": 174737,
+              "size": 410981424,
+              "crc32": "c2310647",
+              "md5": "1f22cf4b439775bbc31c65ebe6ccd6ac",
+              "sha1": "a0851d3f94e338f2710e4f5978ec07a69ea9ab81"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:10:00",
+              "sectors": 750,
+              "size": 1764000,
+              "crc32": "1d27e59c",
+              "md5": "934aa2b6ed488ebaa9ded9b09606079a",
+              "sha1": "e64a92b2ded0c190192fab7bc5441f7f097917ee"
+            }
+          ],
+          "total": {
+            "length": "38:59:62",
+            "sectors": 175487,
+            "size": 412745424,
+            "crc32": "03db9d01"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-33901GP-02196-P1K   V",
+              "mastering_sid": "IFPI L237",
+              "toolstamp": "11, 13",
+              "mould_sid": "IFPI4011, IFPI 4011"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Baroque (Japan)",
+              "name": "Baroque"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "構造変化、多層的展開、戦略自在の空間でプレイするゲームです。記憶を失い罪の意識だけを感じる主人公が謎の偽装天使に導かれ歪んだ世界の謎を探るニュータイプRPG!!"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "A game played in a space of structural change, multi-layered development, and freely chosen strategy. A new-type RPG in which a protagonist who has lost his memory and feels only a sense of guilt is guided by a mysterious disguised angel to explore the mysteries of a distorted world!!"
+        }
+      ]
+    }
+  ]
+}

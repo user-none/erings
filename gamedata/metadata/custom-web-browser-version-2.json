@@ -1,0 +1,169 @@
+{
+  "title": "Custom Web Browser (Version 2)",
+  "category": "Applications",
+  "releases": [
+    {
+      "label": "Bundled with Net Link Internet Modem",
+      "content": "final",
+      "distribution": "bundle",
+      "revision": "1.011",
+      "id": "T-319-01H",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1996"
+        }
+      ],
+      "barcodes": [
+        "0 10086 80118 7"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1996-10-24 00:01:02.00 +09:00",
+            "modification": "1996-10-24 00:01:02.00 +09:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "02:01:45",
+              "sectors": 9120,
+              "size": 21450240,
+              "crc32": "99e4dab7",
+              "md5": "8333feaa3f83bede565018cf63af06f7",
+              "sha1": "459006f3d9f0004ebf1eee68eeeb9eb2630902c7"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:23:36",
+              "sectors": 1761,
+              "size": 4141872,
+              "crc32": "31a4c829",
+              "md5": "0865ad262c173e56d97cad5850edc876",
+              "sha1": "d8acd6fff2571bd7574a9b3581ceac5f3b3f4f6b"
+            }
+          ],
+          "total": {
+            "length": "02:25:06",
+            "sectors": 10881,
+            "size": 25592112,
+            "crc32": "6e4e6c83"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "*3S*   1008680118C",
+              "mastering_sid": "IFPI L433",
+              "toolstamp": "B3"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Custom Web Browser (Version 2) (USA)",
+              "name": "Custom Web Browser (Version 2)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "The NetLink Custom Web Browser takes your Sega Saturn online. Plug the NetLink Internet Modem into the cartridge slot, connect it to a phone line, insert this disc and turn on the console to browse the World Wide Web and send email on your TV.\n\nThe browser smooths text for easy reading on a television screen and works with the internet service provider of your choice. Navigate with the control pad, or add the NetLink Keyboard and NetLink Mouse for faster typing and pointing."
+        }
+      ]
+    },
+    {
+      "label": "Net Link Game Pack",
+      "content": "final",
+      "distribution": "bundle",
+      "revision": "3.135",
+      "id": "T-319-01H",
+      "regions": [
+        "us"
+      ],
+      "titles": [
+        {
+          "region": "us",
+          "language": "en",
+          "title": "Custom Web Browser (Version 3.0)"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "barcodes": [
+        "0 10086 81608 2"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1996-10-24 00:01:02.00 +09:00",
+            "modification": "1996-10-24 00:01:02.00 +09:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "00:39:64",
+              "sectors": 2989,
+              "size": 7030128,
+              "crc32": "9b0decd9",
+              "md5": "d1eb104e49d1242998e181a5b744a4de",
+              "sha1": "b78e299ade86e5391ada9e1fb2b60feb41086504"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:23:37",
+              "sectors": 1762,
+              "size": 4144224,
+              "crc32": "ba46adeb",
+              "md5": "d8b3dd4df43c89d6bf1dafd855d9c957",
+              "sha1": "6873705fd20c0f25e70dc33e89cf9ca2a9f8033b"
+            }
+          ],
+          "total": {
+            "length": "01:03:26",
+            "sectors": 4751,
+            "size": 11174352,
+            "crc32": "de42555d"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "SATURN80118D P1H",
+              "mastering_sid": "IFPI L238",
+              "toolstamp": "12",
+              "mould_sid": "IFPI4111"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Custom Web Browser (Version 3.0) (USA)",
+              "name": "Custom Web Browser (Version 3.0)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

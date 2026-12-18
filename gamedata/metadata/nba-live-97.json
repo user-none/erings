@@ -1,0 +1,333 @@
+{
+  "title": "NBA Live 97",
+  "category": "Games",
+  "developer": "Realtime Associates",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 10,
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "K-A"
+    },
+    {
+      "system": "ELSPA",
+      "rating": "3+"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 3.5
+        },
+        {
+          "category": "Sound",
+          "score": 3.5
+        },
+        {
+          "category": "Control",
+          "score": 4
+        },
+        {
+          "category": "FunFactor",
+          "score": 4.5
+        }
+      ]
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.25
+        }
+      ]
+    },
+    {
+      "source": "SSM UK",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 67
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 75
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "T-5015H",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "T-5015H-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Electronic Arts"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1997-04-04"
+        }
+      ],
+      "barcodes": [
+        "5 030935 010893"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1997-02-28 08:32:26.00 +05:00",
+            "modification": "1997-02-28 08:32:26.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "33:42:54",
+              "sectors": 151704,
+              "size": 356807808,
+              "crc32": "10564d96",
+              "md5": "dd0a9ce27d7a2f46c1e8fe4fe347db3e",
+              "sha1": "c0115cde428eb92fe6a5af14fe3294edffcb839d"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:43:06",
+              "sectors": 3231,
+              "size": 7599312,
+              "crc32": "4beee74c",
+              "md5": "e55f51162fea57a164460b6e27061272",
+              "sha1": "d727816ff4e6fbb8e378d56e941d7e270ac77486"
+            }
+          ],
+          "total": {
+            "length": "34:25:60",
+            "sectors": 154935,
+            "size": 364407120,
+            "crc32": "c43e2729"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T5015H50 P1H",
+              "mastering_sid": "IFPI L238",
+              "toolstamp": "12, 15",
+              "mould_sid": "IFPI 4111"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "NBA Live 97 (Europe)",
+              "name": "NBA Live 97"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "T-5015H",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-5015H"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Electronic Arts"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1997-03-28"
+        }
+      ],
+      "barcodes": [
+        "0 14633 07729 2"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1997-02-28 04:26:16.00 +05:00",
+            "modification": "1997-02-28 04:26:16.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "33:42:54",
+              "sectors": 151704,
+              "size": 356807808,
+              "crc32": "ddd7d9bc",
+              "md5": "7fb0cef0eb645a3e43440d507bd2e75d",
+              "sha1": "44ae04b2f78924602e17da4cbda6ad1a3c8c749a"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:43:06",
+              "sectors": 3231,
+              "size": 7599312,
+              "crc32": "adbb8ff3",
+              "md5": "20ff59da81c291a8b88c2a3613bc58e9",
+              "sha1": "2c7964fe9dc35823d21dcf4569ce90f4e51782f5"
+            }
+          ],
+          "total": {
+            "length": "34:25:60",
+            "sectors": 154935,
+            "size": 364407120,
+            "crc32": "23ed1ab3"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T5015H P1H",
+              "mastering_sid": "IFPI L238",
+              "toolstamp": "13",
+              "mould_sid": "IFPI 4111"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "NBA Live 97 (USA)",
+              "name": "NBA Live 97"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "The Soul of Hoops\n\nFeatures\n- Texture-mapped polygon players add fluidity and realism\n- Great Camera Angles with rock-steady gameplay\n- Reverse lay-ups 'n' dunks\n- All the NBA teams plus 2 NBA All-Star teams\n- New 1996-97 updated rosters\n- Complete stats and ratings for all players, plus stat tracking during season play\n- Exhibition, Playoffs, and full 1996-97 NBA schedule Season play\n- Turner Sports announcer Ernie Johnson Jr.\n- Unrivaled multiplayer competition up to 10 players!"
+        }
+      ]
+    },
+    {
+      "label": "Preview",
+      "content": "demo",
+      "distribution": "not_for_sale",
+      "id": "T-5015H",
+      "id_use": "retail",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1994-08-01",
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1997-02-16 16:44:22.00 +05:00",
+            "modification": "1997-02-16 16:44:22.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "33:45:12",
+              "sectors": 151887,
+              "size": 357238224,
+              "crc32": "c7cd6f18",
+              "md5": "19d4492c90da39c512c78f7897c52179",
+              "sha1": "e2113d31bdc5f453391f9771ec4d066489f1625e"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:01:00",
+              "length": "00:42:05",
+              "sectors": 3155,
+              "size": 7420560,
+              "crc32": "a05f0a37",
+              "md5": "5f045ba3a9089d1bc9f2a682c0b48e59",
+              "sha1": "df43e0183f8b9c9211c79de873253509f8d8e281"
+            }
+          ],
+          "total": {
+            "length": "34:27:17",
+            "sectors": 155042,
+            "size": 364658784,
+            "crc32": "2b231efe"
+          },
+          "rings": [
+            {
+              "number": 1
+            },
+            {
+              "number": 1,
+              "additional_mould_text": "6250 2038 0301"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "NBA Live 97 (USA) (Beta) (1997-02-16)",
+              "name": "NBA Live 97"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

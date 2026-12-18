@@ -1,0 +1,939 @@
+{
+  "title": "The Lost World: Jurassic Park",
+  "category": "Games",
+  "developer": "Appaloosa Interactive",
+  "genres": [
+    "Action"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "T"
+    },
+    {
+      "system": "ELSPA",
+      "rating": "11+"
+    },
+    {
+      "system": "Sega",
+      "rating": "All"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 3.5
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Control",
+          "score": 2
+        },
+        {
+          "category": "FunFactor",
+          "score": 3
+        }
+      ]
+    },
+    {
+      "source": "SSM UK",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 60
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 62
+        }
+      ]
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 7
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6.5
+        }
+      ]
+    },
+    {
+      "source": "SSM JP",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 5
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.001",
+      "id": "MK-81065",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "MK81065-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1997-11-14"
+        }
+      ],
+      "barcodes": [
+        "4 974365 810658"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "14:44:46",
+              "sectors": 66346,
+              "size": 156045792,
+              "crc32": "62b9574f",
+              "md5": "dfbaf0d1b6fb74f8bb26055f243064a8",
+              "sha1": "f386b26e9f0fd579a54b1a6773fb52bb06c44056"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:11:00",
+              "sectors": 9825,
+              "size": 23108400,
+              "crc32": "f35d95cd",
+              "md5": "5612d0d8d205c1ecf0bcaafda75eb087",
+              "sha1": "4bd051324c416cda975639cc9dc464b9edbac5e6"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:00:40",
+              "sectors": 9040,
+              "size": 21262080,
+              "crc32": "f81c165b",
+              "md5": "4d6108c600412dd6c8c66f129ace24cf",
+              "sha1": "2091d108f9eaadd4238708ad6511e9b61894a3ed"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:05:48",
+              "sectors": 9423,
+              "size": 22162896,
+              "crc32": "9323770c",
+              "md5": "8b1e1cc7b599315190c95f5f779f2150",
+              "sha1": "05e06d40f9d97e411d150ac46af7f009b373d562"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:08:70",
+              "sectors": 9670,
+              "size": 22743840,
+              "crc32": "8d357f21",
+              "md5": "b738525c7086b515b366f16d156469f4",
+              "sha1": "c90140c3a74ced2f07bec65ea8a5ffcf108a481b"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:19:53",
+              "sectors": 10478,
+              "size": 24644256,
+              "crc32": "d1ca117d",
+              "md5": "90ee39a15d732d415cf29c9fe7227df8",
+              "sha1": "6af47c8dcb8ddacaadb0fcb017dee3be66f95595"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:18:17",
+              "sectors": 10367,
+              "size": 24383184,
+              "crc32": "01398136",
+              "md5": "25942c3d6e29a62a18a1cfd9f4c11b8c",
+              "sha1": "aef1050f2cc675596e6df2177b58f77c36fa3806"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:14:52",
+              "sectors": 10102,
+              "size": 23759904,
+              "crc32": "c87e5fcf",
+              "md5": "5e33426e3422aff1ed494c3ea0653efd",
+              "sha1": "3e8d05a47cda5b835630fb0a29cba8ec7ed0fcc7"
+            },
+            {
+              "number": 9,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:13:34",
+              "sectors": 10009,
+              "size": 23541168,
+              "crc32": "178877a0",
+              "md5": "6cc8308933b15a94364f239281463f67",
+              "sha1": "81fa70c1ffdc3243282d2ad2adf2247aff4a85bc"
+            },
+            {
+              "number": 10,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:06:46",
+              "sectors": 9496,
+              "size": 22334592,
+              "crc32": "884b60a3",
+              "md5": "304b56d5ed3c4acfbd2d56d261bfa6b3",
+              "sha1": "f823f351e60eae2e756a16a54c041522beb1af0b"
+            },
+            {
+              "number": 11,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:12:46",
+              "sectors": 9946,
+              "size": 23392992,
+              "crc32": "7e168268",
+              "md5": "183cafd8af31e891e117f27e605f50ec",
+              "sha1": "0428ef221adcce3b0ac52b8805e5a753e5eb4318"
+            },
+            {
+              "number": 12,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:16:26",
+              "sectors": 10226,
+              "size": 24051552,
+              "crc32": "b33dcdae",
+              "md5": "85ad26053be5abd48177d30cf4b5a5d2",
+              "sha1": "b5b8bb58ba9b92006eefa31ed2c17d3bbd687c9e"
+            },
+            {
+              "number": 13,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:06:56",
+              "sectors": 9506,
+              "size": 22358112,
+              "crc32": "1607ef02",
+              "md5": "08baa9b21b55446dd7620a13f2b7b982",
+              "sha1": "0299e2fe4941fdc357b6a1f1af3d5dce6c049881"
+            },
+            {
+              "number": 14,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:22:12",
+              "sectors": 10662,
+              "size": 25077024,
+              "crc32": "20f2085b",
+              "md5": "954db0bea300e77baa52bdec9e790bea",
+              "sha1": "5a7d34eba7e3abf1438235efdadd6481e58458ad"
+            },
+            {
+              "number": 15,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:09:55",
+              "sectors": 9730,
+              "size": 22884960,
+              "crc32": "9c85d191",
+              "md5": "aad7a10d7c2544b42e4f16eaf18aa723",
+              "sha1": "a15f5bdc8a8b79b95cfcd18459f91bc1affc0974"
+            },
+            {
+              "number": 16,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:13:31",
+              "sectors": 10006,
+              "size": 23534112,
+              "crc32": "8c70206f",
+              "md5": "a9e4fd12c8c0ec891d6d9f96ee41aeeb",
+              "sha1": "7e32ce79a1b64d5b1ad1ed095308dc67c4f3f59b"
+            },
+            {
+              "number": 17,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:21:72",
+              "sectors": 10647,
+              "size": 25041744,
+              "crc32": "3e30d462",
+              "md5": "5fac6d8ec20613ca305040eb258a7a38",
+              "sha1": "6077083f00fa39bc64b86ac1db891abb949f6529"
+            },
+            {
+              "number": 18,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:12:38",
+              "sectors": 9938,
+              "size": 23374176,
+              "crc32": "f20157a9",
+              "md5": "f562e93e24d027b37f24c6ddc0bf8e76",
+              "sha1": "b5db88bdcdd9cd9e53f23da4cf94e73517ffdd87"
+            }
+          ],
+          "total": {
+            "length": "52:18:67",
+            "sectors": 235417,
+            "size": 553700784,
+            "crc32": "1c023356"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "MK81065P-01929 A 12345"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Lost World, The - Jurassic Park (Europe)",
+              "name": "The Lost World: Jurassic Park"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.016",
+      "id": "MK-81065",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "81065"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1997-10-01"
+        }
+      ],
+      "barcodes": [
+        "0 10086 81065 3"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "volume_label": "THE_LOST_WORLD",
+          "pvd": {
+            "creation": "1997-09-17 09:37:30.00 +05:00",
+            "modification": "1997-09-17 09:37:30.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "14:45:19",
+              "sectors": 66394,
+              "size": 156158688,
+              "crc32": "33818e32",
+              "md5": "ab9226f03b513bc562914b4c81d8bfa3",
+              "sha1": "02948c44fac4df55e2398c04902ffb7f7d82636d"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:11:00",
+              "sectors": 9825,
+              "size": 23108400,
+              "crc32": "6a97f16e",
+              "md5": "fdb9af403b9cf4266d440a1724dacbe0",
+              "sha1": "f8299f1eccb0c6fac21b3ed3941a1da64434d1c1"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:00:40",
+              "sectors": 9040,
+              "size": 21262080,
+              "crc32": "177eda91",
+              "md5": "2433ada07c41f6ca9a17f5c91fdc2f3f",
+              "sha1": "40f5942a27ca9c00be6cbb13b45d54c7209673f0"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:05:48",
+              "sectors": 9423,
+              "size": 22162896,
+              "crc32": "eb49e5b9",
+              "md5": "91ee56511fc0210efcf70de99a59ecf7",
+              "sha1": "9599d349dd339bff1d350af9fad6852890094095"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:08:70",
+              "sectors": 9670,
+              "size": 22743840,
+              "crc32": "97a9b0e2",
+              "md5": "183c760690d80d6e85b87181ea416d82",
+              "sha1": "5a5d93bd5ee8f2db97fff39597de33bb08e2c737"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:19:53",
+              "sectors": 10478,
+              "size": 24644256,
+              "crc32": "e613387c",
+              "md5": "ffb172e6e2199aa8828844b9a03fe4e3",
+              "sha1": "20a2fe721d43a8786ab661888332c7b821d4ff20"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:18:17",
+              "sectors": 10367,
+              "size": 24383184,
+              "crc32": "6f2011fc",
+              "md5": "2bef9ade4abd12148d47e4c021dae896",
+              "sha1": "8c08c7eb58509865ffd4b571dd3fecbd0728aca8"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:14:52",
+              "sectors": 10102,
+              "size": 23759904,
+              "crc32": "b269ae98",
+              "md5": "09ac74624f55d3c52e1dce5117371899",
+              "sha1": "b5ad82969847b12f8d22c72b5e71ee83d161b4cc"
+            },
+            {
+              "number": 9,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:13:34",
+              "sectors": 10009,
+              "size": 23541168,
+              "crc32": "5cf61238",
+              "md5": "31ff5bedbd693103eca997d7cf5a6111",
+              "sha1": "b699cc7a32947266bcd85db58b61f2fbfc7bcfe3"
+            },
+            {
+              "number": 10,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:06:46",
+              "sectors": 9496,
+              "size": 22334592,
+              "crc32": "f5ffeb03",
+              "md5": "26afddf23779b8024675c81d9531d9e7",
+              "sha1": "11d7e71e6d22eb05d9f1fb4b5d221c77298736bc"
+            },
+            {
+              "number": 11,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:12:46",
+              "sectors": 9946,
+              "size": 23392992,
+              "crc32": "82734041",
+              "md5": "1351165fd01639576ed4c364986179bf",
+              "sha1": "515e35ba57cf0b3213aa2126c8f298199b02b3c6"
+            },
+            {
+              "number": 12,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:16:26",
+              "sectors": 10226,
+              "size": 24051552,
+              "crc32": "b26a51f0",
+              "md5": "d7333ee3903dc4e18537de5a507cf1a7",
+              "sha1": "00290a9a29f082c857f28263900c70cdbaa63027"
+            },
+            {
+              "number": 13,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:06:56",
+              "sectors": 9506,
+              "size": 22358112,
+              "crc32": "1ff6ce44",
+              "md5": "8b5214125b09e2619cbf9ca3599f80f5",
+              "sha1": "276f7ccc4a95b24778e77efbe31262ac98af3805"
+            },
+            {
+              "number": 14,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:22:12",
+              "sectors": 10662,
+              "size": 25077024,
+              "crc32": "4091546a",
+              "md5": "1bcc46e9b73441be930085954f1ecf09",
+              "sha1": "d9731a5d13b8f46595c2653ac0e9411eb48fe794"
+            },
+            {
+              "number": 15,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:09:55",
+              "sectors": 9730,
+              "size": 22884960,
+              "crc32": "9d14f4f9",
+              "md5": "ff0a1291d26e43cb55f101cbf6d37237",
+              "sha1": "3706433ff48072cd2ac4a294910c7a72182eaf55"
+            },
+            {
+              "number": 16,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:13:31",
+              "sectors": 10006,
+              "size": 23534112,
+              "crc32": "0d950869",
+              "md5": "faa3f7247a75cef96854257c1e48143b",
+              "sha1": "c3be6458c9775e18af972d8a3589f128d2227a11"
+            },
+            {
+              "number": 17,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:21:72",
+              "sectors": 10647,
+              "size": 25041744,
+              "crc32": "972b04a1",
+              "md5": "fa25481c4e7a257e705bbce92c13fa74",
+              "sha1": "3859966f5c9d09f135ffea8c82c57876c6498309"
+            },
+            {
+              "number": 18,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:12:38",
+              "sectors": 9938,
+              "size": 23374176,
+              "crc32": "fd45ec75",
+              "md5": "8633e9e384daa7f7d08ab1869c8b9c8a",
+              "sha1": "128a7190dd3328fa8fd1019282826da7da1b349b"
+            }
+          ],
+          "total": {
+            "length": "52:19:40",
+            "sectors": 235465,
+            "size": 553813680,
+            "crc32": "058f3ff8"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "*1S*   81065   B",
+              "mastering_sid": "IFPI L434",
+              "toolstamp": "A1"
+            },
+            {
+              "number": 2,
+              "mastering_code": "*2S*   81065   B",
+              "mastering_sid": "IFPI L434",
+              "toolstamp": "B1"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Lost World, The - Jurassic Park (USA)",
+              "name": "The Lost World: Jurassic Park"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Where the hunter becomes the hunted!\n\nYou're the T-Rex! Enter The Lost World and discover 30 graphically lush levels of intense terror. Muster your weapons prowess and primal instincts as you maul your way through the Jurassic food chain. Stunning Morph-X technology delivers the most frightening collection of 3D dinosaurs ever...\n\nWill you survive in The Lost World?\n\n- 5 characters including the mighty T-Rex, a raptor, a compy, a human hunter and a scientist\n- 30 intense levels of escalating chaos and life-threatening obstacles\n- Original orchestrated soundtrack pushes suspense level over the edge\n- Battle over 20 different species of dinosaurs"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.002",
+      "id": "GS-9162",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ロスト・ワールド ～ジュラシック・パーク～"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "GS-9162"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1997-10-23"
+        }
+      ],
+      "barcodes": [
+        "4 974365 091620"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1997-09-18 11:10:06.00 +05:00",
+            "modification": "1997-09-18 11:10:06.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "15:17:14",
+              "sectors": 68789,
+              "size": 161791728,
+              "crc32": "c77ed3f4",
+              "md5": "114059889dcac6e56491cc889c254724",
+              "sha1": "8384d75926d5608d116efedf0d2b3751e50ec453"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:11:00",
+              "sectors": 9825,
+              "size": 23108400,
+              "crc32": "3c90473c",
+              "md5": "0ef50510a4d62cfbf8da5edfcfe8c949",
+              "sha1": "2e7035069c3ccfb7b1d09245dd6209f3020fac80"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:00:40",
+              "sectors": 9040,
+              "size": 21262080,
+              "crc32": "2f88f4d4",
+              "md5": "1ad3849787c80065cd42991d55ba429f",
+              "sha1": "4fb327adb5f1b9cfd2305ee12ca0df47590a519a"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:05:48",
+              "sectors": 9423,
+              "size": 22162896,
+              "crc32": "f7461af3",
+              "md5": "59b89efd7e9ff125ea7bdae21c441c1f",
+              "sha1": "47e5af1242be900348871982678c4558be79e807"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:08:70",
+              "sectors": 9670,
+              "size": 22743840,
+              "crc32": "52941f89",
+              "md5": "cd0de8a0978cc2261d9cc4704fe100db",
+              "sha1": "ee762c812d58a650466a578de2b2d01d92f205e3"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:19:53",
+              "sectors": 10478,
+              "size": 24644256,
+              "crc32": "e5dae351",
+              "md5": "be96a9193e10a8dccdcf9e8828485847",
+              "sha1": "654721121cfca630edd6108acd21b05629820f12"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:18:17",
+              "sectors": 10367,
+              "size": 24383184,
+              "crc32": "f656b906",
+              "md5": "c188eca20a0300a4851a4a0dc9930aa5",
+              "sha1": "07306167b601815d313c7be6112f8b2c1fdbcd26"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:14:52",
+              "sectors": 10102,
+              "size": 23759904,
+              "crc32": "7f0cd3e0",
+              "md5": "e5111f71871dbff19c4538f3f1d1d747",
+              "sha1": "d7c85529ffbf518f30baf742621b0efc569c5cf1"
+            },
+            {
+              "number": 9,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:13:34",
+              "sectors": 10009,
+              "size": 23541168,
+              "crc32": "0b06037f",
+              "md5": "9fae802a927f115a0aeaae8b6a5df505",
+              "sha1": "4e9dfa16e9a2db900fef854ed4c4369318430503"
+            },
+            {
+              "number": 10,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:06:46",
+              "sectors": 9496,
+              "size": 22334592,
+              "crc32": "d6a77827",
+              "md5": "3a8e51621a0d4e96293e0379a9b4602d",
+              "sha1": "dde3b9168ce3cbcc07b8e8afcbbb31a92c4a40ff"
+            },
+            {
+              "number": 11,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:12:46",
+              "sectors": 9946,
+              "size": 23392992,
+              "crc32": "5b8adbdb",
+              "md5": "5c9ae968efb06e20230b49bc4cda1ef5",
+              "sha1": "a78e9d2a0081f5e656f048962170d1ad21460637"
+            },
+            {
+              "number": 12,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:16:26",
+              "sectors": 10226,
+              "size": 24051552,
+              "crc32": "f15fba3a",
+              "md5": "8b1fbf6fb218c948fc4f1c221a4e12c2",
+              "sha1": "9718012dbacd8ee57d4b2f9046e9e44ad486e3ca"
+            },
+            {
+              "number": 13,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:06:56",
+              "sectors": 9506,
+              "size": 22358112,
+              "crc32": "adc6d684",
+              "md5": "b5d1ca43c2baf3e985cc6fab0f27dd92",
+              "sha1": "30576bfb516ee57edea02cfc1b7a70a9d3a8c32c"
+            },
+            {
+              "number": 14,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:22:12",
+              "sectors": 10662,
+              "size": 25077024,
+              "crc32": "1e533860",
+              "md5": "ed7b5f73a904906a6a819684368a423a",
+              "sha1": "3f91ed497d68537f28233ec99b9bccac01bb0443"
+            },
+            {
+              "number": 15,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:09:55",
+              "sectors": 9730,
+              "size": 22884960,
+              "crc32": "769af37c",
+              "md5": "5b2c1ec06720b524c44e7225e91714ff",
+              "sha1": "4fdb71a57d5d0caf3b02514b305ee59dad6cc6d8"
+            },
+            {
+              "number": 16,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:13:31",
+              "sectors": 10006,
+              "size": 23534112,
+              "crc32": "54ffcb64",
+              "md5": "266e41ec5142ba978050c5c6f13966b7",
+              "sha1": "55112492bed6d1a9b95b1ce9e12cf0f72952d009"
+            },
+            {
+              "number": 17,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:21:72",
+              "sectors": 10647,
+              "size": 25041744,
+              "crc32": "9457f53b",
+              "md5": "ac5b32c3960e8a1e547c05219ca790fa",
+              "sha1": "de6a8c9cf4148727bb1be70c26e67fa483344c39"
+            },
+            {
+              "number": 18,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:12:38",
+              "sectors": 9938,
+              "size": 23374176,
+              "crc32": "f99af035",
+              "md5": "b7989cd8a7a0dabc91a5065b5b3eb21c",
+              "sha1": "51e8fa860ef12b7a01f26b0d2a16901facbb7e63"
+            }
+          ],
+          "total": {
+            "length": "52:51:35",
+            "sectors": 237860,
+            "size": 559446720,
+            "crc32": "9b924db5"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "GS-9162P-01891   1MM1   C   7X",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3905"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Lost World, The - Jurassic Park (Japan)",
+              "name": "The Lost World: Jurassic Park"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "闘い抜く…それが生き残るための術。\n\n滑らかなキャラクターモーション、進むレベルによって異なる操作キャラクター、分岐する道。\n\n太古の恐竜の世界をリアルに再現。"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Fight your way through... that is the art of survival.\n\nSmooth character motion, a different playable character depending on the level you reach, and branching paths.\n\nThe ancient world of the dinosaurs, realistically recreated."
+        }
+      ]
+    }
+  ]
+}

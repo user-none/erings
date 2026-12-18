@@ -1,0 +1,734 @@
+{
+  "title": "Clockwork Knight: Pepperouchau's Adventure",
+  "category": "Games",
+  "developer": "Sega Enterprises",
+  "genres": [
+    "Platform"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "K-A"
+    },
+    {
+      "system": "ELSPA",
+      "rating": "3+"
+    },
+    {
+      "system": "Sega",
+      "rating": "All"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4.5
+        },
+        {
+          "category": "Sound",
+          "score": 3.5
+        },
+        {
+          "category": "Control",
+          "score": 3.5
+        },
+        {
+          "category": "FunFactor",
+          "score": 3.5
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 6.5
+        },
+        {
+          "score": 6.5
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 83
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 60
+        }
+      ]
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.3635
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "MK-81007",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "MK81007-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1995-07-08"
+        }
+      ],
+      "barcodes": [
+        "4 974365 810078"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1995-04-05 15:38:27.00 +05:00",
+            "modification": "1995-04-05 15:38:27.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "20:26:65",
+              "sectors": 92015,
+              "size": 216419280,
+              "crc32": "02ac5602",
+              "md5": "4150845d960385a6cdaf81f4ead55549",
+              "sha1": "189deddc4ad88e4672942a3f4d0c079449f70c90"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:46:19",
+              "sectors": 3469,
+              "size": 8159088,
+              "crc32": "a73b676c",
+              "md5": "9f85df439810e2a898e724f8f4c48599",
+              "sha1": "b6927859434a202484482371a261f35d09bea194"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "02:11:04",
+              "sectors": 9829,
+              "size": 23117808,
+              "crc32": "93050353",
+              "md5": "1ab3302e59550b222d91f2c5a8233885",
+              "sha1": "093afc623342f1ae1cb3525f6734948534880094"
+            }
+          ],
+          "total": {
+            "length": "23:24:13",
+            "sectors": 105313,
+            "size": 247696176,
+            "crc32": "7c3eff1d"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "MK-81007P-00355-P2K   V",
+              "mastering_sid": "IFPI L237",
+              "toolstamp": "12, 15",
+              "mould_sid": "IFPI 4111"
+            },
+            {
+              "number": 2,
+              "mastering_code": "MK-81007P-00355-P3K   V",
+              "mastering_sid": "IFPI L237",
+              "toolstamp": "12",
+              "mould_sid": "IFPI 4111"
+            },
+            {
+              "number": 3,
+              "mastering_code": "MK-81007P-00355-P5K   V",
+              "mastering_sid": "IFPI L237",
+              "toolstamp": "15, 14"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Clockwork Knight - Pepperouchau's Adventure (Europe)",
+              "name": "Clockwork Knight: Pepperouchau's Adventure"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.002",
+      "id": "MK-81007",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "81007"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1995-05-11"
+        }
+      ],
+      "barcodes": [
+        "0 10086 81007 3"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1995-03-28 11:55:48.00 +05:00",
+            "modification": "1995-03-28 11:55:48.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "20:26:67",
+              "sectors": 92017,
+              "size": 216423984,
+              "crc32": "0981f06b",
+              "md5": "c23f8858ccab53baa1c4678ef988e940",
+              "sha1": "19ccb658be4c541a2ebad8255040ecb504d090da"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:46:17",
+              "sectors": 3467,
+              "size": 8154384,
+              "crc32": "0b4ad294",
+              "md5": "69c82cde424a5336208415264ab93d3d",
+              "sha1": "3e3f88ebad0a125760bb1af39fa641818c957022"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:11:05",
+              "sectors": 9830,
+              "size": 23120160,
+              "crc32": "25054b89",
+              "md5": "6dfa0be55c384c9f3fa2ed4ebca84cea",
+              "sha1": "feccf4834463c500037338099df487a6b1fb35a1"
+            }
+          ],
+          "total": {
+            "length": "23:24:14",
+            "sectors": 105314,
+            "size": 247698528,
+            "crc32": "f8aa9d66"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "1008681007   4/95 3SA1"
+            },
+            {
+              "number": 2,
+              "mastering_code": "1008681007   5/95 3SA2"
+            },
+            {
+              "number": 3,
+              "mastering_code": "1008681007   5/95 3SA4"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Clockwork Knight - Pepperouchau's Adventure (USA) (3S)",
+              "name": "Clockwork Knight: Pepperouchau's Adventure"
+            }
+          ]
+        },
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1995-03-28 11:55:48.00 +05:00",
+            "modification": "1995-03-28 11:55:48.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "20:26:67",
+              "sectors": 92017,
+              "size": 216423984,
+              "crc32": "0981f06b",
+              "md5": "c23f8858ccab53baa1c4678ef988e940",
+              "sha1": "19ccb658be4c541a2ebad8255040ecb504d090da"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:46:17",
+              "sectors": 3467,
+              "size": 8154384,
+              "crc32": "6d934dde",
+              "md5": "a36fd19bfc040dfc1f2f3294ac8b5561",
+              "sha1": "4a5ec67a07f6c9c508351f026e27d97a4dfe76bd"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:11:05",
+              "sectors": 9830,
+              "size": 23120160,
+              "crc32": "ead46fbe",
+              "md5": "21affd4ae6b331b54fcda8f33dad2161",
+              "sha1": "0902500afbd210c2aa7777f56ba1ee4616888490"
+            }
+          ],
+          "total": {
+            "length": "23:24:14",
+            "sectors": 105314,
+            "size": 247698528,
+            "crc32": "2293c0bd"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "1008681007",
+              "toolstamp": "6/95 7SA1"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Clockwork Knight - Pepperouchau's Adventure (USA) (7S)",
+              "name": "Clockwork Knight: Pepperouchau's Adventure"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "You Won't Believe These Are Just Toys!\n\nEvery night at the stroke of twelve, the wind-up knight Pepperouchau and his world spring to life to the delicate singing voice of the Clockwork Fairy Princess. Suddenly, the Princess is kidnapped by a mysterious villain, and an evil spell is cast! Now Pepper must rescue the Princess before daylight... or there will be no tomorrow in this magical world of toys.\n\n- Stunning cinema-quality SGI-rendered characters and graphics create an amazing 3D world!\n- It's anything but child's play! Maneuvering through huge household items, enemies and treacherous furniture demands strategy and split-second timing!\n- Tons of well-hidden rooms are stuffed with strategic power-ups. Be careful... nothing is as easy as it seems..."
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "id": "MK-81007",
+      "id_use": "retail",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "MK-81007"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1995-03-28",
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1995-03-28 11:55:48.00 +05:00",
+            "modification": "1995-03-28 11:55:48.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "20:26:53",
+              "sectors": 92003,
+              "size": 216391056,
+              "crc32": "7fa61778",
+              "md5": "542eb210be05354054489c4cbdcfc398",
+              "sha1": "a8a70a864ba269fbed94c0ef88240acaf838cb26"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:48:20",
+              "sectors": 3620,
+              "size": 8514240,
+              "crc32": "1a1da19a",
+              "md5": "1e496c85fa8d5f01d864b070dad978fa",
+              "sha1": "3eac7f739e1563b4546ab65612ee81203cf71082"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "02:11:06",
+              "sectors": 9831,
+              "size": 23122512,
+              "crc32": "8a0d6298",
+              "md5": "af9f825a7c9552eecd7c5268921a90c0",
+              "sha1": "8da82977286fa3a964a3dcfb550b24c9a261e7af"
+            }
+          ],
+          "total": {
+            "length": "23:26:04",
+            "sectors": 105454,
+            "size": 248027808,
+            "crc32": "e31f6936"
+          },
+          "rings": [
+            {
+              "number": 1
+            },
+            {
+              "number": 1,
+              "additional_mould_text": "4JO5TH1   B"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Clockwork Knight - Pepperouchau's Adventure (USA) (Beta) (1995-03-28)",
+              "name": "Clockwork Knight: Pepperouchau's Adventure"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "GS-9004",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "クロックワーク・ナイト ～ペパルーチョの大冒険・上巻～"
+        },
+        {
+          "region": "jp",
+          "language": "ja-Latn",
+          "title": "Clockwork Knight: Pepperouchau no Daibouken Joukan"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "GS-9004"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1994-12-09"
+        }
+      ],
+      "barcodes": [
+        "4 974365 090043"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1994-11-15 02:54:23.00 +05:00",
+            "modification": "1994-11-15 02:54:23.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "20:27:47",
+              "sectors": 92072,
+              "size": 216553344,
+              "crc32": "3766c5e1",
+              "md5": "0a83b24407f8640cec8a497dc9952c85",
+              "sha1": "14d36313b95762614c9513e89464f6b9d2c54b98"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:46:19",
+              "sectors": 3469,
+              "size": 8159088,
+              "crc32": "a73b676c",
+              "md5": "9f85df439810e2a898e724f8f4c48599",
+              "sha1": "b6927859434a202484482371a261f35d09bea194"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "02:11:04",
+              "sectors": 9829,
+              "size": 23117808,
+              "crc32": "93050353",
+              "md5": "1ab3302e59550b222d91f2c5a8233885",
+              "sha1": "093afc623342f1ae1cb3525f6734948534880094"
+            }
+          ],
+          "total": {
+            "length": "23:24:70",
+            "sectors": 105370,
+            "size": 247830240,
+            "crc32": "e4ac7436"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "GS-9004P-00270-P1K   V",
+              "mastering_sid": "IFPI L237",
+              "toolstamp": "11, 13",
+              "mould_sid": "IFPI 4001"
+            },
+            {
+              "number": 2,
+              "mastering_code": "GS-9004P-00270-P2K   V",
+              "mastering_sid": "IFPI L237",
+              "toolstamp": "NULL, 11, 12, 13",
+              "mould_sid": "NULL, IFPI 4001"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Clockwork Knight - Pepperouchau no Daibouken Joukan (Japan)",
+              "name": "Clockwork Knight: Pepperouchau no Daibouken Joukan"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "新しいけど懐かしい。三次元トラップいっぱいのおもちゃワールドへ……。"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "New, yet nostalgic. Into a toy world full of three-dimensional traps...\n\nEvery night at midnight, the voice of the clockwork doll Chelsea wakes the toys of the house. When she is carried off by a mysterious force and the lesser toys are hypnotized into fierce minions, the clumsy toy soldier Sir Pepperouchau III - Pepper for short - sets out with his rival Ginger to bring her back.\n\nGuide Pepper through rooms full of toys and household objects in this side-scrolling platformer. Stab enemies with your wind-up key, pick up stunned foes and toys to throw, and race to the goal before time runs out while searching side areas for treasure. Each room ends with a battle against a giant polygon boss with its own weak point.\n\n- 1 player\n- Training, Normal and Hard difficulty settings"
+        }
+      ]
+    },
+    {
+      "label": "Sample",
+      "content": "final",
+      "distribution": "not_for_sale",
+      "revision": "1.000",
+      "id": "GS-9004",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja-Latn",
+          "title": "Clockwork Knight: Pepperouchau no Daibouken Joukan"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "GS-9004"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1994-12-09"
+        }
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1994-11-15 02:54:23.00 +05:00",
+            "modification": "1994-11-15 02:54:23.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "20:27:47",
+              "sectors": 92072,
+              "size": 216553344,
+              "crc32": "3766c5e1",
+              "md5": "0a83b24407f8640cec8a497dc9952c85",
+              "sha1": "14d36313b95762614c9513e89464f6b9d2c54b98"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:46:19",
+              "sectors": 3469,
+              "size": 8159088,
+              "crc32": "a73b676c",
+              "md5": "9f85df439810e2a898e724f8f4c48599",
+              "sha1": "b6927859434a202484482371a261f35d09bea194"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "02:11:04",
+              "sectors": 9829,
+              "size": 23117808,
+              "crc32": "93050353",
+              "md5": "1ab3302e59550b222d91f2c5a8233885",
+              "sha1": "093afc623342f1ae1cb3525f6734948534880094"
+            }
+          ],
+          "total": {
+            "length": "23:24:70",
+            "sectors": 105370,
+            "size": 247830240,
+            "crc32": "e4ac7436"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "GS-9004P-00270-P1K   V",
+              "mastering_sid": "IFPI L237",
+              "toolstamp": "11, 13",
+              "mould_sid": "IFPI 4001"
+            },
+            {
+              "number": 2,
+              "mastering_code": "GS-9004P-00270-P2K   V",
+              "mastering_sid": "IFPI L237",
+              "toolstamp": "NULL, 11, 12, 13",
+              "mould_sid": "NULL, IFPI 4001"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Clockwork Knight - Pepperouchau no Daibouken Joukan (Japan)",
+              "name": "Clockwork Knight: Pepperouchau no Daibouken Joukan"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,440 @@
+{
+  "title": "Super Adventure Rockman",
+  "category": "Games",
+  "developer": "Kouyousha",
+  "genres": [
+    "Adventure",
+    "Shooter"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "All"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 4
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "T-1225G",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "スーパー・アドベンチャー・ロックマン"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-1241G"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Capcom"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1998-06-25"
+        }
+      ],
+      "barcodes": [
+        "4 976219 255035"
+      ],
+      "disc_count": 3,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1997-12-12 02:16:04.00 +05:00",
+            "modification": "1997-12-12 02:16:04.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "49:34:16",
+              "sectors": 223066,
+              "size": 524651232,
+              "crc32": "a6c7fb37",
+              "md5": "61bcd9fcf7420e65655689af3d4bd827",
+              "sha1": "46370e0c54d784de71cbcfe52ec665bd20ce7217"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:10:43",
+              "sectors": 18793,
+              "size": 44201136,
+              "crc32": "a597996a",
+              "md5": "c9d93fa10b285c7cff46bc7436499539",
+              "sha1": "e3241a6cdacfb8588c19c17f5830d010486d7305"
+            }
+          ],
+          "total": {
+            "length": "53:44:59",
+            "sectors": 241859,
+            "size": 568852368,
+            "crc32": "9221c20f"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-1225GP-02148-P1K V",
+              "mastering_sid": "IFPI L237",
+              "toolstamp": "11",
+              "mould_sid": "IFPI 4011"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Super Adventure Rockman (Japan) (Disc 1) (Episode 1 - Tsuki no Shinden)",
+              "name": "Super Adventure Rockman (Disc 1) (Episode 1: Tsuki no Shinden)"
+            }
+          ]
+        },
+        {
+          "disc_number": 2,
+          "pvd": {
+            "creation": "1997-12-12 02:54:52.00 +05:00",
+            "modification": "1997-12-12 02:54:52.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "54:55:71",
+              "sectors": 247196,
+              "size": 581404992,
+              "crc32": "2dfc78e9",
+              "md5": "220c3c7d4d465058c53324c70da4098a",
+              "sha1": "4e284357bce04e4a3aaab8672b3d5130bb9a6c31"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:10:43",
+              "sectors": 18793,
+              "size": 44201136,
+              "crc32": "a597996a",
+              "md5": "c9d93fa10b285c7cff46bc7436499539",
+              "sha1": "e3241a6cdacfb8588c19c17f5830d010486d7305"
+            }
+          ],
+          "total": {
+            "length": "59:06:39",
+            "sectors": 265989,
+            "size": 625606128,
+            "crc32": "ebfc24f2"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-1225GP-02149-P2K   V",
+              "mastering_sid": "IFPI L237",
+              "toolstamp": "11"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Super Adventure Rockman (Japan) (Disc 2) (Episode 2 - Shitou! Wily Numbers)",
+              "name": "Super Adventure Rockman (Disc 2) (Episode 2: Shitou! Wily Numbers)"
+            }
+          ]
+        },
+        {
+          "disc_number": 3,
+          "pvd": {
+            "creation": "1997-12-12 04:10:20.00 +05:00",
+            "modification": "1997-12-12 04:10:20.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "54:28:13",
+              "sectors": 245113,
+              "size": 576505776,
+              "crc32": "de0404a5",
+              "md5": "eca47d58aa145a402fb4bff760b4b086",
+              "sha1": "5dfaf12d139efa9968dc04d37e3fbf216d2a79b7"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:10:43",
+              "sectors": 18793,
+              "size": 44201136,
+              "crc32": "a597996a",
+              "md5": "c9d93fa10b285c7cff46bc7436499539",
+              "sha1": "e3241a6cdacfb8588c19c17f5830d010486d7305"
+            }
+          ],
+          "total": {
+            "length": "58:38:56",
+            "sectors": 263906,
+            "size": 620706912,
+            "crc32": "6e676fe2"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-1225GP-02150-P1K V",
+              "mastering_sid": "IFPI L237",
+              "toolstamp": "11",
+              "mould_sid": "IFPI 4011"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Super Adventure Rockman (Japan) (Disc 3) (Episode 3 - Saigo no Tatakai!!)",
+              "name": "Super Adventure Rockman (Disc 3) (Episode 3: Saigo no Tatakai!!)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "あのロックマンがアドベンチャーゲームになった!!\n\n3つのエピソードが楽しめる、完全新作アニメーション!\n\n懐かしのボス22体が復活!!\n白熱の3Dシューティング。\n\n選択のしかたによって変わるマルチストーリー。"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "That Rockman has become an adventure game!!\n\nAll-new animation with three episodes to enjoy!\n\n22 nostalgic bosses return!! Heated 3D shooting.\n\nA multi-story that changes depending on the choices you make."
+        }
+      ]
+    },
+    {
+      "label": "Rerelease",
+      "content": "final",
+      "distribution": "rerelease",
+      "revision": "1.000",
+      "id": "T-1225G",
+      "regions": [
+        "jp"
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-1241G"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "barcodes": [
+        "4 976219 355070"
+      ],
+      "disc_count": 3,
+      "media": [
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "49:34:16",
+              "sectors": 223066,
+              "size": 524651232,
+              "crc32": "a6c7fb37",
+              "md5": "61bcd9fcf7420e65655689af3d4bd827",
+              "sha1": "46370e0c54d784de71cbcfe52ec665bd20ce7217"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:10:43",
+              "sectors": 18793,
+              "size": 44201136,
+              "crc32": "b0aa5248",
+              "md5": "ac8f6b406a670339c4712bfbb2a470ea",
+              "sha1": "02e647247716a27a81c814df1bca42f25c1c6d5c"
+            }
+          ],
+          "total": {
+            "length": "53:44:59",
+            "sectors": 241859,
+            "size": 568852368,
+            "crc32": "871c092d"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-1225GP-02148   1M2   C   89",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3913"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Super Adventure Rockman (Japan) (Disc 1) (Episode 1 - Tsuki no Shinden) (1M)",
+              "name": "Super Adventure Rockman (Disc 1) (Episode 1: Tsuki no Shinden)"
+            }
+          ]
+        },
+        {
+          "disc_number": 2,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "54:55:71",
+              "sectors": 247196,
+              "size": 581404992,
+              "crc32": "2dfc78e9",
+              "md5": "220c3c7d4d465058c53324c70da4098a",
+              "sha1": "4e284357bce04e4a3aaab8672b3d5130bb9a6c31"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:10:43",
+              "sectors": 18793,
+              "size": 44201136,
+              "crc32": "e9245fc4",
+              "md5": "88396f51919132ecfa9bb302def92a8b",
+              "sha1": "8408c8469fa8fe508b6e1bbd51609a2e7a110c0a"
+            }
+          ],
+          "total": {
+            "length": "59:06:39",
+            "sectors": 265989,
+            "size": 625606128,
+            "crc32": "a74fe25c"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-1225GP-02149   1MS1   C   87",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3913"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Super Adventure Rockman (Japan) (Disc 2) (Episode 2 - Shitou! Wily Numbers) (1M)",
+              "name": "Super Adventure Rockman (Disc 2) (Episode 2: Shitou! Wily Numbers)"
+            }
+          ]
+        },
+        {
+          "disc_number": 3,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "54:28:13",
+              "sectors": 245113,
+              "size": 576505776,
+              "crc32": "de0404a5",
+              "md5": "eca47d58aa145a402fb4bff760b4b086",
+              "sha1": "5dfaf12d139efa9968dc04d37e3fbf216d2a79b7"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:10:43",
+              "sectors": 18793,
+              "size": 44201136,
+              "crc32": "a930bfd6",
+              "md5": "b324e2020b8412e5f0f7bfe20f99d4f9",
+              "sha1": "4161458fa6ed8b0aa086b10253b54e61594aa598"
+            }
+          ],
+          "total": {
+            "length": "58:38:56",
+            "sectors": 263906,
+            "size": 620706912,
+            "crc32": "62c0495e"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-1225GP-02150   1M1   C   87",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3913"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Super Adventure Rockman (Japan) (Disc 3) (Episode 3 - Saigo no Tatakai!!) (1M)",
+              "name": "Super Adventure Rockman (Disc 3) (Episode 3: Saigo no Tatakai!!)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,546 @@
+{
+  "title": "Street Racer",
+  "category": "Games",
+  "developer": "Vivid Image",
+  "genres": [
+    "Racing"
+  ],
+  "max_players": 8,
+  "age_ratings": [
+    {
+      "system": "ELSPA",
+      "rating": "3+"
+    },
+    {
+      "system": "Sega",
+      "rating": "All"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "SSM UK",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 82
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 81
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 87
+        }
+      ]
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 7
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6.2
+        }
+      ]
+    },
+    {
+      "source": "SSM JP",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 8
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "T-17702H",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "T-17702H-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Ubi Soft Entertainment Software"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1996-11-16"
+        }
+      ],
+      "barcodes": [
+        "3 362933 400331"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "02:40:31",
+              "sectors": 12031,
+              "size": 28296912,
+              "crc32": "47145896",
+              "md5": "c91f7c58379a9e4f560d01729adb6a2e",
+              "sha1": "61fa96a84c756b627f275151873dbe582b47ab4c"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:27:41",
+              "sectors": 15566,
+              "size": 36611232,
+              "crc32": "78568986",
+              "md5": "c8446e15de683617492958f16d5e35cf",
+              "sha1": "bebd2886ebaffe77b20efa9177fc14cc9ccfa381"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:10:52",
+              "sectors": 14302,
+              "size": 33638304,
+              "crc32": "1b934f9e",
+              "md5": "90e8e1cf13e32ced4c9c2a9d3750a07d",
+              "sha1": "46d4267005d086af840114b9e9bb767f68b3af80"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:37:60",
+              "sectors": 16335,
+              "size": 38419920,
+              "crc32": "a899fd85",
+              "md5": "c3d1dc65c98cc3b7cea1334e72d8d925",
+              "sha1": "bc95afccecb644e2b85e5a931f3ee82b6be5ded9"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:41:34",
+              "sectors": 16609,
+              "size": 39064368,
+              "crc32": "9f81d53c",
+              "md5": "3a324394505805b46632c62c1ab76718",
+              "sha1": "8ee719226ad4505c25b6d8d2513c7239e530c95d"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:31:25",
+              "sectors": 15850,
+              "size": 37279200,
+              "crc32": "7be43738",
+              "md5": "11d5dbd7c2fded789453c7c89b0f8916",
+              "sha1": "88acf8b63cfdca5ba97426594df56098b79fb24c"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:59:44",
+              "sectors": 13469,
+              "size": 31679088,
+              "crc32": "fd6bede0",
+              "md5": "8e46789b4ef9645504c62141d2589496",
+              "sha1": "8e77f26bb45517482c099523565a3021a16ec890"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:23:20",
+              "sectors": 15245,
+              "size": 35856240,
+              "crc32": "5294023d",
+              "md5": "ad6b200712816fb28455a813de63c34e",
+              "sha1": "314b6c062f8c96c739699e083242cd3b1771ce25"
+            },
+            {
+              "number": 9,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:42:62",
+              "sectors": 16712,
+              "size": 39306624,
+              "crc32": "92d048a9",
+              "md5": "123eac129791b1dc693fe0106d619c42",
+              "sha1": "4c89ab57ffc6fd0df7b1bb2285f05594432da885"
+            },
+            {
+              "number": 10,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:19:30",
+              "sectors": 14955,
+              "size": 35174160,
+              "crc32": "05791e8d",
+              "md5": "4e4aea7a4514bec2d0ceea76a903975f",
+              "sha1": "53b62d439fefeb90da0d0b0ecb7090cabaa0c8cd"
+            },
+            {
+              "number": 11,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:48:47",
+              "sectors": 12647,
+              "size": 29745744,
+              "crc32": "1b92c4b1",
+              "md5": "28010e913e36bf0c88307022254d8a82",
+              "sha1": "5a7476da3d4eed847cc3c2cfc08f3990b8fc8d10"
+            },
+            {
+              "number": 12,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:47:06",
+              "sectors": 12531,
+              "size": 29472912,
+              "crc32": "a9e2e642",
+              "md5": "674251ef24e0b60a5683262fb0c121e4",
+              "sha1": "07dfc26e238d423489cb57e12dfb3376a17bd6f1"
+            },
+            {
+              "number": 13,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:11:61",
+              "sectors": 9886,
+              "size": 23251872,
+              "crc32": "370b3199",
+              "md5": "c4fb3002b9680e89193dc4ebb6489bdb",
+              "sha1": "1d4f36720d6ba3db03af938f9a21f3cc9ef939b0"
+            }
+          ],
+          "total": {
+            "length": "41:21:63",
+            "sectors": 186138,
+            "size": 437796576,
+            "crc32": "84ffc460"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-17702HP-01193   A"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Street Racer (Europe)",
+              "name": "Street Racer"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "Ready for action? Want to play dirty? Can you handle the pace? Up to 8 players can race simultaneously over 27 courses in this riotous, 3D racing and fighting extravaganza! Stay alert - the more you play the more you'll discover!"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "T-17702G",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ストリート・レーサー・エクストラ"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "title": "Street Racer Extra"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-17702G"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Ubi Soft Entertainment Software"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1996-12-20"
+        }
+      ],
+      "barcodes": [
+        "4 949244 000079"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1996-10-28 11:50:46.00 +05:00",
+            "modification": "1996-10-28 11:50:46.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "02:47:57",
+              "sectors": 12582,
+              "size": 29592864,
+              "crc32": "61d86b6b",
+              "md5": "c443dbeb05cee26a07dc177e89ff86ef",
+              "sha1": "d9bdd5ba42c9f601dc53adb9360f89d7bab3aaa2"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:27:42",
+              "sectors": 15567,
+              "size": 36613584,
+              "crc32": "db5ea75d",
+              "md5": "74f8176d6ea445ba97e6047e9adbc1f1",
+              "sha1": "cc0e14dd8f65e16f34061d7676de1186229a0e0a"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "03:10:52",
+              "sectors": 14302,
+              "size": 33638304,
+              "crc32": "44a6f792",
+              "md5": "45328d2b9754c937e84bb9a9d99abdf0",
+              "sha1": "2cb66c17d5130e74e8fd1f131fca633e571fbbfe"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "03:37:60",
+              "sectors": 16335,
+              "size": 38419920,
+              "crc32": "3aab871f",
+              "md5": "d76e5cde0386c89ccbc26f3927f59588",
+              "sha1": "212defdb2f9a2d4a346d8c1d82da96cf2bd82836"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "03:41:34",
+              "sectors": 16609,
+              "size": 39064368,
+              "crc32": "bb0b3b9d",
+              "md5": "2589731350adbd1f7b5d849192728d58",
+              "sha1": "5988484bc33a791e0fe4ef1e56b4ca0acac85f36"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "03:31:25",
+              "sectors": 15850,
+              "size": 37279200,
+              "crc32": "dccfd02b",
+              "md5": "ca0fc2338c0831e9b954245b965ea41c",
+              "sha1": "a63cffc79765f6d1d27833d32854502baec87b77"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "02:59:44",
+              "sectors": 13469,
+              "size": 31679088,
+              "crc32": "02153249",
+              "md5": "f18f492c6ed555a0ad3cc2eeffe76b0d",
+              "sha1": "44490ca307ef3871b21eb304baefc17d9ca9ab59"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "03:23:20",
+              "sectors": 15245,
+              "size": 35856240,
+              "crc32": "a524a311",
+              "md5": "0a0aec429a4abf864087db0dbee8e9f9",
+              "sha1": "f686a50c521e4e855eeb99781dd409a075ff80ef"
+            },
+            {
+              "number": 9,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "03:42:62",
+              "sectors": 16712,
+              "size": 39306624,
+              "crc32": "3d57b609",
+              "md5": "051aca451c056501296df40b79356723",
+              "sha1": "2274beae36f6fde9956438a1ee9f6f9ead957f5a"
+            },
+            {
+              "number": 10,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "03:19:30",
+              "sectors": 14955,
+              "size": 35174160,
+              "crc32": "afafe4cc",
+              "md5": "2a70d59bf3a633ac52fe1388700bfd12",
+              "sha1": "04ae7d2d7cafac7e5217d0766781beb7e0023c14"
+            },
+            {
+              "number": 11,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "02:48:47",
+              "sectors": 12647,
+              "size": 29745744,
+              "crc32": "b8c9cb9e",
+              "md5": "10373190824c84b2414457b770e01e50",
+              "sha1": "2355138e599a0c3adec7c18a787221b000a060e3"
+            },
+            {
+              "number": 12,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "02:47:06",
+              "sectors": 12531,
+              "size": 29472912,
+              "crc32": "585941f4",
+              "md5": "9a8672ee3548cbe50d9ff4ac01a4e371",
+              "sha1": "efd6b168107fa72f5fba4b62cbbe3db26a0be3f6"
+            },
+            {
+              "number": 13,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "02:11:60",
+              "sectors": 9885,
+              "size": 23249520,
+              "crc32": "66859ceb",
+              "md5": "7d4c6c6573289dc4c9333fee34038227",
+              "sha1": "9d1071e6763b0843a81b29154dd66eea7e544b15"
+            }
+          ],
+          "total": {
+            "length": "41:29:14",
+            "sectors": 186689,
+            "size": 439092528,
+            "crc32": "90805a94"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-17702GP-01246-P1K   V",
+              "mastering_sid": "IFPI L237",
+              "toolstamp": "11",
+              "mould_sid": "IFPI 4011"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Street Racer Extra (Japan)",
+              "name": "Street Racer Extra"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "ワールドクラスの走りとバトル！\n世界初の8人同時プレイを実現!!\n\n32ビット機の性能をフルに活かした美しいグラフィックと迫力のサウンド。先進の機能を満載して、「ストリートレーサー」EXTRAに進化して帰ってきた。レースの本場ヨーロッパはフランス発、ワールドクラスの興奮が駆け抜ける!\n\n●レースはもちろん乱闘など4つのプレイモード！\n●変化に富み、トラップに彩られた全24コース！\n●ゲームの視点は乗車位置から真上まで自由自在！\n●難易度や各種の設定が選べるオプションモード！\n●走りと武器の違う8人の個性あふれるキャラと愛車！\n●録画のようにゲームを再現するプレイバック！"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "World-class racing and battles! The world's first 8-player simultaneous play!!\n\nBeautiful graphics that make full use of 32-bit hardware, and powerful sound. Loaded with advanced features, \"Street Racer\" has evolved and returned as EXTRA. From France, in Europe, the home of racing, world-class excitement races through!\n\n- Four play modes, including racing and of course a free-for-all brawl!\n- 24 courses in all, full of variety and decorated with traps!\n- The game's viewpoint can be set freely, from the driver's seat to directly overhead!\n- An option mode where you can choose the difficulty and various settings!\n- Eight characters full of personality, with their own cars, each differing in driving and weapons!\n- Playback that replays the game like a recording!"
+        }
+      ]
+    }
+  ]
+}

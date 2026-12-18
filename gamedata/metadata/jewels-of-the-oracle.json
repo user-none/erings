@@ -1,0 +1,410 @@
+{
+  "title": "Jewels of the Oracle",
+  "category": "Games",
+  "developer": "ELOI Productions",
+  "genres": [
+    "Puzzle"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "ELSPA",
+      "rating": "3+"
+    },
+    {
+      "system": "Sega",
+      "rating": "All"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "SSM UK",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 60
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 64
+        }
+      ]
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 6
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6.7142
+        }
+      ]
+    },
+    {
+      "source": "SSM JP",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 4
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "T-1503H-50",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "T-1503H-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Sunsoft"
+        }
+      ],
+      "languages": [
+        "en",
+        "fr",
+        "de",
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1996-12"
+        }
+      ],
+      "barcodes": [
+        "4 907940 130100"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "42:38:24",
+              "sectors": 191874,
+              "size": 451287648,
+              "crc32": "a1db5cfa",
+              "md5": "e375f42a45a538815ad3f48fbc94a558",
+              "sha1": "12d446f1abbb712e4003067a8b9af76fecbb4688"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:07:31",
+              "sectors": 9556,
+              "size": 22475712,
+              "crc32": "484e9aeb",
+              "md5": "0b108e2f115741921a12ad08d1d203c3",
+              "sha1": "f761a3c8d53315612bb487fb8d8e713398887113"
+            }
+          ],
+          "total": {
+            "length": "44:45:55",
+            "sectors": 201430,
+            "size": 473763360,
+            "crc32": "b952c459"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-1503HP-01051   A"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Jewels of the Oracle (Europe) (En,Ja,Fr,De)",
+              "name": "Jewels of the Oracle"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "The legacy of an enlightened and extraordinary civilization, the domain of the Oracle awaits you. Use all your skills of logic and reason to rise to the challenge of the ancients and unlock the doors to the mysterious City of Nisus...\n\nJewels of the Oracle is a collection of 24 puzzles set in the chambers of an ancient, tomb-like city built around a central well. Move from room to room and work out each puzzle, from logic tests to strategy challenges, often without being told the rules. When you are stuck, the Oracle offers a short, cryptic hint, but the solution is up to you.\n\n- English, French and German text\n- Shuttle Mouse compatible\n- 1 player"
+        }
+      ]
+    },
+    {
+      "label": "Proto",
+      "content": "proto",
+      "id": "T-1503H",
+      "id_use": "own",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-1503H"
+        }
+      ],
+      "languages": [
+        "en",
+        "fr",
+        "de",
+        "ja"
+      ],
+      "build_date": "1996-10-11",
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1996-10-11 10:01:47.00 +05:00",
+            "modification": "1996-10-11 10:01:47.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "42:37:73",
+              "sectors": 191848,
+              "size": 451226496,
+              "crc32": "8384ff8f",
+              "md5": "a7b0740fd37e00e668cf5a59ad505803",
+              "sha1": "b16cbca20ff92622442734408a5bf71d7dee4844"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:07:31",
+              "sectors": 9556,
+              "size": 22475712,
+              "crc32": "484e9aeb",
+              "md5": "0b108e2f115741921a12ad08d1d203c3",
+              "sha1": "f761a3c8d53315612bb487fb8d8e713398887113"
+            }
+          ],
+          "total": {
+            "length": "44:45:29",
+            "sectors": 201404,
+            "size": 473702208,
+            "crc32": "1048e2ac"
+          },
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Jewels of the Oracle (USA) (En,Ja,Fr,De) (Proto) (1996-10-11)",
+              "name": "Jewels of the Oracle"
+            }
+          ]
+        },
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1996-10-29 18:06:14.00 +05:00",
+            "modification": "1996-10-29 18:06:14.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "42:37:73",
+              "sectors": 191848,
+              "size": 451226496,
+              "crc32": "b30b4a0d",
+              "md5": "46c5401e3dae650bafcb6ac03e31247b",
+              "sha1": "6c9bb63b61c4bab662f41547fd3e5620ece3532b"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:07:31",
+              "sectors": 9556,
+              "size": 22475712,
+              "crc32": "484e9aeb",
+              "md5": "0b108e2f115741921a12ad08d1d203c3",
+              "sha1": "f761a3c8d53315612bb487fb8d8e713398887113"
+            }
+          ],
+          "total": {
+            "length": "44:45:29",
+            "sectors": 201404,
+            "size": 473702208,
+            "crc32": "e31bce60"
+          },
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Jewels of the Oracle (USA) (En,Ja,Fr,De) (Proto) (1996-10-29)",
+              "name": "Jewels of the Oracle"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.004",
+      "id": "T-1511G",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "オラクルの宝石"
+        },
+        {
+          "region": "jp",
+          "language": "ja-Latn",
+          "title": "Oracle no Houseki: Jewels of the Oracle"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-1511G"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sunsoft"
+        }
+      ],
+      "languages": [
+        "en",
+        "fr",
+        "de",
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1996-10-18"
+        }
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1996-07-25 00:03:23.00 +05:00",
+            "modification": "1996-07-25 00:03:23.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "42:37:73",
+              "sectors": 191848,
+              "size": 451226496,
+              "crc32": "91811235",
+              "md5": "0276da5923dafb066841e93bbb5c05d4",
+              "sha1": "5f129cf246124b66cfdfc73160016a2d6f75476b"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:07:31",
+              "sectors": 9556,
+              "size": 22475712,
+              "crc32": "484e9aeb",
+              "md5": "0b108e2f115741921a12ad08d1d203c3",
+              "sha1": "f761a3c8d53315612bb487fb8d8e713398887113"
+            }
+          ],
+          "total": {
+            "length": "44:45:29",
+            "sectors": 201404,
+            "size": 473702208,
+            "crc32": "ca9501c4"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-1511GP-00894-P1K   V",
+              "mastering_sid": "IFPI L237",
+              "toolstamp": "11",
+              "mould_sid": "IFPI4011"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Oracle no Houseki - Jewels of the Oracle (Japan) (En,Ja,Fr,De)",
+              "name": "Oracle no Houseki: Jewels of the Oracle"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "井戸を取り囲むように造られた部屋、古代の墓のような世界へオラクルが導きます。"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "The Oracle guides you into rooms built to surround a well, a world like an ancient tomb.\n\nJewels of the Oracle is a collection of 24 puzzles hidden in the chambers of an ancient city. Move from room to room and work out each challenge, from logic tests to strategy games, often without being told the rules. When you are stuck, the Oracle offers a short, cryptic hint, but solving the puzzle is left to you.\n\n- 1 player\n- Shuttle Mouse compatible\n- Memory backup"
+        }
+      ]
+    }
+  ]
+}

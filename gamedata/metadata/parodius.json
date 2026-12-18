@@ -1,0 +1,406 @@
+{
+  "title": "Parodius",
+  "category": "Games",
+  "developer": "Konami Computer Entertainment Tokyo",
+  "genres": [
+    "Compilation",
+    "Shooter"
+  ],
+  "max_players": 2,
+  "cooperative": true,
+  "age_ratings": [
+    {
+      "system": "ELSPA",
+      "rating": "3+"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 89
+        }
+      ]
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 8
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.1866
+        }
+      ]
+    },
+    {
+      "source": "SSM JP",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 8
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "2.000",
+      "id": "T-9501H-50",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "T-9501H-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Konami"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1995-11"
+        }
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "48:52:70",
+              "sectors": 219970,
+              "size": 517369440,
+              "crc32": "4a7c0b43",
+              "md5": "7356e471d39029a1176d2ee90426dbd0",
+              "sha1": "57f48ca8e24606b45166b55c520f9b5ef7bc94a3"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:13:16",
+              "sectors": 991,
+              "size": 2330832,
+              "crc32": "af840daf",
+              "md5": "c849549236b6a1cf2dc14a308d97ed8d",
+              "sha1": "5c6f14e55d68336211bb00f3b14634464fe08d33"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:13:44",
+              "sectors": 1019,
+              "size": 2396688,
+              "crc32": "eded68a3",
+              "md5": "a44bd411c3cda234139f9d0107f8110c",
+              "sha1": "b0f84b87fed55135959f18b999b30ebe22cedc79"
+            }
+          ],
+          "total": {
+            "length": "49:19:55",
+            "sectors": 221980,
+            "size": 522096960,
+            "crc32": "a7e4d58a"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T9501HP528 P2H   JVC",
+              "mastering_sid": "IFPI L238",
+              "toolstamp": "13",
+              "mould_sid": "IFPI4111"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Parodius (Europe)",
+              "name": "Parodius"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "Two great arcade games crammed onto one CD!\n\nShoot 'em ups don't come any weirder than Parodius - dodge through waves of killer penguins, neon rabbits and 50ft tall dancing girls. An intense experience for one or two players."
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.001",
+      "id": "T-9501G",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "極上パロディウスだ！ ＤＥＬＵＸＥ ＰＡＣＫ"
+        },
+        {
+          "region": "jp",
+          "language": "ja-Latn",
+          "title": "Gokujou Parodius Da! Deluxe Pack"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-9501G"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Konami"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1995-05-19"
+        }
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1995-04-08 00:00:00.00 +00:00",
+            "modification": "1995-04-08 00:00:00.00 +00:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "48:52:65",
+              "sectors": 219965,
+              "size": 517357680,
+              "crc32": "6c447203",
+              "md5": "63d73109dddf95625dd8ecdb0ff85dbe",
+              "sha1": "40d60fd06190494de21731abb896ffe6b1e74c24"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:13:17",
+              "sectors": 992,
+              "size": 2333184,
+              "crc32": "bec336d3",
+              "md5": "3d33daab16419c7f3b9f2f3e887e0a35",
+              "sha1": "b6405507a6bfeb48ff48533b5bd846e68f4ab2ba"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:13:42",
+              "sectors": 1017,
+              "size": 2391984,
+              "crc32": "5b6bd99e",
+              "md5": "c5f393de090d472792297a770becc40d",
+              "sha1": "b7211f86b5be4b7aaafc485d13c349773ea9866a"
+            }
+          ],
+          "total": {
+            "length": "49:19:49",
+            "sectors": 221974,
+            "size": 522082848,
+            "crc32": "ced0c9f6"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-9501GP-00319-P1K   V",
+              "mastering_sid": "IFPI L237",
+              "toolstamp": "13, 21",
+              "mould_sid": "NULL, IFPI4011"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Gokujou Parodius Da! Deluxe Pack (Japan)",
+              "name": "Gokujou Parodius Da! Deluxe Pack"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "1枚で2度爆笑。これぞ至福のパロディウス。\n\n全国X万人の「極上パロディウス」ファンの皆様、そして全国Y万人の「パロディウスだ!」ファンの皆様、本当にお待たせしました。パロディウスフリーク待望、抱腹絶倒の「極上パロディウスだ!」ついにサターンに登場。傑作と名作が完全移植で夢の共演!"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Two Big Laughs on One Disc. This Is the Blissful Parodius.\n\nTo the X tens of thousands of \"Gokujou Parodius\" fans across the country, and the Y tens of thousands of \"Parodius Da!\" fans across the country: thank you for waiting so long. The side-splitting \"Gokujou Parodius Da!\" that Parodius freaks have been waiting for has finally arrived on the Saturn. A dream co-starring of a masterpiece and a classic in perfect ports!\n\nThis disc packs two arcade side-scrolling shooters that poke fun at Konami's own classics. Fly through absurd stages full of giant showgirls, mermaids and other oddities, shooting everything in sight and collecting power-up capsules to choose your upgrades from the power gauge, plus bells with special effects.\n\n- Parodius Da!: pick from four pilots, including Vic Viper, Octopus, TwinBee and Pentarou\n- Gokujou Parodius: twice as many playable characters and bigger stages\n- One or two players"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.002",
+      "id": "T-9501G",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "極上パロディウスだ！ ＤＥＬＵＸＥ ＰＡＣＫ"
+        },
+        {
+          "region": "jp",
+          "language": "ja-Latn",
+          "title": "Gokujou Parodius Da! Deluxe Pack"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-9501G"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Konami"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1995-05-19"
+        }
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "48:52:65",
+              "sectors": 219965,
+              "size": 517357680,
+              "crc32": "183ff5fa",
+              "md5": "90cc6fdd6f4db380dbea123a96258ac4",
+              "sha1": "163c546aa1b43eee8ec9e9bd13bade9ffa86ec75"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:13:17",
+              "sectors": 992,
+              "size": 2333184,
+              "crc32": "bec336d3",
+              "md5": "3d33daab16419c7f3b9f2f3e887e0a35",
+              "sha1": "b6405507a6bfeb48ff48533b5bd846e68f4ab2ba"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:13:42",
+              "sectors": 1017,
+              "size": 2391984,
+              "crc32": "5b6bd99e",
+              "md5": "c5f393de090d472792297a770becc40d",
+              "sha1": "b7211f86b5be4b7aaafc485d13c349773ea9866a"
+            }
+          ],
+          "total": {
+            "length": "49:19:49",
+            "sectors": 221974,
+            "size": 522082848,
+            "crc32": "83f5a898"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-9501GP-00319A-P1K   V",
+              "mastering_sid": "IFPI L237",
+              "toolstamp": "11"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Gokujou Parodius Da! Deluxe Pack (Japan) (Rev A)",
+              "name": "Gokujou Parodius Da! Deluxe Pack"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

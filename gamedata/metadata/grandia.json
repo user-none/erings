@@ -1,0 +1,842 @@
+{
+  "title": "Grandia",
+  "category": "Games",
+  "developer": "Game Arts",
+  "genres": [
+    "Role-Playing"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "All"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 9
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 8
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 9.4847
+        }
+      ]
+    },
+    {
+      "source": "SSM JP",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 9
+        },
+        {
+          "score": 9
+        },
+        {
+          "score": 9
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.002",
+      "id": "T-4507G",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "グランディア"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-4507G"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Game Arts"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1997-12-18"
+        }
+      ],
+      "disc_count": 2,
+      "media": [
+        {
+          "disc_number": 1,
+          "volume_label": "GRANDIA",
+          "pvd": {
+            "creation": "1997-11-08 18:19:12.00 +05:00",
+            "modification": "1997-11-08 18:19:12.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "58:26:16",
+              "sectors": 262966,
+              "size": 618496032,
+              "crc32": "8ff62b58",
+              "md5": "57e71f8aa1b38824c512a431f6b40de0",
+              "sha1": "6ac02a31c36eaca966b1dc01657b097e078009d3"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:12:02",
+              "sectors": 902,
+              "size": 2121504,
+              "crc32": "7814e7fc",
+              "md5": "1a3921a226750d6c85b67ebdb06eb173",
+              "sha1": "2b2a6db96ef8e1d68ced4d698b5113021651862c"
+            }
+          ],
+          "total": {
+            "length": "58:38:18",
+            "sectors": 263868,
+            "size": 620617536,
+            "crc32": "6d373adc"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-4507GP-02008   1M1   C   7Y",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3903"
+            },
+            {
+              "number": 2,
+              "mastering_code": "T-4507GP-02008   1MC2   C   7Y"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Grandia (Japan) (Disc 1) (1M)",
+              "name": "Grandia (Disc 1)"
+            }
+          ]
+        },
+        {
+          "disc_number": 1,
+          "volume_label": "GRANDIA",
+          "pvd": {
+            "creation": "1997-11-08 18:19:12.00 +05:00",
+            "modification": "1997-11-08 18:19:12.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "58:26:16",
+              "sectors": 262966,
+              "size": 618496032,
+              "crc32": "8ff62b58",
+              "md5": "57e71f8aa1b38824c512a431f6b40de0",
+              "sha1": "6ac02a31c36eaca966b1dc01657b097e078009d3"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:12:02",
+              "sectors": 902,
+              "size": 2121504,
+              "crc32": "71ac5400",
+              "md5": "8c6e3ce190f2c0a04ddc3fdbf1dc4bf0",
+              "sha1": "e6698f1f08e8970b8611f948b8c5d7f8d113a88a"
+            }
+          ],
+          "total": {
+            "length": "58:38:18",
+            "sectors": 263868,
+            "size": 620617536,
+            "crc32": "648f8920"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-4507GP-02008   2M1   C   7Y",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3917"
+            },
+            {
+              "number": 2,
+              "mastering_code": "T-4507GP-02008   2MC1   C   7Y"
+            },
+            {
+              "number": 3,
+              "mastering_code": "T-4507GP-02008   2MC3   C   7Y",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3912"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Grandia (Japan) (Disc 1) (2M)",
+              "name": "Grandia (Disc 1)"
+            }
+          ]
+        },
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1997-11-08 18:19:12.00 +05:00",
+            "modification": "1997-11-08 18:19:12.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "58:26:16",
+              "sectors": 262966,
+              "size": 618496032,
+              "crc32": "8ff62b58",
+              "md5": "57e71f8aa1b38824c512a431f6b40de0",
+              "sha1": "6ac02a31c36eaca966b1dc01657b097e078009d3"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:12:02",
+              "sectors": 902,
+              "size": 2121504,
+              "crc32": "2c71d699",
+              "md5": "8fb2c51253e1f0ef5671862cfcdcdd75",
+              "sha1": "c8b77d4d064b4a5c98377e673b064d0af8e6b15c"
+            }
+          ],
+          "total": {
+            "length": "58:38:18",
+            "sectors": 263868,
+            "size": 620617536,
+            "crc32": "39520bb9"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-4507GP-02008   4MM1   C   7Y",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3926"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Grandia (Japan) (Disc 1) (4M)",
+              "name": "Grandia (Disc 1)"
+            }
+          ]
+        },
+        {
+          "disc_number": 2,
+          "volume_label": "GRANDIA",
+          "pvd": {
+            "creation": "1997-11-16 23:07:44.00 +05:00",
+            "modification": "1997-11-16 23:07:44.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "55:16:69",
+              "sectors": 248769,
+              "size": 585104688,
+              "crc32": "af818605",
+              "md5": "b719951858337593af00b35c835a77c3",
+              "sha1": "023f0894b5ba9ae1224aeb2e241a5c7b275fde0c"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:12:02",
+              "sectors": 902,
+              "size": 2121504,
+              "crc32": "1ce741f2",
+              "md5": "d323166a757c9f4111cd251167d59756",
+              "sha1": "37689bbbcc9488581e7835492f90f19eb2ba0b60"
+            }
+          ],
+          "total": {
+            "length": "55:28:71",
+            "sectors": 249671,
+            "size": 587226192,
+            "crc32": "03510d22"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-4507GP-02009   1M2   C   7Y",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3978"
+            },
+            {
+              "number": 2,
+              "mastering_code": "T-4507GP-02009   1M4   C   7Y",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3983"
+            },
+            {
+              "number": 3,
+              "mastering_code": "T-4507GP-02009   2M3   C   7Y",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3983"
+            },
+            {
+              "number": 4,
+              "mastering_code": "T-4507GP-02009   2MC1   C   7Y",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3978"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Grandia (Japan) (Disc 2) (1M, 2M)",
+              "name": "Grandia (Disc 2)"
+            }
+          ]
+        },
+        {
+          "disc_number": 2,
+          "volume_label": "GRANDIA",
+          "pvd": {
+            "creation": "1997-11-16 23:07:44.00 +05:00",
+            "modification": "1997-11-16 23:07:44.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "55:16:69",
+              "sectors": 248769,
+              "size": 585104688,
+              "crc32": "af818605",
+              "md5": "b719951858337593af00b35c835a77c3",
+              "sha1": "023f0894b5ba9ae1224aeb2e241a5c7b275fde0c"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:12:02",
+              "sectors": 902,
+              "size": 2121504,
+              "crc32": "cfa6f0fe",
+              "md5": "e15788da25eb74c00b896607198ff901",
+              "sha1": "2d3cf2365280ff100675c1fcb9b99588d3042516"
+            }
+          ],
+          "total": {
+            "length": "55:28:71",
+            "sectors": 249671,
+            "size": 587226192,
+            "crc32": "d010bc2e"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-4507GP-02009   3M1   C   7Y",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3984"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Grandia (Japan) (Disc 2) (3M)",
+              "name": "Grandia (Disc 2)"
+            }
+          ]
+        },
+        {
+          "disc_number": 2,
+          "pvd": {
+            "creation": "1997-11-16 23:07:44.00 +05:00",
+            "modification": "1997-11-16 23:07:44.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "55:16:69",
+              "sectors": 248769,
+              "size": 585104688,
+              "crc32": "af818605",
+              "md5": "b719951858337593af00b35c835a77c3",
+              "sha1": "023f0894b5ba9ae1224aeb2e241a5c7b275fde0c"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:12:02",
+              "sectors": 902,
+              "size": 2121504,
+              "crc32": "2c71d699",
+              "md5": "8fb2c51253e1f0ef5671862cfcdcdd75",
+              "sha1": "c8b77d4d064b4a5c98377e673b064d0af8e6b15c"
+            }
+          ],
+          "total": {
+            "length": "55:28:71",
+            "sectors": 249671,
+            "size": 587226192,
+            "crc32": "33c79a49"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-4507GP-02009   4M1   С   7Y",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3980"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Grandia (Japan) (Disc 2) (4M)",
+              "name": "Grandia (Disc 2)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "汚れなき冒険者の魂だけが、未知なる世界への扉を開く"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Only the soul of a pure adventurer can open the door to an unknown world\n\nIn a quiet port town, young Justin dreams of following in the footsteps of his late father, an adventurer. Rumors of a newly discovered continent are spreading, while the Garlyle Forces search ancient ruins for a power sealed away by a lost civilization. When Justin and his friend Sue explore the ruins near home and a spirit stone opens a hidden door, the legends begin to look real, and a grand journey begins.\n\nEnemies are visible as you explore, so you can sneak up for a first strike or get caught from behind. In battle, an action gauge sets the order of attacks for friend and foe alike, and characters move around the field to reach enemies or dodge them. Weapon skills and magic grow stronger the more you use them, and new magic is gained from mana eggs.\n\n- Two-disc adventure\n- Interact with objects in the field to open doors, lower bridges and more"
+        }
+      ]
+    },
+    {
+      "label": "Memorial Package",
+      "content": "final",
+      "distribution": "edition",
+      "revision": "1.002",
+      "id": "T-4507G",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "グランディア"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-4507G"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Game Arts"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "disc_count": 2,
+      "media": [
+        {
+          "disc_number": 1,
+          "volume_label": "GRANDIA",
+          "pvd": {
+            "creation": "1997-11-08 18:19:12.00 +05:00",
+            "modification": "1997-11-08 18:19:12.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "58:26:16",
+              "sectors": 262966,
+              "size": 618496032,
+              "crc32": "8ff62b58",
+              "md5": "57e71f8aa1b38824c512a431f6b40de0",
+              "sha1": "6ac02a31c36eaca966b1dc01657b097e078009d3"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:12:02",
+              "sectors": 902,
+              "size": 2121504,
+              "crc32": "71ac5400",
+              "md5": "8c6e3ce190f2c0a04ddc3fdbf1dc4bf0",
+              "sha1": "e6698f1f08e8970b8611f948b8c5d7f8d113a88a"
+            }
+          ],
+          "total": {
+            "length": "58:38:18",
+            "sectors": 263868,
+            "size": 620617536,
+            "crc32": "648f8920"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-4507GP-02008   2M1   C   7Y",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3917"
+            },
+            {
+              "number": 2,
+              "mastering_code": "T-4507GP-02008   2MC1   C   7Y"
+            },
+            {
+              "number": 3,
+              "mastering_code": "T-4507GP-02008   2MC3   C   7Y",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3912"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Grandia (Japan) (Disc 1) (2M)",
+              "name": "Grandia (Disc 1)"
+            }
+          ]
+        },
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1997-11-08 18:19:12.00 +05:00",
+            "modification": "1997-11-08 18:19:12.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "58:26:16",
+              "sectors": 262966,
+              "size": 618496032,
+              "crc32": "8ff62b58",
+              "md5": "57e71f8aa1b38824c512a431f6b40de0",
+              "sha1": "6ac02a31c36eaca966b1dc01657b097e078009d3"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:12:02",
+              "sectors": 902,
+              "size": 2121504,
+              "crc32": "2c71d699",
+              "md5": "8fb2c51253e1f0ef5671862cfcdcdd75",
+              "sha1": "c8b77d4d064b4a5c98377e673b064d0af8e6b15c"
+            }
+          ],
+          "total": {
+            "length": "58:38:18",
+            "sectors": 263868,
+            "size": 620617536,
+            "crc32": "39520bb9"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-4507GP-02008   4MM1   C   7Y",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3926"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Grandia (Japan) (Disc 1) (4M)",
+              "name": "Grandia (Disc 1)"
+            }
+          ]
+        },
+        {
+          "disc_number": 2,
+          "volume_label": "GRANDIA",
+          "pvd": {
+            "creation": "1997-11-16 23:07:44.00 +05:00",
+            "modification": "1997-11-16 23:07:44.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "55:16:69",
+              "sectors": 248769,
+              "size": 585104688,
+              "crc32": "af818605",
+              "md5": "b719951858337593af00b35c835a77c3",
+              "sha1": "023f0894b5ba9ae1224aeb2e241a5c7b275fde0c"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:12:02",
+              "sectors": 902,
+              "size": 2121504,
+              "crc32": "cfa6f0fe",
+              "md5": "e15788da25eb74c00b896607198ff901",
+              "sha1": "2d3cf2365280ff100675c1fcb9b99588d3042516"
+            }
+          ],
+          "total": {
+            "length": "55:28:71",
+            "sectors": 249671,
+            "size": 587226192,
+            "crc32": "d010bc2e"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-4507GP-02009   3M1   C   7Y",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3984"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Grandia (Japan) (Disc 2) (3M)",
+              "name": "Grandia (Disc 2)"
+            }
+          ]
+        },
+        {
+          "disc_number": 2,
+          "pvd": {
+            "creation": "1997-11-16 23:07:44.00 +05:00",
+            "modification": "1997-11-16 23:07:44.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "55:16:69",
+              "sectors": 248769,
+              "size": 585104688,
+              "crc32": "af818605",
+              "md5": "b719951858337593af00b35c835a77c3",
+              "sha1": "023f0894b5ba9ae1224aeb2e241a5c7b275fde0c"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:12:02",
+              "sectors": 902,
+              "size": 2121504,
+              "crc32": "2c71d699",
+              "md5": "8fb2c51253e1f0ef5671862cfcdcdd75",
+              "sha1": "c8b77d4d064b4a5c98377e673b064d0af8e6b15c"
+            }
+          ],
+          "total": {
+            "length": "55:28:71",
+            "sectors": 249671,
+            "size": 587226192,
+            "crc32": "33c79a49"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-4507GP-02009   4M1   С   7Y",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3980"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Grandia (Japan) (Disc 2) (4M)",
+              "name": "Grandia (Disc 2)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Taikenban",
+      "content": "demo",
+      "distribution": "not_for_sale",
+      "revision": "1.000",
+      "id": "6106600",
+      "id_use": "retail",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "グランディア ～プレリュード～"
+        },
+        {
+          "region": "jp",
+          "language": "ja-Latn",
+          "title": "Grandia: Prelude"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "6106600"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Entertainment Software Publishing"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "build_date": "1997-05-10",
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1997"
+        }
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "volume_label": "GRANDIA",
+          "pvd": {
+            "creation": "1997-05-21 17:33:27.00 +05:00",
+            "modification": "1997-05-21 17:33:27.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "23:26:72",
+              "sectors": 105522,
+              "size": 248187744,
+              "crc32": "b0258240",
+              "md5": "f0e512088659f51cfdaa18dbf60a0d4c",
+              "sha1": "85dc928fbaf98fa3e5f56110a835f9c51e9b5693"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:14:01",
+              "sectors": 1051,
+              "size": 2471952,
+              "crc32": "89b3c88f",
+              "md5": "5df83cb56e180bc7e1b8ea9dd7297d1f",
+              "sha1": "4508f86695817d262b5dfaef566e51d6cddbb992"
+            }
+          ],
+          "total": {
+            "length": "23:40:73",
+            "sectors": 106573,
+            "size": 250659696,
+            "crc32": "b65f9e2f"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "610-6600P-01663   1M1   C   76",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3907"
+            },
+            {
+              "number": 2,
+              "mastering_code": "610-6600P-01663   2M2   C   76",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3980"
+            },
+            {
+              "number": 3,
+              "mastering_code": "610-6600P-01663   2MB1   C   76",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3914"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Grandia - Prelude (Japan)",
+              "name": "Grandia: Prelude"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "en",
+          "text": "Grandia: Prelude is a not-for-sale promotional demo disc for Grandia, the role-playing game from Game Arts.\n\nIn Grandia, young Justin dreams of following in the footsteps of his late father, an adventurer. A spirit stone left to him hints that the legends of an ancient lost civilization are true, and with his friend Sue he sets out to uncover its secrets while the Garlyle forces hunt for the power sealed in the old ruins.\n\n- Fully polygonal 3D environments\n- Enemies are visible on the map, so fights can be avoided or started with a surprise attack\n- Battles run on a timeline gauge, and well-timed moves can delay or cancel an enemy's attack\n- Weapon skills and magic grow stronger with use"
+        }
+      ]
+    }
+  ]
+}

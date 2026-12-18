@@ -1,0 +1,96 @@
+{
+  "master_codes": [
+    {
+      "ids": [
+        "T-10001G"
+      ],
+      "code": "F6000914 C305\nB6002800 0000"
+    },
+    {
+      "ids": [
+        "T-15006G"
+      ],
+      "code": "F6000914 C305\nB6002800 0000"
+    }
+  ],
+  "sets": [
+    {
+      "ids": [
+        "T-10001G"
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Armor P1",
+          "code": "1607D5EA 0001"
+        },
+        {
+          "name": "Infinite Armor P2",
+          "code": "1607D4EA 0001"
+        },
+        {
+          "name": "Infinite Credits",
+          "code": "1607C9A8 0009"
+        },
+        {
+          "name": "Infinite Time",
+          "code": "160922AC 0064"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-15006G"
+      ],
+      "action_replay": [
+        {
+          "name": "Unlimited Time",
+          "code": "16092528 0059"
+        },
+        {
+          "name": "Unlimited Submarines for Player 2",
+          "code": "1607CA9C 0003"
+        },
+        {
+          "name": "Front Maximum Large Torpedo for Player 1",
+          "code": "1607CA54 0002\n1607CA56 0003"
+        },
+        {
+          "name": "Front Maximum Large Torpedo for Player 2",
+          "code": "1607CA94 0002\n1607CA96 0003"
+        },
+        {
+          "name": "Front Maximum Non-stop Torpedo for Player 1",
+          "code": "1607CA54 0004\n1607CA56 0003"
+        },
+        {
+          "name": "Front Maximum Non-stop Torpedo for Player 2",
+          "code": "1607CA94 0004\n1607CA96 0003"
+        },
+        {
+          "name": "Front Maximum Exploding Torpedo for Player 1",
+          "code": "1607CA54 0006\n1607CA56 0003"
+        },
+        {
+          "name": "Front Maximum Exploding Torpedo for Player 2",
+          "code": "1607CA94 0006\n1607CA96 0003"
+        },
+        {
+          "name": "Top Maximum Torpedo for Player 1",
+          "code": "1607CA58 0002\n1607CA5A 0003"
+        },
+        {
+          "name": "Top Maximum Torpedo for Player 2",
+          "code": "1607CA98 0002\n1607CA9A 0003"
+        },
+        {
+          "name": "Top Maximum Buoys for Player 1",
+          "code": "1607CA58 0004\n1607CA5A 0003"
+        },
+        {
+          "name": "Top Maximum Buoys for Player 2",
+          "code": "1607CA98 0004\n1607CA9A 0003"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,816 @@
+{
+  "title": "Shining Force III",
+  "category": "Games",
+  "developer": "Camelot Software Planning",
+  "genres": [
+    "Role-Playing",
+    "Strategy"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "T"
+    },
+    {
+      "system": "ELSPA",
+      "rating": "11+"
+    },
+    {
+      "system": "Sega",
+      "rating": "All"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Control",
+          "score": 4.5
+        },
+        {
+          "category": "FunFactor",
+          "score": 4.5
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 9
+        },
+        {
+          "score": 8.5
+        },
+        {
+          "score": 9
+        },
+        {
+          "score": 9
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.5
+        }
+      ]
+    },
+    {
+      "source": "SSM UK",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 93
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 82
+        }
+      ]
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 9
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 8
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 9.2385
+        }
+      ]
+    },
+    {
+      "source": "SSM JP",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 9
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 7
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.001",
+      "id": "MK-81383",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "81383"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1998-07-31"
+        }
+      ],
+      "barcodes": [
+        "0 10086 81383 8"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "volume_label": "SHINING_FORCE_3_1",
+          "pvd": {
+            "creation": "1998-06-24 15:31:58.00 +05:00",
+            "modification": "1998-06-24 15:31:58.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "23:14:14",
+              "sectors": 104564,
+              "size": 245934528,
+              "crc32": "f5dc8703",
+              "md5": "51cc5502a3d6192cde39e9f4001ec701",
+              "sha1": "9b1033304091b3dea7c2fd6d88914a1c7d0c6727"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:10:24",
+              "sectors": 774,
+              "size": 1820448,
+              "crc32": "6d1981f9",
+              "md5": "740d0c4a5889eaf72a76268bbcb498c8",
+              "sha1": "b372a4c92930d2b93213460a443a2220e74a973a"
+            }
+          ],
+          "total": {
+            "length": "23:24:38",
+            "sectors": 105338,
+            "size": 247754976,
+            "crc32": "cbff200d"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "SATURN81383 P1H",
+              "mastering_sid": "IFPI L238",
+              "toolstamp": "17, 12, 13",
+              "mould_sid": "IFPI4111"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Shining Force III (USA)",
+              "name": "Shining Force III"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "The Shining Series Returns!\n\nThe Emperor has been kidnapped and the Republic has been framed for the crime. Now Empire and Republic seem headed for war. Gather up to 27 controllable characters and explore a detailed 3D polygonal world as you attempt to save the peace.\n\nLaunch into tactical combat so refined that you can even take terrain effects and friendships between characters into account. Cast powerful magicks and blow your mind with the astounding visuals. Shining Force III is a triumph of role-playing adventure.\n\n- Savor over 40 hours of in-depth gameplay.\n- Enter a powerful story that will pull you in and never let go.\n- Master detailed tactical combat - you can even use terrain, special abilities and more to your advantage during a fight.\n- Rotate the camera at will to view lush 3D polygonal landscapes.\n- Control up to 12 characters at once."
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.005",
+      "id": "MK-81383",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "MK81383-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1998-06-19"
+        }
+      ],
+      "barcodes": [
+        "4 974365 813833"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "23:08:74",
+              "sectors": 104174,
+              "size": 245017248,
+              "crc32": "dfdb35cb",
+              "md5": "1b5aafeb44c7840571b89fb1bdff5f2c",
+              "sha1": "9d8f601c9938acb39c7a2a5181dbc77e70117a6f"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:10:23",
+              "sectors": 773,
+              "size": 1818096,
+              "crc32": "8c119b40",
+              "md5": "d4048c1e705f5c576dbd3dcdda9b9c19",
+              "sha1": "021edf3c2293243d6b6f52028fed44f569946249"
+            }
+          ],
+          "total": {
+            "length": "23:19:22",
+            "sectors": 104947,
+            "size": 246835344,
+            "crc32": "91a1f586"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "MK-81383E-0022R   A   12345"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Shining Force III (Europe) (R)",
+              "name": "Shining Force III"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Sample",
+      "content": "final",
+      "distribution": "not_for_sale",
+      "revision": "1.005",
+      "id": "MK-81383",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "MK81383-50"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1998-06-19"
+        }
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "23:08:74",
+              "sectors": 104174,
+              "size": 245017248,
+              "crc32": "dfdb35cb",
+              "md5": "1b5aafeb44c7840571b89fb1bdff5f2c",
+              "sha1": "9d8f601c9938acb39c7a2a5181dbc77e70117a6f"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:10:23",
+              "sectors": 773,
+              "size": 1818096,
+              "crc32": "8c119b40",
+              "md5": "d4048c1e705f5c576dbd3dcdda9b9c19",
+              "sha1": "021edf3c2293243d6b6f52028fed44f569946249"
+            }
+          ],
+          "total": {
+            "length": "23:19:22",
+            "sectors": 104947,
+            "size": 246835344,
+            "crc32": "91a1f586"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "MK-81383E-0022R   A   12345"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Shining Force III (Europe) (R)",
+              "name": "Shining Force III"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "id": "MK-81383",
+      "id_use": "retail",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1998-04-23",
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "23:16:13",
+              "sectors": 104713,
+              "size": 246284976,
+              "crc32": "eca10cee",
+              "md5": "a95b5aa2f2075e46768e489667610b55",
+              "sha1": "3f46556faa88504b829d085691fe76ee2f697ab8"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:00:00",
+              "length": "00:08:23",
+              "sectors": 623,
+              "size": 1465296,
+              "crc32": "362c883f",
+              "md5": "c5fea94b6dfa66aec9644654cc424c01",
+              "sha1": "4265dacd8f57ded93cdc2a9f083b56dd0c88da1b"
+            }
+          ],
+          "total": {
+            "length": "23:24:36",
+            "sectors": 105336,
+            "size": 247750272,
+            "crc32": "79d13f03"
+          },
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Shining Force III (USA) (Beta) (1998-04-23)",
+              "name": "Shining Force III"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.006",
+      "id": "GS-9175",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "シャイニング・フォースⅢ シナリオ１ ～王都の巨神～"
+        },
+        {
+          "region": "jp",
+          "language": "ja-Latn",
+          "title": "Shining Force III: Scenario 1: Outo no Kyoshin"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "GS-9175"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1997-12-11"
+        }
+      ],
+      "barcodes": [
+        "4 974365 091750"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1997-11-17 09:22:07.00 +05:00",
+            "modification": "1997-11-17 09:22:07.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "23:25:62",
+              "sectors": 105437,
+              "size": 247987824,
+              "crc32": "dfaee920",
+              "md5": "b991cc1a933fa785ed3f92c131a5a891",
+              "sha1": "6ae4c9cc601ee02a432f871373e25cad3a65b8b8"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:10:23",
+              "sectors": 773,
+              "size": 1818096,
+              "crc32": "8c119b40",
+              "md5": "d4048c1e705f5c576dbd3dcdda9b9c19",
+              "sha1": "021edf3c2293243d6b6f52028fed44f569946249"
+            }
+          ],
+          "total": {
+            "length": "23:36:10",
+            "sectors": 106210,
+            "size": 249805920,
+            "crc32": "40fd11aa"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "GS-9175P-02011-P1K   V",
+              "mastering_sid": "IFPI L237",
+              "toolstamp": "12, 33, 21",
+              "mould_sid": "IFPI4011"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Shining Force III - Scenario 1 - Outo no Kyoshin (Japan)",
+              "name": "Shining Force III: Scenario 1: Outo no Kyoshin"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "疑惑の誘拐劇で逃亡者となった共和国軍に帝国軍と邪教団の二重包囲網が迫る！\n\n長らく敵対し合っていた、アスピニア共和国とデストニア帝国。その両国の和平会議を前に、共和国陣営による帝国皇帝の誘拐という不祥事が発生！だが、その影には謎の第3勢力、ブルザム教団の姿があった。共和国に対する嫌疑を晴らすため、そして両国に和平をもたらすため、若き剣士シンビオスと仲間たちが立ち上がる！\n\n●重厚かつ壮大！　全6章からなるドラマティックかつ壮大なストーリー！\n●高低差の概念や2元中継マップにより、高度な作戦が展開可能な戦闘マップ！\n●DSPを駆使したリアルタイム演算描画の魔法エフェクトなど満載の見所！\n●後発のシナリオ2、3に影響を与える、新機軸シンクロニシティ・システム！"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "The Republic's army, turned fugitives by a suspicious kidnapping, is closed in on by a double encirclement of the Imperial army and an evil cult!\n\nThe Republic of Aspinia and the Empire of Destonia have long been at odds. Just before peace talks between the two nations, a scandal erupts: the Emperor is kidnapped by the Republic's side! But in the shadows lurks a mysterious third power, the Bulzome cult. To clear the suspicion against the Republic and to bring peace to both nations, the young swordsman Synbios and his comrades rise up!\n\n- Weighty and grand! A dramatic, epic story told across six chapters!\n- Battle maps that allow advanced tactics through the concept of elevation differences and dual relay maps!\n- Packed with highlights, such as magic effects rendered in real time using the DSP!\n- The new Synchronicity System, which affects the later Scenarios 2 and 3!"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "2.005",
+      "id": "GS-9175",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "シャイニング・フォースⅢ シナリオ１ ～王都の巨神～"
+        },
+        {
+          "region": "jp",
+          "language": "ja-Latn",
+          "title": "Shining Force III: Scenario 1: Outo no Kyoshin"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "GS-9175"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1997-12-11"
+        }
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "23:24:22",
+              "sectors": 105322,
+              "size": 247717344,
+              "crc32": "72c4aa7e",
+              "md5": "e69383cb9871efbb13b3a6cf988acf55",
+              "sha1": "4169bfb491046eac26688054c314233656d08c6b"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:10:23",
+              "sectors": 773,
+              "size": 1818096,
+              "crc32": "8c119b40",
+              "md5": "d4048c1e705f5c576dbd3dcdda9b9c19",
+              "sha1": "021edf3c2293243d6b6f52028fed44f569946249"
+            }
+          ],
+          "total": {
+            "length": "23:34:45",
+            "sectors": 106095,
+            "size": 249535440,
+            "crc32": "08876bc5"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "GS-9175P-02011A-P1K V"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Shining Force III - Scenario 1 - Outo no Kyoshin (Japan) (Rev A)",
+              "name": "Shining Force III: Scenario 1: Outo no Kyoshin"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Taikenban",
+      "content": "demo",
+      "distribution": "not_for_sale",
+      "id": "6106816",
+      "id_use": "own",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja-Latn",
+          "title": "Shining Force III: Scenario 1: Outo no Kyoshin"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "610-6816"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "build_date": "1997-10-24",
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "volume_label": "SHINING_FORCE_3",
+          "pvd": {
+            "creation": "1997-10-26 00:58:18.00 +05:00",
+            "modification": "1997-10-26 00:58:18.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "05:49:51",
+              "sectors": 26226,
+              "size": 61683552,
+              "crc32": "85e32509",
+              "md5": "f612baa034019bac3cccfb14d0c83e9a",
+              "sha1": "a407d296d4cbcaa193c639f8fafff1adfed1eb23"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:10:23",
+              "sectors": 773,
+              "size": 1818096,
+              "crc32": "8c119b40",
+              "md5": "d4048c1e705f5c576dbd3dcdda9b9c19",
+              "sha1": "021edf3c2293243d6b6f52028fed44f569946249"
+            }
+          ],
+          "total": {
+            "length": "05:59:74",
+            "sectors": 26999,
+            "size": 63501648,
+            "crc32": "dff75ef4"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "610-6816P-02003-P1C   V",
+              "mastering_sid": "IFPI L231",
+              "toolstamp": "11, 28, 10",
+              "mould_sid": "IFPI4011"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Shining Force III - Scenario 1 - Outo no Kyoshin (Japan) (Demo)",
+              "name": "Shining Force III: Scenario 1: Outo no Kyoshin"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "id": "GS-9175",
+      "id_use": "retail",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja-Latn",
+          "title": "Shining Force III: Scenario 1: Outo no Kyoshin"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "build_date": "1997-11-17",
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1997-11-16 12:52:13.00 +05:00",
+            "modification": "1997-11-16 12:52:13.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "23:26:62",
+              "sectors": 105512,
+              "size": 248164224,
+              "crc32": "de9e3714",
+              "md5": "5a410d6737927e75c0822da3cf815540",
+              "sha1": "4bc924486ce459bd5bca6b957ae88f2d5033efb9"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:01:00",
+              "length": "00:09:23",
+              "sectors": 698,
+              "size": 1641696,
+              "crc32": "cd7c28ab",
+              "md5": "0d7b2a10c5e445bda06dafc8438648e8",
+              "sha1": "3efd27488845dbebbf5e9ffac4d18822cbc5ac07"
+            }
+          ],
+          "total": {
+            "length": "23:36:10",
+            "sectors": 106210,
+            "size": 249805920,
+            "crc32": "bf802d1d"
+          },
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Shining Force III - Scenario 1 - Outo no Kyoshin (Japan) (Beta) (1997-11-17)",
+              "name": "Shining Force III: Scenario 1: Outo no Kyoshin"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "title": "Heartbeat Scramble",
+  "category": "Games",
+  "developer": "TamTam",
+  "genres": [
+    "Life Simulation"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "All"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 4
+        },
+        {
+          "score": 4
+        },
+        {
+          "score": 4
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 2.4111
+        }
+      ]
+    },
+    {
+      "source": "SSM JP",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 3
+        },
+        {
+          "score": 3
+        },
+        {
+          "score": 3
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "T-15014G",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ハートビート・スクランブル"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-15014G"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Imagineer"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1996-09-06"
+        }
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "26:57:55",
+              "sectors": 121330,
+              "size": 285368160,
+              "crc32": "ad288c2d",
+              "md5": "3f1e534f6f0845cc01abef2b7b7b5089",
+              "sha1": "a661afbc5033a6eddcd041e23cd5cb9d04fd4b17"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:10:00",
+              "sectors": 750,
+              "size": 1764000,
+              "crc32": "82437320",
+              "md5": "e03343a8c9f1853d8af2f154b67e2dac",
+              "sha1": "8fd42dae3a71212cb64eb8eb2c7c4c8b037ebfbe"
+            }
+          ],
+          "total": {
+            "length": "27:07:55",
+            "sectors": 122080,
+            "size": 287132160,
+            "crc32": "d44d99d2"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-15014GP-00962   A"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Heartbeat Scramble (Japan)",
+              "name": "Heartbeat Scramble"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "高校3年間の生活を疑似体験\nオーディションによるキャスティング\nマルチエンディング・システム搭載"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "- Simulated experience of three years of high school life\n- Casting by audition\n- Multi-ending system\n\nHeartbeat Scramble is a romance simulation in which you spend three years as a high school boy. The girls you meet and the places you go are shown in live-action photos and video, while dialogue plays out below with small cartoon versions of the cast.\n\nYou get one action each day, so choose how to spend your time - going to class, drives, trips to the beach and more. Who you get close to decides how your high school days end.\n\n- Memory backup"
+        }
+      ]
+    }
+  ]
+}

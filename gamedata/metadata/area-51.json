@@ -1,0 +1,493 @@
+{
+  "title": "Area 51",
+  "category": "Games",
+  "developer": "Tantalus Interactive",
+  "genres": [
+    "Shooter"
+  ],
+  "max_players": 2,
+  "cooperative": true,
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "M"
+    },
+    {
+      "system": "Sega",
+      "rating": "All"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 3
+        },
+        {
+          "category": "Sound",
+          "score": 3.5
+        },
+        {
+          "category": "Control",
+          "score": 3.5
+        },
+        {
+          "category": "FunFactor",
+          "score": 4.5
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 5.5
+        },
+        {
+          "score": 6
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.25
+        }
+      ]
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.1186
+        }
+      ]
+    },
+    {
+      "source": "SSM JP",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        }
+      ]
+    },
+    {
+      "source": "SSM UK",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 72
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 56
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 73
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "T-9705H",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-9705H"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Midway Home Entertainment"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1996-11-20"
+        }
+      ],
+      "barcodes": [
+        "0 31763 12220 3"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1996-11-10 14:48:36.00 +05:00",
+            "modification": "1996-11-10 14:48:36.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "36:19:65",
+              "sectors": 163490,
+              "size": 384528480,
+              "crc32": "bfff8e55",
+              "md5": "128d26c8f03fcdb85b7b40137fcec988",
+              "sha1": "ad0abed6c4f303218f87d879633af69b2f80925b"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:08:01",
+              "sectors": 601,
+              "size": 1413552,
+              "crc32": "5af76f8c",
+              "md5": "5fedd4a8361a9c6ca005b5d48a38ca68",
+              "sha1": "db9145b3f24a83bcb28a93889001c778d7ab656a"
+            }
+          ],
+          "total": {
+            "length": "36:27:66",
+            "sectors": 164091,
+            "size": 385942032,
+            "crc32": "c22dc6ad"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "*16S*   T-9705H",
+              "mastering_sid": "IFPI L433",
+              "toolstamp": "A2",
+              "mould_sid": "IFPI 7456"
+            },
+            {
+              "number": 2,
+              "mastering_code": "*17S*   T-9705H",
+              "mastering_sid": "IFPI L433",
+              "toolstamp": "A3"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Area 51 (USA)",
+              "name": "Area 51"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Your Mission:\n\nAs a soldier in the elite S.T.A.A.R forces, your assignment is to penetrate alien forces at Area 51, and eliminate the threat of the deadly alien infection that has spread throughout the base. The fate of humanity hangs in the balance.\n\n- Incredible cinematic effects and stop motion animation sequences!\n- Six long, intense stages of constant gunfire and alien encounters!\n- Engaging Sci-Fi storyline with Aliens, UFOs, and secret experiment cover-ups!\n- Tons of secret rooms and buried government secrets!\n- Includes original arcade secret rooms, plus additional secret rooms!\n- Power-ups and sophisticated weaponry keep you armed and dangerous!\n- Explore an accurate simulation of the most secretive air base in the world!"
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "id": "T-9705H",
+      "id_use": "retail",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1996-10-24",
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1996-11-06 10:10:04.00 +05:00",
+            "modification": "1996-11-06 10:10:04.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "36:18:57",
+              "sectors": 163407,
+              "size": 384333264,
+              "crc32": "18e6e15f",
+              "md5": "ecabf4101515cc2fefe57844f75291a5",
+              "sha1": "a36c030b8cc099f330db98b3add23f7b868a30a1"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:01:00",
+              "length": "00:07:02",
+              "sectors": 527,
+              "size": 1239504,
+              "crc32": "64d170e4",
+              "md5": "afca4f536cff9b7abf50148304572e3c",
+              "sha1": "98faf72d567f57b7e58e44c69b05440477521197"
+            }
+          ],
+          "total": {
+            "length": "36:25:59",
+            "sectors": 163934,
+            "size": 385572768,
+            "crc32": "f4f60290"
+          },
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Area 51 (USA) (Beta) (1996-11-08)",
+              "name": "Area 51"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "T-18613G",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "エリア５１"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-18613G"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "SoftBank"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1997-02-07"
+        }
+      ],
+      "barcodes": [
+        "4 980124 010160"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "36:09:33",
+              "sectors": 162708,
+              "size": 382689216,
+              "crc32": "1fd47481",
+              "md5": "5c504cb13d9ae1f0cb3e9911fe30155e",
+              "sha1": "fe88614a6da50de2c883e9e27f8f46a75feb7981"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:08:01",
+              "sectors": 601,
+              "size": 1413552,
+              "crc32": "5af76f8c",
+              "md5": "5fedd4a8361a9c6ca005b5d48a38ca68",
+              "sha1": "db9145b3f24a83bcb28a93889001c778d7ab656a"
+            }
+          ],
+          "total": {
+            "length": "36:17:34",
+            "sectors": 163309,
+            "size": 384102768,
+            "crc32": "62a7fe96"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-18613GP-01347   A",
+              "mould_sid": "IFPI 3Q05"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Area 51 (Japan)",
+              "name": "Area 51"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "すべてを闇へ。\nこの銃弾が悪を貫く――\n\nアメリカ・ネバダ州の軍事機密施設「Area 51」が、凶悪なエイリアンに占拠されてしまった。緊急出動要請を受けたS.T.A.A.R. Teamは、エイリアンとこの施設の壊滅作戦に乗り出した・・・\n\nS.T.A.A.R. Team――\n対エイリアン迎撃部隊。米国で活躍している超極秘エキスパートチームである。"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Send it all into darkness. These bullets pierce evil -\n\nThe top-secret military facility \"Area 51\" in Nevada, USA, has been occupied by vicious aliens. Answering an emergency call to action, the S.T.A.A.R. Team has launched an operation to wipe out the aliens and this facility...\n\nS.T.A.A.R. Team -\nAn anti-alien interception unit. A top-secret expert team active in the United States."
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "T-25408H",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "T-25408H-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "GT Interactive Software"
+        }
+      ],
+      "languages": [
+        "en",
+        "fr",
+        "de",
+        "es"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1997-03-14"
+        }
+      ],
+      "barcodes": [
+        "5 029988 001095"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "36:09:33",
+              "sectors": 162708,
+              "size": 382689216,
+              "crc32": "e2c05575",
+              "md5": "8b734a8699534fe45182cee35f6a3d58",
+              "sha1": "1b0bcf5e144059b88f68db8d2508e86d46f0d953"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:08:01",
+              "sectors": 601,
+              "size": 1413552,
+              "crc32": "5af76f8c",
+              "md5": "5fedd4a8361a9c6ca005b5d48a38ca68",
+              "sha1": "db9145b3f24a83bcb28a93889001c778d7ab656a"
+            }
+          ],
+          "total": {
+            "length": "36:17:34",
+            "sectors": 163309,
+            "size": 384102768,
+            "crc32": "89738f82"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-25408HP-01229   A   12345"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Area 51 (Europe) (En,Fr,De,Es)",
+              "name": "Area 51"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "Area 51 has been completely overrun by alien forces. Your mission: Penetrate the base, destroy all hostile forces and save the future of humanity! Featuring incredible cinematic effects, engaging sci-fi storyline, secret alien experiment cover-ups, stunning power-ups and the most awesome weaponry to keep you armed and dangerous!!"
+        }
+      ]
+    }
+  ]
+}

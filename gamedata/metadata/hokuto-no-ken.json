@@ -1,0 +1,177 @@
+{
+  "title": "Hokuto no Ken",
+  "category": "Games",
+  "developer": "Natsume",
+  "genres": [
+    "Adventure",
+    "Strategy"
+  ],
+  "max_players": 2,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "All"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 4
+        },
+        {
+          "score": 7
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 4.4251
+        }
+      ]
+    },
+    {
+      "source": "SSM JP",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5
+        },
+        {
+          "score": 3
+        },
+        {
+          "score": 6
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "T-20601G",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "北斗の拳"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-20601G"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Banpresto"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1995-12-22"
+        }
+      ],
+      "barcodes": [
+        "4 983164 733013"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "volume_label": "HOKUTO_NO_KEN",
+          "pvd": {
+            "creation": "1995-07-14 22:00:00.00 +00:00",
+            "modification": "1995-07-14 22:00:00.00 +00:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "36:40:36",
+              "sectors": 165036,
+              "size": 388164672,
+              "crc32": "c7f2774a",
+              "md5": "7098ff9973a949baf43871e67a38bcfe",
+              "sha1": "8eb0ab0f53f3d0b67e294469d45981ee998061c6"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:10:00",
+              "sectors": 750,
+              "size": 1764000,
+              "crc32": "82437320",
+              "md5": "e03343a8c9f1853d8af2f154b67e2dac",
+              "sha1": "8fd42dae3a71212cb64eb8eb2c7c4c8b037ebfbe"
+            }
+          ],
+          "total": {
+            "length": "36:50:36",
+            "sectors": 165786,
+            "size": 389928672,
+            "crc32": "e2c008f2"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-20601GP-00552-P1K   V",
+              "mastering_sid": "IFPI L237",
+              "toolstamp": "12, 14",
+              "mould_sid": "NULL, IFPI 4011"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Hokuto no Ken (Japan)",
+              "name": "Hokuto no Ken"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "技と技がぶつかり合う、壮絶なコマンド・バトル！\n\nストーリーモードのほかに、対戦（2人、COM）モードも搭載。デジタルアニメーションシステム“CATAS（東映動画）”を駆使してなんと7,000枚以上も動画を取り込んだ大迫力のバトル・シーン。これはまさに未体験の格闘ワールドだあたたたたっ!!"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "A ferocious command battle where technique clashes with technique!\n\nIn addition to Story Mode, there is also a Versus (2 players, COM) mode. Making full use of the digital animation system \"CATAS (Toei Animation)\", the powerful battle scenes incorporate more than 7,000 frames of animation. This truly is a fighting world you have never experienced - atatatata!!"
+        }
+      ]
+    }
+  ]
+}

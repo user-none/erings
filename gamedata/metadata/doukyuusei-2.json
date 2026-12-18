@@ -1,0 +1,248 @@
+{
+  "title": "Doukyuusei 2",
+  "category": "Games",
+  "developer": "elf",
+  "genres": [
+    "Visual Novel"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "18"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.8333
+        }
+      ]
+    },
+    {
+      "source": "SSM JP",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 6
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.001",
+      "id": "T-20104G",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "同級生２"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-20104G"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "NEC Interchannel"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1997-07-11"
+        }
+      ],
+      "barcodes": [
+        "4 513244 900112"
+      ],
+      "disc_count": 2,
+      "media": [
+        {
+          "disc_number": 1,
+          "volume_label": "DOUKYUUSEI_2",
+          "pvd": {
+            "creation": "1997-06-03 17:26:41.00 +05:00",
+            "modification": "1997-06-03 17:26:41.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "54:56:58",
+              "sectors": 247258,
+              "size": 581550816,
+              "crc32": "71471707",
+              "md5": "3b9df542b5ae986946d9fa8d534d32a4",
+              "sha1": "e9d88718813cc7259333b93209bf8786f0533dc7"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:10:67",
+              "sectors": 817,
+              "size": 1921584,
+              "crc32": "00058473",
+              "md5": "236160d3170fe21e6196dda91b83f1cb",
+              "sha1": "76077a278cc765a9ca800bc99975d35d45e03483"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:14:15",
+              "sectors": 1065,
+              "size": 2504880,
+              "crc32": "549cdd11",
+              "md5": "aebd2b03a7e9aee2bf312fd2f5f6990a",
+              "sha1": "2d46b336c63a1f9b852377ab262e85f2e03801d9"
+            }
+          ],
+          "total": {
+            "length": "55:21:65",
+            "sectors": 249140,
+            "size": 585977280,
+            "crc32": "89d89802"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-20104GP-01664-P1K   V",
+              "mastering_sid": "IFPI L237",
+              "toolstamp": "31",
+              "mould_sid": "IFPI 4011, IFPI4011"
+            },
+            {
+              "number": 2,
+              "mastering_code": "T-20104GP-01664-P2K   V",
+              "mastering_sid": "IFPI L237",
+              "toolstamp": "21",
+              "mould_sid": "IFPI4011"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Doukyuusei 2 (Japan) (Disc A)",
+              "name": "Doukyuusei 2 (Disc A)"
+            }
+          ]
+        },
+        {
+          "disc_number": 2,
+          "volume_label": "DOUKYUUSEI_2",
+          "pvd": {
+            "creation": "1997-06-03 18:00:20.00 +05:00",
+            "modification": "1997-06-03 18:00:20.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "58:14:15",
+              "sectors": 262065,
+              "size": 616376880,
+              "crc32": "216dc73f",
+              "md5": "0a7967abe4ddc209d939990bb810a77e",
+              "sha1": "e362a8feddaead32651f15e13dc928a780d06a76"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:11:54",
+              "sectors": 879,
+              "size": 2067408,
+              "crc32": "4958e1f7",
+              "md5": "3d960ee626698a3be9503e3569b8f43e",
+              "sha1": "1b799c375351ef215d622ddff99b5a37982a4fd1"
+            }
+          ],
+          "total": {
+            "length": "58:25:69",
+            "sectors": 262944,
+            "size": 618444288,
+            "crc32": "e915d960"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-20104GP-01665-P1K   V",
+              "mastering_sid": "IFPI L237",
+              "toolstamp": "22, 21",
+              "mould_sid": "IFPI4011"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Doukyuusei 2 (Japan) (Disc B)",
+              "name": "Doukyuusei 2 (Disc B)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "高校最後の冬休み。それは子供から大人へと変わる決意の時期――。\n\nパソコンユーザーに熱狂的な支持を受けている恋愛シミュレーションゲームの最高峰『同級生2』がオリジナル要素とパソコン版の番外編『卒業生』を加えてついに登場！！"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "The last winter break of high school. A time of resolve, when you change from a child into an adult -.\n\n\"Doukyuusei 2\", the pinnacle of romance simulation games with fervent support among PC users, finally arrives with original additions plus \"Sotsugyousei\", the side story from the PC version!!"
+        }
+      ]
+    }
+  ]
+}

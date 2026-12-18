@@ -1,0 +1,174 @@
+{
+  "title": "Shunsai",
+  "category": "Multimedia",
+  "developer": "Naxat Soft",
+  "genres": [
+    "Quiz",
+    "Sports"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "All"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 4
+        },
+        {
+          "score": 6
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 2.756
+        }
+      ]
+    },
+    {
+      "source": "SSM JP",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 4
+        },
+        {
+          "score": 4
+        },
+        {
+          "score": 5
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.003",
+      "id": "T-18703G",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "駿才"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-18703G"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Naxat Soft"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1996-08-23"
+        }
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "volume_label": "SHUNSAI",
+          "pvd": {
+            "creation": "1996-07-10 22:00:00.00 +00:00",
+            "modification": "1996-07-10 22:00:00.00 +00:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "21:50:07",
+              "sectors": 98257,
+              "size": 231100464,
+              "crc32": "575272bc",
+              "md5": "1da1f11d65948d55ae43d66678a5da60",
+              "sha1": "076abb5dc39cec6e3a29170380b040f6b60a0376"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:10:00",
+              "sectors": 750,
+              "size": 1764000,
+              "crc32": "82437320",
+              "md5": "e03343a8c9f1853d8af2f154b67e2dac",
+              "sha1": "8fd42dae3a71212cb64eb8eb2c7c4c8b037ebfbe"
+            }
+          ],
+          "total": {
+            "length": "22:00:07",
+            "sectors": 99007,
+            "size": 232864464,
+            "crc32": "e8579dd9"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-18703GP-00935-P1K   V",
+              "mastering_sid": "IFPI L237",
+              "toolstamp": "11",
+              "mould_sid": "IFPI 4011"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Shunsai (Japan)",
+              "name": "Shunsai"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "駿才はいきなり核心に入る。\n\nデータの間から推理の核が見えてくる\n\n本ソフトは'86年１月から'96年４月までの中央競馬の全レース結果がおさめられているデータベースです。用語説明やクイズモードなども盛り込まれ、多くの競馬ファンに楽しんでいただける内容になっています。シミュレーションモードでは、未来のレース予想はもちろん、往年の名馬を集めてのドリームレースも可能です。さあ、あなたも競馬の核心に迫りましょう！"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Shunsai gets straight to the heart of it.\n\nThe core of the prediction emerges from the data\n\nThis software is a database containing the results of every JRA central horse race from January '86 to April '96. It also includes explanations of terms and a quiz mode, so it offers plenty for horse racing fans to enjoy. In Simulation Mode you can not only predict future races, but also hold dream races that bring together the great horses of years past. Now, get to the heart of horse racing yourself!"
+        }
+      ]
+    }
+  ]
+}

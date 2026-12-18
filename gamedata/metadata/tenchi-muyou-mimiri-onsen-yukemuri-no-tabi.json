@@ -1,0 +1,223 @@
+{
+  "title": "Tenchi Muyou! Mimiri Onsen: Yukemuri no Tabi",
+  "category": "Games",
+  "developer": "Octagon Entertainment",
+  "genres": [
+    "Adventure"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "18"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 4
+        },
+        {
+          "score": 4
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.053
+        }
+      ]
+    },
+    {
+      "source": "SSM JP",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 5
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.600",
+      "id": "T-21802G",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "天地無用！魅御理温泉 ～湯けむりの旅～"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-21802G"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Yumedia"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1996-02-09"
+        }
+      ],
+      "disc_count": 2,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1995-12-18 22:56:04.00 +05:00",
+            "modification": "1995-12-18 22:56:04.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "60:59:74",
+              "sectors": 274499,
+              "size": 645621648,
+              "crc32": "ab40f798",
+              "md5": "7baad1904e0dc071dc9fefc36b1d4918",
+              "sha1": "0c74a6ba812f1f6bd812c5f5fbd530a946976531"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:10:00",
+              "sectors": 750,
+              "size": 1764000,
+              "crc32": "2b65df95",
+              "md5": "5abdd123f1f721875d8eade888da2550",
+              "sha1": "565af856c3e5d443ff7369e809aed2b2cf35aa5a"
+            }
+          ],
+          "total": {
+            "length": "61:09:74",
+            "sectors": 275249,
+            "size": 647385648,
+            "crc32": "6d6f0920"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-21802GP-00635   1M4   C   61",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3905"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Tenchi Muyou! Mimiri Onsen - Yukemuri no Tabi (Japan) (Disc 1)",
+              "name": "Tenchi Muyou! Mimiri Onsen: Yukemuri no Tabi (Disc 1)"
+            }
+          ]
+        },
+        {
+          "disc_number": 2,
+          "pvd": {
+            "creation": "1995-12-18 23:51:13.00 +05:00",
+            "modification": "1995-12-18 23:51:13.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "60:05:03",
+              "sectors": 270378,
+              "size": 635929056,
+              "crc32": "0aac286a",
+              "md5": "223497f8aa6a830c893511fae9c92570",
+              "sha1": "b8034fa3356edb38e5857737a773656ccccfc9db"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:10:00",
+              "sectors": 750,
+              "size": 1764000,
+              "crc32": "a9c6ec8e",
+              "md5": "85f235436e46c885bb6bc5601baaa759",
+              "sha1": "44f56ac8e68a357ddeaa25a0c7fcd5c61295ee6c"
+            }
+          ],
+          "total": {
+            "length": "60:15:03",
+            "sectors": 271128,
+            "size": 637693056,
+            "crc32": "bcaa16c6"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-21802GP-00636   1MB2   C   61",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3905"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Tenchi Muyou! Mimiri Onsen - Yukemuri no Tabi (Japan) (Disc 2)",
+              "name": "Tenchi Muyou! Mimiri Onsen: Yukemuri no Tabi (Disc 2)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "オリジナルシナリオ・グラフィックに録り下ろしボイス。10通り以上のシナリオでエンディングもさまざま。通ってきたシナリオでエンディングアニメーションも違う。その数なんと3＋α＋？。全シナリオ・グラフィックを達成すると楽しいことが起こる。天地ファンもそうでない人も楽しめる内容です。"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Original scenarios and graphics with newly recorded voices. With more than 10 scenarios, the endings vary too. The ending animation also changes depending on the scenarios you went through - and there are no fewer than 3 + alpha + ? of them. Something fun happens when you complete all the scenarios and graphics. Content that both Tenchi fans and everyone else can enjoy."
+        }
+      ]
+    }
+  ]
+}

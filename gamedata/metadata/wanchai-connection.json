@@ -1,0 +1,226 @@
+{
+  "title": "WanChai Connection",
+  "category": "Games",
+  "developer": "Micronet",
+  "genres": [
+    "Adventure"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "All"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 4
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 5
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5.3986
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "GS-9007",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ワンチャイ コネクション"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "GS-9007"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1994-11-22"
+        }
+      ],
+      "barcodes": [
+        "4 974365 090074"
+      ],
+      "disc_count": 2,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1994-10-30 16:19:05.00 -09:00",
+            "modification": "1994-10-30 16:19:05.00 -09:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "51:00:72",
+              "sectors": 229572,
+              "size": 539953344,
+              "crc32": "f4c9b9eb",
+              "md5": "1a64372c44a5b4d79bc2ca23301e3d9e",
+              "sha1": "f16525ef8049ec220f202717066ea3936175d914"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:01",
+              "length": "00:10:01",
+              "sectors": 751,
+              "size": 1766352,
+              "crc32": "0b926623",
+              "md5": "71d7baa8dcf11c3bb2a6d0b6305b74a1",
+              "sha1": "7403cd8a94fe41d263b8fa67cf1ab3e14310b446"
+            }
+          ],
+          "total": {
+            "length": "51:10:73",
+            "sectors": 230323,
+            "size": 541719696,
+            "crc32": "a6d1033c"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "GS-9007P-00265   1B1   C   4Y"
+            },
+            {
+              "number": 2,
+              "mastering_code": "GS-9007P-00265   1C1   C   4Y",
+              "mould_sid": "IFPI 3901"
+            },
+            {
+              "number": 3,
+              "mastering_code": "GS-9007P-00265   2A4   C   4Y"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "WanChai Connection (Japan) (Disc A)",
+              "name": "WanChai Connection (Disc A)"
+            }
+          ]
+        },
+        {
+          "disc_number": 2,
+          "pvd": {
+            "creation": "1994-10-29 15:58:13.00 +05:00",
+            "modification": "1994-10-29 15:58:13.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "51:21:40",
+              "sectors": 231115,
+              "size": 543582480,
+              "crc32": "2e161ba6",
+              "md5": "f0419141df1495a05ae063957fc1f919",
+              "sha1": "ef6f9379684247448c005689f7393668864d7c88"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:01",
+              "length": "00:10:01",
+              "sectors": 751,
+              "size": 1766352,
+              "crc32": "68ba9111",
+              "md5": "829e106885fd4360913647d5088eafee",
+              "sha1": "d2f84f3373e5681ce5a52158e96a325c77352a5f"
+            }
+          ],
+          "total": {
+            "length": "51:31:41",
+            "sectors": 231866,
+            "size": 545348832,
+            "crc32": "6fe89a39"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "GS-9007P-00266   3A1   C   4Y",
+              "mould_sid": "IFPI 3901"
+            },
+            {
+              "number": 2,
+              "mastering_code": "GS-9007P-00266   3A3   C   4Y",
+              "mould_sid": "IFPI 3901"
+            },
+            {
+              "number": 3,
+              "mastering_code": "GS-9007P-00266   3C1   C   4Y",
+              "mould_sid": "IFPI 3901"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "WanChai Connection (Japan) (Disc B) (3A, 3C)",
+              "name": "WanChai Connection (Disc B)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "失われた記憶を求めて香港の街をさまよう女\nマイケル李(あなた)はすべての謎を解き明かすことができるか!?"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "A woman wanders the streets of Hong Kong in search of her lost memories.\nCan Michael Lee (you) unravel all the mysteries!?\n\nHong Kong, 1997. A woman washes ashore injured and without her memory, and Michael Lee, a skilled detective of the Hong Kong police, takes the case. As he digs for the truth hidden in her fragmented memories, he is drawn into further incidents.\n\nThis detective adventure is told through live-action video with fully voiced dialogue, starring Toshikazu Fukawa, Aya Sugimoto and Daijiro Harada. Question witnesses to uncover key information that opens new lines of inquiry, and examine evidence and move between locations on a 3D investigation screen. An easy mode shows what information is still waiting to be found.\n\n- 1 player\n- Two discs\n- Memory backup support"
+        }
+      ]
+    }
+  ]
+}

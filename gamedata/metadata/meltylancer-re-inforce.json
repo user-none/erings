@@ -1,0 +1,666 @@
+{
+  "title": "MeltyLancer: Re-inforce",
+  "category": "Games",
+  "developer": "Tenky",
+  "genres": [
+    "Construction and Management Simulation",
+    "Strategy"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "All"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 7
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 9.0555
+        }
+      ]
+    },
+    {
+      "source": "SSM JP",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 9
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.001",
+      "id": "T-15038G",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "メルティランサー リ・インフォース"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-15038G"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Imadio"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1998-05-21"
+        }
+      ],
+      "disc_count": 3,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1998-03-09 00:00:00.00 +09:00",
+            "modification": "1998-03-09 00:00:00.00 +09:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "22:24:03",
+              "sectors": 100803,
+              "size": 237088656,
+              "crc32": "50e8d2ec",
+              "md5": "cbc54f35fb0486353996e22024eb00c7",
+              "sha1": "d2b9e4b57b078517600ad900989ca20d4265cc99"
+            },
+            {
+              "number": 2,
+              "type": "Data/Mode 2",
+              "pregap": "00:04:00",
+              "length": "20:47:63",
+              "sectors": 93588,
+              "size": 220118976,
+              "crc32": "1937f45b",
+              "md5": "ecccf9b162459eec8c54632afef1e574",
+              "sha1": "f90ab2ab806cfb0232c8575b0a029a1794973039"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:12:17",
+              "sectors": 9917,
+              "size": 23324784,
+              "crc32": "fe7cf9d9",
+              "md5": "7e53b9df4d40d7615376ae7da634c827",
+              "sha1": "e09aaed3c54f873ca387b89f42ffa71277d3b14f"
+            }
+          ],
+          "total": {
+            "length": "45:24:08",
+            "sectors": 204308,
+            "size": 480532416,
+            "crc32": "e782f9ea"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-15039GP-02225-P1C   V",
+              "mastering_sid": "IFPI L231",
+              "toolstamp": "12",
+              "mould_sid": "IFPI4011"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "MeltyLancer - Re-inforce (Japan) (Disc 1)",
+              "name": "MeltyLancer: Re-inforce (Disc 1)"
+            }
+          ]
+        },
+        {
+          "disc_number": 2,
+          "pvd": {
+            "creation": "1998-03-09 00:00:00.00 +09:00",
+            "modification": "1998-03-09 00:00:00.00 +09:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "22:00:58",
+              "sectors": 99058,
+              "size": 232984416,
+              "crc32": "f88b2bb9",
+              "md5": "3706ca3b2f0b2c30f5f7fba778ae31c3",
+              "sha1": "0b8a0ccd084d9c25f2b3eacad471f10ea2663d0a"
+            },
+            {
+              "number": 2,
+              "type": "Data/Mode 2",
+              "pregap": "00:04:00",
+              "length": "25:25:64",
+              "sectors": 114439,
+              "size": 269160528,
+              "crc32": "095f894e",
+              "md5": "5a0a20110584187560afbd2bc502602a",
+              "sha1": "6463431c435a315923630778000f094c61aec29d"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:21:31",
+              "sectors": 15106,
+              "size": 35529312,
+              "crc32": "8f9c40f4",
+              "md5": "a38a1db1447c265d22be54cecf0430eb",
+              "sha1": "bc75309207db703f1b6b9a721e2d8ddfa72674e4"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "06:00:05",
+              "sectors": 27005,
+              "size": 63515760,
+              "crc32": "fe2a26fc",
+              "md5": "08e1b64b40fd6b04d95a116640006303",
+              "sha1": "e7aa913e309c7747a50e0a96f0d750ea0af177b3"
+            }
+          ],
+          "total": {
+            "length": "56:48:08",
+            "sectors": 255608,
+            "size": 601190016,
+            "crc32": "7bc1072f"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-15039GP-02226-P1C   V",
+              "mastering_sid": "IFPI L231",
+              "toolstamp": "11",
+              "mould_sid": "IFPI4011"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "MeltyLancer - Re-inforce (Japan) (Disc 2)",
+              "name": "MeltyLancer: Re-inforce (Disc 2)"
+            }
+          ]
+        },
+        {
+          "disc_number": 3,
+          "pvd": {
+            "creation": "1998-03-09 00:00:00.00 +09:00",
+            "modification": "1998-03-09 00:00:00.00 +09:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "19:39:58",
+              "sectors": 88483,
+              "size": 208112016,
+              "crc32": "44bf445e",
+              "md5": "15510da5f10596e2b12d3c3bb8537500",
+              "sha1": "7ca54b1058a03b3e33463dc55ba5059cac2032ea"
+            },
+            {
+              "number": 2,
+              "type": "Data/Mode 2",
+              "pregap": "00:04:00",
+              "length": "20:04:37",
+              "sectors": 90337,
+              "size": 212472624,
+              "crc32": "b413d13b",
+              "md5": "6b9ba6b722d69776ffc1ba16e84d69fb",
+              "sha1": "c8291d969c8493d17a571a2015dd0bbc407f23de"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:21:31",
+              "sectors": 15106,
+              "size": 35529312,
+              "crc32": "8f9c40f4",
+              "md5": "a38a1db1447c265d22be54cecf0430eb",
+              "sha1": "bc75309207db703f1b6b9a721e2d8ddfa72674e4"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "06:00:05",
+              "sectors": 27005,
+              "size": 63515760,
+              "crc32": "fe2a26fc",
+              "md5": "08e1b64b40fd6b04d95a116640006303",
+              "sha1": "e7aa913e309c7747a50e0a96f0d750ea0af177b3"
+            }
+          ],
+          "total": {
+            "length": "49:05:56",
+            "sectors": 220931,
+            "size": 519629712,
+            "crc32": "5183cc66"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-15039GP-02227-P1C   V",
+              "mastering_sid": "IFPI L231",
+              "toolstamp": "12",
+              "mould_sid": "IFPI4011"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "MeltyLancer - Re-inforce (Japan) (Disc 3)",
+              "name": "MeltyLancer: Re-inforce (Disc 3)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "あの【育てられゲー】がセガサターンでパワーアップ！\n\nEVENT\nセガサターン内蔵時計対応のイベントも盛りだくさん\n\nTACKTICS\n戦闘システムはセミリアルタイムバトル\nあのキャラクターがしゃべりまくる！\n\nMINIGAME\nミニゲームではチビキャラがコミカルに動きまわる！\n\nHIGHQUALITY GRAPHICS\nハイクオリティのグラフィックを豊富に収録"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "That famous \"raising game\" is powered up on the Sega Saturn!\n\nEvent\nPlenty of events that use the Sega Saturn's built-in clock\n\nTactics\nThe battle system is a semi-real-time battle. Those characters talk up a storm!\n\nMinigame\nIn the mini-games, chibi characters move around comically!\n\nHigh Quality Graphics\nA wealth of high-quality graphics included"
+        }
+      ]
+    },
+    {
+      "label": "Special Edition",
+      "content": "final",
+      "distribution": "edition",
+      "revision": "1.001",
+      "id": "T-15038G",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "メルティランサー リ・インフォース"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-15038G"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Imadio"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "disc_count": 3,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1998-03-09 00:00:00.00 +09:00",
+            "modification": "1998-03-09 00:00:00.00 +09:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "22:24:03",
+              "sectors": 100803,
+              "size": 237088656,
+              "crc32": "50e8d2ec",
+              "md5": "cbc54f35fb0486353996e22024eb00c7",
+              "sha1": "d2b9e4b57b078517600ad900989ca20d4265cc99"
+            },
+            {
+              "number": 2,
+              "type": "Data/Mode 2",
+              "pregap": "00:04:00",
+              "length": "20:47:63",
+              "sectors": 93588,
+              "size": 220118976,
+              "crc32": "1937f45b",
+              "md5": "ecccf9b162459eec8c54632afef1e574",
+              "sha1": "f90ab2ab806cfb0232c8575b0a029a1794973039"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:12:17",
+              "sectors": 9917,
+              "size": 23324784,
+              "crc32": "fe7cf9d9",
+              "md5": "7e53b9df4d40d7615376ae7da634c827",
+              "sha1": "e09aaed3c54f873ca387b89f42ffa71277d3b14f"
+            }
+          ],
+          "total": {
+            "length": "45:24:08",
+            "sectors": 204308,
+            "size": 480532416,
+            "crc32": "e782f9ea"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-15039GP-02225-P1C   V",
+              "mastering_sid": "IFPI L231",
+              "toolstamp": "12",
+              "mould_sid": "IFPI4011"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "MeltyLancer - Re-inforce (Japan) (Disc 1)",
+              "name": "MeltyLancer: Re-inforce (Disc 1)"
+            }
+          ]
+        },
+        {
+          "disc_number": 2,
+          "pvd": {
+            "creation": "1998-03-09 00:00:00.00 +09:00",
+            "modification": "1998-03-09 00:00:00.00 +09:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "22:00:58",
+              "sectors": 99058,
+              "size": 232984416,
+              "crc32": "f88b2bb9",
+              "md5": "3706ca3b2f0b2c30f5f7fba778ae31c3",
+              "sha1": "0b8a0ccd084d9c25f2b3eacad471f10ea2663d0a"
+            },
+            {
+              "number": 2,
+              "type": "Data/Mode 2",
+              "pregap": "00:04:00",
+              "length": "25:25:64",
+              "sectors": 114439,
+              "size": 269160528,
+              "crc32": "095f894e",
+              "md5": "5a0a20110584187560afbd2bc502602a",
+              "sha1": "6463431c435a315923630778000f094c61aec29d"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:21:31",
+              "sectors": 15106,
+              "size": 35529312,
+              "crc32": "8f9c40f4",
+              "md5": "a38a1db1447c265d22be54cecf0430eb",
+              "sha1": "bc75309207db703f1b6b9a721e2d8ddfa72674e4"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "06:00:05",
+              "sectors": 27005,
+              "size": 63515760,
+              "crc32": "fe2a26fc",
+              "md5": "08e1b64b40fd6b04d95a116640006303",
+              "sha1": "e7aa913e309c7747a50e0a96f0d750ea0af177b3"
+            }
+          ],
+          "total": {
+            "length": "56:48:08",
+            "sectors": 255608,
+            "size": 601190016,
+            "crc32": "7bc1072f"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-15039GP-02226-P1C   V",
+              "mastering_sid": "IFPI L231",
+              "toolstamp": "11",
+              "mould_sid": "IFPI4011"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "MeltyLancer - Re-inforce (Japan) (Disc 2)",
+              "name": "MeltyLancer: Re-inforce (Disc 2)"
+            }
+          ]
+        },
+        {
+          "disc_number": 3,
+          "pvd": {
+            "creation": "1998-03-09 00:00:00.00 +09:00",
+            "modification": "1998-03-09 00:00:00.00 +09:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "19:39:58",
+              "sectors": 88483,
+              "size": 208112016,
+              "crc32": "44bf445e",
+              "md5": "15510da5f10596e2b12d3c3bb8537500",
+              "sha1": "7ca54b1058a03b3e33463dc55ba5059cac2032ea"
+            },
+            {
+              "number": 2,
+              "type": "Data/Mode 2",
+              "pregap": "00:04:00",
+              "length": "20:04:37",
+              "sectors": 90337,
+              "size": 212472624,
+              "crc32": "b413d13b",
+              "md5": "6b9ba6b722d69776ffc1ba16e84d69fb",
+              "sha1": "c8291d969c8493d17a571a2015dd0bbc407f23de"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:21:31",
+              "sectors": 15106,
+              "size": 35529312,
+              "crc32": "8f9c40f4",
+              "md5": "a38a1db1447c265d22be54cecf0430eb",
+              "sha1": "bc75309207db703f1b6b9a721e2d8ddfa72674e4"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "06:00:05",
+              "sectors": 27005,
+              "size": 63515760,
+              "crc32": "fe2a26fc",
+              "md5": "08e1b64b40fd6b04d95a116640006303",
+              "sha1": "e7aa913e309c7747a50e0a96f0d750ea0af177b3"
+            }
+          ],
+          "total": {
+            "length": "49:05:56",
+            "sectors": 220931,
+            "size": 519629712,
+            "crc32": "5183cc66"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-15039GP-02227-P1C   V",
+              "mastering_sid": "IFPI L231",
+              "toolstamp": "12",
+              "mould_sid": "IFPI4011"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "MeltyLancer - Re-inforce (Japan) (Disc 3)",
+              "name": "MeltyLancer: Re-inforce (Disc 3)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Taikenban",
+      "content": "demo",
+      "distribution": "not_for_sale",
+      "id": "6106905",
+      "id_use": "own",
+      "regions": [
+        "jp"
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "610-6905"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "build_date": "1998-03-24",
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "16:43:37",
+              "sectors": 75262,
+              "size": 177016224,
+              "crc32": "9ad3bee4",
+              "md5": "f3168c39576c37dc9072b91f986978d2",
+              "sha1": "3dcc5f4455862e44579f19edf2ef32cd8d52d640"
+            },
+            {
+              "number": 2,
+              "type": "Data/Mode 2",
+              "pregap": "00:04:00",
+              "length": "20:47:63",
+              "sectors": 93588,
+              "size": 220118976,
+              "crc32": "9e9ea760",
+              "md5": "424aac9127721264045c7c53cf0145e4",
+              "sha1": "d61d758b91d629be09750c847fb4b9ea9ea5a0ca"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:12:17",
+              "sectors": 9917,
+              "size": 23324784,
+              "crc32": "fe7cf9d9",
+              "md5": "7e53b9df4d40d7615376ae7da634c827",
+              "sha1": "e09aaed3c54f873ca387b89f42ffa71277d3b14f"
+            }
+          ],
+          "total": {
+            "length": "39:43:42",
+            "sectors": 178767,
+            "size": 420459984,
+            "crc32": "91dfea9a"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "610-6905P-02252-P2K   V",
+              "mastering_sid": "IFPI L237",
+              "toolstamp": "11",
+              "mould_sid": "IFPI 4011"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "MeltyLancer - Re-inforce (Japan) (Demo)",
+              "name": "MeltyLancer: Re-inforce"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

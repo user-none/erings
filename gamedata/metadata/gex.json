@@ -1,0 +1,509 @@
+{
+  "title": "Gex",
+  "category": "Games",
+  "developer": "Beam Software",
+  "genres": [
+    "Action",
+    "Platform"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "K-A"
+    },
+    {
+      "system": "Sega",
+      "rating": "All"
+    },
+    {
+      "system": "ELSPA",
+      "rating": "3+"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 4.5
+        },
+        {
+          "category": "Control",
+          "score": 4.5
+        },
+        {
+          "category": "FunFactor",
+          "score": 4.5
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.5
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 8
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 7
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.1538
+        }
+      ]
+    },
+    {
+      "source": "SSM JP",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 4
+        }
+      ]
+    },
+    {
+      "source": "SSM UK",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 62
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 64
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 51
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "T-15904H",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-15904H"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Crystal Dynamics"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1995-12-15"
+        }
+      ],
+      "barcodes": [
+        "7 65979 21060 6"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "volume_label": "GEX",
+          "pvd": {
+            "creation": "1995-11-13 11:53:22.00 +09:00",
+            "modification": "1995-11-13 11:53:22.00 +09:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "25:38:69",
+              "sectors": 115419,
+              "size": 271465488,
+              "crc32": "60208339",
+              "md5": "4b7ebf6d85a42a3476d7f30799fc8718",
+              "sha1": "6709b72210b54de74c4184757b4459a43e733612"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:43:06",
+              "sectors": 3231,
+              "size": 7599312,
+              "crc32": "0db2f3be",
+              "md5": "e63afb45adda662e9c1ba209bd302419",
+              "sha1": "7a16f1fb540427c1f2c02a87922106ecc414da9d"
+            }
+          ],
+          "total": {
+            "length": "26:22:00",
+            "sectors": 118650,
+            "size": 279064800,
+            "crc32": "80318ff9"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "JVC   SATURNT15904H P1H",
+              "toolstamp": "11",
+              "mould_sid": "IFPI4111"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Gex (USA)",
+              "name": "Gex"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "HBO comedian Dana Gould fuels Gex with over 300 hilarious one-liners and sound effects. Gex's mouth gets him in trouble, but it's his thrashing tail and suction cup paws that get him out. Gex has been sucked into the Media Dimension, the place where cheesy 70's movies go to retire. To escape he's gotta kill TVs in each world. (remember that bumper sticker?)\n\nOver 450 frames of smooth 3D animation and hand-rendered backgrounds!\n\nGex jumps and sticks to everything while thrashin' secret levels in search of elusive remote controls."
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "id": "T-15904H",
+      "id_use": "retail",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1995-11-18",
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1995-11-13 11:53:22.00 +09:00",
+            "modification": "1995-11-13 11:53:22.00 +09:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "25:38:69",
+              "sectors": 115419,
+              "size": 271465488,
+              "crc32": "6711eaf5",
+              "md5": "626522473ac8df8fad59df665f2169e1",
+              "sha1": "3f4648bfc8fd51bb59a465084fb2a932166a1b89"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:43:05",
+              "sectors": 3230,
+              "size": 7596960,
+              "crc32": "ca36d050",
+              "md5": "ef227e714e79574191323dcb245565d4",
+              "sha1": "9783ab68364e1c125b19a9193ce3e81cacc392ba"
+            }
+          ],
+          "total": {
+            "length": "26:21:74",
+            "sectors": 118649,
+            "size": 279062448,
+            "crc32": "29fb94af"
+          },
+          "rings": [
+            {
+              "number": 1
+            },
+            {
+              "number": 1,
+              "additional_mould_text": "TDK74 5116QD3"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Gex (USA) (Beta) (1995-11-18)",
+              "name": "Gex"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "T-15904G",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ゲックス"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-15904G"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "BMG Victor"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1996-03-29"
+        }
+      ],
+      "barcodes": [
+        "4 988017 203668"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "19:23:55",
+              "sectors": 87280,
+              "size": 205282560,
+              "crc32": "2c29e2e1",
+              "md5": "0db3260ad79951d90cf569df77b5aa64",
+              "sha1": "b3acaab1ada4b29ba14f2cf13294eb794bed973f"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:43:05",
+              "sectors": 3230,
+              "size": 7596960,
+              "crc32": "1844b93b",
+              "md5": "9a005856e92480649381e75599b495bf",
+              "sha1": "bf5c50277c019cc6e36dfeb3d0b72a41ab656eea"
+            }
+          ],
+          "total": {
+            "length": "20:06:60",
+            "sectors": 90510,
+            "size": 212879520,
+            "crc32": "228d7189"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-15904GP-00629-P1K   V",
+              "mastering_sid": "IFPI L237",
+              "toolstamp": "11",
+              "mould_sid": "IFPI 4011"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Gex (Japan)",
+              "name": "Gex"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "ゲックスくん テレビの国で大パニック!!\n\nぼくはヤモリのゲックス。ある日、突然TVの画面からウニョーンと不気味な手が出てきて……気がついたらテレビの国に引きずりこまれちゃったんだ。なんとそこには、今までの常識では考えられない天地無用の謎のステージが待っていたんだ。でも大丈夫、なんたってぼくはヤモリ。壁だって、天井だってへっちゃらさ。ひっついて登れるもんね。"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Gex in a big panic in TV Land!!\n\nI'm Gex the gecko. One day, a creepy hand suddenly came squirming out of the TV screen... and before I knew it, I'd been dragged into TV Land. And there, mysterious stages where up and down don't matter, unthinkable by any normal standard, were waiting for me. But it's okay, I'm a gecko after all. Walls and ceilings are no problem. I can just stick to them and climb."
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "T-15904H50",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "T-15904H-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Crystal Dynamics"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1996-04-05"
+        }
+      ],
+      "barcodes": [
+        "7 68964 04382 1"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "25:38:69",
+              "sectors": 115419,
+              "size": 271465488,
+              "crc32": "67a8b1a8",
+              "md5": "04f2765295878ca785164371e0482ac0",
+              "sha1": "dbe035c273e39abd0002b9b16ea1f81fc274382c"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:43:05",
+              "sectors": 3230,
+              "size": 7596960,
+              "crc32": "ca36d050",
+              "md5": "ef227e714e79574191323dcb245565d4",
+              "sha1": "9783ab68364e1c125b19a9193ce3e81cacc392ba"
+            }
+          ],
+          "total": {
+            "length": "26:21:74",
+            "sectors": 118649,
+            "size": 279062448,
+            "crc32": "42b5fe92"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-15904HP-00630   D"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Gex (Europe)",
+              "name": "Gex"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "Gex must escape the media dimension by using his thrashing tail and suction cup paws! Over 450 frames of 3D animation and hand-rendered backgrounds!\n\nGex, a TV-obsessed gecko, has been pulled through his own television by Rez, ruler of the Media Dimension, who wants to make him a network mascot. Fight your way through five TV-themed worlds - from haunted graveyards to cartoon land and kung fu country - to find the hidden remote controls that unlock new levels, and defeat each world's boss to reach the next.\n\nGex sticks to walls and ceilings, whips enemies with his tail, bounces off foes with a coiled tail spring and snaps up bug power-ups with his tongue for fire breath, extra speed and more. Hunt down hidden video tapes for passwords and bonus rooms that lead to the secret Planet X.\n\n- 1 player\n- Password save"
+        }
+      ]
+    }
+  ]
+}

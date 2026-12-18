@@ -1,0 +1,95 @@
+{
+  "title": "EGWord Ver 2.00",
+  "category": "Applications",
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "All"
+    }
+  ],
+  "releases": [
+    {
+      "label": "WoPro Upgrade Kit (Digital Camera Taiouban)",
+      "content": "final",
+      "distribution": "bundle",
+      "revision": "2.000",
+      "id": "T-7641G",
+      "regions": [
+        "jp"
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-7642G"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1997-07-25"
+        }
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "04:54:55",
+              "sectors": 22105,
+              "size": 51990960,
+              "crc32": "51226423",
+              "md5": "1c208f95d1d659f4f402ae0311c40387",
+              "sha1": "33f254b90696aabdbc39ef0010a36a06c6318a36"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:10:00",
+              "sectors": 750,
+              "size": 1764000,
+              "crc32": "28b06590",
+              "md5": "92fd90a37d298edb02e81b7137274384",
+              "sha1": "53ef4d11ffd6e41bdda90f60791a60fbaf264258"
+            }
+          ],
+          "total": {
+            "length": "05:04:55",
+            "sectors": 22855,
+            "size": 53754960,
+            "crc32": "92023bbf"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-7641GP-01714   1MB1   C   77",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3905"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "EGWord Ver 2.00 (Japan)",
+              "name": "EGWord Ver 2.00"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "en",
+          "text": "EGWord Ver 2.00 is the digital camera compatible edition of the Japanese word processor for the Sega Saturn. Write documents on your TV and print them out at home with the included Canon BJC-240J printer.\n\nThe set comes complete with the software disc, the printer, a printer interface and an extension video cable. The Sega Saturn Keyboard and Sega Saturn Floppy Disk Drive are supported."
+        }
+      ]
+    }
+  ]
+}

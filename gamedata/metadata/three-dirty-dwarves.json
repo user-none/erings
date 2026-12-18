@@ -1,0 +1,824 @@
+{
+  "title": "Three Dirty Dwarves",
+  "category": "Games",
+  "developer": "Appaloosa Interactive",
+  "genres": [
+    "Beat 'em Up"
+  ],
+  "max_players": 3,
+  "cooperative": true,
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "T"
+    },
+    {
+      "system": "Sega",
+      "rating": "All"
+    },
+    {
+      "system": "ELSPA",
+      "rating": "11+"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Control",
+          "score": 4.5
+        },
+        {
+          "category": "FunFactor",
+          "score": 4
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.5
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 7.5
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.75
+        }
+      ]
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 6
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.9629
+        }
+      ]
+    },
+    {
+      "source": "SSM JP",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 7
+        }
+      ]
+    },
+    {
+      "source": "SSM UK",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 65
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 52
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 66
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.011",
+      "id": "T-30401H",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "14002"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1996-09-27"
+        }
+      ],
+      "barcodes": [
+        "6 06901 14002 1"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "17:57:48",
+              "sectors": 80823,
+              "size": 190095696,
+              "crc32": "a68779b5",
+              "md5": "14aad12cee42a5d1119cf3c8560e7d3a",
+              "sha1": "a70266eb11ecf395764835b2f560ba1247b7a359"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:38:43",
+              "sectors": 16393,
+              "size": 38556336,
+              "crc32": "e2e8d901",
+              "md5": "e84a37c3467a8b0665460a6a99a43c71",
+              "sha1": "634c2451daca95ca4ca1676af049da60f606c342"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:08:13",
+              "sectors": 14113,
+              "size": 33193776,
+              "crc32": "759da948",
+              "md5": "42d156f563b4ded0891339c2c56ab74e",
+              "sha1": "e584221455d35e11ba7ed9c72637f9e967b416ee"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:15:00",
+              "sectors": 14625,
+              "size": 34398000,
+              "crc32": "853ab491",
+              "md5": "c8d942b2afa3ccfd64cd9030e118911b",
+              "sha1": "93cbd57f2324da1751ffe8de95cb69cc5f69cafe"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:49:63",
+              "sectors": 12738,
+              "size": 29959776,
+              "crc32": "9c93571c",
+              "md5": "5d2a68ff6bfba3e4e319cf5b144600d7",
+              "sha1": "0f82782a7280d76ab3913c37ca31cb8e78c844c2"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:02:25",
+              "sectors": 13675,
+              "size": 32163600,
+              "crc32": "0886ab0b",
+              "md5": "d118f105b35c129a15c57efb8b8af500",
+              "sha1": "fee489bd68bd7bda5b117df5882d69e60e816130"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:41:00",
+              "sectors": 12075,
+              "size": 28400400,
+              "crc32": "a5d3ea0f",
+              "md5": "e91a8d8c2496f0d198916e99e754b8d1",
+              "sha1": "58ba7c84527e4b8219c2b153535fb97943b787da"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:39:37",
+              "sectors": 16462,
+              "size": 38718624,
+              "crc32": "89df4497",
+              "md5": "aca0227a167dbafa35d2d8046aaa8260",
+              "sha1": "85290209f6d247303a2bf8e8d1648a9876d676fe"
+            },
+            {
+              "number": 9,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:57:31",
+              "sectors": 13306,
+              "size": 31295712,
+              "crc32": "cb60150c",
+              "md5": "0517b1c5d27c157d4fe9d2dc497846b3",
+              "sha1": "922cac827555653afd141a26fbfd372e203c5112"
+            }
+          ],
+          "total": {
+            "length": "43:09:35",
+            "sectors": 194210,
+            "size": 456781920,
+            "crc32": "11e2ebbf"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "JVC   SATURN14002RE P2H",
+              "toolstamp": "1 2",
+              "mould_sid": "IFPI 4111"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Three Dirty Dwarves (USA) (RE)",
+              "name": "Three Dirty Dwarves"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Smash your enemies, smash your friends - that's the life of a dirty dwarf.\n\nPlay Dirty!\n\n- 15 levels of non-stop, bash-everything action.\n- Rotate between dwarves on the fly for multiple attacks.\n- Utilize special weapons of each dwarf - Greg, Taconic and Corthag.\n- Crush evil orc armies and host of other big city nasties on way to final battle at WST (Weapons System Technologies).\n- Up to 3 players\n- Three levels of difficulty for Dwarves of all sizes.\n\nHeroes have never been this dirty."
+        }
+      ]
+    },
+    {
+      "label": "Unlicensed (Lost & Found Volume 2)",
+      "content": "final",
+      "distribution": "rerelease",
+      "revision": "1.011",
+      "id": "T-30401H",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "volume_label": "THREE_DIRTY_DWARVES",
+          "pvd": {
+            "creation": "1996-06-15 17:42:04.00 +05:00",
+            "modification": "1996-06-15 17:42:04.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "17:57:48",
+              "sectors": 80823,
+              "size": 190095696,
+              "crc32": "f228021d",
+              "md5": "5aeba1c46acffae73e079a413d1fe995",
+              "sha1": "176717a2a7824da747bbd517f1841e6444071c81"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:38:43",
+              "sectors": 16393,
+              "size": 38556336,
+              "crc32": "7fa93283",
+              "md5": "c225c932d4515c2958200e006c259d32",
+              "sha1": "31db920b6fc2f0a5743de368ad55d414b11395a4"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:08:13",
+              "sectors": 14113,
+              "size": 33193776,
+              "crc32": "0f609a99",
+              "md5": "835bc6e868964a71c6f31f1d9ce3567a",
+              "sha1": "fbb0ce48a26a6e46ce93b7e148d71dd1176d5ed7"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:15:00",
+              "sectors": 14625,
+              "size": 34398000,
+              "crc32": "df0cb0db",
+              "md5": "ee6ea208ef0464d39c45193d19809d1c",
+              "sha1": "466ef4e946559494073f7766389e2d0a4504f4fa"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:49:63",
+              "sectors": 12738,
+              "size": 29959776,
+              "crc32": "d6c957a6",
+              "md5": "d963a81af35dd9e5ca4457603dcfb4d0",
+              "sha1": "02ad35f1b80e13768882b454c797cb2dff526cf5"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:02:25",
+              "sectors": 13675,
+              "size": 32163600,
+              "crc32": "57401b6c",
+              "md5": "4d594472f030421506fea909d8a54b88",
+              "sha1": "f816fb425fcf44d3551b93c2aa7a2980e98c21a5"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:41:00",
+              "sectors": 12075,
+              "size": 28400400,
+              "crc32": "f634ab2c",
+              "md5": "0fe10012172b3d9e25f15462e9453328",
+              "sha1": "19bf9099a3f2645cf92e3b2c8814f9a2f34d05fd"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:39:37",
+              "sectors": 16462,
+              "size": 38718624,
+              "crc32": "5c054144",
+              "md5": "b56809a22632e0436b6168c8903af092",
+              "sha1": "d33000566f215be68fa137cd4e11df95046eaac0"
+            },
+            {
+              "number": 9,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:57:31",
+              "sectors": 13306,
+              "size": 31295712,
+              "crc32": "abbd1547",
+              "md5": "284517e6e7a7ddc7c0662bbbc82a8e28",
+              "sha1": "9ec4b6303f79615f14c7d7e5b8a3d9a3d543a945"
+            }
+          ],
+          "total": {
+            "length": "43:09:35",
+            "sectors": 194210,
+            "size": 456781920,
+            "crc32": "4825cfd9"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "R052-0701-6156",
+              "additional_mould_text": "7032C18R5 14"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Three Dirty Dwarves (USA) (Lost & Found Volume 2)",
+              "name": "Three Dirty Dwarves"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.017",
+      "id": "GS-9137",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "スリー・ダーティ・ドワーブズ"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "GS-9137"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1997-05-30"
+        }
+      ],
+      "barcodes": [
+        "4 974365 091378"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1996-11-25 17:32:23.00 +05:00",
+            "modification": "1996-11-25 17:32:23.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "18:42:07",
+              "sectors": 84157,
+              "size": 197937264,
+              "crc32": "fc06c6b3",
+              "md5": "651e95cc0dc246f0a79c609d092e3789",
+              "sha1": "4847e559769e06ebaf53153862bdd6a3773583c8"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:40:44",
+              "sectors": 16544,
+              "size": 38911488,
+              "crc32": "2ca67794",
+              "md5": "fe446e6fbd8b4b46a855c6892c2cbfee",
+              "sha1": "5f416e6d2ff5ac2424bb56a3fdd709f13dc8e595"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:10:14",
+              "sectors": 14264,
+              "size": 33548928,
+              "crc32": "e04727ba",
+              "md5": "a99a95c2d1d124d69c207241045ae318",
+              "sha1": "8137e802f86de2c1019172468aa691daf53bafa4"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:17:01",
+              "sectors": 14776,
+              "size": 34753152,
+              "crc32": "2df97edd",
+              "md5": "5cc5b850c633b64e475249e23367dd20",
+              "sha1": "4da3b765135b74b026b2d2c0fb7e611a83311305"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:51:64",
+              "sectors": 12889,
+              "size": 30314928,
+              "crc32": "67e758d2",
+              "md5": "774e7874b681435e7ef5d2f40bc89dfb",
+              "sha1": "6a26188ec42b1979f67dfe308e48a1a7e12347cd"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:04:26",
+              "sectors": 13826,
+              "size": 32518752,
+              "crc32": "2586fbca",
+              "md5": "b6263c448be9e82a917ece0970d811fb",
+              "sha1": "45ba0686dff627899c5922dfcea6a3db2b7a2859"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:43:01",
+              "sectors": 12226,
+              "size": 28755552,
+              "crc32": "36bbe4a7",
+              "md5": "d50d093a1b07858ae8a93d61cc5b4e46",
+              "sha1": "626c87c2654d6ee2295e0df2e986cede96db55ed"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:41:38",
+              "sectors": 16613,
+              "size": 39073776,
+              "crc32": "c3e91347",
+              "md5": "6a08faed9f284a77fb780fbbc4bc0172",
+              "sha1": "c5ebc27b3c2ca9dd32a9e1e683d6a67a23827381"
+            },
+            {
+              "number": 9,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:57:32",
+              "sectors": 13307,
+              "size": 31298064,
+              "crc32": "c29ec812",
+              "md5": "7303e0fb0f09e50330ccc0e74bb4b4a9",
+              "sha1": "3c3263012c823805d26fcaea66510e4cb2557c2d"
+            }
+          ],
+          "total": {
+            "length": "44:08:02",
+            "sectors": 198602,
+            "size": 467111904,
+            "crc32": "ab872658"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "GS-9137P-01519   2MM1   C   74",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3905"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Three Dirty Dwarves (Japan) (2M)",
+              "name": "Three Dirty Dwarves"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "かってこんなにきったな～いヒーローがいただろうか!?\n\n汚く遊べ\n\n全15ステージのノンストップアクション!!\n\nドワーフたちをローテーション！戦況にあったドワーフで怪物どもをぶったおせ!!2人はもちろん、3人同時プレイも可能！"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Has there ever been a hero this filthy!?\n\nPlay Dirty!!\n\nBash! Smash! Non-stop action across 15 stages!!\n\nRotate between the dwarves! Knock down the monsters with the dwarf that suits the situation!! Not only 2 players, but 3 players can play simultaneously!"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.003",
+      "id": "MK-81033",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "MK81033-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1997-04-03"
+        }
+      ],
+      "barcodes": [
+        "4 974365 810337"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "18:42:00",
+              "sectors": 84150,
+              "size": 197920800,
+              "crc32": "76fe8aca",
+              "md5": "d7b6bfee6bf443e21d7d96472923ee65",
+              "sha1": "84c859e4c468bf8a1019e040e342833d13178543"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:36:42",
+              "sectors": 16242,
+              "size": 38201184,
+              "crc32": "708bd036",
+              "md5": "cb53bc7152539921ae746382fe6dfa0d",
+              "sha1": "7a24a91eefbf0e1d1fae89356f2d76452b8091d7"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:06:12",
+              "sectors": 13962,
+              "size": 32838624,
+              "crc32": "29a37085",
+              "md5": "91f6a36dfd1aaaa979e93d2fd7a69dc1",
+              "sha1": "99759ef9d4aeb1fdf5be88e1d71b650d3941c65f"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:12:74",
+              "sectors": 14474,
+              "size": 34042848,
+              "crc32": "a9bd5d25",
+              "md5": "4d329edeb6f784ae5231815625c1565f",
+              "sha1": "b3facae3d39bbcc1515b02325d0a9b3375874115"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:47:62",
+              "sectors": 12587,
+              "size": 29604624,
+              "crc32": "25d13e89",
+              "md5": "9bf21af5f7e5b077d9962048b3c287d9",
+              "sha1": "e13a76479443697adfc7a50f8bdfa7bc767132db"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:00:24",
+              "sectors": 13524,
+              "size": 31808448,
+              "crc32": "5718fcbb",
+              "md5": "2371bf74e38119eb25ca23d59bd1905a",
+              "sha1": "9d4bf6ad878c860b84229e4a7dab450cfedf8b4a"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:38:74",
+              "sectors": 11924,
+              "size": 28045248,
+              "crc32": "f629c2ac",
+              "md5": "7e77ab88efeedab938eeaa0e48192f9e",
+              "sha1": "f0105921098b28420d6b8b3f5ace2f665257072f"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:37:36",
+              "sectors": 16311,
+              "size": 38363472,
+              "crc32": "27aff9e1",
+              "md5": "d02694f7db6003bd440ef34b6e9105da",
+              "sha1": "90e03edee9b98cd3f150c12f05b3188f72dd5bce"
+            },
+            {
+              "number": 9,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:57:29",
+              "sectors": 13304,
+              "size": 31291008,
+              "crc32": "46dc6f7f",
+              "md5": "0b7901410427ce6010c1cc5281fb1449",
+              "sha1": "4779001fc522cbfbf7cc778e69c0b9d122513742"
+            }
+          ],
+          "total": {
+            "length": "43:39:53",
+            "sectors": 196478,
+            "size": 462116256,
+            "crc32": "b257d7ff"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "MK-81033P-01422   A   12345"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Three Dirty Dwarves (Europe)",
+              "name": "Three Dirty Dwarves"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "Four genetically altered geeks have opened the transdimensional gates to reality and summoned a rag-tag posse of filthy orc dwarves to rescue them from their maniacal captor. Run amuck with up to 3 players, through over 20 hard-hitting whacko worlds of cartooney ghettos and freaked-out bosses!"
+        }
+      ]
+    }
+  ]
+}

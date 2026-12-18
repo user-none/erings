@@ -1,0 +1,171 @@
+{
+  "title": "Fishing Koushien",
+  "category": "Games",
+  "developer": "A Wave",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "All"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5
+        },
+        {
+          "score": 4
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 5
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6.1538
+        }
+      ]
+    },
+    {
+      "source": "SSM JP",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.001",
+      "id": "T-24901G",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "フィッシング甲子園"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-24901G"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "King Records"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1996-03-15"
+        }
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1996-03-15 00:01:02.00 +09:00",
+            "modification": "1996-03-15 00:01:02.00 +09:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "11:15:28",
+              "sectors": 50653,
+              "size": 119135856,
+              "crc32": "3fd9c732",
+              "md5": "5b7e8b062d397a2ac14be4bfe0eb04d8",
+              "sha1": "97ce49f5a7835cb4a3cb2a7449717bb9bb4d6e6f"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:10:00",
+              "sectors": 750,
+              "size": 1764000,
+              "crc32": "a9c6ec8e",
+              "md5": "85f235436e46c885bb6bc5601baaa759",
+              "sha1": "44f56ac8e68a357ddeaa25a0c7fcd5c61295ee6c"
+            }
+          ],
+          "total": {
+            "length": "11:25:28",
+            "sectors": 51403,
+            "size": 120899856,
+            "crc32": "493f2e98"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-24901GP-00674   1M1   C   62",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3913"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Fishing Koushien (Japan)",
+              "name": "Fishing Koushien"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "4種類の釣りがリアルに体験できる！"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Experience four kinds of fishing realistically!\n\nFishing Koushien is a fishing competition played over four rounds, each in a different place with a different style of fishing. Face off against rival anglers, watching depth, line and drag as you work each fish to the surface and try to out-fish the competition.\n\n- Round 1: a timed black bass tournament from a boat on Lake Kawaguchi\n- Round 2: boat fishing for grunt (isaki) off Tsurugisaki\n- Round 3: a head-to-head herabuna crucian carp contest\n- Round 4: big-game fishing off Saipan"
+        }
+      ]
+    }
+  ]
+}

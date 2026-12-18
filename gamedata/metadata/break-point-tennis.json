@@ -1,0 +1,547 @@
+{
+  "title": "Break Point Tennis",
+  "category": "Games",
+  "developer": "Smart Dog",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 4,
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "K-A"
+    },
+    {
+      "system": "ELSPA",
+      "rating": "3+"
+    },
+    {
+      "system": "Sega",
+      "rating": "All"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "SSM UK",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 78
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 58
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 64
+        }
+      ]
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 4
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 5
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5.6
+        }
+      ]
+    },
+    {
+      "source": "SSM JP",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 4
+        },
+        {
+          "score": 3
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "T-8145H",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-8145H"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Ocean Software"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1996-11-21"
+        }
+      ],
+      "barcodes": [
+        "0 20295 10009 4"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "volume_label": "BREAK_POINT_TENNIS",
+          "pvd": {
+            "creation": "1996-10-17 00:00:00.00 +00:00",
+            "modification": "1996-10-17 00:00:00.00 +00:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "00:46:68",
+              "sectors": 3518,
+              "size": 8274336,
+              "crc32": "c29844c2",
+              "md5": "e18e59e93c6660682b78f9cae5d0aa2f",
+              "sha1": "0e13c1a9dfbc38575143dae6afde36100e91fe6b"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:11:22",
+              "sectors": 9847,
+              "size": 23160144,
+              "crc32": "8a3bc80a",
+              "md5": "68e330c42ebe5f11eab12945d51b66ca",
+              "sha1": "139be96cdf7166aacc7558da1e5d10bf23a72771"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:10:37",
+              "sectors": 9787,
+              "size": 23019024,
+              "crc32": "b0032c18",
+              "md5": "b47d68f6765423015e360328a6699315",
+              "sha1": "141fce4fb12fe8d2a62d976007f83afde4804eba"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:11:04",
+              "sectors": 9829,
+              "size": 23117808,
+              "crc32": "2317d5be",
+              "md5": "d752b138adcefff7aae3ec0f257d4b6d",
+              "sha1": "4a79d6dcfc8d0c78d28ddb93c64f702d403abe1c"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:10:65",
+              "sectors": 9815,
+              "size": 23084880,
+              "crc32": "a0812937",
+              "md5": "12a89f6b2724fae5a91e608f1636570e",
+              "sha1": "e6c7e018b4e1ae5a326ef387214691533dd48546"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:39:31",
+              "sectors": 11956,
+              "size": 28120512,
+              "crc32": "aba3c369",
+              "md5": "06f895400d70a72c852de0999ba331e9",
+              "sha1": "b35b97db8816ee6353ad2ac7a9d44baac78abdbe"
+            }
+          ],
+          "total": {
+            "length": "12:10:02",
+            "sectors": 54752,
+            "size": 128776704,
+            "crc32": "8e5d95b1"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "*1S*   T-8145H",
+              "mastering_sid": "IFPI L433",
+              "toolstamp": "A2"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Break Point Tennis (USA)",
+              "name": "Break Point Tennis"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "When the game is on the line, you need blistering service returns, ball-hammering groundstrokes and an impenetrable net game. You need Break Point Tennis. 8 adrenaline-charged players vie for international supremacy on grass, clay, asphalt and indoor surfaces. With fluid motion-captured animations, 3-D texture-mapped graphics, digitized sound f/x and instant replays to argue those questionable calls, this is tennis simulation at the top of its game!"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.001",
+      "id": "T-16408H",
+      "regions": [
+        "eu"
+      ],
+      "titles": [
+        {
+          "region": "eu",
+          "language": "en",
+          "title": "Break Point"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "T-16408H-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Ocean Software"
+        }
+      ],
+      "languages": [
+        "en",
+        "fr"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1996-12"
+        }
+      ],
+      "barcodes": [
+        "5 013156 810220"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1996-10-28 15:41:38.00 +05:00",
+            "modification": "1996-10-28 15:41:38.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "00:44:08",
+              "sectors": 3308,
+              "size": 7780416,
+              "crc32": "ba15f273",
+              "md5": "0fd62ae0b711c7557820ab9a4f703d04",
+              "sha1": "0b82b1fbb7c59cccbd34b8fd2f85ab2adf9dfd16"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:11:22",
+              "sectors": 9847,
+              "size": 23160144,
+              "crc32": "82b2e760",
+              "md5": "39a0ef4be04d2864cf7fbc87e36c0ebf",
+              "sha1": "016f11f4eece4547233221a468b358b32069d47a"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:10:37",
+              "sectors": 9787,
+              "size": 23019024,
+              "crc32": "b0032c18",
+              "md5": "b47d68f6765423015e360328a6699315",
+              "sha1": "141fce4fb12fe8d2a62d976007f83afde4804eba"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:11:04",
+              "sectors": 9829,
+              "size": 23117808,
+              "crc32": "2317d5be",
+              "md5": "d752b138adcefff7aae3ec0f257d4b6d",
+              "sha1": "4a79d6dcfc8d0c78d28ddb93c64f702d403abe1c"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:10:65",
+              "sectors": 9815,
+              "size": 23084880,
+              "crc32": "a0812937",
+              "md5": "12a89f6b2724fae5a91e608f1636570e",
+              "sha1": "e6c7e018b4e1ae5a326ef387214691533dd48546"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:39:31",
+              "sectors": 11956,
+              "size": 28120512,
+              "crc32": "b92d7f5b",
+              "md5": "926cb690282a3ef71bd5272984c4b841",
+              "sha1": "254245a8e776cf6755a85d92647f6a649af2b156"
+            }
+          ],
+          "total": {
+            "length": "12:07:17",
+            "sectors": 54542,
+            "size": 128282784,
+            "crc32": "db29aca1"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-16408HP-01194   A"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Break Point (Europe) (En,Fr)",
+              "name": "Break Point"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "Real life action dynamics on courts that look played on. Pre-defined characters, up to eight player tournaments, full 3D motion capture and true control responses every single second.\n\nPlay it the way you want, if you think you can."
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.001",
+      "id": "T-9107G",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ブレイク・ポイント"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "title": "Break Point"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-9107G"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Pack-In-Soft"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1997-06-27"
+        }
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "volume_label": "BREAK_POINT",
+          "pvd": {
+            "creation": "1997-04-24 15:30:50.00 +05:00",
+            "modification": "1997-04-24 15:30:50.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "00:23:08",
+              "sectors": 1733,
+              "size": 4076016,
+              "crc32": "0f7e5cd8",
+              "md5": "c73a154f3f015e54b474448d68adec6d",
+              "sha1": "ae676ed0ca0b23976d281e3a16fb75132b8d92b7"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:11:23",
+              "sectors": 9848,
+              "size": 23162496,
+              "crc32": "0f5c7e09",
+              "md5": "35dda9f542194c22899f4c1b6851c2aa",
+              "sha1": "bf4ec6d14a6891fddd9539bd0b93aaba6ff537bf"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "02:10:37",
+              "sectors": 9787,
+              "size": 23019024,
+              "crc32": "621491b3",
+              "md5": "7e11e454ebf5310981ba18b0916412a2",
+              "sha1": "b71001d1a64e2ad48a5db538ab0e12e6ac61b680"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "02:11:04",
+              "sectors": 9829,
+              "size": 23117808,
+              "crc32": "b2eff03d",
+              "md5": "4493d93cb802620654d1138dc4d5522d",
+              "sha1": "fcca7b7180f0bc2037b2fe02ee98a10e06237cbd"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "02:10:65",
+              "sectors": 9815,
+              "size": 23084880,
+              "crc32": "d0896d0b",
+              "md5": "3bbe4b4753077412cb9a33812b679957",
+              "sha1": "a2b692bd5cc28902e94a7eb630783208e388bc70"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "02:39:30",
+              "sectors": 11955,
+              "size": 28118160,
+              "crc32": "6c32ec0a",
+              "md5": "a0e056cbcff0f34062002abfcfbda637",
+              "sha1": "95fcee2ed2990d458aeac89f1c00d8205795d1e4"
+            }
+          ],
+          "total": {
+            "length": "11:46:17",
+            "sectors": 52967,
+            "size": 124578384,
+            "crc32": "eedab232"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-9107GP-01546-P1K   V",
+              "mastering_sid": "IFPI L237",
+              "toolstamp": "12",
+              "mould_sid": "IFPI4011"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Break Point (Japan)",
+              "name": "Break Point"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "センターコートの興奮が今セガサターンで再現される！\n\n選手のリアルな動きに注目！\nゲーム中の選手の動きを、実際のテニスプレイヤーの動きを取り込んで（モーションキャプチャー）作成。そのリアルさが、気分を最高に盛り上げてくれる！\n\n4大サーキットを勝ち抜け！\n練習や友達との対戦プレイはもちろんのこと、多彩なコートを舞台にした4大サーキットを転戦することも可能。全てのサーキットを制覇すると……？"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "The excitement of center court is now recreated on the Sega Saturn!\n\nWatch the players' realistic movements!\nThe players' in-game movements were created by capturing the movements of real tennis players (motion capture). That realism really gets you fired up!\n\nWin through the 4 major circuits!\nAlong with practice and matches against friends, you can also fight your way through 4 major circuits set on a variety of courts. And if you conquer every circuit......?"
+        }
+      ]
+    }
+  ]
+}

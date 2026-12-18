@@ -1,0 +1,306 @@
+{
+  "title": "BrainDead 13",
+  "category": "Games",
+  "developer": "ReadySoft",
+  "genres": [
+    "Action"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "K-A"
+    },
+    {
+      "system": "Sega",
+      "rating": "All"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 2.5
+        },
+        {
+          "category": "Sound",
+          "score": 2.5
+        },
+        {
+          "category": "Control",
+          "score": 1
+        },
+        {
+          "category": "FunFactor",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 4.5
+        },
+        {
+          "score": 5.5
+        },
+        {
+          "score": 4
+        },
+        {
+          "score": 4
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 3
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 4
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "T-12103H",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-12103H"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "ReadySoft"
+        }
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1996-09-23"
+        }
+      ],
+      "barcodes": [
+        "0 92667 75028 2"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "volume_label": "BRAINDEAD_13",
+          "pvd": {
+            "creation": "1996-08-19 17:46:46.00 +05:00",
+            "modification": "1996-08-19 17:46:46.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "58:43:58",
+              "sectors": 264283,
+              "size": 621593616,
+              "crc32": "ef590f97",
+              "md5": "e28dc3eb718f2d147b32624258f1842b",
+              "sha1": "ce8061a08997f3044803eab43aca7296c44c67ce"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:08:47",
+              "sectors": 647,
+              "size": 1521744,
+              "crc32": "60eade1a",
+              "md5": "219338306d836e503200995f9b6cdfbf",
+              "sha1": "3e7034584cf93dbb4fe059d08f3c909cca4891aa"
+            }
+          ],
+          "total": {
+            "length": "58:52:30",
+            "sectors": 264930,
+            "size": 623115360,
+            "crc32": "07649661"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "*1S*   T-12103H",
+              "mastering_sid": "IFPI L433",
+              "toolstamp": "X1"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "BrainDead 13 (USA)",
+              "name": "BrainDead 13"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "A Hilarious Animated Adventure\n\nDeep inside the sinister castle, evil is brewing...\n\nAs Lance, computer repair genius, you're summoned to the castle of the disembodied brain, Dr. Nero Neurosis. You uncover the Brain's master plan...\n\nTime is running out! Racing through the demented Doctor's twisted castle, you'll battle the ultimate mishaps of science: ...Moose...Vivi...and Fritz, the half-human half-pet of Dr. Neurosis.\n\nBut, if you're not quick enough to evade their attacks, you'll find yourself sliced, spiked, skinned, singed, smoked, shocked, squashed, squeezed, shaved, slugged, or worse!\n\nDying has never been this much fun!\n\nPlay Hard, Laugh Harder!"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "T-7305G",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ブレインデッド１３"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-7305G"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Coconuts Japan Entertainment"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1996-10-10"
+        }
+      ],
+      "barcodes": [
+        "4 953507 960857"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "volume_label": "BRAINDEAD_13",
+          "pvd": {
+            "creation": "1996-08-23 11:41:35.00 -09:00",
+            "modification": "1996-08-23 11:41:35.00 -09:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "59:25:24",
+              "sectors": 267399,
+              "size": 628922448,
+              "crc32": "5a292d35",
+              "md5": "636748b61204e2e990709235343e2c12",
+              "sha1": "772d4af62f92dace97fb9913a429a2a2deba5233"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:08:47",
+              "sectors": 647,
+              "size": 1521744,
+              "crc32": "2f7a0ad2",
+              "md5": "f752abc9aa7685d03d298f0129ecf33c",
+              "sha1": "5064551a085bbd89b564a6cc30a01e3eda0f0233"
+            }
+          ],
+          "total": {
+            "length": "59:33:71",
+            "sectors": 268046,
+            "size": 630444192,
+            "crc32": "0fc1825f"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-7305GP-01048   1M2   C   69",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3908"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "BrainDead 13 (Japan)",
+              "name": "BrainDead 13"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "ランスが屋敷の中でユーモラスに繰り広げる、映画さながらの興奮と感動をリアルタイムに体験しちゃう！まさに新世代のアクションアドベンチャー！！"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Experience in real time the movie-like excitement and emotion that Lance humorously unfolds inside the mansion! Truly a new-generation action adventure!!\n\nYoung computer whiz Lance answers a repair call at a dark castle, only to meet the disembodied brain of mad scientist Dr. Nero Neurosis and his plan to rule the world. Now trapped inside, Lance has to find a way out while the hunchbacked henchman Fritz chases him with an arsenal of deadly gadgets.\n\nThis interactive cartoon plays out as fully animated scenes. Watch for the right moment and press a direction or button to dodge, jump or strike back. Pick the wrong move and Lance meets a comically gruesome end, but with unlimited lives you can try each scene again.\n\n- Choose your own route through the castle's rooms at each crossroads\n- Face a cast of bizarre bosses before taking on Fritz and Dr. Neurosis\n- Save your progress to memory backup"
+        }
+      ]
+    }
+  ]
+}

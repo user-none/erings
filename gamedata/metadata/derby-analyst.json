@@ -1,0 +1,140 @@
+{
+  "title": "Derby Analyst",
+  "category": "Applications",
+  "developer": "Media Entertainment",
+  "genres": [
+    "Casino",
+    "Racing"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "18"
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.001",
+      "id": "T-20505G",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ダービー穴リスト"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-20505G"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Media Entertainment"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1997-05-30"
+        }
+      ],
+      "barcodes": [
+        "4 997232 200055"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "volume_label": "DERBY_ANALYST",
+          "pvd": {
+            "creation": "1997-04-09 13:52:21.00 -09:00",
+            "modification": "1997-04-09 13:52:21.00 -09:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "18:01:73",
+              "sectors": 81148,
+              "size": 190860096,
+              "crc32": "e717423c",
+              "md5": "f952a82788af4025fbecc56f8d26c2f1",
+              "sha1": "2e3f8827e649635c01905f956ee900af33ecd119"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:07:16",
+              "sectors": 541,
+              "size": 1272432,
+              "crc32": "8fadfbc8",
+              "md5": "770ab7181a832fe202c02b4cfc990628",
+              "sha1": "8047f2910e4da41e46e0f831f40cfc5b5dcf38bb"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:34:51",
+              "sectors": 2601,
+              "size": 6117552,
+              "crc32": "356bcde6",
+              "md5": "20c6c9e1fc4116ea1892dd79e7e12d0e",
+              "sha1": "d37c880e8ea7b4d90b4101e4527c7bcf91efe8e6"
+            }
+          ],
+          "total": {
+            "length": "18:43:65",
+            "sectors": 84290,
+            "size": 198250080,
+            "crc32": "9cf7ab30"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-20505GP-01553-P1K   V",
+              "mastering_sid": "IFPI L237",
+              "toolstamp": "13",
+              "mould_sid": "IFPI 4011, IFPI4011"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Derby Analyst (Japan)",
+              "name": "Derby Analyst"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "パソコン版で実績の大穴馬券的中予想ソフト\n\n「当てる」快感が、ここにある！\n\n競馬新聞などからレースデータ、全出走馬データを入力するだけで、本線連勝、穴馬連勝をズバリ予測。さらに、ユーザー独自のデータを加え、予想をアレンジすることも可能です。\n\nG1レース的中実績　9戦6勝\n（1996年3/1～12/22）パソコン版による\n'96 桜花賞　馬連　4－13　14,230円的中！（信頼度予想）\n'96 天皇賞(春)　馬連　1－4　1,210円的中！（穴馬予想）\n'96 オークス　馬連　1－15　1,480円的中！（信頼度予想）\n'96 秋華賞　馬連　11－15　15,500円的中！（穴馬予想）\n'96 天皇賞(秋)　馬連　4－8　2,500円的中！（信頼度予想）\n'96有馬記念　馬連　6－11　900円的中！（信頼度予想）"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Long-shot betting ticket prediction software with a proven track record in its PC version\n\nThe thrill of \"hitting it\" is right here!\n\nJust enter race data and data on all runners from sources such as racing newspapers, and it pinpoints both favorite and long-shot quinellas. You can also add your own data and arrange the predictions.\n\nG1 race prediction record: 6 wins in 9 races\n(March 1 - December 22, 1996), based on the PC version\n- '96 Oka Sho, quinella 4-13: 14,230 yen hit! (confidence prediction)\n- '96 Tenno Sho (Spring), quinella 1-4: 1,210 yen hit! (long-shot prediction)\n- '96 Oaks, quinella 1-15: 1,480 yen hit! (confidence prediction)\n- '96 Shuka Sho, quinella 11-15: 15,500 yen hit! (long-shot prediction)\n- '96 Tenno Sho (Autumn), quinella 4-8: 2,500 yen hit! (confidence prediction)\n- '96 Arima Kinen, quinella 6-11: 900 yen hit! (confidence prediction)"
+        }
+      ]
+    }
+  ]
+}

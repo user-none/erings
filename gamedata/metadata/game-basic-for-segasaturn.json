@@ -1,0 +1,125 @@
+{
+  "title": "Game Basic for SegaSaturn",
+  "category": "Applications",
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.7936
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.002",
+      "id": "T-2111G",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ゲームベーシック フォー セガサターン"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-2111G"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "ASCII"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1998-06-25"
+        }
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "volume_label": "BASIC",
+          "pvd": {
+            "creation": "1998-04-16 00:00:00.00 +09:00",
+            "modification": "1998-04-16 00:00:00.00 +09:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "02:30:05",
+              "sectors": 11255,
+              "size": 26471760,
+              "crc32": "08b7e1d2",
+              "md5": "31c65a0e56f50f812e63395652046107",
+              "sha1": "b2e666cb0c8befd95e861aed14a5bd1b009a586f"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:12:00",
+              "sectors": 900,
+              "size": 2116800,
+              "crc32": "24b2007f",
+              "md5": "e3845a81c3ec7fb9382e5a22f09118e8",
+              "sha1": "d8fa581ade66985d7072fbc1939b0e8b29f67862"
+            }
+          ],
+          "total": {
+            "length": "02:42:05",
+            "sectors": 12155,
+            "size": 28588560,
+            "crc32": "7e8e6f43"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-2111GP-02293   A",
+              "mould_sid": "IFPI 3Q01"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Game Basic for SegaSaturn (Japan)",
+              "name": "Game Basic for SegaSaturn"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "ベーシック言語でセガサターンのゲームが作れる。\n\nセガサターンの様々な周辺機器に対応。\n遊べるサンプルゲーム12本を含む、43本のサンプルプログラム。\n初心者でも安心。チュートリアルマニュアル同梱。\n同梱のWindows通信ケーブルでプログラムしやすい環境を提供!!"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Make Sega Saturn games with the BASIC language.\n\n- Supports a variety of Sega Saturn peripherals.\n- 43 sample programs, including 12 playable sample games.\n- Beginners can relax. Comes with a tutorial manual.\n- The included Windows communication cable provides an environment that makes programming easy!!"
+        }
+      ]
+    }
+  ]
+}

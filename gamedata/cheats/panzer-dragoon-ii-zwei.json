@@ -1,0 +1,72 @@
+{
+  "master_codes": [
+    {
+      "ids": [
+        "GS-9049"
+      ],
+      "code": "F6000914 C305"
+    },
+    {
+      "ids": [
+        "MK-81022"
+      ],
+      "code": "F6000914 C305"
+    }
+  ],
+  "sets": [
+    {
+      "ids": [
+        "GS-9049"
+      ],
+      "action_replay": [
+        {
+          "name": "Unlimited Energy",
+          "code": "160730CC 0080\n160E0636 0080\n160E0638 0080"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "MK-81022"
+      ],
+      "action_replay": [
+        {
+          "name": "5 Way Shot",
+          "code": "1607335C 0200"
+        },
+        {
+          "name": "3 Way Shot",
+          "code": "1607335C 0100"
+        },
+        {
+          "name": "Graviton Shot",
+          "code": "1607335C 0600"
+        },
+        {
+          "name": "Homing Shot",
+          "code": "1607335C 0500"
+        },
+        {
+          "name": "Infinite Berserk Meter",
+          "code": "160730AC 00B4"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "160730A8 0080\n160730A4 0080"
+        },
+        {
+          "name": "Auto Berserk Recharge",
+          "code": "D60730AC 0000\n160730AC 00B4"
+        },
+        {
+          "name": "100% Kills",
+          "code": "160730EC 0064\n160730EE 0064"
+        },
+        {
+          "name": "Stop Boss Timer",
+          "code": "1607E766 1194"
+        }
+      ]
+    }
+  ]
+}

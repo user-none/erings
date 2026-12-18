@@ -1,0 +1,398 @@
+{
+  "title": "Virus",
+  "category": "Games",
+  "developer": "Hudson Soft",
+  "genres": [
+    "Adventure",
+    "Shooter"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "All"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.2885
+        }
+      ]
+    },
+    {
+      "source": "SSM JP",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 5
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.001",
+      "id": "T-14304G",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ウイルス"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-14304G"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Hudson Soft"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1997-08-22"
+        }
+      ],
+      "disc_count": 3,
+      "media": [
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "49:24:73",
+              "sectors": 222373,
+              "size": 523021296,
+              "crc32": "db47fe51",
+              "md5": "dcd87e1c635d247d30317e82bcdc2df7",
+              "sha1": "34a18af59648d07fbab4443fc578cbf429310525"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:20:55",
+              "sectors": 6055,
+              "size": 14241360,
+              "crc32": "bdb2fb4b",
+              "md5": "2dc087a8d19a388627cbf04d5e9c2253",
+              "sha1": "7368bb4ab677e78a9596c4e90d35d3995fe2f9bb"
+            }
+          ],
+          "total": {
+            "length": "50:45:53",
+            "sectors": 228428,
+            "size": 537262656,
+            "crc32": "6e840bba"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-14304GP-01750-P1K   V",
+              "mastering_sid": "IFPI L237",
+              "toolstamp": "X24",
+              "mould_sid": "IFPI 4011"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Virus (Japan) (Disc 1)",
+              "name": "Virus (Disc 1)"
+            }
+          ]
+        },
+        {
+          "disc_number": 2,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "45:11:16",
+              "sectors": 203341,
+              "size": 478258032,
+              "crc32": "79294bad",
+              "md5": "a89378e4944bafc61df10b6913b3c968",
+              "sha1": "556c319cd80821dfa78603708b67d90100c2ce40"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:20:56",
+              "sectors": 6056,
+              "size": 14243712,
+              "crc32": "ccd3fc73",
+              "md5": "ae3a3d8d2f51538544b860477e20bbab",
+              "sha1": "38986dd1d5e4b365f7ada63ea9d0d26713bd12be"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "03:14:03",
+              "sectors": 14553,
+              "size": 34228656,
+              "crc32": "1973002b",
+              "md5": "e4b1469c23fdb58462cd95f0d367118f",
+              "sha1": "87a70496d9ac6e7a4a6c3eff6ddc906ae17feae1"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "02:38:70",
+              "sectors": 11920,
+              "size": 28035840,
+              "crc32": "3f90c783",
+              "md5": "3c330143effbe7bae7be0bfa7e3cebde",
+              "sha1": "c218c9442fdc7a44ecef2c548c023355f7a4effa"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "03:21:44",
+              "sectors": 15119,
+              "size": 35559888,
+              "crc32": "c07e5199",
+              "md5": "a0f71488d917580538c588c452aa66eb",
+              "sha1": "22ffa5b77af38a54572b6bffe494a73a46d96621"
+            }
+          ],
+          "total": {
+            "length": "55:46:39",
+            "sectors": 250989,
+            "size": 590326128,
+            "crc32": "9c63a032"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-14304GP-01751-P1C   V",
+              "mastering_sid": "IFPI L231",
+              "toolstamp": "14, 31",
+              "mould_sid": "IFPI 4011"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Virus (Japan) (Disc 2)",
+              "name": "Virus (Disc 2)"
+            }
+          ]
+        },
+        {
+          "disc_number": 3,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "54:21:03",
+              "sectors": 244578,
+              "size": 575247456,
+              "crc32": "eedc405c",
+              "md5": "a2246a5ab0d98046eeb606cd9f5995cb",
+              "sha1": "d895ac27a46bc1b597b3e8504baed3aab8c617aa"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:20:56",
+              "sectors": 6056,
+              "size": 14243712,
+              "crc32": "ccd3fc73",
+              "md5": "ae3a3d8d2f51538544b860477e20bbab",
+              "sha1": "38986dd1d5e4b365f7ada63ea9d0d26713bd12be"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "03:14:03",
+              "sectors": 14553,
+              "size": 34228656,
+              "crc32": "1973002b",
+              "md5": "e4b1469c23fdb58462cd95f0d367118f",
+              "sha1": "87a70496d9ac6e7a4a6c3eff6ddc906ae17feae1"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "02:38:69",
+              "sectors": 11919,
+              "size": 28033488,
+              "crc32": "6b4f17d3",
+              "md5": "b29bbe53c71e02ed2b38a44c3c5296c0",
+              "sha1": "f951f05a559bbd4325d1990d0967982e111eda65"
+            }
+          ],
+          "total": {
+            "length": "61:34:56",
+            "sectors": 277106,
+            "size": 651753312,
+            "crc32": "f5983e4a"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-14304GP-01752-P1K   V",
+              "mastering_sid": "IFPI L237",
+              "toolstamp": "21, 22",
+              "mould_sid": "IFPI 4011"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Virus (Japan) (Disc 3)",
+              "name": "Virus (Disc 3)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "近未来のサイバースペースを舞台に壮大なスケールで展開する、ハイブリッド・アドベンチャー。\n\n22世紀。人類は電脳ネットワークと呼ばれる新たな世界を構築していた。人々は肉体と意識をデータに変換し、電脳ネットへと“ダイブ”した。しかしそこは、犯罪や陰謀が渦巻く世界でもあった。主人公サージは、電脳ネットに突如出現した殺人ウイルスを追って電脳犯罪捜査官となるが……。現実と仮想空間が錯綜するハイブリッド感覚。スピーディーに展開するサスペンスタッチのストーリー。「VIRUS」に潜む謎とは何か？壮大な冒険が、いま、幕を開ける。\n\nCGとアニメを融合させた、ハイブリッド・ビジュアル。\nCGによる立体的でメカニックな近未来空間と、アニメによる表情豊かなキャラクターの融合が、かつてない世界観を生み出した。\n\nクリーチャーデザイン、韮沢靖。\n彼のデザインをCGにより精密に再現。存在感あふれるモンスターたちとの、リアルタイム・アニメーション・バトルが体験できる。\n\nコマンド選択の必要がないプッシュ・オンリー・システム。\n「見る」「話す」「使う」などの操作がボタンひとつでできる新システムを採用。わずらわしい手間がなく、ゲームにのめり込める。"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "A hybrid adventure unfolding on a grand scale in the cyberspace of the near future.\n\nThe 22nd century. Humanity had built a new world called the Cyber Network. People converted their bodies and minds into data and \"dived\" into the Cyber Net. But it was also a world swirling with crime and conspiracy. The hero, Sage, becomes a cybercrime investigator to chase a killer virus that has suddenly appeared on the Cyber Net... A hybrid sensation where reality and virtual space intertwine. A fast-moving story with a touch of suspense. What is the mystery lurking in \"VIRUS\"? A grand adventure now begins.\n\nHybrid visuals fusing CG and anime.\nThe fusion of three-dimensional, mechanical near-future spaces rendered in CG with expressive anime characters creates a world unlike any before.\n\nCreature design by Yasushi Nirasawa.\nHis designs are precisely recreated in CG. Experience real-time animated battles with monsters that have a powerful presence.\n\nA push-only system with no need to select commands.\nA new system lets you perform actions such as \"look,\" \"talk\" and \"use\" with a single button. With no tedious steps, you can become absorbed in the game."
+        }
+      ]
+    },
+    {
+      "label": "Tentou Haifu-you Demo-ban",
+      "content": "demo",
+      "distribution": "not_for_sale",
+      "id": "6106680",
+      "id_use": "own",
+      "regions": [
+        "jp"
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "610-6680"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "build_date": "1997-06-16",
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1997-06-16 00:00:00.00 +09:00",
+            "modification": "1997-06-16 00:00:00.00 +09:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "16:52:00",
+              "sectors": 75900,
+              "size": 178516800,
+              "crc32": "8cb553a2",
+              "md5": "2e285d7cb0ae92e294997b041f94ee5d",
+              "sha1": "2d0400fc64980bfe091159a9e5a3094fc9e2d91b"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:20:55",
+              "sectors": 6055,
+              "size": 14241360,
+              "crc32": "bdb2fb4b",
+              "md5": "2dc087a8d19a388627cbf04d5e9c2253",
+              "sha1": "7368bb4ab677e78a9596c4e90d35d3995fe2f9bb"
+            }
+          ],
+          "total": {
+            "length": "18:12:55",
+            "sectors": 81955,
+            "size": 192758160,
+            "crc32": "99a8f56c"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "610-6680P-01707-P2K   V",
+              "mastering_sid": "IFPI L237",
+              "toolstamp": "11",
+              "mould_sid": "IFPI 4011"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Virus (Japan) (Demo)",
+              "name": "Virus"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

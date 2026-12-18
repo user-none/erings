@@ -1,0 +1,178 @@
+{
+  "title": "Sento Monogatari Sono I",
+  "category": "Multimedia",
+  "developer": "Ariadne",
+  "genres": [
+    "Life Simulation"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "All"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5.7142
+        }
+      ]
+    },
+    {
+      "source": "SSM JP",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 5
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "T-6801G",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "「占都物語」そのⅠ"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-6801G"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "CSK Research Institute"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1995-10-27"
+        }
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "47:48:11",
+              "sectors": 215111,
+              "size": 505941072,
+              "crc32": "ca5fab46",
+              "md5": "bc37d11cdf8e2a023087d982f3292c61",
+              "sha1": "55582aa3608633447de20d75c5e18f841e18eeec"
+            },
+            {
+              "number": 2,
+              "type": "Data/Mode 2",
+              "pregap": "00:03:00",
+              "length": "04:38:14",
+              "sectors": 20864,
+              "size": 49072128,
+              "crc32": "c3f985b2",
+              "md5": "552d12a12be5bb3e1f1272907a83ed05",
+              "sha1": "437b481540c19f38e6abfce7cd0797fbdb457ce6"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:10:00",
+              "sectors": 750,
+              "size": 1764000,
+              "crc32": "2b65df95",
+              "md5": "5abdd123f1f721875d8eade888da2550",
+              "sha1": "565af856c3e5d443ff7369e809aed2b2cf35aa5a"
+            }
+          ],
+          "total": {
+            "length": "52:36:25",
+            "sectors": 236725,
+            "size": 556777200,
+            "crc32": "e0f3d3b6"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-6801GP-00489   1M1   C   5X",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3901"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Sento Monogatari Sono I (Japan)",
+              "name": "Sento Monogatari Sono I"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "この占いであなたは変わる\n\n平成開運暦\n総合的な判断に加えて、2001年までの運勢や相性判断でズバリあてます。\n\nタロット占い\n「恋愛」「健康」「金運」「仕事」の願いや迷いに美しいカードが答えます。\n\n姓名判断\nあなたの名前を徹底分析。知られざる姓名数理パワーで幸福な未来を招くことができる。\n\n夢占い\n夢はウソつかない"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "This fortune-telling will change you\n\nHeisei Fortune Almanac\nIn addition to an overall reading, it pinpoints your fortune and compatibility up to the year 2001.\n\nTarot Reading\nBeautiful cards answer your wishes and doubts about love, health, money and work.\n\nName Divination\nA thorough analysis of your name. The little-known numerological power of names can bring you a happy future.\n\nDream Reading\nDreams don't lie"
+        }
+      ]
+    }
+  ]
+}

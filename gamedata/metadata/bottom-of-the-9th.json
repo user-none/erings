@@ -1,0 +1,113 @@
+{
+  "title": "Bottom of the 9th",
+  "category": "Games",
+  "developer": "Konami",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 2,
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "K-A"
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "T-9505H",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-9505H"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Konami"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1996-10-18"
+        }
+      ],
+      "barcodes": [
+        "0 83717 17502 5"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1996-08-29 18:42:27.00 +05:00",
+            "modification": "1996-08-29 18:42:27.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "36:47:61",
+              "sectors": 165586,
+              "size": 389458272,
+              "crc32": "709d03ca",
+              "md5": "0511e0d046f552e7722d9a7cc24027b9",
+              "sha1": "63c686454a7560343f1d907831565aa5232e5353"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:43:05",
+              "sectors": 3230,
+              "size": 7596960,
+              "crc32": "18f6d779",
+              "md5": "49c371a5644b7499f1a535e5b988cc95",
+              "sha1": "4c054719039fa2457a81fd185e2c58dc3c346aa6"
+            }
+          ],
+          "total": {
+            "length": "37:30:66",
+            "sectors": 168816,
+            "size": 397055232,
+            "crc32": "bf2f2f21"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "*1S*   T-9505H",
+              "mastering_sid": "IFPI L433",
+              "toolstamp": "A1"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Bottom of the 9th (USA)",
+              "name": "Bottom of the 9th"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "It's a Whole New Ballgame in the Bottom of the 9th!\n\n- Big league play starts with Big League players. We put 700 of the top pros into this game. We created 3D animations of the real pitching and batting styles of several players - like Belle, Dykstra, Bonds, Gant, Appier, Finley, Perez, O'Neill, Baerga, Rodriguez and others!\n- 3-D polygon texture-mapped graphics\n- Save your season stats and trades!\n- Intuitive batting system mimics real life; if your bat connects high on the ball - you'll hit a grounder, if you're low - it's a fly ball!\n- Adjustable Full Season Mode, Playoff Mode, and memory backup to save all the stats!\n- The Training Mode lets you brush up on your offensive and defensive skills.\n- Realistic sound effects, plus a real time \"play-by-play\" announcer"
+        }
+      ]
+    }
+  ]
+}

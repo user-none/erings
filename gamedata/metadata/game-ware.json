@@ -1,0 +1,197 @@
+{
+  "title": "Game-Ware",
+  "category": "Multimedia",
+  "developer": "General Entertainment",
+  "genres": [
+    "Compilation"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "All"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 3
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 4
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.1059
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.02",
+      "id": "T-17002G",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ゲームウェア"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-17002G-T"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "General Entertainment"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1996-04-05"
+        }
+      ],
+      "barcodes": [
+        "4 995492 213013"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1996-03-12 20:59:17.00 +05:00",
+            "modification": "1996-03-12 20:59:17.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "55:44:62",
+              "sectors": 250862,
+              "size": 590027424,
+              "crc32": "76ca025f",
+              "md5": "d95f321be875020315fe1a806bbf72f2",
+              "sha1": "aca1c787110bf5f15a1c8ae4e71ca557d89c9bbd"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:23:43",
+              "sectors": 10768,
+              "size": 25326336,
+              "crc32": "4e39fa57",
+              "md5": "e9525e481c9cee4d642e17edb5c85f52",
+              "sha1": "dfae330e3133352d914907564b6159dae9fd626e"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:28:70",
+              "sectors": 2170,
+              "size": 5103840,
+              "crc32": "9c2f80d9",
+              "md5": "e35bd401c900fdbedea3aade881c159a",
+              "sha1": "3bf375256a18d8c49dafb611c4fd140b8be82a79"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:33:73",
+              "sectors": 2548,
+              "size": 5992896,
+              "crc32": "08f52eb9",
+              "md5": "a3afeb8a1710f6e1cc931aadc9bcd14a",
+              "sha1": "79e238c410eff3d558b06f0e2e6074ad1eaf6286"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:58:47",
+              "sectors": 4397,
+              "size": 10341744,
+              "crc32": "3c6b9172",
+              "md5": "8441525498199bbfdf3ce717ba129b68",
+              "sha1": "b4f4035b2ee14f8bb781c46f51e7c80b7416f080"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "01:02:01",
+              "sectors": 4651,
+              "size": 10939152,
+              "crc32": "5fb71a82",
+              "md5": "de068759c82d987e3de7fac8600a5010",
+              "sha1": "9e0ecb0a9196d2ceed23aa233aca9aa872190122"
+            }
+          ],
+          "total": {
+            "length": "61:11:71",
+            "sectors": 275396,
+            "size": 647731392,
+            "crc32": "b95b530e"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-17002GP-00762-P1C   V",
+              "mastering_sid": "IFPI L231",
+              "toolstamp": "22",
+              "mould_sid": "IFPI4011"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Game-Ware (Japan)",
+              "name": "Game-Ware"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "en",
+          "text": "Game-Ware is the first issue of a magazine on CD-ROM for the Sega Saturn, packed with small games, videos, interviews and advertisements.\n\n- Series of Dreams: a Playing Movie Game told in installments\n- Pipitboy no Daibouken: a comedy 3D puzzle game\n- Edison Tantei Jimusho: an arcade-style game\n- Telecom Town and HG Cup: advertisements turned into playable games\n- Information corner covering music and more\n- A playable demo of Digital Pinball: Last Gladiators"
+        }
+      ]
+    }
+  ]
+}

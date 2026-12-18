@@ -1,0 +1,419 @@
+{
+  "title": "Battle Monsters",
+  "category": "Games",
+  "developer": "Scarab",
+  "genres": [
+    "Fighting"
+  ],
+  "max_players": 2,
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "T"
+    },
+    {
+      "system": "Sega",
+      "rating": "18"
+    },
+    {
+      "system": "ELSPA",
+      "rating": "11+"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 2
+        },
+        {
+          "category": "Sound",
+          "score": 1
+        },
+        {
+          "category": "Control",
+          "score": 2
+        },
+        {
+          "category": "FunFactor",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 4
+        },
+        {
+          "score": 3
+        },
+        {
+          "score": 4
+        },
+        {
+          "score": 3
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 3.25
+        }
+      ]
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 5
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.1167
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 24
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "T-8137H",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-8137H"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Acclaim Entertainment"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1996-08-28"
+        }
+      ],
+      "barcodes": [
+        "0 21481 82080 2"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1996-08-05 00:00:00.00 +00:00",
+            "modification": "1996-08-05 00:00:00.00 +00:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "03:26:40",
+              "sectors": 15490,
+              "size": 36432480,
+              "crc32": "cf043c57",
+              "md5": "c3140c21276cb1a3fa80eebc4c0d6f71",
+              "sha1": "f260608abdd53306dac67056dc901af25cd42f75"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:42:55",
+              "sectors": 7705,
+              "size": 18122160,
+              "crc32": "1c9407d8",
+              "md5": "3d39cdda757bbfb891d1faf3fdf5f413",
+              "sha1": "c115482de8c9a8b51876384b4062a58924226bca"
+            }
+          ],
+          "total": {
+            "length": "05:09:20",
+            "sectors": 23195,
+            "size": 54554640,
+            "crc32": "9ed7d9e3"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "*1S*   T-8137H",
+              "mastering_sid": "IFPI L433",
+              "toolstamp": "A1"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Battle Monsters (USA)",
+              "name": "Battle Monsters"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "There's a Rumble in Hell... and You're Invited.\n\nTwelve psychotic monsters fight fist-and-fang in the darkest, goriest head-to-head combat ever! In bone-chilling interactive, multi-levelled environments, the beasts of the undead trade clawfuls of sickening supermoves in their bid to rule the underworld. Overflowing with blood, guts, drool and slime, Battle Monsters is mangling multi-hit, mid-air fighting with super-fast scaling, chopping, stabbing, gouging and morphing. Feeling lucky, freak?"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.001",
+      "id": "T-18701G",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "バトル・モンスターズ"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-18701G"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Naxat Soft"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1995-06-02"
+        }
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1995-03-15 00:00:00.00 +09:00",
+            "modification": "1995-03-15 23:03:10.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "03:23:38",
+              "sectors": 15263,
+              "size": 35898576,
+              "crc32": "f156bc5b",
+              "md5": "c656d8dbc639d39ac2f84729780dfdf9",
+              "sha1": "8178479ac0d37c39e398eee1574ff48fb5461ca6"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:42:55",
+              "sectors": 7705,
+              "size": 18122160,
+              "crc32": "a99a1fca",
+              "md5": "fe06d70679a7127790e0252fb9259445",
+              "sha1": "d7cd75eb788bb36a49af6e45cfde66d1c6f1c56e"
+            }
+          ],
+          "total": {
+            "length": "05:06:18",
+            "sectors": 22968,
+            "size": 54020736,
+            "crc32": "41bec958"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-18701GP-00312-P1K   V",
+              "mastering_sid": "IFPI L237",
+              "toolstamp": "12, 13",
+              "mould_sid": "IFPI 4011"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Battle Monsters (Japan)",
+              "name": "Battle Monsters"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "選ばれし者たちのみが集い\nそして闘いは佳境を迎える。\n\n叫び、慟哭、そして、喜悦！\n真の強者のみが、この闘いを制する。"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Only the chosen gather,\nand the battle reaches its climax.\n\nScreams, wailing, and then, delight! Only the truly strong will win this battle.\n\nEvery thousand years, the Monarch of Hell holds a tournament among monsters and demons to decide who will rule the netherworld for the next millennium. Choose one of twelve digitized fiends and fight on multi-level stages where you can leap between platforms, attack foes above or below you, and use objects in the arena against them. The camera zooms in and out as the fighters close in or spread apart.\n\nTime your taunts to build up your mana gauge, then unleash a super special move when it is full. Beat every rival, then face the four bosses known as the Big 4.\n\n- One-player tournament, or two-player battles\n- Life shown as a row of candles, with an hourglass round timer\n- Five difficulty levels; timer and rounds can be set\n- Supports the Multi Terminal 6 and Virtua Stick"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "T-8137H-50",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "T-8137H-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Acclaim Entertainment"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1996-09-12"
+        }
+      ],
+      "barcodes": [
+        "3 455198 208016"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1996-08-05 00:00:00.00 +00:00",
+            "modification": "1996-08-05 00:00:00.00 +00:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "03:26:40",
+              "sectors": 15490,
+              "size": 36432480,
+              "crc32": "f24b95c2",
+              "md5": "74c19430e80cd500aacede7006dc0d98",
+              "sha1": "d58241cc0377996ec72300eb5bdc4011f353e120"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:42:55",
+              "sectors": 7705,
+              "size": 18122160,
+              "crc32": "040f1773",
+              "md5": "8d23edd92c3e0501fca63a5064941cc8",
+              "sha1": "ae41785b92408381a4b8625b524ce034bb4fb8e9"
+            }
+          ],
+          "total": {
+            "length": "05:09:20",
+            "sectors": 23195,
+            "size": 54554640,
+            "crc32": "9508eff2"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "*1S*   T-8137H-50",
+              "mastering_sid": "IFPI L433",
+              "toolstamp": "A2"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Battle Monsters (Europe)",
+              "name": "Battle Monsters"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "There's a Rumble in Hell... and You're Invited.\n\nTwelve psychotic monsters fight fist-and-fang in the darkest, goriest head-to-head combat ever! In bone-chilling interactive, multi-levelled environments, the beasts of the undead trade clawfuls of sickening supermoves in their bid to rule the underworld. Overflowing with guts, drool and slime, Battle Monsters is multi-hit, mid-air fighting blood lust... Feeling lucky, freak?"
+        }
+      ]
+    }
+  ]
+}

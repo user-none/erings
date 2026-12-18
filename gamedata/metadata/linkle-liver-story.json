@@ -1,0 +1,187 @@
+{
+  "title": "Linkle Liver Story",
+  "category": "Games",
+  "developer": "Nextech",
+  "genres": [
+    "Action",
+    "Role-Playing"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "All"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 7
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.524
+        }
+      ]
+    },
+    {
+      "source": "SSM JP",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.05",
+      "id": "GS-9055 V1",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "リンクル・リバー・ストーリー"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "GS-9055"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1996-03-15"
+        }
+      ],
+      "barcodes": [
+        "4 974365 090555"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1994-11-11 00:00:00.00 +09:00",
+            "modification": "1996-02-20 00:30:39.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "08:34:17",
+              "sectors": 38567,
+              "size": 90709584,
+              "crc32": "4bd10720",
+              "md5": "f396d1aa11425c04f4df1e01233dbce9",
+              "sha1": "027d53152475029182e182ca7c1df3b97ac7c0e2"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:26:28",
+              "sectors": 10978,
+              "size": 25820256,
+              "crc32": "20c130d1",
+              "md5": "16f0ac6edb1cb0a2ce27a1bbad30af02",
+              "sha1": "036ecb467a3a44aeac238145759c200dba5abffc"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "03:27:59",
+              "sectors": 15584,
+              "size": 36653568,
+              "crc32": "38a25be9",
+              "md5": "7d29416e976bdb07e5e326a78886c56f",
+              "sha1": "1cbcd65b20a0802384ebaf2525127459deb0526e"
+            }
+          ],
+          "total": {
+            "length": "14:28:29",
+            "sectors": 65129,
+            "size": 153183408,
+            "crc32": "9d673b7e"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "GS-9055P-00740-P1K   V",
+              "mastering_sid": "IFPI L237",
+              "toolstamp": "22",
+              "mould_sid": "IFPI4011"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Linkle Liver Story (Japan)",
+              "name": "Linkle Liver Story"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "自然と共存する世界マムーナに警鐘が鳴り響く・・・\n\n種を栽培して武器を作る栽培システムやオプションを駆使しての攻撃など楽しさいっぱいだ!"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Alarm bells ring out across Mamuna, a world that coexists with nature...\n\nIt's packed with fun, like the cultivation system where you grow seeds to make weapons, and attacks that make full use of options!"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,161 @@
+{
+  "title": "Simulation RPG Tkool",
+  "category": "Applications",
+  "developer": "Pegasus Japan",
+  "genres": [
+    "Role-Playing",
+    "Strategy"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.9714
+        }
+      ]
+    },
+    {
+      "source": "SSM JP",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 7
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.003",
+      "id": "T-2106G",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "シミュレーションＲＰＧツクール"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-2106G"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "ASCII"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1998-09-17"
+        }
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "04:33:16",
+              "sectors": 20491,
+              "size": 48194832,
+              "crc32": "d431a644",
+              "md5": "ee84bf7e1685ea21d8783e46aebbc400",
+              "sha1": "cc2b64d9b740ef5851a5526f99ba7203004cb81c"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:22:00",
+              "sectors": 1650,
+              "size": 3880800,
+              "crc32": "9f0c72a9",
+              "md5": "a0504ac125aabae3312a9f61d0becd00",
+              "sha1": "eb8a96c9bd1358cc8606e099bad61762df07790a"
+            }
+          ],
+          "total": {
+            "length": "04:55:16",
+            "sectors": 22141,
+            "size": 52075632,
+            "crc32": "43fc7117"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-2106GP-02380   A",
+              "mould_sid": "IFPI 3Q09"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Simulation RPG Tkool (Japan)",
+              "name": "Simulation RPG Tkool"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "白熱のバトルシーン\n戦場をつむぐイベントシーン\nそのすべてがキミの手に!!"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Heated battle scenes, event scenes that weave the battlefield - all of it is in your hands!!\n\nSimulation RPG Tkool is a construction kit for building your own strategy RPG, with no programming knowledge needed. Design the story, the battlefields and the armies, then play through the campaign you made.\n\nAssemble battle maps from parts such as plains, caves and ships, place treasure chests, signs and other events on them, and set the victory and defeat conditions for each map. Tell your story through conversation scenes with face graphics, chosen from a ready-made set or drawn yourself in the face editor. Create weapons, magic and items, including the effects shown in battle, and build a class system where characters gain skills and change classes as they grow.\n\n- Characters you create fight across the battlefields you design\n- Free-form event and story scenes\n- Editable face graphics and battle effects\n- One player. Saving requires a Power Memory cartridge"
+        }
+      ]
+    }
+  ]
+}

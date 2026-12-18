@@ -1,0 +1,402 @@
+{
+  "title": "Waku Waku Puyo Puyo Dungeon",
+  "category": "Games",
+  "developer": "Compile",
+  "genres": [
+    "Action",
+    "Role-Playing"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "All"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 7
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.9238
+        }
+      ]
+    },
+    {
+      "source": "SSM JP",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 9
+        },
+        {
+          "score": 8
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.001",
+      "id": "T-6608G",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "わくわくぷよぷよダンジョン"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-6606G"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Compile"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1998-04-02"
+        }
+      ],
+      "barcodes": [
+        "4 988161 702864"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1998-02-26 15:27:17.00 +09:00",
+            "modification": "1998-02-26 15:27:17.00 +09:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "08:29:26",
+              "sectors": 38201,
+              "size": 89848752,
+              "crc32": "b8d1e870",
+              "md5": "567e6dfc4776c7cf3e417d5c98f34dbf",
+              "sha1": "e0af339ab1985b33560937fa69f01a1d19c61242"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:01",
+              "length": "00:19:03",
+              "sectors": 1428,
+              "size": 3358656,
+              "crc32": "7ef16ace",
+              "md5": "0a48fb49d14090c7ed9831dc3b3a699d",
+              "sha1": "73ef981938f0b15aea56384b0a82ab802cdf6b95"
+            }
+          ],
+          "total": {
+            "length": "08:48:29",
+            "sectors": 39629,
+            "size": 93207408,
+            "crc32": "15581c21"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-6608GP-02177   3MB1   C   83",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3967"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Waku Waku Puyo Puyo Dungeon (Japan) (3M)",
+              "name": "Waku Waku Puyo Puyo Dungeon"
+            }
+          ]
+        },
+        {
+          "disc_number": 1,
+          "volume_label": "WAKUPUYO",
+          "pvd": {
+            "creation": "1998-02-26 15:27:17.00 +09:00",
+            "modification": "1998-02-26 15:27:17.00 +09:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "08:29:26",
+              "sectors": 38201,
+              "size": 89848752,
+              "crc32": "b8d1e870",
+              "md5": "567e6dfc4776c7cf3e417d5c98f34dbf",
+              "sha1": "e0af339ab1985b33560937fa69f01a1d19c61242"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:01",
+              "length": "00:19:03",
+              "sectors": 1428,
+              "size": 3358656,
+              "crc32": "c9303247",
+              "md5": "ca4935b0349f2b551dedc037175f7568",
+              "sha1": "4b033b2e61c140a78c4de349a49589f4019a91aa"
+            }
+          ],
+          "total": {
+            "length": "08:48:29",
+            "sectors": 39629,
+            "size": 93207408,
+            "crc32": "a29944a8"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-6608GP-02177   4M2   C   83",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3913"
+            },
+            {
+              "number": 2,
+              "mastering_code": "T-6608GP-02177   4MM1   C   83",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3984"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Waku Waku Puyo Puyo Dungeon (Japan) (4M)",
+              "name": "Waku Waku Puyo Puyo Dungeon"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "不思議なテーマパークを舞台に繰り広げられるスリル満点の大冒険!\n\n選べる主人公はとっても個性的な3人!\n気軽に遊べるお気楽お手軽なRPG\n入るたびに形の変わるアトラクション!"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "A thrilling grand adventure set in a mysterious theme park!\n\nChoose from 3 heroes, each with a strong personality!\n\nA casual, easygoing RPG you can pick up and play!\n\nAttractions that change shape every time you enter!"
+        }
+      ]
+    },
+    {
+      "label": "Genteiban",
+      "content": "final",
+      "distribution": "edition",
+      "revision": "1.001",
+      "id": "T-6608G",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "わくわくぷよぷよダンジョン"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-6606G"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Compile"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "volume_label": "WAKUPUYO",
+          "pvd": {
+            "creation": "1998-02-26 15:27:17.00 +09:00",
+            "modification": "1998-02-26 15:27:17.00 +09:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "08:29:26",
+              "sectors": 38201,
+              "size": 89848752,
+              "crc32": "b8d1e870",
+              "md5": "567e6dfc4776c7cf3e417d5c98f34dbf",
+              "sha1": "e0af339ab1985b33560937fa69f01a1d19c61242"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:01",
+              "length": "00:19:03",
+              "sectors": 1428,
+              "size": 3358656,
+              "crc32": "c9303247",
+              "md5": "ca4935b0349f2b551dedc037175f7568",
+              "sha1": "4b033b2e61c140a78c4de349a49589f4019a91aa"
+            }
+          ],
+          "total": {
+            "length": "08:48:29",
+            "sectors": 39629,
+            "size": 93207408,
+            "crc32": "a29944a8"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-6608GP-02177   4M2   C   83",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3913"
+            },
+            {
+              "number": 2,
+              "mastering_code": "T-6608GP-02177   4MM1   C   83",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3984"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Waku Waku Puyo Puyo Dungeon (Japan) (4M)",
+              "name": "Waku Waku Puyo Puyo Dungeon"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Tokyo Game Show '98 Spring Taikenban",
+      "content": "demo",
+      "distribution": "not_for_sale",
+      "id": "6106895",
+      "id_use": "own",
+      "regions": [
+        "jp"
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "610-6895"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "build_date": "1998-03-04",
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "03:42:67",
+              "sectors": 16717,
+              "size": 39318384,
+              "crc32": "a9b10d53",
+              "md5": "57224e751c6f9d604eada51d18056146",
+              "sha1": "fd670ae1ab1c6dfe8dc92c1237c211fb0ac40275"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:01",
+              "length": "00:19:03",
+              "sectors": 1428,
+              "size": 3358656,
+              "crc32": "9c309ebc",
+              "md5": "f47c95a2629fddbdae3db6c64b702083",
+              "sha1": "e90ee0e97ce3d00bd0047d2c71d143f09ced3d3d"
+            }
+          ],
+          "total": {
+            "length": "04:01:70",
+            "sectors": 18145,
+            "size": 42677040,
+            "crc32": "3701e7b0"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "610-6895P-02240   1MB1   C   83",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3905, IFPI 3912"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Waku Waku Puyo Puyo Dungeon (Japan) (Demo)",
+              "name": "Waku Waku Puyo Puyo Dungeon"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "unassigned_barcodes": [
+    "4 988161 702710"
+  ]
+}

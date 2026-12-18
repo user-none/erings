@@ -1,0 +1,3715 @@
+{
+  "title": "Tomb Raider",
+  "category": "Games",
+  "developer": "Core Design",
+  "genres": [
+    "Action",
+    "Platform"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "T"
+    },
+    {
+      "system": "ELSPA",
+      "rating": "15+"
+    },
+    {
+      "system": "Sega",
+      "rating": "All"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 3
+        },
+        {
+          "category": "Control",
+          "score": 4.5
+        },
+        {
+          "category": "FunFactor",
+          "score": 4
+        }
+      ]
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.75
+        }
+      ]
+    },
+    {
+      "source": "SSM UK",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 92
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 89
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 94
+        }
+      ]
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 8
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 9.004
+        }
+      ]
+    },
+    {
+      "source": "SSM JP",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 6
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "T-7910H",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-7910H"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Eidos Interactive"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1996-11-18"
+        }
+      ],
+      "barcodes": [
+        "7 43175 95293 3"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "volume_label": "TOMB",
+          "pvd": {
+            "creation": "1996-09-24 00:00:00.00 +00:00",
+            "modification": "1996-09-24 00:00:00.00 +00:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "19:34:33",
+              "sectors": 88083,
+              "size": 207171216,
+              "crc32": "97c37b06",
+              "md5": "00302d2af6663db595387b018141c23a",
+              "sha1": "4ecca92d2c381edbe72acc32ac7dce2ffe6bac1d"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:16:43",
+              "sectors": 14743,
+              "size": 34675536,
+              "crc32": "3561d9d7",
+              "md5": "4d9b29532bf6f167fe02bece59baef3b",
+              "sha1": "e55d5a6cccd78b87d885c63ff736d300a881af8a"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:03:73",
+              "sectors": 4798,
+              "size": 11284896,
+              "crc32": "61bcb9fb",
+              "md5": "1cc27c76f39505293a37a87001bc58b6",
+              "sha1": "9c267444a801277785c357cf1e2e49d6646e3530"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:03:39",
+              "sectors": 9264,
+              "size": 21788928,
+              "crc32": "7a211860",
+              "md5": "e644102f41d5f2ead93364f07abc6b2f",
+              "sha1": "7e094cf598d8e281f10b18353b1e0927571d157d"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:00:11",
+              "sectors": 9011,
+              "size": 21193872,
+              "crc32": "4fe619d7",
+              "md5": "582724c6f7515fadd59224cae760f13d",
+              "sha1": "a53d1d0b7c3f899683d59e6cd88dc1c0500797f0"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:16:74",
+              "sectors": 5774,
+              "size": 13580448,
+              "crc32": "795deeaa",
+              "md5": "146ff8cdefb24a804f83741ffec45b77",
+              "sha1": "e86955b321fedaa97d58a2eddbfa24f1f0015adc"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:55:66",
+              "sectors": 4191,
+              "size": 9857232,
+              "crc32": "fc7254df",
+              "md5": "25af269a2197ebd83fcd3116748a6887",
+              "sha1": "d9a78b3a02aec82e701687301b897baebba82652"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:08:19",
+              "sectors": 5119,
+              "size": 12039888,
+              "crc32": "a010b7dc",
+              "md5": "4fae5abbc74db3305d4c7d1ea1133477",
+              "sha1": "71e6c29446f05ccb21a130efa12aa6355f94757b"
+            },
+            {
+              "number": 9,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:40:06",
+              "sectors": 3006,
+              "size": 7070112,
+              "crc32": "b999e2df",
+              "md5": "4ec6982f2eb7eb9467753a2a0d1b7af9",
+              "sha1": "307d279ac8fe771076f0a53d5b1228a1d28ff08e"
+            },
+            {
+              "number": 10,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:19:21",
+              "sectors": 5946,
+              "size": 13984992,
+              "crc32": "bef5279d",
+              "md5": "aae11f816e57e1d96a203563ec5c1b8e",
+              "sha1": "81542d6601ab30cfd00bb9edcb0416d52bc30b3f"
+            },
+            {
+              "number": 11,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:08:37",
+              "sectors": 637,
+              "size": 1498224,
+              "crc32": "4f4b95b3",
+              "md5": "ba930a1669aae155bcf336c817927664",
+              "sha1": "b5112c95e8010b3a8ef4c4e957f52331a46a3fb7"
+            },
+            {
+              "number": 12,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:14:74",
+              "sectors": 1124,
+              "size": 2643648,
+              "crc32": "67351b91",
+              "md5": "b7f78db2d851b6937ce3734de21b346e",
+              "sha1": "d9c0e710b6d0595ac29bc59f24d3dbe13ffc554c"
+            },
+            {
+              "number": 13,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:07:03",
+              "sectors": 528,
+              "size": 1241856,
+              "crc32": "61fdd093",
+              "md5": "e42975f44d0208aa54f5d688cd06dde5",
+              "sha1": "1ab17bbcb52ce47ab606bb70cda315bce34557b0"
+            },
+            {
+              "number": 14,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:12:05",
+              "sectors": 905,
+              "size": 2128560,
+              "crc32": "a55a662b",
+              "md5": "ff9e9f3cd6ae40752de1448d18ecd888",
+              "sha1": "b822e5f78f2cabdaf3284b8dc6ae54f98bd57f16"
+            },
+            {
+              "number": 15,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:11:03",
+              "sectors": 828,
+              "size": 1947456,
+              "crc32": "8e9eacd2",
+              "md5": "59ad1c7ea31b41a48242ee86f8f67da7",
+              "sha1": "fd69f277f3d944726c9b3e9f9102936ac4107d4c"
+            },
+            {
+              "number": 16,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:38:63",
+              "sectors": 2913,
+              "size": 6851376,
+              "crc32": "7e8a6af6",
+              "md5": "a2a432c1a687d27f2fa14ea72a613a70",
+              "sha1": "d702c417a938742cc41f5813a3daef9f44c20782"
+            },
+            {
+              "number": 17,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:42:64",
+              "sectors": 3214,
+              "size": 7559328,
+              "crc32": "0737e16f",
+              "md5": "ce5e271c9df1f44970759b9bb0126b11",
+              "sha1": "21bf84308f8944d15202d7499fb3589ea27e0075"
+            },
+            {
+              "number": 18,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:25:24",
+              "sectors": 1899,
+              "size": 4466448,
+              "crc32": "9fd3412d",
+              "md5": "ca33ab9a1ae78a5a28f909978a96e595",
+              "sha1": "72a718d52ca7345a31ab986c57f8944893530565"
+            },
+            {
+              "number": 19,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:28:45",
+              "sectors": 6645,
+              "size": 15629040,
+              "crc32": "d8d8aaa8",
+              "md5": "9efaebbef4c39267fa6b23d08690c0f3",
+              "sha1": "69e73640f92bba3698bab25bc8d494ddaae0f2cc"
+            },
+            {
+              "number": 20,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:54:17",
+              "sectors": 4067,
+              "size": 9565584,
+              "crc32": "971b5129",
+              "md5": "68c60a726d0411f8eeb0457b8f52b7b2",
+              "sha1": "895ac2ef2b3046f5fb9137d6c555bebb67733107"
+            },
+            {
+              "number": 21,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:41:17",
+              "sectors": 3092,
+              "size": 7272384,
+              "crc32": "2a5cd721",
+              "md5": "9c0dec422968860ea660f4aa840d272d",
+              "sha1": "c1f4e83dbfb60afdeba76667210b146c59c9c0f1"
+            },
+            {
+              "number": 22,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:03:38",
+              "sectors": 4763,
+              "size": 11202576,
+              "crc32": "d8ce4e30",
+              "md5": "0c82533ad1c4c948180d591ceac69b1c",
+              "sha1": "f9bd8850a45f4e983e14bcf338e7fb1ceec811f6"
+            },
+            {
+              "number": 23,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:57:44",
+              "sectors": 4319,
+              "size": 10158288,
+              "crc32": "8aab8d34",
+              "md5": "729f4f78078b5e7c12e8332e5975c401",
+              "sha1": "1ffc775ac71b4440b27cbb59c7083bac4f791a75"
+            },
+            {
+              "number": 24,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:15:28",
+              "sectors": 1153,
+              "size": 2711856,
+              "crc32": "c9d8be17",
+              "md5": "a2090e8e78b844697503308c71086a85",
+              "sha1": "9e73751fcd2350e076f35cf99bf0d0c60440c649"
+            },
+            {
+              "number": 25,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:36:63",
+              "sectors": 2763,
+              "size": 6498576,
+              "crc32": "823d1e36",
+              "md5": "4daf78aae8e31a38ac6bc3996574be25",
+              "sha1": "01b12dd55fc1b0c0f34b533eafbefc1b548c46f4"
+            },
+            {
+              "number": 26,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:07:01",
+              "sectors": 526,
+              "size": 1237152,
+              "crc32": "5a561731",
+              "md5": "b68583d6a69da488f70fc5a905cd5075",
+              "sha1": "1164e0ff54fd16cb85d369267db565e4b16e63f6"
+            },
+            {
+              "number": 27,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:07:01",
+              "sectors": 526,
+              "size": 1237152,
+              "crc32": "f02c6ba3",
+              "md5": "c98e853f5b646f6441fc2872d8840b90",
+              "sha1": "4c3b397861c99b99c5bc632c2d516c9db25db400"
+            },
+            {
+              "number": 28,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:07:00",
+              "sectors": 525,
+              "size": 1234800,
+              "crc32": "c02d5d5c",
+              "md5": "44ca3bf26c7f9099109b4cbf0eecc6a9",
+              "sha1": "06ab055fa5583f6cab91026743a414d0d25764a4"
+            },
+            {
+              "number": 29,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:07:01",
+              "sectors": 526,
+              "size": 1237152,
+              "crc32": "f7031048",
+              "md5": "16dd8198d3814d8bbde560affa9ee870",
+              "sha1": "3f02f2425e58dacb95e5d37fe066d96cfd7345cb"
+            },
+            {
+              "number": 30,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:07:73",
+              "sectors": 598,
+              "size": 1406496,
+              "crc32": "38e2e24d",
+              "md5": "942b93bcfdc705afd0a67b596dc7e099",
+              "sha1": "b084178ffc2a3c1c1ecf5e3d54a09e4d5a3c4709"
+            },
+            {
+              "number": 31,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:07:01",
+              "sectors": 526,
+              "size": 1237152,
+              "crc32": "d10d43ab",
+              "md5": "e994b9b783b3cee777d5827091e82d69",
+              "sha1": "063f00fc06ee3d55bad02787e57f4d52c56e8ee9"
+            },
+            {
+              "number": 32,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:09:38",
+              "sectors": 713,
+              "size": 1676976,
+              "crc32": "a97a7442",
+              "md5": "9614a2e450c9bfb967d49f023d851183",
+              "sha1": "32be222c2e86fd209284bc937f8dd5903279bb02"
+            },
+            {
+              "number": 33,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:09:42",
+              "sectors": 717,
+              "size": 1686384,
+              "crc32": "ee6ab865",
+              "md5": "bfaf6f612120d404cc8992526be32683",
+              "sha1": "59f8c95116327c30e38119c203c9d6d339bf4f68"
+            },
+            {
+              "number": 34,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:07:47",
+              "sectors": 572,
+              "size": 1345344,
+              "crc32": "98c4d098",
+              "md5": "2077b32b47991da5c65da137bdb05b56",
+              "sha1": "07eddaa58a0d1dc774fda8e2d8b79b60c19929af"
+            },
+            {
+              "number": 35,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:07:14",
+              "sectors": 539,
+              "size": 1267728,
+              "crc32": "6b36e2aa",
+              "md5": "8f99c6595fe7d99711ff19c3fbee608e",
+              "sha1": "b74e67a81db3835a989e8f07a5a91b83c5c35ef2"
+            },
+            {
+              "number": 36,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:16:71",
+              "sectors": 1271,
+              "size": 2989392,
+              "crc32": "569b9e4a",
+              "md5": "d69d15ad16f876f4c24fc76a43d881d2",
+              "sha1": "133509d16ba75246a1d7dbf6a09bee27584c5208"
+            },
+            {
+              "number": 37,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:07:01",
+              "sectors": 526,
+              "size": 1237152,
+              "crc32": "4fc5f281",
+              "md5": "6e1a9b43904436065c61e90142f3c648",
+              "sha1": "3391563ec2e7b485e72ab304c5293002ac288557"
+            },
+            {
+              "number": 38,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:07:01",
+              "sectors": 526,
+              "size": 1237152,
+              "crc32": "6b3bda75",
+              "md5": "556f0318f1c135414bbaf567284a8866",
+              "sha1": "ef842071081c9e1a4482ac0acd9d4ddcffedc594"
+            },
+            {
+              "number": 39,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:16:06",
+              "sectors": 1206,
+              "size": 2836512,
+              "crc32": "7a7bba9f",
+              "md5": "e04f9111baf95f7c3bacc3f869d39a14",
+              "sha1": "5f2ab536f81e1f1dc63032139d8dbea7f43894b7"
+            },
+            {
+              "number": 40,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:10:40",
+              "sectors": 790,
+              "size": 1858080,
+              "crc32": "c72abdc0",
+              "md5": "d76cc9898c9339e74a1180439974b857",
+              "sha1": "0a6d8a8867246158c3eb49610f25623fc6358136"
+            },
+            {
+              "number": 41,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:07:01",
+              "sectors": 526,
+              "size": 1237152,
+              "crc32": "81816eb5",
+              "md5": "fe2c25b6b82f2e689ba7e9a626c1f137",
+              "sha1": "69a79d5710e3c9d95db06c6e06cc971e6456282e"
+            },
+            {
+              "number": 42,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:07:00",
+              "sectors": 525,
+              "size": 1234800,
+              "crc32": "cae4da94",
+              "md5": "89b47f968be21e97ccde067169e4a86d",
+              "sha1": "817c2d24eb9e16fb32442558fbf5b646d095c1c1"
+            },
+            {
+              "number": 43,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:09:13",
+              "sectors": 688,
+              "size": 1618176,
+              "crc32": "d9a641dc",
+              "md5": "6dfa59b664a15956a37b94e1f4e3f92a",
+              "sha1": "03192280016f3315197e6afe90d1ce179a7b49c0"
+            },
+            {
+              "number": 44,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:08:24",
+              "sectors": 624,
+              "size": 1467648,
+              "crc32": "05ebe3ae",
+              "md5": "e2499fc4bc244e96e7dd32b9faf44829",
+              "sha1": "c52e124c96975cbc9d18cb72a458663ef9d7ccc6"
+            },
+            {
+              "number": 45,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:09:66",
+              "sectors": 741,
+              "size": 1742832,
+              "crc32": "be5b15a8",
+              "md5": "80c4be801d3c8a907cfa722ceacded22",
+              "sha1": "d0b5ee0e6409422debd30cf566f96f1c7906ab1f"
+            },
+            {
+              "number": 46,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:07:01",
+              "sectors": 526,
+              "size": 1237152,
+              "crc32": "1ce6f4d1",
+              "md5": "bbae73696599628e99fa6ac42e0527a2",
+              "sha1": "17d91b17cd7077952d0b4f243a0f167c3c95802e"
+            },
+            {
+              "number": 47,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:07:01",
+              "sectors": 526,
+              "size": 1237152,
+              "crc32": "ed8e6d76",
+              "md5": "78dba85fae0f8b4c0a33e9a6da41805d",
+              "sha1": "f0484076c91c953aeaed4b0e2b0ded517d578c5d"
+            },
+            {
+              "number": 48,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:07:01",
+              "sectors": 526,
+              "size": 1237152,
+              "crc32": "2cdc860c",
+              "md5": "7b9c6016ca99bfe4c09e5305a199dbb1",
+              "sha1": "e40f70c35d98645118bf5e4502483f90f69403ad"
+            },
+            {
+              "number": 49,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:15:71",
+              "sectors": 1196,
+              "size": 2812992,
+              "crc32": "69188424",
+              "md5": "f1e0e1ad3d545d273b0a6018c8518528",
+              "sha1": "7507d0befe73bbc532b4b5bede097e934bb5bd6a"
+            },
+            {
+              "number": 50,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:07:00",
+              "sectors": 525,
+              "size": 1234800,
+              "crc32": "727f6853",
+              "md5": "f7694abf354fbfea47c5d85a08fc6fb2",
+              "sha1": "d2cf55aeb6e48480e1d112f9b7535275f1f0df40"
+            },
+            {
+              "number": 51,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:07:00",
+              "sectors": 525,
+              "size": 1234800,
+              "crc32": "ff5f5472",
+              "md5": "3512bb87b5c991dd7d7ae74398395169",
+              "sha1": "d9ea579e514fa54a8df01a5826d529c80bcc656d"
+            },
+            {
+              "number": 52,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:07:01",
+              "sectors": 526,
+              "size": 1237152,
+              "crc32": "0f2ae638",
+              "md5": "2cd996d8b4e161f28643cd32bddaa7da",
+              "sha1": "4dc61ae5484e81e3de1e16928bb4ebc020ee0c4d"
+            },
+            {
+              "number": 53,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:09:20",
+              "sectors": 695,
+              "size": 1634640,
+              "crc32": "62e57fae",
+              "md5": "fa094aaa7b6b420fb80ab853f0200c47",
+              "sha1": "74ce28bbfc49a6df37d6aed39077efa69bb71236"
+            },
+            {
+              "number": 54,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:07:01",
+              "sectors": 526,
+              "size": 1237152,
+              "crc32": "450a3fc1",
+              "md5": "5a2d46cc83b0d2ae8721bdf180f58b9c",
+              "sha1": "739e111c50284a20f80c47f4a6b6c2a6ff15c865"
+            },
+            {
+              "number": 55,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:09:54",
+              "sectors": 729,
+              "size": 1714608,
+              "crc32": "9bd85c19",
+              "md5": "02f64c453a1fe40dcf018eb4f91d17d4",
+              "sha1": "ea8fdaea4018b9a6e16e59b889d34a7ce8952677"
+            },
+            {
+              "number": 56,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:07:01",
+              "sectors": 526,
+              "size": 1237152,
+              "crc32": "7678bffd",
+              "md5": "9280500e9f893498702382b709769a47",
+              "sha1": "c3dec249e622453ca149810c8aca858ec03aa641"
+            },
+            {
+              "number": 57,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:17:26",
+              "sectors": 1301,
+              "size": 3059952,
+              "crc32": "928028d4",
+              "md5": "7e3703ce4cee29b2f957e04f32b39b86",
+              "sha1": "418e17a6ce2d5bd93d74d64ba970367b028e2851"
+            }
+          ],
+          "total": {
+            "length": "46:41:28",
+            "sectors": 210103,
+            "size": 494162256,
+            "crc32": "8b19e881"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "*2S*   T-7910H",
+              "mastering_sid": "IFPI L433",
+              "toolstamp": "A2, A10, B4"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Tomb Raider (USA) (2S)",
+              "name": "Tomb Raider"
+            }
+          ]
+        },
+        {
+          "disc_number": 1,
+          "volume_label": "TOMB",
+          "pvd": {
+            "creation": "1996-09-24 00:00:00.00 +00:00",
+            "modification": "1996-09-24 00:00:00.00 +00:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "19:34:33",
+              "sectors": 88083,
+              "size": 207171216,
+              "crc32": "97c37b06",
+              "md5": "00302d2af6663db595387b018141c23a",
+              "sha1": "4ecca92d2c381edbe72acc32ac7dce2ffe6bac1d"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:16:43",
+              "sectors": 14743,
+              "size": 34675536,
+              "crc32": "3561d9d7",
+              "md5": "4d9b29532bf6f167fe02bece59baef3b",
+              "sha1": "e55d5a6cccd78b87d885c63ff736d300a881af8a"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:03:73",
+              "sectors": 4798,
+              "size": 11284896,
+              "crc32": "61bcb9fb",
+              "md5": "1cc27c76f39505293a37a87001bc58b6",
+              "sha1": "9c267444a801277785c357cf1e2e49d6646e3530"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:03:39",
+              "sectors": 9264,
+              "size": 21788928,
+              "crc32": "7a211860",
+              "md5": "e644102f41d5f2ead93364f07abc6b2f",
+              "sha1": "7e094cf598d8e281f10b18353b1e0927571d157d"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:00:11",
+              "sectors": 9011,
+              "size": 21193872,
+              "crc32": "4fe619d7",
+              "md5": "582724c6f7515fadd59224cae760f13d",
+              "sha1": "a53d1d0b7c3f899683d59e6cd88dc1c0500797f0"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:16:74",
+              "sectors": 5774,
+              "size": 13580448,
+              "crc32": "795deeaa",
+              "md5": "146ff8cdefb24a804f83741ffec45b77",
+              "sha1": "e86955b321fedaa97d58a2eddbfa24f1f0015adc"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:55:66",
+              "sectors": 4191,
+              "size": 9857232,
+              "crc32": "fc7254df",
+              "md5": "25af269a2197ebd83fcd3116748a6887",
+              "sha1": "d9a78b3a02aec82e701687301b897baebba82652"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:08:19",
+              "sectors": 5119,
+              "size": 12039888,
+              "crc32": "a010b7dc",
+              "md5": "4fae5abbc74db3305d4c7d1ea1133477",
+              "sha1": "71e6c29446f05ccb21a130efa12aa6355f94757b"
+            },
+            {
+              "number": 9,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:40:06",
+              "sectors": 3006,
+              "size": 7070112,
+              "crc32": "b999e2df",
+              "md5": "4ec6982f2eb7eb9467753a2a0d1b7af9",
+              "sha1": "307d279ac8fe771076f0a53d5b1228a1d28ff08e"
+            },
+            {
+              "number": 10,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:19:21",
+              "sectors": 5946,
+              "size": 13984992,
+              "crc32": "bef5279d",
+              "md5": "aae11f816e57e1d96a203563ec5c1b8e",
+              "sha1": "81542d6601ab30cfd00bb9edcb0416d52bc30b3f"
+            },
+            {
+              "number": 11,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:08:37",
+              "sectors": 637,
+              "size": 1498224,
+              "crc32": "4f4b95b3",
+              "md5": "ba930a1669aae155bcf336c817927664",
+              "sha1": "b5112c95e8010b3a8ef4c4e957f52331a46a3fb7"
+            },
+            {
+              "number": 12,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:14:74",
+              "sectors": 1124,
+              "size": 2643648,
+              "crc32": "67351b91",
+              "md5": "b7f78db2d851b6937ce3734de21b346e",
+              "sha1": "d9c0e710b6d0595ac29bc59f24d3dbe13ffc554c"
+            },
+            {
+              "number": 13,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:07:03",
+              "sectors": 528,
+              "size": 1241856,
+              "crc32": "61fdd093",
+              "md5": "e42975f44d0208aa54f5d688cd06dde5",
+              "sha1": "1ab17bbcb52ce47ab606bb70cda315bce34557b0"
+            },
+            {
+              "number": 14,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:12:05",
+              "sectors": 905,
+              "size": 2128560,
+              "crc32": "a55a662b",
+              "md5": "ff9e9f3cd6ae40752de1448d18ecd888",
+              "sha1": "b822e5f78f2cabdaf3284b8dc6ae54f98bd57f16"
+            },
+            {
+              "number": 15,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:11:03",
+              "sectors": 828,
+              "size": 1947456,
+              "crc32": "8e9eacd2",
+              "md5": "59ad1c7ea31b41a48242ee86f8f67da7",
+              "sha1": "fd69f277f3d944726c9b3e9f9102936ac4107d4c"
+            },
+            {
+              "number": 16,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:38:63",
+              "sectors": 2913,
+              "size": 6851376,
+              "crc32": "7e8a6af6",
+              "md5": "a2a432c1a687d27f2fa14ea72a613a70",
+              "sha1": "d702c417a938742cc41f5813a3daef9f44c20782"
+            },
+            {
+              "number": 17,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:42:64",
+              "sectors": 3214,
+              "size": 7559328,
+              "crc32": "0737e16f",
+              "md5": "ce5e271c9df1f44970759b9bb0126b11",
+              "sha1": "21bf84308f8944d15202d7499fb3589ea27e0075"
+            },
+            {
+              "number": 18,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:25:24",
+              "sectors": 1899,
+              "size": 4466448,
+              "crc32": "9fd3412d",
+              "md5": "ca33ab9a1ae78a5a28f909978a96e595",
+              "sha1": "72a718d52ca7345a31ab986c57f8944893530565"
+            },
+            {
+              "number": 19,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:28:45",
+              "sectors": 6645,
+              "size": 15629040,
+              "crc32": "d8d8aaa8",
+              "md5": "9efaebbef4c39267fa6b23d08690c0f3",
+              "sha1": "69e73640f92bba3698bab25bc8d494ddaae0f2cc"
+            },
+            {
+              "number": 20,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:54:17",
+              "sectors": 4067,
+              "size": 9565584,
+              "crc32": "971b5129",
+              "md5": "68c60a726d0411f8eeb0457b8f52b7b2",
+              "sha1": "895ac2ef2b3046f5fb9137d6c555bebb67733107"
+            },
+            {
+              "number": 21,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:41:17",
+              "sectors": 3092,
+              "size": 7272384,
+              "crc32": "2a5cd721",
+              "md5": "9c0dec422968860ea660f4aa840d272d",
+              "sha1": "c1f4e83dbfb60afdeba76667210b146c59c9c0f1"
+            },
+            {
+              "number": 22,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:03:38",
+              "sectors": 4763,
+              "size": 11202576,
+              "crc32": "d8ce4e30",
+              "md5": "0c82533ad1c4c948180d591ceac69b1c",
+              "sha1": "f9bd8850a45f4e983e14bcf338e7fb1ceec811f6"
+            },
+            {
+              "number": 23,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:57:44",
+              "sectors": 4319,
+              "size": 10158288,
+              "crc32": "8aab8d34",
+              "md5": "729f4f78078b5e7c12e8332e5975c401",
+              "sha1": "1ffc775ac71b4440b27cbb59c7083bac4f791a75"
+            },
+            {
+              "number": 24,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:15:28",
+              "sectors": 1153,
+              "size": 2711856,
+              "crc32": "c9d8be17",
+              "md5": "a2090e8e78b844697503308c71086a85",
+              "sha1": "9e73751fcd2350e076f35cf99bf0d0c60440c649"
+            },
+            {
+              "number": 25,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:36:63",
+              "sectors": 2763,
+              "size": 6498576,
+              "crc32": "823d1e36",
+              "md5": "4daf78aae8e31a38ac6bc3996574be25",
+              "sha1": "01b12dd55fc1b0c0f34b533eafbefc1b548c46f4"
+            },
+            {
+              "number": 26,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:07:01",
+              "sectors": 526,
+              "size": 1237152,
+              "crc32": "5a561731",
+              "md5": "b68583d6a69da488f70fc5a905cd5075",
+              "sha1": "1164e0ff54fd16cb85d369267db565e4b16e63f6"
+            },
+            {
+              "number": 27,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:07:01",
+              "sectors": 526,
+              "size": 1237152,
+              "crc32": "f02c6ba3",
+              "md5": "c98e853f5b646f6441fc2872d8840b90",
+              "sha1": "4c3b397861c99b99c5bc632c2d516c9db25db400"
+            },
+            {
+              "number": 28,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:07:00",
+              "sectors": 525,
+              "size": 1234800,
+              "crc32": "c02d5d5c",
+              "md5": "44ca3bf26c7f9099109b4cbf0eecc6a9",
+              "sha1": "06ab055fa5583f6cab91026743a414d0d25764a4"
+            },
+            {
+              "number": 29,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:07:01",
+              "sectors": 526,
+              "size": 1237152,
+              "crc32": "f7031048",
+              "md5": "16dd8198d3814d8bbde560affa9ee870",
+              "sha1": "3f02f2425e58dacb95e5d37fe066d96cfd7345cb"
+            },
+            {
+              "number": 30,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:07:73",
+              "sectors": 598,
+              "size": 1406496,
+              "crc32": "38e2e24d",
+              "md5": "942b93bcfdc705afd0a67b596dc7e099",
+              "sha1": "b084178ffc2a3c1c1ecf5e3d54a09e4d5a3c4709"
+            },
+            {
+              "number": 31,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:07:01",
+              "sectors": 526,
+              "size": 1237152,
+              "crc32": "d10d43ab",
+              "md5": "e994b9b783b3cee777d5827091e82d69",
+              "sha1": "063f00fc06ee3d55bad02787e57f4d52c56e8ee9"
+            },
+            {
+              "number": 32,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:09:38",
+              "sectors": 713,
+              "size": 1676976,
+              "crc32": "a97a7442",
+              "md5": "9614a2e450c9bfb967d49f023d851183",
+              "sha1": "32be222c2e86fd209284bc937f8dd5903279bb02"
+            },
+            {
+              "number": 33,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:09:42",
+              "sectors": 717,
+              "size": 1686384,
+              "crc32": "ee6ab865",
+              "md5": "bfaf6f612120d404cc8992526be32683",
+              "sha1": "59f8c95116327c30e38119c203c9d6d339bf4f68"
+            },
+            {
+              "number": 34,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:07:47",
+              "sectors": 572,
+              "size": 1345344,
+              "crc32": "98c4d098",
+              "md5": "2077b32b47991da5c65da137bdb05b56",
+              "sha1": "07eddaa58a0d1dc774fda8e2d8b79b60c19929af"
+            },
+            {
+              "number": 35,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:07:14",
+              "sectors": 539,
+              "size": 1267728,
+              "crc32": "6b36e2aa",
+              "md5": "8f99c6595fe7d99711ff19c3fbee608e",
+              "sha1": "b74e67a81db3835a989e8f07a5a91b83c5c35ef2"
+            },
+            {
+              "number": 36,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:16:71",
+              "sectors": 1271,
+              "size": 2989392,
+              "crc32": "569b9e4a",
+              "md5": "d69d15ad16f876f4c24fc76a43d881d2",
+              "sha1": "133509d16ba75246a1d7dbf6a09bee27584c5208"
+            },
+            {
+              "number": 37,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:07:01",
+              "sectors": 526,
+              "size": 1237152,
+              "crc32": "4fc5f281",
+              "md5": "6e1a9b43904436065c61e90142f3c648",
+              "sha1": "3391563ec2e7b485e72ab304c5293002ac288557"
+            },
+            {
+              "number": 38,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:07:01",
+              "sectors": 526,
+              "size": 1237152,
+              "crc32": "6b3bda75",
+              "md5": "556f0318f1c135414bbaf567284a8866",
+              "sha1": "ef842071081c9e1a4482ac0acd9d4ddcffedc594"
+            },
+            {
+              "number": 39,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:16:06",
+              "sectors": 1206,
+              "size": 2836512,
+              "crc32": "7a7bba9f",
+              "md5": "e04f9111baf95f7c3bacc3f869d39a14",
+              "sha1": "5f2ab536f81e1f1dc63032139d8dbea7f43894b7"
+            },
+            {
+              "number": 40,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:10:40",
+              "sectors": 790,
+              "size": 1858080,
+              "crc32": "c72abdc0",
+              "md5": "d76cc9898c9339e74a1180439974b857",
+              "sha1": "0a6d8a8867246158c3eb49610f25623fc6358136"
+            },
+            {
+              "number": 41,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:07:01",
+              "sectors": 526,
+              "size": 1237152,
+              "crc32": "81816eb5",
+              "md5": "fe2c25b6b82f2e689ba7e9a626c1f137",
+              "sha1": "69a79d5710e3c9d95db06c6e06cc971e6456282e"
+            },
+            {
+              "number": 42,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:07:00",
+              "sectors": 525,
+              "size": 1234800,
+              "crc32": "cae4da94",
+              "md5": "89b47f968be21e97ccde067169e4a86d",
+              "sha1": "817c2d24eb9e16fb32442558fbf5b646d095c1c1"
+            },
+            {
+              "number": 43,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:09:13",
+              "sectors": 688,
+              "size": 1618176,
+              "crc32": "d9a641dc",
+              "md5": "6dfa59b664a15956a37b94e1f4e3f92a",
+              "sha1": "03192280016f3315197e6afe90d1ce179a7b49c0"
+            },
+            {
+              "number": 44,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:08:24",
+              "sectors": 624,
+              "size": 1467648,
+              "crc32": "05ebe3ae",
+              "md5": "e2499fc4bc244e96e7dd32b9faf44829",
+              "sha1": "c52e124c96975cbc9d18cb72a458663ef9d7ccc6"
+            },
+            {
+              "number": 45,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:09:66",
+              "sectors": 741,
+              "size": 1742832,
+              "crc32": "be5b15a8",
+              "md5": "80c4be801d3c8a907cfa722ceacded22",
+              "sha1": "d0b5ee0e6409422debd30cf566f96f1c7906ab1f"
+            },
+            {
+              "number": 46,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:07:01",
+              "sectors": 526,
+              "size": 1237152,
+              "crc32": "1ce6f4d1",
+              "md5": "bbae73696599628e99fa6ac42e0527a2",
+              "sha1": "17d91b17cd7077952d0b4f243a0f167c3c95802e"
+            },
+            {
+              "number": 47,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:07:01",
+              "sectors": 526,
+              "size": 1237152,
+              "crc32": "ed8e6d76",
+              "md5": "78dba85fae0f8b4c0a33e9a6da41805d",
+              "sha1": "f0484076c91c953aeaed4b0e2b0ded517d578c5d"
+            },
+            {
+              "number": 48,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:07:01",
+              "sectors": 526,
+              "size": 1237152,
+              "crc32": "2cdc860c",
+              "md5": "7b9c6016ca99bfe4c09e5305a199dbb1",
+              "sha1": "e40f70c35d98645118bf5e4502483f90f69403ad"
+            },
+            {
+              "number": 49,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:15:71",
+              "sectors": 1196,
+              "size": 2812992,
+              "crc32": "69188424",
+              "md5": "f1e0e1ad3d545d273b0a6018c8518528",
+              "sha1": "7507d0befe73bbc532b4b5bede097e934bb5bd6a"
+            },
+            {
+              "number": 50,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:07:00",
+              "sectors": 525,
+              "size": 1234800,
+              "crc32": "727f6853",
+              "md5": "f7694abf354fbfea47c5d85a08fc6fb2",
+              "sha1": "d2cf55aeb6e48480e1d112f9b7535275f1f0df40"
+            },
+            {
+              "number": 51,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:07:00",
+              "sectors": 525,
+              "size": 1234800,
+              "crc32": "ff5f5472",
+              "md5": "3512bb87b5c991dd7d7ae74398395169",
+              "sha1": "d9ea579e514fa54a8df01a5826d529c80bcc656d"
+            },
+            {
+              "number": 52,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:07:01",
+              "sectors": 526,
+              "size": 1237152,
+              "crc32": "0f2ae638",
+              "md5": "2cd996d8b4e161f28643cd32bddaa7da",
+              "sha1": "4dc61ae5484e81e3de1e16928bb4ebc020ee0c4d"
+            },
+            {
+              "number": 53,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:09:20",
+              "sectors": 695,
+              "size": 1634640,
+              "crc32": "62e57fae",
+              "md5": "fa094aaa7b6b420fb80ab853f0200c47",
+              "sha1": "74ce28bbfc49a6df37d6aed39077efa69bb71236"
+            },
+            {
+              "number": 54,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:07:01",
+              "sectors": 526,
+              "size": 1237152,
+              "crc32": "450a3fc1",
+              "md5": "5a2d46cc83b0d2ae8721bdf180f58b9c",
+              "sha1": "739e111c50284a20f80c47f4a6b6c2a6ff15c865"
+            },
+            {
+              "number": 55,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:09:54",
+              "sectors": 729,
+              "size": 1714608,
+              "crc32": "9bd85c19",
+              "md5": "02f64c453a1fe40dcf018eb4f91d17d4",
+              "sha1": "ea8fdaea4018b9a6e16e59b889d34a7ce8952677"
+            },
+            {
+              "number": 56,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:07:01",
+              "sectors": 526,
+              "size": 1237152,
+              "crc32": "7678bffd",
+              "md5": "9280500e9f893498702382b709769a47",
+              "sha1": "c3dec249e622453ca149810c8aca858ec03aa641"
+            },
+            {
+              "number": 57,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:17:26",
+              "sectors": 1301,
+              "size": 3059952,
+              "crc32": "d5a6e572",
+              "md5": "a9f7219385e47b4cec5ad21bb060fa59",
+              "sha1": "005f5e258380ef29cffcd0dd0cb17db34de969f4"
+            }
+          ],
+          "total": {
+            "length": "46:41:28",
+            "sectors": 210103,
+            "size": 494162256,
+            "crc32": "cc3f2527"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "*4S*   T-7910H   B",
+              "mastering_sid": "IFPI L433",
+              "toolstamp": "B3"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Tomb Raider (USA) (4S)",
+              "name": "Tomb Raider"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Sometimes a Killer Body Just Isn't Enough.\n\nClimb, swim, and backflip your way through a maze of cryptic deathtraps so realistic you can practically smell the decaying flesh. Unload an arsenal of lethal firepower on any wild-dog, giant lizard or blood-thirsty mercenary that gets in your way.\n\nYour mission is the deadliest one to date - the recovery of the fabled Scion, an incredible treasure reputed to give its possessor vast power. Get ready to cross the globe to take on impossible odds while exploring Incan ruins, Ancient Rome, Egyptian Pyramids, and the Lost City of Atlantis...\n\n- Explore 4 massive worlds with over 15 levels\n- Your arsenal includes: pistols, magnums, a shotgun and uzis\n- Battle wolves, bats, bears, alligators, raptors, and even a T-Rex in your quest for the Scion"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "MK-81086",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "MK81086-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1996-10-24"
+        }
+      ],
+      "barcodes": [
+        "4 974365 810863"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "volume_label": "TOMB",
+          "pvd": {
+            "creation": "1996-09-17 00:00:00.00 +00:00",
+            "modification": "1996-09-17 00:00:00.00 +00:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "19:37:39",
+              "sectors": 88314,
+              "size": 207714528,
+              "crc32": "7d16473a",
+              "md5": "7d515185961e3411eb268e01ddbbffa2",
+              "sha1": "147585e31fa6a2a819711ee936fd149a86ef653c"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:16:43",
+              "sectors": 14743,
+              "size": 34675536,
+              "crc32": "dc351009",
+              "md5": "8f62ab0b80cfc417b0acc1c5abbf60e4",
+              "sha1": "4fdda4efe3341d92938a45d49dc4a73f9842392a"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:03:73",
+              "sectors": 4798,
+              "size": 11284896,
+              "crc32": "61bcb9fb",
+              "md5": "1cc27c76f39505293a37a87001bc58b6",
+              "sha1": "9c267444a801277785c357cf1e2e49d6646e3530"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:03:39",
+              "sectors": 9264,
+              "size": 21788928,
+              "crc32": "7a211860",
+              "md5": "e644102f41d5f2ead93364f07abc6b2f",
+              "sha1": "7e094cf598d8e281f10b18353b1e0927571d157d"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:00:11",
+              "sectors": 9011,
+              "size": 21193872,
+              "crc32": "4fe619d7",
+              "md5": "582724c6f7515fadd59224cae760f13d",
+              "sha1": "a53d1d0b7c3f899683d59e6cd88dc1c0500797f0"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:16:74",
+              "sectors": 5774,
+              "size": 13580448,
+              "crc32": "795deeaa",
+              "md5": "146ff8cdefb24a804f83741ffec45b77",
+              "sha1": "e86955b321fedaa97d58a2eddbfa24f1f0015adc"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:55:66",
+              "sectors": 4191,
+              "size": 9857232,
+              "crc32": "fc7254df",
+              "md5": "25af269a2197ebd83fcd3116748a6887",
+              "sha1": "d9a78b3a02aec82e701687301b897baebba82652"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:08:19",
+              "sectors": 5119,
+              "size": 12039888,
+              "crc32": "a010b7dc",
+              "md5": "4fae5abbc74db3305d4c7d1ea1133477",
+              "sha1": "71e6c29446f05ccb21a130efa12aa6355f94757b"
+            },
+            {
+              "number": 9,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:40:06",
+              "sectors": 3006,
+              "size": 7070112,
+              "crc32": "b999e2df",
+              "md5": "4ec6982f2eb7eb9467753a2a0d1b7af9",
+              "sha1": "307d279ac8fe771076f0a53d5b1228a1d28ff08e"
+            },
+            {
+              "number": 10,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:19:21",
+              "sectors": 5946,
+              "size": 13984992,
+              "crc32": "bef5279d",
+              "md5": "aae11f816e57e1d96a203563ec5c1b8e",
+              "sha1": "81542d6601ab30cfd00bb9edcb0416d52bc30b3f"
+            },
+            {
+              "number": 11,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:08:37",
+              "sectors": 637,
+              "size": 1498224,
+              "crc32": "4f4b95b3",
+              "md5": "ba930a1669aae155bcf336c817927664",
+              "sha1": "b5112c95e8010b3a8ef4c4e957f52331a46a3fb7"
+            },
+            {
+              "number": 12,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:14:74",
+              "sectors": 1124,
+              "size": 2643648,
+              "crc32": "67351b91",
+              "md5": "b7f78db2d851b6937ce3734de21b346e",
+              "sha1": "d9c0e710b6d0595ac29bc59f24d3dbe13ffc554c"
+            },
+            {
+              "number": 13,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:07:03",
+              "sectors": 528,
+              "size": 1241856,
+              "crc32": "61fdd093",
+              "md5": "e42975f44d0208aa54f5d688cd06dde5",
+              "sha1": "1ab17bbcb52ce47ab606bb70cda315bce34557b0"
+            },
+            {
+              "number": 14,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:12:05",
+              "sectors": 905,
+              "size": 2128560,
+              "crc32": "a55a662b",
+              "md5": "ff9e9f3cd6ae40752de1448d18ecd888",
+              "sha1": "b822e5f78f2cabdaf3284b8dc6ae54f98bd57f16"
+            },
+            {
+              "number": 15,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:11:03",
+              "sectors": 828,
+              "size": 1947456,
+              "crc32": "8e9eacd2",
+              "md5": "59ad1c7ea31b41a48242ee86f8f67da7",
+              "sha1": "fd69f277f3d944726c9b3e9f9102936ac4107d4c"
+            },
+            {
+              "number": 16,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:38:63",
+              "sectors": 2913,
+              "size": 6851376,
+              "crc32": "7e8a6af6",
+              "md5": "a2a432c1a687d27f2fa14ea72a613a70",
+              "sha1": "d702c417a938742cc41f5813a3daef9f44c20782"
+            },
+            {
+              "number": 17,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:42:64",
+              "sectors": 3214,
+              "size": 7559328,
+              "crc32": "0737e16f",
+              "md5": "ce5e271c9df1f44970759b9bb0126b11",
+              "sha1": "21bf84308f8944d15202d7499fb3589ea27e0075"
+            },
+            {
+              "number": 18,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:25:24",
+              "sectors": 1899,
+              "size": 4466448,
+              "crc32": "9fd3412d",
+              "md5": "ca33ab9a1ae78a5a28f909978a96e595",
+              "sha1": "72a718d52ca7345a31ab986c57f8944893530565"
+            },
+            {
+              "number": 19,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:28:45",
+              "sectors": 6645,
+              "size": 15629040,
+              "crc32": "d8d8aaa8",
+              "md5": "9efaebbef4c39267fa6b23d08690c0f3",
+              "sha1": "69e73640f92bba3698bab25bc8d494ddaae0f2cc"
+            },
+            {
+              "number": 20,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:54:17",
+              "sectors": 4067,
+              "size": 9565584,
+              "crc32": "971b5129",
+              "md5": "68c60a726d0411f8eeb0457b8f52b7b2",
+              "sha1": "895ac2ef2b3046f5fb9137d6c555bebb67733107"
+            },
+            {
+              "number": 21,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:41:17",
+              "sectors": 3092,
+              "size": 7272384,
+              "crc32": "2a5cd721",
+              "md5": "9c0dec422968860ea660f4aa840d272d",
+              "sha1": "c1f4e83dbfb60afdeba76667210b146c59c9c0f1"
+            },
+            {
+              "number": 22,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:03:38",
+              "sectors": 4763,
+              "size": 11202576,
+              "crc32": "d8ce4e30",
+              "md5": "0c82533ad1c4c948180d591ceac69b1c",
+              "sha1": "f9bd8850a45f4e983e14bcf338e7fb1ceec811f6"
+            },
+            {
+              "number": 23,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:57:44",
+              "sectors": 4319,
+              "size": 10158288,
+              "crc32": "8aab8d34",
+              "md5": "729f4f78078b5e7c12e8332e5975c401",
+              "sha1": "1ffc775ac71b4440b27cbb59c7083bac4f791a75"
+            },
+            {
+              "number": 24,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:15:28",
+              "sectors": 1153,
+              "size": 2711856,
+              "crc32": "c9d8be17",
+              "md5": "a2090e8e78b844697503308c71086a85",
+              "sha1": "9e73751fcd2350e076f35cf99bf0d0c60440c649"
+            },
+            {
+              "number": 25,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:36:63",
+              "sectors": 2763,
+              "size": 6498576,
+              "crc32": "823d1e36",
+              "md5": "4daf78aae8e31a38ac6bc3996574be25",
+              "sha1": "01b12dd55fc1b0c0f34b533eafbefc1b548c46f4"
+            },
+            {
+              "number": 26,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:07:01",
+              "sectors": 526,
+              "size": 1237152,
+              "crc32": "5a561731",
+              "md5": "b68583d6a69da488f70fc5a905cd5075",
+              "sha1": "1164e0ff54fd16cb85d369267db565e4b16e63f6"
+            },
+            {
+              "number": 27,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:07:01",
+              "sectors": 526,
+              "size": 1237152,
+              "crc32": "f02c6ba3",
+              "md5": "c98e853f5b646f6441fc2872d8840b90",
+              "sha1": "4c3b397861c99b99c5bc632c2d516c9db25db400"
+            },
+            {
+              "number": 28,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:07:00",
+              "sectors": 525,
+              "size": 1234800,
+              "crc32": "c02d5d5c",
+              "md5": "44ca3bf26c7f9099109b4cbf0eecc6a9",
+              "sha1": "06ab055fa5583f6cab91026743a414d0d25764a4"
+            },
+            {
+              "number": 29,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:07:01",
+              "sectors": 526,
+              "size": 1237152,
+              "crc32": "f7031048",
+              "md5": "16dd8198d3814d8bbde560affa9ee870",
+              "sha1": "3f02f2425e58dacb95e5d37fe066d96cfd7345cb"
+            },
+            {
+              "number": 30,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:07:73",
+              "sectors": 598,
+              "size": 1406496,
+              "crc32": "38e2e24d",
+              "md5": "942b93bcfdc705afd0a67b596dc7e099",
+              "sha1": "b084178ffc2a3c1c1ecf5e3d54a09e4d5a3c4709"
+            },
+            {
+              "number": 31,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:07:01",
+              "sectors": 526,
+              "size": 1237152,
+              "crc32": "d10d43ab",
+              "md5": "e994b9b783b3cee777d5827091e82d69",
+              "sha1": "063f00fc06ee3d55bad02787e57f4d52c56e8ee9"
+            },
+            {
+              "number": 32,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:09:38",
+              "sectors": 713,
+              "size": 1676976,
+              "crc32": "a97a7442",
+              "md5": "9614a2e450c9bfb967d49f023d851183",
+              "sha1": "32be222c2e86fd209284bc937f8dd5903279bb02"
+            },
+            {
+              "number": 33,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:09:42",
+              "sectors": 717,
+              "size": 1686384,
+              "crc32": "ee6ab865",
+              "md5": "bfaf6f612120d404cc8992526be32683",
+              "sha1": "59f8c95116327c30e38119c203c9d6d339bf4f68"
+            },
+            {
+              "number": 34,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:07:47",
+              "sectors": 572,
+              "size": 1345344,
+              "crc32": "98c4d098",
+              "md5": "2077b32b47991da5c65da137bdb05b56",
+              "sha1": "07eddaa58a0d1dc774fda8e2d8b79b60c19929af"
+            },
+            {
+              "number": 35,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:07:14",
+              "sectors": 539,
+              "size": 1267728,
+              "crc32": "6b36e2aa",
+              "md5": "8f99c6595fe7d99711ff19c3fbee608e",
+              "sha1": "b74e67a81db3835a989e8f07a5a91b83c5c35ef2"
+            },
+            {
+              "number": 36,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:16:71",
+              "sectors": 1271,
+              "size": 2989392,
+              "crc32": "569b9e4a",
+              "md5": "d69d15ad16f876f4c24fc76a43d881d2",
+              "sha1": "133509d16ba75246a1d7dbf6a09bee27584c5208"
+            },
+            {
+              "number": 37,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:07:01",
+              "sectors": 526,
+              "size": 1237152,
+              "crc32": "4fc5f281",
+              "md5": "6e1a9b43904436065c61e90142f3c648",
+              "sha1": "3391563ec2e7b485e72ab304c5293002ac288557"
+            },
+            {
+              "number": 38,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:07:01",
+              "sectors": 526,
+              "size": 1237152,
+              "crc32": "6b3bda75",
+              "md5": "556f0318f1c135414bbaf567284a8866",
+              "sha1": "ef842071081c9e1a4482ac0acd9d4ddcffedc594"
+            },
+            {
+              "number": 39,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:16:06",
+              "sectors": 1206,
+              "size": 2836512,
+              "crc32": "7a7bba9f",
+              "md5": "e04f9111baf95f7c3bacc3f869d39a14",
+              "sha1": "5f2ab536f81e1f1dc63032139d8dbea7f43894b7"
+            },
+            {
+              "number": 40,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:10:40",
+              "sectors": 790,
+              "size": 1858080,
+              "crc32": "c72abdc0",
+              "md5": "d76cc9898c9339e74a1180439974b857",
+              "sha1": "0a6d8a8867246158c3eb49610f25623fc6358136"
+            },
+            {
+              "number": 41,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:07:01",
+              "sectors": 526,
+              "size": 1237152,
+              "crc32": "81816eb5",
+              "md5": "fe2c25b6b82f2e689ba7e9a626c1f137",
+              "sha1": "69a79d5710e3c9d95db06c6e06cc971e6456282e"
+            },
+            {
+              "number": 42,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:07:00",
+              "sectors": 525,
+              "size": 1234800,
+              "crc32": "cae4da94",
+              "md5": "89b47f968be21e97ccde067169e4a86d",
+              "sha1": "817c2d24eb9e16fb32442558fbf5b646d095c1c1"
+            },
+            {
+              "number": 43,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:09:13",
+              "sectors": 688,
+              "size": 1618176,
+              "crc32": "d9a641dc",
+              "md5": "6dfa59b664a15956a37b94e1f4e3f92a",
+              "sha1": "03192280016f3315197e6afe90d1ce179a7b49c0"
+            },
+            {
+              "number": 44,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:08:24",
+              "sectors": 624,
+              "size": 1467648,
+              "crc32": "05ebe3ae",
+              "md5": "e2499fc4bc244e96e7dd32b9faf44829",
+              "sha1": "c52e124c96975cbc9d18cb72a458663ef9d7ccc6"
+            },
+            {
+              "number": 45,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:09:66",
+              "sectors": 741,
+              "size": 1742832,
+              "crc32": "be5b15a8",
+              "md5": "80c4be801d3c8a907cfa722ceacded22",
+              "sha1": "d0b5ee0e6409422debd30cf566f96f1c7906ab1f"
+            },
+            {
+              "number": 46,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:07:01",
+              "sectors": 526,
+              "size": 1237152,
+              "crc32": "1ce6f4d1",
+              "md5": "bbae73696599628e99fa6ac42e0527a2",
+              "sha1": "17d91b17cd7077952d0b4f243a0f167c3c95802e"
+            },
+            {
+              "number": 47,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:07:01",
+              "sectors": 526,
+              "size": 1237152,
+              "crc32": "ed8e6d76",
+              "md5": "78dba85fae0f8b4c0a33e9a6da41805d",
+              "sha1": "f0484076c91c953aeaed4b0e2b0ded517d578c5d"
+            },
+            {
+              "number": 48,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:07:01",
+              "sectors": 526,
+              "size": 1237152,
+              "crc32": "2cdc860c",
+              "md5": "7b9c6016ca99bfe4c09e5305a199dbb1",
+              "sha1": "e40f70c35d98645118bf5e4502483f90f69403ad"
+            },
+            {
+              "number": 49,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:15:71",
+              "sectors": 1196,
+              "size": 2812992,
+              "crc32": "69188424",
+              "md5": "f1e0e1ad3d545d273b0a6018c8518528",
+              "sha1": "7507d0befe73bbc532b4b5bede097e934bb5bd6a"
+            },
+            {
+              "number": 50,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:07:00",
+              "sectors": 525,
+              "size": 1234800,
+              "crc32": "727f6853",
+              "md5": "f7694abf354fbfea47c5d85a08fc6fb2",
+              "sha1": "d2cf55aeb6e48480e1d112f9b7535275f1f0df40"
+            },
+            {
+              "number": 51,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:07:00",
+              "sectors": 525,
+              "size": 1234800,
+              "crc32": "ff5f5472",
+              "md5": "3512bb87b5c991dd7d7ae74398395169",
+              "sha1": "d9ea579e514fa54a8df01a5826d529c80bcc656d"
+            },
+            {
+              "number": 52,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:07:01",
+              "sectors": 526,
+              "size": 1237152,
+              "crc32": "0f2ae638",
+              "md5": "2cd996d8b4e161f28643cd32bddaa7da",
+              "sha1": "4dc61ae5484e81e3de1e16928bb4ebc020ee0c4d"
+            },
+            {
+              "number": 53,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:09:20",
+              "sectors": 695,
+              "size": 1634640,
+              "crc32": "62e57fae",
+              "md5": "fa094aaa7b6b420fb80ab853f0200c47",
+              "sha1": "74ce28bbfc49a6df37d6aed39077efa69bb71236"
+            },
+            {
+              "number": 54,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:07:01",
+              "sectors": 526,
+              "size": 1237152,
+              "crc32": "450a3fc1",
+              "md5": "5a2d46cc83b0d2ae8721bdf180f58b9c",
+              "sha1": "739e111c50284a20f80c47f4a6b6c2a6ff15c865"
+            },
+            {
+              "number": 55,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:09:54",
+              "sectors": 729,
+              "size": 1714608,
+              "crc32": "9bd85c19",
+              "md5": "02f64c453a1fe40dcf018eb4f91d17d4",
+              "sha1": "ea8fdaea4018b9a6e16e59b889d34a7ce8952677"
+            },
+            {
+              "number": 56,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:07:01",
+              "sectors": 526,
+              "size": 1237152,
+              "crc32": "7678bffd",
+              "md5": "9280500e9f893498702382b709769a47",
+              "sha1": "c3dec249e622453ca149810c8aca858ec03aa641"
+            },
+            {
+              "number": 57,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:17:26",
+              "sectors": 1301,
+              "size": 3059952,
+              "crc32": "d5a6e572",
+              "md5": "a9f7219385e47b4cec5ad21bb060fa59",
+              "sha1": "005f5e258380ef29cffcd0dd0cb17db34de969f4"
+            }
+          ],
+          "total": {
+            "length": "46:44:34",
+            "sectors": 210334,
+            "size": 494705568,
+            "crc32": "8723bad2"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "MK-81086P-01033   A"
+            },
+            {
+              "number": 2,
+              "mastering_code": "MK-81086P-01033   B"
+            },
+            {
+              "number": 3,
+              "mastering_code": "MK-81086P-01033   D"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Tomb Raider (Europe)",
+              "name": "Tomb Raider"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "Adventurer Lara Croft has been hired to recover the pieces of an ancient artefact known as the Scion. With her fearless acrobatic style, she runs, jumps, swims and climbs her way toward the truth of its origins and powers - leaving only a trail of empty tombs and gun-cartridges in her wake."
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "T-6010G",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "トゥーム・レイダース"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "title": "Tomb Raiders"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-6010G"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Victor Interactive Software"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1997-01-24"
+        }
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1996-11-26 00:00:00.00 +00:00",
+            "modification": "1996-11-26 00:00:00.00 +00:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "21:02:08",
+              "sectors": 94658,
+              "size": 222635616,
+              "crc32": "eb8b53e2",
+              "md5": "78ffcb905fb0fad07dbdd81c76b2d4b0",
+              "sha1": "e9aad4508a6b395357bfd4124c86faa31604373b"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:16:44",
+              "sectors": 14744,
+              "size": 34677888,
+              "crc32": "26e89c7e",
+              "md5": "5d2fbf9c93c0f73dbb0c6a2095c2c897",
+              "sha1": "a116f282e283d75e02015bc68309a643ff4173f8"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "01:03:73",
+              "sectors": 4798,
+              "size": 11284896,
+              "crc32": "d9a8ab49",
+              "md5": "e3b08c20188ae1645d4f74706cf29399",
+              "sha1": "a0f24af24f34ab6498d10fe6972f0600af29fbb7"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "02:03:39",
+              "sectors": 9264,
+              "size": 21788928,
+              "crc32": "86e42ba3",
+              "md5": "66bde39a6fde9ba874863bd5a2b9c854",
+              "sha1": "dcfbc0c949adb772f7f09b5441229ca9ceaabedb"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "02:00:11",
+              "sectors": 9011,
+              "size": 21193872,
+              "crc32": "f67966be",
+              "md5": "7ec96325cf697c75756b0954075cb94e",
+              "sha1": "dd504ba0f0f8015cf891744d08e039c1cdfe661e"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "01:16:74",
+              "sectors": 5774,
+              "size": 13580448,
+              "crc32": "ba77151c",
+              "md5": "c68ee685df9e1c16e12d8fe478287d03",
+              "sha1": "860e8b096485d2d6a961cbdaed521f564cf17413"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:55:66",
+              "sectors": 4191,
+              "size": 9857232,
+              "crc32": "1f12f7ff",
+              "md5": "2fe77857c932dd14618732c9342cd71b",
+              "sha1": "9505bd76832e2f6e3abe211f68a3678c0f000496"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "01:08:19",
+              "sectors": 5119,
+              "size": 12039888,
+              "crc32": "4b045d57",
+              "md5": "1aeb7e4562e63a89a6d11898d16c5517",
+              "sha1": "4ebe2a8a93206e8bda111776aa026bb9b4866d01"
+            },
+            {
+              "number": 9,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:40:06",
+              "sectors": 3006,
+              "size": 7070112,
+              "crc32": "95570f73",
+              "md5": "1bdc746ac6fb7d1e24e5967a980e34ce",
+              "sha1": "090cc44e7e0aeba5f0e467158c4fdd6c14ff3a74"
+            },
+            {
+              "number": 10,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "01:19:21",
+              "sectors": 5946,
+              "size": 13984992,
+              "crc32": "02eab014",
+              "md5": "88bfa6a077c343a7e0a4d18668133940",
+              "sha1": "786930ba8b7d15f327eb4f15210cae28125d20ef"
+            },
+            {
+              "number": 11,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:08:37",
+              "sectors": 637,
+              "size": 1498224,
+              "crc32": "ce62548d",
+              "md5": "de775a1ed9754afa3407c4ebd9cc0e15",
+              "sha1": "cddd0cfcc7c3f1567f85026b54da5f195761253b"
+            },
+            {
+              "number": 12,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:14:74",
+              "sectors": 1124,
+              "size": 2643648,
+              "crc32": "31540c88",
+              "md5": "472d7cff2da64831f4ccf5b8e312ad73",
+              "sha1": "aa899a7869dcb70ea941c122ee3f18a07178dccd"
+            },
+            {
+              "number": 13,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:07:03",
+              "sectors": 528,
+              "size": 1241856,
+              "crc32": "62547571",
+              "md5": "280b052d0abeda7ccd48a22ad386e03c",
+              "sha1": "748f0d40053e34d8cff3bc5f3984f02e943c19e9"
+            },
+            {
+              "number": 14,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:12:05",
+              "sectors": 905,
+              "size": 2128560,
+              "crc32": "4c475200",
+              "md5": "26ba3386b3da6732137be0cb6e4db596",
+              "sha1": "2c4b770117166fc58abff1627c928e56f880b758"
+            },
+            {
+              "number": 15,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:11:03",
+              "sectors": 828,
+              "size": 1947456,
+              "crc32": "99b13f2e",
+              "md5": "ad55ce294f90b9fba8df337733f1cce0",
+              "sha1": "1030983366199f48cbac83795c2dcefea538c431"
+            },
+            {
+              "number": 16,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:38:63",
+              "sectors": 2913,
+              "size": 6851376,
+              "crc32": "ec2e2a2f",
+              "md5": "a83e1b9f74773d97086c851d692e7a7a",
+              "sha1": "d0d952de0ec7aadeefe64b0c514c272276b0deed"
+            },
+            {
+              "number": 17,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:42:64",
+              "sectors": 3214,
+              "size": 7559328,
+              "crc32": "665df459",
+              "md5": "b707631049ff854bd940078a1bd21362",
+              "sha1": "e13e85d8b582c29adf2cda8f2edc0c8a81acf40d"
+            },
+            {
+              "number": 18,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:25:24",
+              "sectors": 1899,
+              "size": 4466448,
+              "crc32": "de622867",
+              "md5": "14ccf03f1384f5d414bf251fbcc3a7b9",
+              "sha1": "294f149fdc1cf3b7515878ed694d458a9f97e949"
+            },
+            {
+              "number": 19,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "01:28:45",
+              "sectors": 6645,
+              "size": 15629040,
+              "crc32": "fd0a2261",
+              "md5": "1c4b586ae00b668c1eac994b060824df",
+              "sha1": "7176f33f0e458f62c9d6eae52076c3027f7711f7"
+            },
+            {
+              "number": 20,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:54:17",
+              "sectors": 4067,
+              "size": 9565584,
+              "crc32": "8849f0ac",
+              "md5": "d5292dbd5b9e832fcf3059315364d392",
+              "sha1": "4747283ae755490fab46eb1e875aa3d173bc305d"
+            },
+            {
+              "number": 21,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:41:17",
+              "sectors": 3092,
+              "size": 7272384,
+              "crc32": "f2de7f2f",
+              "md5": "f30da5e764654a617ec3aee4807b6b04",
+              "sha1": "c3e6e4d73dee267e3c57a6fa1923fa0424fcce00"
+            },
+            {
+              "number": 22,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "01:03:32",
+              "sectors": 4757,
+              "size": 11188464,
+              "crc32": "92fcaea8",
+              "md5": "66637f60793842d0c7bf4edc9c372b17",
+              "sha1": "a43edce5dbbc5fbab45321cd166d187569c72e17"
+            },
+            {
+              "number": 23,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:56:02",
+              "sectors": 4202,
+              "size": 9883104,
+              "crc32": "499201ad",
+              "md5": "f0aca3d4f51b52632c5810f8546bf4b4",
+              "sha1": "0050568ecc289b9ead66aef29bd6709ec23e4137"
+            },
+            {
+              "number": 24,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:15:28",
+              "sectors": 1153,
+              "size": 2711856,
+              "crc32": "092a2050",
+              "md5": "17bf814012a3d20a380fafa12e42fbb2",
+              "sha1": "d4f989b0130b9518730986bb3d9361cee4f0d3cc"
+            },
+            {
+              "number": 25,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:35:68",
+              "sectors": 2693,
+              "size": 6333936,
+              "crc32": "18427cfa",
+              "md5": "154fe8fa279104219a33a7fc070738a3",
+              "sha1": "6257121d04a3c174bccae9683e602fcef11000c1"
+            },
+            {
+              "number": 26,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:07:00",
+              "sectors": 525,
+              "size": 1234800,
+              "crc32": "14b69bb2",
+              "md5": "d690cabb8bdf5ad124816974e9ae6621",
+              "sha1": "5d9e427022df17eb5ac399f61fe6b6e75b380b4a"
+            },
+            {
+              "number": 27,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:07:01",
+              "sectors": 526,
+              "size": 1237152,
+              "crc32": "77fb0ea9",
+              "md5": "41545a4081aad7b815837ccf41572cd7",
+              "sha1": "6214347d2485c0f11a5ffb2d394b970deb26da59"
+            },
+            {
+              "number": 28,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:07:01",
+              "sectors": 526,
+              "size": 1237152,
+              "crc32": "2c4dd671",
+              "md5": "0c61fca563fbacb56d06cbee68c456e2",
+              "sha1": "f8d2ef70a8460b2c79690c186d19f59fc9edf5fc"
+            },
+            {
+              "number": 29,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:08:13",
+              "sectors": 613,
+              "size": 1441776,
+              "crc32": "9d181326",
+              "md5": "28c411ed659c3f69f71f11c624faf08e",
+              "sha1": "030e707eb367ce97eed67aeaad8d4b0b98129a90"
+            },
+            {
+              "number": 30,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:08:55",
+              "sectors": 655,
+              "size": 1540560,
+              "crc32": "b7a41a41",
+              "md5": "9a85315260051c8f4bd60e5cc31e4920",
+              "sha1": "e5be7decf982e600c6046e5e6182a5bb7bf05eb0"
+            },
+            {
+              "number": 31,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:07:65",
+              "sectors": 590,
+              "size": 1387680,
+              "crc32": "2f55a648",
+              "md5": "1f0ba72c98832f118596fc43df77821e",
+              "sha1": "43be36430414d688097b3bf44fd3bc75a9fd4307"
+            },
+            {
+              "number": 32,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:07:00",
+              "sectors": 525,
+              "size": 1234800,
+              "crc32": "9b08c308",
+              "md5": "3f1a07ab6ff33b040b6f0f13dba8b9bf",
+              "sha1": "511ab127a0ea39a660c83410056a43c09c6c3a99"
+            },
+            {
+              "number": 33,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:07:00",
+              "sectors": 525,
+              "size": 1234800,
+              "crc32": "4a1beb80",
+              "md5": "c127c3a0e05d9dec7c724ec00f5991ce",
+              "sha1": "feba6e3c22aaaa255906caa0867079642484117a"
+            },
+            {
+              "number": 34,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:07:01",
+              "sectors": 526,
+              "size": 1237152,
+              "crc32": "2d98966c",
+              "md5": "977469c987bcc4f801d590346b09dc51",
+              "sha1": "03df58be8ae0e13d74770ee9f7c4f69426bb9ff2"
+            },
+            {
+              "number": 35,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:07:00",
+              "sectors": 525,
+              "size": 1234800,
+              "crc32": "09bc3d9c",
+              "md5": "0565d1e24f9278576350b5b8007f099e",
+              "sha1": "02a88a94a42f890943a97c94c27e1364adb34efc"
+            },
+            {
+              "number": 36,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:13:54",
+              "sectors": 1029,
+              "size": 2420208,
+              "crc32": "7c69a311",
+              "md5": "7b2dfb75a7dea8c15b819069294c0cdc",
+              "sha1": "cab661e9ff3c54e540b9688e5da2701e4427935b"
+            },
+            {
+              "number": 37,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:07:01",
+              "sectors": 526,
+              "size": 1237152,
+              "crc32": "d229514d",
+              "md5": "67d615f157c0cf4d97096507bcdd3fb9",
+              "sha1": "4951bd623fa83c6dd0120c1d6615d23014b7cedb"
+            },
+            {
+              "number": 38,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:07:00",
+              "sectors": 525,
+              "size": 1234800,
+              "crc32": "b0ec10d7",
+              "md5": "5b44f111848815f1194ff04417fb0caf",
+              "sha1": "ecff6a3dd3f4365a6f975ad8d05af88f6c4b4ef1"
+            },
+            {
+              "number": 39,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:18:51",
+              "sectors": 1401,
+              "size": 3295152,
+              "crc32": "535c76f2",
+              "md5": "9443d581e080b32a89490a25922b0ff0",
+              "sha1": "74de9b3a7629d658251a7a093d8888cd314a1193"
+            },
+            {
+              "number": 40,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:13:04",
+              "sectors": 979,
+              "size": 2302608,
+              "crc32": "75242d2d",
+              "md5": "7323dabe96826bdbe095ae3f177d21cd",
+              "sha1": "3fc927ab494cf3406c1f68c11a06ff9cc96872e3"
+            },
+            {
+              "number": 41,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:07:00",
+              "sectors": 525,
+              "size": 1234800,
+              "crc32": "bddab27e",
+              "md5": "cda07a2503ee4d7a6b5de26ae4578700",
+              "sha1": "38485a7c5e3592cbb5e0553f36caa1de0f5e3ce8"
+            },
+            {
+              "number": 42,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:07:01",
+              "sectors": 526,
+              "size": 1237152,
+              "crc32": "222f379b",
+              "md5": "1a9cec409cb6f402a8255be4006920b3",
+              "sha1": "51b59bd5a396f90d64d5e2e3f80c5a77c6a47a13"
+            },
+            {
+              "number": 43,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:14:36",
+              "sectors": 1086,
+              "size": 2554272,
+              "crc32": "aa39785d",
+              "md5": "4fe65fb6c57225ef42e71cba8211e3dd",
+              "sha1": "2d42c32e4d5bd1134b0f430e64236586bec75fbd"
+            },
+            {
+              "number": 44,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:08:54",
+              "sectors": 654,
+              "size": 1538208,
+              "crc32": "9d6bde9b",
+              "md5": "f56ba29c07463c4c7e5a570f4dfa8200",
+              "sha1": "2e1356424dca83b4fee0f1400ba0d6bd1e00ae8b"
+            },
+            {
+              "number": 45,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:11:34",
+              "sectors": 859,
+              "size": 2020368,
+              "crc32": "9831f8e1",
+              "md5": "3aa56cdee8d41b054cb4be271660f819",
+              "sha1": "6113f74f67b13844c70510ff979a0f2b1aedeba0"
+            },
+            {
+              "number": 46,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:07:00",
+              "sectors": 525,
+              "size": 1234800,
+              "crc32": "ad2aac03",
+              "md5": "e5cc42a8663f7597feb8eb7516f87bac",
+              "sha1": "a2035136100332657f7a0389ece32417418c16ee"
+            },
+            {
+              "number": 47,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:07:04",
+              "sectors": 529,
+              "size": 1244208,
+              "crc32": "aa3007b8",
+              "md5": "b5aa1d51ba4d30bf9cbe1f20870bfa32",
+              "sha1": "15162289e73b4e3893f0e8923ef74f934e4378b3"
+            },
+            {
+              "number": 48,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:07:00",
+              "sectors": 525,
+              "size": 1234800,
+              "crc32": "56dbcedb",
+              "md5": "3d5fb8f4f784e2b5021c649d28a588ac",
+              "sha1": "c822c78d32f32287a3816e6d5715214e675bc780"
+            },
+            {
+              "number": 49,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:19:51",
+              "sectors": 1476,
+              "size": 3471552,
+              "crc32": "513ccac9",
+              "md5": "2f2dcdf06a8d6cc6a124f58700162345",
+              "sha1": "aec2f3295142068ce8450e0bcd02c6887a55d03e"
+            },
+            {
+              "number": 50,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:07:00",
+              "sectors": 525,
+              "size": 1234800,
+              "crc32": "0f2e496b",
+              "md5": "d1a6f733cee1d0ca1bb3e26d7af2af14",
+              "sha1": "5830fe66527ef73ff421ea32fbd919fb09ae8d69"
+            },
+            {
+              "number": 51,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:07:01",
+              "sectors": 526,
+              "size": 1237152,
+              "crc32": "038322b2",
+              "md5": "fb536662555c7dd4fb86362413fb29c5",
+              "sha1": "6bdfd2a75ece796d6d42a985f29b6c3f8b920a69"
+            },
+            {
+              "number": 52,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:07:00",
+              "sectors": 525,
+              "size": 1234800,
+              "crc32": "e10d25d8",
+              "md5": "f9cd95ffda0e2ad13b26f22fd023ac23",
+              "sha1": "b25bfdecf46af2b7b001f79c0a029240316b1063"
+            },
+            {
+              "number": 53,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:07:31",
+              "sectors": 556,
+              "size": 1307712,
+              "crc32": "035b6f08",
+              "md5": "a2308c92632ff53c60d21211754ca2d2",
+              "sha1": "8e3049ce4f9a558c97bb4a2e1d8ebe8f394a8228"
+            },
+            {
+              "number": 54,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:07:00",
+              "sectors": 525,
+              "size": 1234800,
+              "crc32": "6b5ca420",
+              "md5": "499144bcf8889ebf427bc096713e3aaa",
+              "sha1": "e3df5611c989c1cf864824c85454f7bca007b52d"
+            },
+            {
+              "number": 55,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:19:11",
+              "sectors": 1436,
+              "size": 3377472,
+              "crc32": "4c8ec3ff",
+              "md5": "ab296925c08b5208390ef42e95d5f798",
+              "sha1": "80d64e7a0d1ac9f7abd53d3a34e0561b7b592d8a"
+            },
+            {
+              "number": 56,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:07:00",
+              "sectors": 525,
+              "size": 1234800,
+              "crc32": "f46bb1c7",
+              "md5": "6e672d221b8593f2cd1fea6e14077433",
+              "sha1": "0a533fe576839d92fb857b4bf8df30c7b852846c"
+            },
+            {
+              "number": 57,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:17:07",
+              "sectors": 1282,
+              "size": 3015264,
+              "crc32": "d64a8480",
+              "md5": "c89760ed10a52e4939c5bfe5057830d9",
+              "sha1": "dfdffd2c6cd0341bc1d99904f7a3284956535ff2"
+            }
+          ],
+          "total": {
+            "length": "48:23:44",
+            "sectors": 217769,
+            "size": 512192688,
+            "crc32": "16c1a957"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-6010GP-01312-P2K   V",
+              "mastering_sid": "IFPI L237",
+              "toolstamp": "12, 13, 14",
+              "mould_sid": "IFPI4011"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Tomb Raiders (Japan)",
+              "name": "Tomb Raiders"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "遺跡に眠る古代の秘宝。侵入者を阻む危険な罠・・・。冒険家レイラ・クロフトは遺跡の魅力に導かれ、インカへと旅立った。そこに待ち受けるものは!?\n\nフルポリゴンで描かれた巨大な古代遺跡は現実の世界と同様に自然かつ立体的!広大な遺跡の中を所狭しと駆け巡る3Dのキャラクターは、走る、跳ぶはもちろん、泳ぐ、登る、崖につかまるなど多彩なアクションが可能!行く手を阻む巨大な罠、難解な謎の数々、容赦無く襲い掛かる敵、敵、敵!頭を使い、腕を磨き、遺跡に眠る古代の秘宝をその手でつかみ取れ!!"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Ancient treasures sleeping in ruins. Deadly traps that stop intruders... Drawn by the allure of the ruins, adventurer Lara Croft set off for the Inca lands. What awaits her there!?\n\nThe huge ancient ruins, rendered in full polygons, are as natural and three-dimensional as the real world! The 3D character, dashing all over the vast ruins, can perform a wide variety of actions - not just running and jumping, but swimming, climbing, hanging from cliffs and more! Huge traps blocking your path, countless baffling puzzles, and enemies, enemies, enemies attacking without mercy! Use your head, hone your skills, and seize the ancient treasures sleeping in the ruins with your own hands!!"
+        }
+      ]
+    },
+    {
+      "label": "Satakore",
+      "content": "final",
+      "distribution": "rerelease",
+      "revision": "1.000",
+      "id": "T-6010G",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "en",
+          "title": "Tomb Raiders"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-9113G"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1998-02-11"
+        }
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1996-11-26 00:00:00.00 +00:00",
+            "modification": "1996-11-26 00:00:00.00 +00:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "21:02:08",
+              "sectors": 94658,
+              "size": 222635616,
+              "crc32": "eb8b53e2",
+              "md5": "78ffcb905fb0fad07dbdd81c76b2d4b0",
+              "sha1": "e9aad4508a6b395357bfd4124c86faa31604373b"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:16:44",
+              "sectors": 14744,
+              "size": 34677888,
+              "crc32": "26e89c7e",
+              "md5": "5d2fbf9c93c0f73dbb0c6a2095c2c897",
+              "sha1": "a116f282e283d75e02015bc68309a643ff4173f8"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "01:03:73",
+              "sectors": 4798,
+              "size": 11284896,
+              "crc32": "d9a8ab49",
+              "md5": "e3b08c20188ae1645d4f74706cf29399",
+              "sha1": "a0f24af24f34ab6498d10fe6972f0600af29fbb7"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "02:03:39",
+              "sectors": 9264,
+              "size": 21788928,
+              "crc32": "86e42ba3",
+              "md5": "66bde39a6fde9ba874863bd5a2b9c854",
+              "sha1": "dcfbc0c949adb772f7f09b5441229ca9ceaabedb"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "02:00:11",
+              "sectors": 9011,
+              "size": 21193872,
+              "crc32": "f67966be",
+              "md5": "7ec96325cf697c75756b0954075cb94e",
+              "sha1": "dd504ba0f0f8015cf891744d08e039c1cdfe661e"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "01:16:74",
+              "sectors": 5774,
+              "size": 13580448,
+              "crc32": "ba77151c",
+              "md5": "c68ee685df9e1c16e12d8fe478287d03",
+              "sha1": "860e8b096485d2d6a961cbdaed521f564cf17413"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:55:66",
+              "sectors": 4191,
+              "size": 9857232,
+              "crc32": "1f12f7ff",
+              "md5": "2fe77857c932dd14618732c9342cd71b",
+              "sha1": "9505bd76832e2f6e3abe211f68a3678c0f000496"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "01:08:19",
+              "sectors": 5119,
+              "size": 12039888,
+              "crc32": "4b045d57",
+              "md5": "1aeb7e4562e63a89a6d11898d16c5517",
+              "sha1": "4ebe2a8a93206e8bda111776aa026bb9b4866d01"
+            },
+            {
+              "number": 9,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:40:06",
+              "sectors": 3006,
+              "size": 7070112,
+              "crc32": "95570f73",
+              "md5": "1bdc746ac6fb7d1e24e5967a980e34ce",
+              "sha1": "090cc44e7e0aeba5f0e467158c4fdd6c14ff3a74"
+            },
+            {
+              "number": 10,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "01:19:21",
+              "sectors": 5946,
+              "size": 13984992,
+              "crc32": "02eab014",
+              "md5": "88bfa6a077c343a7e0a4d18668133940",
+              "sha1": "786930ba8b7d15f327eb4f15210cae28125d20ef"
+            },
+            {
+              "number": 11,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:08:37",
+              "sectors": 637,
+              "size": 1498224,
+              "crc32": "ce62548d",
+              "md5": "de775a1ed9754afa3407c4ebd9cc0e15",
+              "sha1": "cddd0cfcc7c3f1567f85026b54da5f195761253b"
+            },
+            {
+              "number": 12,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:14:74",
+              "sectors": 1124,
+              "size": 2643648,
+              "crc32": "31540c88",
+              "md5": "472d7cff2da64831f4ccf5b8e312ad73",
+              "sha1": "aa899a7869dcb70ea941c122ee3f18a07178dccd"
+            },
+            {
+              "number": 13,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:07:03",
+              "sectors": 528,
+              "size": 1241856,
+              "crc32": "62547571",
+              "md5": "280b052d0abeda7ccd48a22ad386e03c",
+              "sha1": "748f0d40053e34d8cff3bc5f3984f02e943c19e9"
+            },
+            {
+              "number": 14,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:12:05",
+              "sectors": 905,
+              "size": 2128560,
+              "crc32": "4c475200",
+              "md5": "26ba3386b3da6732137be0cb6e4db596",
+              "sha1": "2c4b770117166fc58abff1627c928e56f880b758"
+            },
+            {
+              "number": 15,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:11:03",
+              "sectors": 828,
+              "size": 1947456,
+              "crc32": "99b13f2e",
+              "md5": "ad55ce294f90b9fba8df337733f1cce0",
+              "sha1": "1030983366199f48cbac83795c2dcefea538c431"
+            },
+            {
+              "number": 16,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:38:63",
+              "sectors": 2913,
+              "size": 6851376,
+              "crc32": "ec2e2a2f",
+              "md5": "a83e1b9f74773d97086c851d692e7a7a",
+              "sha1": "d0d952de0ec7aadeefe64b0c514c272276b0deed"
+            },
+            {
+              "number": 17,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:42:64",
+              "sectors": 3214,
+              "size": 7559328,
+              "crc32": "665df459",
+              "md5": "b707631049ff854bd940078a1bd21362",
+              "sha1": "e13e85d8b582c29adf2cda8f2edc0c8a81acf40d"
+            },
+            {
+              "number": 18,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:25:24",
+              "sectors": 1899,
+              "size": 4466448,
+              "crc32": "de622867",
+              "md5": "14ccf03f1384f5d414bf251fbcc3a7b9",
+              "sha1": "294f149fdc1cf3b7515878ed694d458a9f97e949"
+            },
+            {
+              "number": 19,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "01:28:45",
+              "sectors": 6645,
+              "size": 15629040,
+              "crc32": "fd0a2261",
+              "md5": "1c4b586ae00b668c1eac994b060824df",
+              "sha1": "7176f33f0e458f62c9d6eae52076c3027f7711f7"
+            },
+            {
+              "number": 20,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:54:17",
+              "sectors": 4067,
+              "size": 9565584,
+              "crc32": "8849f0ac",
+              "md5": "d5292dbd5b9e832fcf3059315364d392",
+              "sha1": "4747283ae755490fab46eb1e875aa3d173bc305d"
+            },
+            {
+              "number": 21,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:41:17",
+              "sectors": 3092,
+              "size": 7272384,
+              "crc32": "f2de7f2f",
+              "md5": "f30da5e764654a617ec3aee4807b6b04",
+              "sha1": "c3e6e4d73dee267e3c57a6fa1923fa0424fcce00"
+            },
+            {
+              "number": 22,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "01:03:32",
+              "sectors": 4757,
+              "size": 11188464,
+              "crc32": "92fcaea8",
+              "md5": "66637f60793842d0c7bf4edc9c372b17",
+              "sha1": "a43edce5dbbc5fbab45321cd166d187569c72e17"
+            },
+            {
+              "number": 23,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:56:02",
+              "sectors": 4202,
+              "size": 9883104,
+              "crc32": "499201ad",
+              "md5": "f0aca3d4f51b52632c5810f8546bf4b4",
+              "sha1": "0050568ecc289b9ead66aef29bd6709ec23e4137"
+            },
+            {
+              "number": 24,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:15:28",
+              "sectors": 1153,
+              "size": 2711856,
+              "crc32": "092a2050",
+              "md5": "17bf814012a3d20a380fafa12e42fbb2",
+              "sha1": "d4f989b0130b9518730986bb3d9361cee4f0d3cc"
+            },
+            {
+              "number": 25,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:35:68",
+              "sectors": 2693,
+              "size": 6333936,
+              "crc32": "18427cfa",
+              "md5": "154fe8fa279104219a33a7fc070738a3",
+              "sha1": "6257121d04a3c174bccae9683e602fcef11000c1"
+            },
+            {
+              "number": 26,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:07:00",
+              "sectors": 525,
+              "size": 1234800,
+              "crc32": "14b69bb2",
+              "md5": "d690cabb8bdf5ad124816974e9ae6621",
+              "sha1": "5d9e427022df17eb5ac399f61fe6b6e75b380b4a"
+            },
+            {
+              "number": 27,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:07:01",
+              "sectors": 526,
+              "size": 1237152,
+              "crc32": "77fb0ea9",
+              "md5": "41545a4081aad7b815837ccf41572cd7",
+              "sha1": "6214347d2485c0f11a5ffb2d394b970deb26da59"
+            },
+            {
+              "number": 28,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:07:01",
+              "sectors": 526,
+              "size": 1237152,
+              "crc32": "2c4dd671",
+              "md5": "0c61fca563fbacb56d06cbee68c456e2",
+              "sha1": "f8d2ef70a8460b2c79690c186d19f59fc9edf5fc"
+            },
+            {
+              "number": 29,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:08:13",
+              "sectors": 613,
+              "size": 1441776,
+              "crc32": "9d181326",
+              "md5": "28c411ed659c3f69f71f11c624faf08e",
+              "sha1": "030e707eb367ce97eed67aeaad8d4b0b98129a90"
+            },
+            {
+              "number": 30,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:08:55",
+              "sectors": 655,
+              "size": 1540560,
+              "crc32": "b7a41a41",
+              "md5": "9a85315260051c8f4bd60e5cc31e4920",
+              "sha1": "e5be7decf982e600c6046e5e6182a5bb7bf05eb0"
+            },
+            {
+              "number": 31,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:07:65",
+              "sectors": 590,
+              "size": 1387680,
+              "crc32": "2f55a648",
+              "md5": "1f0ba72c98832f118596fc43df77821e",
+              "sha1": "43be36430414d688097b3bf44fd3bc75a9fd4307"
+            },
+            {
+              "number": 32,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:07:00",
+              "sectors": 525,
+              "size": 1234800,
+              "crc32": "9b08c308",
+              "md5": "3f1a07ab6ff33b040b6f0f13dba8b9bf",
+              "sha1": "511ab127a0ea39a660c83410056a43c09c6c3a99"
+            },
+            {
+              "number": 33,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:07:00",
+              "sectors": 525,
+              "size": 1234800,
+              "crc32": "4a1beb80",
+              "md5": "c127c3a0e05d9dec7c724ec00f5991ce",
+              "sha1": "feba6e3c22aaaa255906caa0867079642484117a"
+            },
+            {
+              "number": 34,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:07:01",
+              "sectors": 526,
+              "size": 1237152,
+              "crc32": "2d98966c",
+              "md5": "977469c987bcc4f801d590346b09dc51",
+              "sha1": "03df58be8ae0e13d74770ee9f7c4f69426bb9ff2"
+            },
+            {
+              "number": 35,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:07:00",
+              "sectors": 525,
+              "size": 1234800,
+              "crc32": "09bc3d9c",
+              "md5": "0565d1e24f9278576350b5b8007f099e",
+              "sha1": "02a88a94a42f890943a97c94c27e1364adb34efc"
+            },
+            {
+              "number": 36,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:13:54",
+              "sectors": 1029,
+              "size": 2420208,
+              "crc32": "7c69a311",
+              "md5": "7b2dfb75a7dea8c15b819069294c0cdc",
+              "sha1": "cab661e9ff3c54e540b9688e5da2701e4427935b"
+            },
+            {
+              "number": 37,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:07:01",
+              "sectors": 526,
+              "size": 1237152,
+              "crc32": "d229514d",
+              "md5": "67d615f157c0cf4d97096507bcdd3fb9",
+              "sha1": "4951bd623fa83c6dd0120c1d6615d23014b7cedb"
+            },
+            {
+              "number": 38,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:07:00",
+              "sectors": 525,
+              "size": 1234800,
+              "crc32": "b0ec10d7",
+              "md5": "5b44f111848815f1194ff04417fb0caf",
+              "sha1": "ecff6a3dd3f4365a6f975ad8d05af88f6c4b4ef1"
+            },
+            {
+              "number": 39,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:18:51",
+              "sectors": 1401,
+              "size": 3295152,
+              "crc32": "535c76f2",
+              "md5": "9443d581e080b32a89490a25922b0ff0",
+              "sha1": "74de9b3a7629d658251a7a093d8888cd314a1193"
+            },
+            {
+              "number": 40,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:13:04",
+              "sectors": 979,
+              "size": 2302608,
+              "crc32": "75242d2d",
+              "md5": "7323dabe96826bdbe095ae3f177d21cd",
+              "sha1": "3fc927ab494cf3406c1f68c11a06ff9cc96872e3"
+            },
+            {
+              "number": 41,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:07:00",
+              "sectors": 525,
+              "size": 1234800,
+              "crc32": "bddab27e",
+              "md5": "cda07a2503ee4d7a6b5de26ae4578700",
+              "sha1": "38485a7c5e3592cbb5e0553f36caa1de0f5e3ce8"
+            },
+            {
+              "number": 42,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:07:01",
+              "sectors": 526,
+              "size": 1237152,
+              "crc32": "222f379b",
+              "md5": "1a9cec409cb6f402a8255be4006920b3",
+              "sha1": "51b59bd5a396f90d64d5e2e3f80c5a77c6a47a13"
+            },
+            {
+              "number": 43,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:14:36",
+              "sectors": 1086,
+              "size": 2554272,
+              "crc32": "aa39785d",
+              "md5": "4fe65fb6c57225ef42e71cba8211e3dd",
+              "sha1": "2d42c32e4d5bd1134b0f430e64236586bec75fbd"
+            },
+            {
+              "number": 44,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:08:54",
+              "sectors": 654,
+              "size": 1538208,
+              "crc32": "9d6bde9b",
+              "md5": "f56ba29c07463c4c7e5a570f4dfa8200",
+              "sha1": "2e1356424dca83b4fee0f1400ba0d6bd1e00ae8b"
+            },
+            {
+              "number": 45,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:11:34",
+              "sectors": 859,
+              "size": 2020368,
+              "crc32": "9831f8e1",
+              "md5": "3aa56cdee8d41b054cb4be271660f819",
+              "sha1": "6113f74f67b13844c70510ff979a0f2b1aedeba0"
+            },
+            {
+              "number": 46,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:07:00",
+              "sectors": 525,
+              "size": 1234800,
+              "crc32": "ad2aac03",
+              "md5": "e5cc42a8663f7597feb8eb7516f87bac",
+              "sha1": "a2035136100332657f7a0389ece32417418c16ee"
+            },
+            {
+              "number": 47,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:07:04",
+              "sectors": 529,
+              "size": 1244208,
+              "crc32": "aa3007b8",
+              "md5": "b5aa1d51ba4d30bf9cbe1f20870bfa32",
+              "sha1": "15162289e73b4e3893f0e8923ef74f934e4378b3"
+            },
+            {
+              "number": 48,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:07:00",
+              "sectors": 525,
+              "size": 1234800,
+              "crc32": "56dbcedb",
+              "md5": "3d5fb8f4f784e2b5021c649d28a588ac",
+              "sha1": "c822c78d32f32287a3816e6d5715214e675bc780"
+            },
+            {
+              "number": 49,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:19:51",
+              "sectors": 1476,
+              "size": 3471552,
+              "crc32": "513ccac9",
+              "md5": "2f2dcdf06a8d6cc6a124f58700162345",
+              "sha1": "aec2f3295142068ce8450e0bcd02c6887a55d03e"
+            },
+            {
+              "number": 50,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:07:00",
+              "sectors": 525,
+              "size": 1234800,
+              "crc32": "0f2e496b",
+              "md5": "d1a6f733cee1d0ca1bb3e26d7af2af14",
+              "sha1": "5830fe66527ef73ff421ea32fbd919fb09ae8d69"
+            },
+            {
+              "number": 51,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:07:01",
+              "sectors": 526,
+              "size": 1237152,
+              "crc32": "038322b2",
+              "md5": "fb536662555c7dd4fb86362413fb29c5",
+              "sha1": "6bdfd2a75ece796d6d42a985f29b6c3f8b920a69"
+            },
+            {
+              "number": 52,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:07:00",
+              "sectors": 525,
+              "size": 1234800,
+              "crc32": "e10d25d8",
+              "md5": "f9cd95ffda0e2ad13b26f22fd023ac23",
+              "sha1": "b25bfdecf46af2b7b001f79c0a029240316b1063"
+            },
+            {
+              "number": 53,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:07:31",
+              "sectors": 556,
+              "size": 1307712,
+              "crc32": "035b6f08",
+              "md5": "a2308c92632ff53c60d21211754ca2d2",
+              "sha1": "8e3049ce4f9a558c97bb4a2e1d8ebe8f394a8228"
+            },
+            {
+              "number": 54,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:07:00",
+              "sectors": 525,
+              "size": 1234800,
+              "crc32": "6b5ca420",
+              "md5": "499144bcf8889ebf427bc096713e3aaa",
+              "sha1": "e3df5611c989c1cf864824c85454f7bca007b52d"
+            },
+            {
+              "number": 55,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:19:11",
+              "sectors": 1436,
+              "size": 3377472,
+              "crc32": "4c8ec3ff",
+              "md5": "ab296925c08b5208390ef42e95d5f798",
+              "sha1": "80d64e7a0d1ac9f7abd53d3a34e0561b7b592d8a"
+            },
+            {
+              "number": 56,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:07:00",
+              "sectors": 525,
+              "size": 1234800,
+              "crc32": "f46bb1c7",
+              "md5": "6e672d221b8593f2cd1fea6e14077433",
+              "sha1": "0a533fe576839d92fb857b4bf8df30c7b852846c"
+            },
+            {
+              "number": 57,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:17:07",
+              "sectors": 1282,
+              "size": 3015264,
+              "crc32": "d64a8480",
+              "md5": "c89760ed10a52e4939c5bfe5057830d9",
+              "sha1": "dfdffd2c6cd0341bc1d99904f7a3284956535ff2"
+            }
+          ],
+          "total": {
+            "length": "48:23:44",
+            "sectors": 217769,
+            "size": 512192688,
+            "crc32": "16c1a957"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-6010GP-01312-P2K   V",
+              "mastering_sid": "IFPI L237",
+              "toolstamp": "12, 13, 14",
+              "mould_sid": "IFPI4011"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Tomb Raiders (Japan)",
+              "name": "Tomb Raiders"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Taikenban",
+      "content": "demo",
+      "distribution": "not_for_sale",
+      "id": "ST-6010G",
+      "id_use": "own",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "en",
+          "title": "Tomb Raiders"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "ST-6010G"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1996-11-13",
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1996-10-24"
+        }
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "05:18:38",
+              "sectors": 23888,
+              "size": 56184576,
+              "crc32": "a005b136",
+              "md5": "9fd5e843233962977a3b49786270919d",
+              "sha1": "afaa9f27a50ad7f5f7c5f3af887b748d9dc8247b"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:16:44",
+              "sectors": 14744,
+              "size": 34677888,
+              "crc32": "26e89c7e",
+              "md5": "5d2fbf9c93c0f73dbb0c6a2095c2c897",
+              "sha1": "a116f282e283d75e02015bc68309a643ff4173f8"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:17:25",
+              "sectors": 1300,
+              "size": 3057600,
+              "crc32": "165d0617",
+              "md5": "bf8b5f980811d501d2db2ddfc675f74b",
+              "sha1": "67b431a15a2134120eeb18d39dec9a5ac7b67719"
+            }
+          ],
+          "total": {
+            "length": "08:52:32",
+            "sectors": 39932,
+            "size": 93920064,
+            "crc32": "c50bcdff"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "610-6457P-01252-P3K   V",
+              "mastering_sid": "IFPI L237",
+              "toolstamp": "11",
+              "mould_sid": "IFPI 4011"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Tomb Raiders (Japan) (Demo)",
+              "name": "Tomb Raiders"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "unassigned_barcodes": [
+    "4 988110 020056",
+    "4 988110 020216"
+  ]
+}

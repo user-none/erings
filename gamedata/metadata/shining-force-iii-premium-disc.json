@@ -1,0 +1,113 @@
+{
+  "title": "Shining Force III Premium Disc",
+  "category": "Multimedia",
+  "developer": "Camelot Software Planning",
+  "genres": [
+    "Role-Playing",
+    "Strategy"
+  ],
+  "releases": [
+    {
+      "label": "Hibaihin",
+      "content": "final",
+      "distribution": "not_for_sale",
+      "revision": "1.000",
+      "id": "6106979",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "シャイニング・フォースⅢ プレミアム・ディスク"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "610-6979"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1998"
+        }
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "volume_label": "SHINING_FORCE_3_P",
+          "pvd": {
+            "creation": "1998-10-21 20:51:01.00 +05:00",
+            "modification": "1998-10-21 20:51:01.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "52:31:14",
+              "sectors": 236339,
+              "size": 555869328,
+              "crc32": "4064bc3e",
+              "md5": "0cde397b0f369631e4051e1f76ccfc25",
+              "sha1": "1b5de342984618965d25494f329cb317452b7a6e"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:10:23",
+              "sectors": 773,
+              "size": 1818096,
+              "crc32": "8c119b40",
+              "md5": "d4048c1e705f5c576dbd3dcdda9b9c19",
+              "sha1": "021edf3c2293243d6b6f52028fed44f569946249"
+            }
+          ],
+          "total": {
+            "length": "52:41:37",
+            "sectors": 237112,
+            "size": 557687424,
+            "crc32": "d32e4bd1"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "610-6979P-02480-P1K   V",
+              "mastering_sid": "IFPI L237",
+              "toolstamp": "12",
+              "mould_sid": "IFPI4011"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Shining Force III Premium Disc (Japan)",
+              "name": "Shining Force III Premium Disc"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "en",
+          "text": "Shining Force III Premium Disc is a not-for-sale bonus disc for players who completed the Shining Force III trilogy of scenarios. It collects extras from the simulation RPG series.\n\n- Character model viewer for the game's heroes and monsters\n- Illustrations and concept art\n- Movies and a sound test\n- Special bonus battles that use save data from the three scenario discs"
+        }
+      ]
+    }
+  ]
+}

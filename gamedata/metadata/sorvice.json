@@ -1,0 +1,154 @@
+{
+  "title": "Sorvice",
+  "category": "Games",
+  "developer": "Altron",
+  "genres": [
+    "Action",
+    "Role-Playing"
+  ],
+  "max_players": 2,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "All"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.72
+        }
+      ]
+    },
+    {
+      "source": "SSM JP",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.007",
+      "id": "T-16609G",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ソルヴァイス"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-16609G"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Altron"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1998-09-23"
+        }
+      ],
+      "barcodes": [
+        "4 994964 115084"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1998-08-20 15:16:40.00 +09:00",
+            "modification": "1998-08-20 15:16:40.00 +09:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "18:52:27",
+              "sectors": 84927,
+              "size": 199748304,
+              "crc32": "4e442cea",
+              "md5": "b5760d6e056b83c4286c0c3885405fa7",
+              "sha1": "c3a1d69e59c384a3b89cd805c2507770d3f8fc87"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "18:54:59",
+              "sectors": 85109,
+              "size": 200176368,
+              "crc32": "52a768a4",
+              "md5": "f9af09d4adf915d7813a8c9009574b91",
+              "sha1": "fb81027815ab7cdb4f8e0d1932fc83d23ecd4c90"
+            }
+          ],
+          "total": {
+            "length": "37:47:11",
+            "sectors": 170036,
+            "size": 399924672,
+            "crc32": "49c8af19"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-16609GP-02299   A",
+              "mould_sid": "IFPI 3Q05"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Sorvice (Japan)",
+              "name": "Sorvice"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "広大なダンジョンでの冒険，そして闘いが始まる\n\n主人公の冒険の舞台は毎回地形が変わるダンジョンの中。遭遇する敵や手に入るアイテムも予期できない、不思議な場所。全100階層からなるこの迷宮を無事抜け出し、いかに貴重なアイテム（カード）を集めるかが、プレイヤーの腕の見せ所となる。\n\n冒険するたび、新しい発見がある。何度でも楽しめるゲームが登場する。"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Adventure in a vast dungeon, and the battles begin\n\nThe hero's adventure takes place inside a dungeon whose layout changes every time. It is a mysterious place where neither the enemies you meet nor the items you find can be predicted. The player's skill shows in getting safely through this 100-floor labyrinth and in how many valuable items (cards) can be collected.\n\nEvery adventure brings new discoveries. Here is a game you can enjoy again and again."
+        }
+      ]
+    }
+  ]
+}

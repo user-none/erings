@@ -1,0 +1,702 @@
+{
+  "title": "Ghen War",
+  "category": "Games",
+  "developer": "Jumpin' Jack Software",
+  "genres": [
+    "Shooter"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "K-A"
+    },
+    {
+      "system": "Sega",
+      "rating": "All"
+    },
+    {
+      "system": "ELSPA",
+      "rating": "11+"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 4.5
+        },
+        {
+          "category": "Control",
+          "score": 4.5
+        },
+        {
+          "category": "FunFactor",
+          "score": 4.5
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 3.5
+        },
+        {
+          "score": 4
+        },
+        {
+          "score": 5
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.25
+        }
+      ]
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 4
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 4.7692
+        }
+      ]
+    },
+    {
+      "source": "SSM JP",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        }
+      ]
+    },
+    {
+      "source": "SSM UK",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 78
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 71
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.034",
+      "id": "MK-81001",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "81001"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1995-11-22"
+        }
+      ],
+      "barcodes": [
+        "0 10086 81001 1"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "volume_label": "GHEN_WAR",
+          "pvd": {
+            "creation": "1995-10-26 07:51:46.00 +05:00",
+            "modification": "1995-10-26 07:51:46.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "21:15:08",
+              "sectors": 95633,
+              "size": 224928816,
+              "crc32": "962a1eb2",
+              "md5": "94026a31dac866a03d21e08ce93c366a",
+              "sha1": "67cf7a1699af27d62d4a3c10fef2fbda743482ec"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "02:54:37",
+              "sectors": 13087,
+              "size": 30780624,
+              "crc32": "e41c097a",
+              "md5": "9a947d74f533986352fa2c1b3caf418f",
+              "sha1": "ecc2191d45a7bccce6cb7ecf912e2b56f31a6d49"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:14:50",
+              "sectors": 10100,
+              "size": 23755200,
+              "crc32": "1aae571c",
+              "md5": "c9aa4f28358df498b3fd3a3602042aac",
+              "sha1": "ee3214fa87cfb4cae9144d1f2a898ec57d86361b"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:18:61",
+              "sectors": 5911,
+              "size": 13902672,
+              "crc32": "8181f48a",
+              "md5": "1b715831095e4a2a238b43a3d46d28ba",
+              "sha1": "21b1777aecbad432ceb70f661a0884d694558e55"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:51:57",
+              "sectors": 8382,
+              "size": 19714464,
+              "crc32": "dbb3e958",
+              "md5": "6a4b211cdea09b289eb5f02aa6a1ff5f",
+              "sha1": "ee40a8f5ce621e5320769a13970a7601b8ca0355"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:07:15",
+              "sectors": 9540,
+              "size": 22438080,
+              "crc32": "f46b6f5b",
+              "md5": "a33006c9854e33539b8f2665cb22f668",
+              "sha1": "c5073bbed7cd91444bf83970e285fa799d178183"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:34:31",
+              "sectors": 11581,
+              "size": 27238512,
+              "crc32": "c4c1c082",
+              "md5": "eb479331176d346f63a91d0c6226351a",
+              "sha1": "b5440f8eac2fd6f4ba79136dc5bc44be6e547a1d"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:41:52",
+              "sectors": 7627,
+              "size": 17938704,
+              "crc32": "07377570",
+              "md5": "3974579485865fca4938d0cca3ab03ea",
+              "sha1": "569ed7bff22e14c5d8b614b6956cf689c01228fb"
+            },
+            {
+              "number": 9,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:04:61",
+              "sectors": 9361,
+              "size": 22017072,
+              "crc32": "a14a06c5",
+              "md5": "a6aad34f630d604c9865ac330c18c353",
+              "sha1": "2f5c191eca32435c317a30574df26feac92bdcc7"
+            },
+            {
+              "number": 10,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:35:32",
+              "sectors": 11657,
+              "size": 27417264,
+              "crc32": "79f8ad55",
+              "md5": "e0bc944c114fc5b5e5dab1d26e50f491",
+              "sha1": "a7a69de4b0332357ae81077995b4f81bd70854de"
+            }
+          ],
+          "total": {
+            "length": "40:38:29",
+            "sectors": 182879,
+            "size": 430131408,
+            "crc32": "06c2a0b4"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_sid": "IFPI L433",
+              "toolstamp": "1008681001   11/95 1SA1"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Ghen War (USA)",
+              "name": "Ghen War"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Do You Know Who Your Friends Are?\n\nThe Ghen, evil alien visitors, turn out to be a lot less friendly than their first impression. As a scientific-researcher and expert operator of a revolutionary combat hypersuit you are able to fight the Ghen. Use the awesome firepower, armor counter defenses and blinding speed to counter the evil empire that you and your crew are up against. Get ready to lean, fly and fight.\n\n- Resist the Ghen planet by planet in 20 levels of first-person interstellar game play.\n- Face combat in a true 360-degree battleground, surrounded by CD quality sound which dynamically adjusts to game play.\n\nHelp rescue mankind from the Ghen before it's too late!"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.047",
+      "id": "T-7004G",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ゲン・ウォー"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-7004G"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Virgin Interactive Entertainment"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1996-04-26"
+        }
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1996-03-12 18:46:49.00 +05:00",
+            "modification": "1996-03-12 18:46:49.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "21:17:00",
+              "sectors": 95775,
+              "size": 225262800,
+              "crc32": "2af8fce3",
+              "md5": "195cf2c584b3b00c25b7b8b3f8a1af33",
+              "sha1": "324b64039fc016cc6630074abd4ee5b0b849904c"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:52:37",
+              "sectors": 12937,
+              "size": 30427824,
+              "crc32": "404eba13",
+              "md5": "ec515bd4e3089a061d4164ac8501c93c",
+              "sha1": "76b7df7e69966855aeec45bbc0f858d6d62c7740"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:12:49",
+              "sectors": 9949,
+              "size": 23400048,
+              "crc32": "12fcf024",
+              "md5": "397536c0f18319eeb13fadbb06afaf9b",
+              "sha1": "1a8b689cb7ee7c167e79c038e8d791f7f6025c8e"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:16:60",
+              "sectors": 5760,
+              "size": 13547520,
+              "crc32": "1f7c32c7",
+              "md5": "e3781fd19bcbc8c909f5987558774d23",
+              "sha1": "bcb2a4443b3a82f56b8196149ce67f2e0e967d7e"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:49:56",
+              "sectors": 8231,
+              "size": 19359312,
+              "crc32": "219b62a5",
+              "md5": "d4aa7ca686b83332e94e0cbe22c8ff20",
+              "sha1": "921bdfbd4ac0ab287fb11548af59930fa4def565"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:05:14",
+              "sectors": 9389,
+              "size": 22082928,
+              "crc32": "17a2802b",
+              "md5": "bf2c76c80a43a51011187b80996b9dbd",
+              "sha1": "2aa1f8728c48ac3d95e6e9b7661ee44e83957855"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:32:30",
+              "sectors": 11430,
+              "size": 26883360,
+              "crc32": "6e0f83e0",
+              "md5": "e4f0b8085d6e8a614cb42b96207be7a4",
+              "sha1": "ca4ddb4437648f2717fa401e905533cd96146b63"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:39:51",
+              "sectors": 7476,
+              "size": 17583552,
+              "crc32": "743c4cd0",
+              "md5": "9d276605f96e33c19754c0cc324e687b",
+              "sha1": "aa4de08a436c5b5bdd6be296e260b3049979c57b"
+            },
+            {
+              "number": 9,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:02:60",
+              "sectors": 9210,
+              "size": 21661920,
+              "crc32": "6cbffbc9",
+              "md5": "0ccd7908eb0a162f1df37a251494b855",
+              "sha1": "d55b6e16ede28c35786f699e4529f4f872b36d58"
+            },
+            {
+              "number": 10,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:35:31",
+              "sectors": 11656,
+              "size": 27414912,
+              "crc32": "7079db06",
+              "md5": "69dd31415f4c001a3f22ca572289627f",
+              "sha1": "bd1c9aedcc70254ad8f803327a618fac87d24221"
+            }
+          ],
+          "total": {
+            "length": "40:24:13",
+            "sectors": 181813,
+            "size": 427624176,
+            "crc32": "ad10bae3"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-7004GP-00796   1M2   C   64",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3908"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Ghen War (Japan)",
+              "name": "Ghen War"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "友好的異星人の罠、気づいたのは探査船「ダ・ヴィンチ」乗組員のみ。土星から火星、そして地球へ…侵略阻止への帰還が始まる。"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "A trap set by friendly aliens, and only the crew of the exploration ship \"Da Vinci\" has noticed. From Saturn to Mars, and then to Earth... the journey home to stop the invasion begins."
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "T-7010H-50",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "T-7010H-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Virgin Interactive Entertainment"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1996-06-28"
+        }
+      ],
+      "barcodes": [
+        "5 028587 080371"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "21:17:31",
+              "sectors": 95806,
+              "size": 225335712,
+              "crc32": "5ac540ca",
+              "md5": "a7c95ca3a94ead407809ebdc08149570",
+              "sha1": "374bd5baa3f3e44b90e326e8822b236b2d116bb8"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:54:37",
+              "sectors": 13087,
+              "size": 30780624,
+              "crc32": "96375e67",
+              "md5": "7cd37f431e92a174f5585090cd5b428f",
+              "sha1": "cbfd7364595996dffa85c7ce2075a93e3fdb8b33"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:14:49",
+              "sectors": 10099,
+              "size": 23752848,
+              "crc32": "894f711e",
+              "md5": "444626e9dbf7b4d933a922d11c76fe76",
+              "sha1": "f59d89a25ed3e93294cb4e24fc26b3027fc585b8"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:18:60",
+              "sectors": 5910,
+              "size": 13900320,
+              "crc32": "f8ab5f38",
+              "md5": "aa720f27d35e38a6a0cdcfee97a8b5b3",
+              "sha1": "52c8669621b83033525d12a76cb9c2700dac5230"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:51:56",
+              "sectors": 8381,
+              "size": 19712112,
+              "crc32": "1db08c27",
+              "md5": "212322e0b200dfff2500b8ab471092e7",
+              "sha1": "bb6294799385b5588b92149bf29cfaf1368350cf"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:07:14",
+              "sectors": 9539,
+              "size": 22435728,
+              "crc32": "3f10666e",
+              "md5": "8dcefccd60d5e2193d39552a0ba190b2",
+              "sha1": "3efb36b4f4af515127b3f6d3b5a490a811de0858"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:34:30",
+              "sectors": 11580,
+              "size": 27236160,
+              "crc32": "84839ba0",
+              "md5": "f76ec7ff9676d11fb8c8bb76614b8a66",
+              "sha1": "c4243749826ca6d10a02080c895fe5f480fcb54f"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:41:51",
+              "sectors": 7626,
+              "size": 17936352,
+              "crc32": "845df3e2",
+              "md5": "78d27018e5f9829abc004390005fc9d1",
+              "sha1": "565d4e04dec7af9c4d65bbd28c53951707e43d78"
+            },
+            {
+              "number": 9,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:04:60",
+              "sectors": 9360,
+              "size": 22014720,
+              "crc32": "a0328554",
+              "md5": "ed64d98be693b685413eeb0998b2c314",
+              "sha1": "1ec2bd1c7db9833969ac3a101b911a3c24b14356"
+            },
+            {
+              "number": 10,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:35:31",
+              "sectors": 11656,
+              "size": 27414912,
+              "crc32": "a9b551e3",
+              "md5": "d0045208c38003e640c239eaa9ed081b",
+              "sha1": "f2b080ba3a10f8b1d062a2412568924615942156"
+            }
+          ],
+          "total": {
+            "length": "40:40:44",
+            "sectors": 183044,
+            "size": 430519488,
+            "crc32": "80ef37a8"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-7010HP-00795   B"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Ghen War (Europe)",
+              "name": "Ghen War"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "Our solar system has been overrun by a strain of hostile aliens known as the Ghen. As a Lieutenant, you are a surface engineer who is the sole remaining expert operator of a supercharged hypersuit. Your task? To rescue mankind from these evil invaders!"
+        }
+      ]
+    }
+  ]
+}

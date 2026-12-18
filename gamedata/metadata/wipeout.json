@@ -1,0 +1,772 @@
+{
+  "title": "Wipeout",
+  "category": "Games",
+  "developer": "Tantalus Interactive",
+  "genres": [
+    "Racing"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "K-A"
+    },
+    {
+      "system": "ELSPA",
+      "rating": "3+"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 3.5
+        },
+        {
+          "category": "Sound",
+          "score": 3
+        },
+        {
+          "category": "Control",
+          "score": 3.5
+        },
+        {
+          "category": "FunFactor",
+          "score": 4
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 5.5
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 8
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.75
+        }
+      ]
+    },
+    {
+      "source": "SSM UK",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 92
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 84
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 91
+        }
+      ]
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 8
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.3023
+        }
+      ]
+    },
+    {
+      "source": "SSM JP",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.002",
+      "id": "T-18601H",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "81211"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1996-05-03"
+        }
+      ],
+      "barcodes": [
+        "0 10086 81211 4"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "volume_label": "WIPEOUT",
+          "pvd": {
+            "creation": "1996-04-12 09:12:27.00 +05:00",
+            "modification": "1996-04-12 09:12:27.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "05:17:16",
+              "sectors": 23791,
+              "size": 55956432,
+              "crc32": "7f1f144d",
+              "md5": "f07cee2efd3731a5cfe6fc2403349055",
+              "sha1": "4dd1465c33dbf8fd6cce369fce9296f06e84365a"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "05:15:31",
+              "sectors": 23656,
+              "size": 55638912,
+              "crc32": "dac2c09c",
+              "md5": "75bf1bf7a13d0a9c21355036bea7d0a3",
+              "sha1": "65ebf8c463a7cc6d6dc159457c2035c890a59087"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "05:22:09",
+              "sectors": 24159,
+              "size": 56821968,
+              "crc32": "211b78d1",
+              "md5": "9f6a55d091b90768a482e2dacb06db4f",
+              "sha1": "6f63919e73c9f072b8e5dba5676c6f21357e7141"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "05:05:65",
+              "sectors": 22940,
+              "size": 53954880,
+              "crc32": "8a02d5ce",
+              "md5": "4aa6496cfebe29db08c800c56d68f244",
+              "sha1": "c4ea9b89055682d256505a459f435fe13b502a70"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "05:15:51",
+              "sectors": 23676,
+              "size": 55685952,
+              "crc32": "c4b7c0b0",
+              "md5": "3522307b64bfbf8b63610ee95bf8f17f",
+              "sha1": "9b2fcf002b66dc4c8cd5d925f541d63e77a3a6d6"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "05:16:72",
+              "sectors": 23772,
+              "size": 55911744,
+              "crc32": "3e6628e3",
+              "md5": "a737486634e348581c4561a36df138b7",
+              "sha1": "da3528a3140b6f7c0f9050bff27b33dcca31e943"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "05:18:72",
+              "sectors": 23922,
+              "size": 56264544,
+              "crc32": "599f1ef0",
+              "md5": "07cf1d849077d1687e758345551323bd",
+              "sha1": "fbb5077e6dbb56dc88d2751ac38e6c516a783ec1"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "05:26:35",
+              "sectors": 24485,
+              "size": 57588720,
+              "crc32": "c1ce2207",
+              "md5": "02e9c786255a1fd557a63950f011a9eb",
+              "sha1": "14cd3a70ad99167412bf45f45d4da514647780f3"
+            },
+            {
+              "number": 9,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "05:59:46",
+              "sectors": 26971,
+              "size": 63435792,
+              "crc32": "ff3ada6f",
+              "md5": "4d5f9849cfa5a053b364f1ce97bd9405",
+              "sha1": "4c45090db7c5eea680c9da609ebd211c1b55c150"
+            },
+            {
+              "number": 10,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:44:09",
+              "sectors": 21309,
+              "size": 50118768,
+              "crc32": "a628d71a",
+              "md5": "40a443b4a3f756c79b7ce6ebfc38f1ff",
+              "sha1": "d950ca4b75c3a55836542386edeca95b099aa12d"
+            },
+            {
+              "number": 11,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "05:21:12",
+              "sectors": 24087,
+              "size": 56652624,
+              "crc32": "ab4cd63a",
+              "md5": "6fb0f0f180e1859dfe450b1d22ab38a5",
+              "sha1": "1f1c33c0ae74f76efed33b776e829beab3938c5a"
+            }
+          ],
+          "total": {
+            "length": "58:23:43",
+            "sectors": 262768,
+            "size": 618030336,
+            "crc32": "e20c1a3b"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "1008681211",
+              "mastering_sid": "IFPI L433",
+              "toolstamp": "4/96 2SX1, 10/96 2SA3, 4/96 3SA1",
+              "mould_sid": "NULL, IFPI 7453"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Wipeout (USA)",
+              "name": "Wipeout"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Now on Sega Saturn!\n\nExperience roller coaster speed and drops, multiple 3D texture-mapped tracks, and futuristic vehicles in this out-of-control hovercraft racing game.\n\nPick up weapons to blow your opponents off the course, or pick up shields to defend the lead."
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "3.700",
+      "id": "T-11301H",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "T-11301H-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Psygnosis"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1996-03-29"
+        }
+      ],
+      "barcodes": [
+        "5 016597 017913"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "05:11:09",
+              "sectors": 23334,
+              "size": 54881568,
+              "crc32": "75855e55",
+              "md5": "866b41246a47ae0430bfc3004c795761",
+              "sha1": "18b4268eac8766bfef48104f98f1c480ff87fd84"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "05:15:31",
+              "sectors": 23656,
+              "size": 55638912,
+              "crc32": "dac2c09c",
+              "md5": "75bf1bf7a13d0a9c21355036bea7d0a3",
+              "sha1": "65ebf8c463a7cc6d6dc159457c2035c890a59087"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "05:22:09",
+              "sectors": 24159,
+              "size": 56821968,
+              "crc32": "211b78d1",
+              "md5": "9f6a55d091b90768a482e2dacb06db4f",
+              "sha1": "6f63919e73c9f072b8e5dba5676c6f21357e7141"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "05:05:65",
+              "sectors": 22940,
+              "size": 53954880,
+              "crc32": "8a02d5ce",
+              "md5": "4aa6496cfebe29db08c800c56d68f244",
+              "sha1": "c4ea9b89055682d256505a459f435fe13b502a70"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "05:15:51",
+              "sectors": 23676,
+              "size": 55685952,
+              "crc32": "c4b7c0b0",
+              "md5": "3522307b64bfbf8b63610ee95bf8f17f",
+              "sha1": "9b2fcf002b66dc4c8cd5d925f541d63e77a3a6d6"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "05:16:72",
+              "sectors": 23772,
+              "size": 55911744,
+              "crc32": "3e6628e3",
+              "md5": "a737486634e348581c4561a36df138b7",
+              "sha1": "da3528a3140b6f7c0f9050bff27b33dcca31e943"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "05:18:72",
+              "sectors": 23922,
+              "size": 56264544,
+              "crc32": "599f1ef0",
+              "md5": "07cf1d849077d1687e758345551323bd",
+              "sha1": "fbb5077e6dbb56dc88d2751ac38e6c516a783ec1"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "05:24:35",
+              "sectors": 24335,
+              "size": 57235920,
+              "crc32": "ab74e5e4",
+              "md5": "c7b46fc90eea321ad163d6a3c3bf8ad6",
+              "sha1": "56bd302b36e8356c832fb4f5deb5a8cd44db4cf3"
+            },
+            {
+              "number": 9,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "05:07:44",
+              "sectors": 23069,
+              "size": 54258288,
+              "crc32": "1ad28555",
+              "md5": "8b914de6bda61c383990786d4cf316cd",
+              "sha1": "b99d18164690e105b60315b3b4db91fb72c82d00"
+            },
+            {
+              "number": 10,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "05:59:46",
+              "sectors": 26971,
+              "size": 63435792,
+              "crc32": "ff3ada6f",
+              "md5": "4d5f9849cfa5a053b364f1ce97bd9405",
+              "sha1": "4c45090db7c5eea680c9da609ebd211c1b55c150"
+            },
+            {
+              "number": 11,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:44:09",
+              "sectors": 21309,
+              "size": 50118768,
+              "crc32": "a628d71a",
+              "md5": "40a443b4a3f756c79b7ce6ebfc38f1ff",
+              "sha1": "d950ca4b75c3a55836542386edeca95b099aa12d"
+            },
+            {
+              "number": 12,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "05:21:12",
+              "sectors": 24087,
+              "size": 56652624,
+              "crc32": "27cfc0b0",
+              "md5": "05ac1d8bedb80e51737d9ac3d872ac4e",
+              "sha1": "0bdeae32c9c4761fc20cca7dced3beb8303d820d"
+            }
+          ],
+          "total": {
+            "length": "63:23:05",
+            "sectors": 285230,
+            "size": 670860960,
+            "crc32": "218ca6e3"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-11301H-50   A"
+            },
+            {
+              "number": 2,
+              "mastering_code": "T-11301H-50   B"
+            },
+            {
+              "number": 3,
+              "mastering_code": "T-11301H-50   D"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Wipeout (Europe)",
+              "name": "Wipeout"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "Wipeout drops you into the cockpit of an anti-gravity craft in the F3600 Anti-Gravity Racing League, a futuristic racing championship. Eight pilots hover at high speed around twisting tracks over three laps.\n\nPick one of four sponsoring teams - AG Systems of Japan, Auricom Research of the USA and Canada, Qirex of Russia, or the European FEISAR consortium - each with two pilots. Grab pickups along the way such as shields, turbo boosts, mines, shock waves, rockets and missiles, and use them to protect yourself or blast rivals off your line.\n\n- 8 craft per race across multiple tracks\n- Four teams and eight pilots\n- Arcade Racer steering wheel supported"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "3.900",
+      "id": "T-18603G",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ワイプアウト"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-18603G"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "SoftBank"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1996-07-12"
+        }
+      ],
+      "barcodes": [
+        "4 980124 010108"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "volume_label": "WIPEOUT",
+          "pvd": {
+            "creation": "1996-06-11 16:21:33.00 +05:00",
+            "modification": "1996-06-11 16:21:33.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "05:17:16",
+              "sectors": 23791,
+              "size": 55956432,
+              "crc32": "e17e75b1",
+              "md5": "df859e467efd889a099bf61f5c0cabe4",
+              "sha1": "5accf8bba6bfbdf1a52e0087f4a80370ef4ca2b0"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "05:15:31",
+              "sectors": 23656,
+              "size": 55638912,
+              "crc32": "98364445",
+              "md5": "4db39fb56924c577486ea44e1f51a60a",
+              "sha1": "76ee3a089d2a04ecd0025ad743bb40469b6c4764"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "05:22:09",
+              "sectors": 24159,
+              "size": 56821968,
+              "crc32": "dcd02466",
+              "md5": "0d35427b057a20fbcc58dacc09652952",
+              "sha1": "6c0513a236b36f2a6e551a684d38eb102a34fecc"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "05:05:65",
+              "sectors": 22940,
+              "size": 53954880,
+              "crc32": "ded4e4cd",
+              "md5": "78b7d569cd8b059a0f545e39f15d8152",
+              "sha1": "62a5cdf0ca91361b50a591269b04428141e19129"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "05:15:51",
+              "sectors": 23676,
+              "size": 55685952,
+              "crc32": "80e4c746",
+              "md5": "9f27fa0ea2a2731bfab8d4aee17e2c75",
+              "sha1": "c0aaaae791118d898dadb17b145bf8dceb4163f9"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "05:16:72",
+              "sectors": 23772,
+              "size": 55911744,
+              "crc32": "bb73f81d",
+              "md5": "fd5832c6c1beacc639686d104206af9d",
+              "sha1": "baee8edbe48b817a67e29a142aeba13c35fde03e"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "05:18:72",
+              "sectors": 23922,
+              "size": 56264544,
+              "crc32": "aae8ffbc",
+              "md5": "2d53c0d09c986bc5a1fe8b58e8c3f84a",
+              "sha1": "0336b1013b040fe75e8488f33cdd898542d3db15"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "05:26:35",
+              "sectors": 24485,
+              "size": 57588720,
+              "crc32": "306ff19d",
+              "md5": "24b2e60919eb4f5e52f5c6252e8c660d",
+              "sha1": "add91d62dfe59caf8a48bc1b00971105907753a0"
+            },
+            {
+              "number": 9,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "05:59:46",
+              "sectors": 26971,
+              "size": 63435792,
+              "crc32": "1cb7562d",
+              "md5": "008c5413f7287f85f14899b72e432e6a",
+              "sha1": "a46fbca5ac194e13a36404b39c9fd3270cabd4e7"
+            },
+            {
+              "number": 10,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:44:09",
+              "sectors": 21309,
+              "size": 50118768,
+              "crc32": "2890e6ee",
+              "md5": "5b8d21cf5d8c3f20d84dcdaa86ce2055",
+              "sha1": "bb936c7fd72203e0e91d67a581965237356f7e48"
+            },
+            {
+              "number": 11,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "05:21:12",
+              "sectors": 24087,
+              "size": 56652624,
+              "crc32": "6115ce49",
+              "md5": "fdc0c756d926c25ccfc0c119cc244b19",
+              "sha1": "b8330b5288b522c13e09041dbdbc5a53d981ce1f"
+            }
+          ],
+          "total": {
+            "length": "58:23:43",
+            "sectors": 262768,
+            "size": 618030336,
+            "crc32": "b74ef99b"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-18603GP-00880   2M2   C   66",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3925"
+            },
+            {
+              "number": 2,
+              "mastering_code": "T-18603GP-00880   2MB1   C   66",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3925"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Wipeout (Japan) (2M)",
+              "name": "Wipeout"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "ニュータイプAGレースゲームWIPEOUT登場\n\n●反重力（AG）システムによる空中レーシングゲーム\n●AGレースならではの斬新なサーキット\n●BGMはイギリスの一流ミュージシャンが担当。"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "The new-type AG racing game WIPEOUT arrives\n\n- An airborne racing game built on an anti-gravity (AG) system\n- Innovative circuits only possible in AG racing\n- Background music by top British musicians."
+        }
+      ]
+    }
+  ]
+}

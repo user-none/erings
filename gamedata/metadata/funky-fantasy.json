@@ -1,0 +1,170 @@
+{
+  "title": "Funky Fantasy",
+  "category": "Games",
+  "developer": "TOSE",
+  "genres": [
+    "Role-Playing",
+    "Strategy"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "All"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6.0625
+        }
+      ]
+    },
+    {
+      "source": "SSM JP",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 5
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.004",
+      "id": "T-20002G",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ファンキー・ファンタジー"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-20002G"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Yoshimoto Kogyo"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1996-12-13"
+        }
+      ],
+      "barcodes": [
+        "4 943656 300048"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "19:56:58",
+              "sectors": 89758,
+              "size": 211110816,
+              "crc32": "9e253e6b",
+              "md5": "67fd867017f048ca7ca5c119afd07df4",
+              "sha1": "77b48138add40228e6ef8808a2e756b68214c012"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:10:00",
+              "sectors": 750,
+              "size": 1764000,
+              "crc32": "82437320",
+              "md5": "e03343a8c9f1853d8af2f154b67e2dac",
+              "sha1": "8fd42dae3a71212cb64eb8eb2c7c4c8b037ebfbe"
+            }
+          ],
+          "total": {
+            "length": "20:06:58",
+            "sectors": 90508,
+            "size": 212874816,
+            "crc32": "8795c7ea"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-20002GP-01113   A",
+              "mould_sid": "IFPI 3Q0C"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Funky Fantasy (Japan)",
+              "name": "Funky Fantasy"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "お笑い・パロディー色全開の新感覚シミュレーションロープレ！！\n\n戦略性の高いカードバトル！\n敵味方あわせて最大6体の同時バトル！\n組み合わせ無限の生産＆パイロットシステム！"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "A new-sensation simulation RPG bursting with comedy and parody!!\n\nHighly strategic card battles!\nSimultaneous battles with up to 6 units, allies and enemies combined!\nAn endlessly combinable production & pilot system!"
+        }
+      ]
+    }
+  ]
+}

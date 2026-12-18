@@ -1,0 +1,469 @@
+{
+  "title": "Pebble Beach Golf Links",
+  "category": "Games",
+  "developer": "T&E Soft",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 4,
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "K-A"
+    },
+    {
+      "system": "ELSPA",
+      "rating": "3+"
+    },
+    {
+      "system": "Sega",
+      "rating": "All"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Control",
+          "score": 4
+        },
+        {
+          "category": "FunFactor",
+          "score": 3.5
+        }
+      ]
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.75
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 76
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 82
+        }
+      ]
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.3866
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": ".001",
+      "id": "MK-81101",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "MK81101-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1995-08-25"
+        }
+      ],
+      "barcodes": [
+        "4 974365 811013"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1995-04-27 00:00:00.00 +09:00",
+            "modification": "1995-04-27 15:00:14.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "39:55:24",
+              "sectors": 179649,
+              "size": 422534448,
+              "crc32": "b446142d",
+              "md5": "dbc4060484ab3c5bc5f7556bd2061f1b",
+              "sha1": "1937a17b2e157607e31e21376fcaaa35dc44adf4"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:08:00",
+              "sectors": 600,
+              "size": 1411200,
+              "crc32": "e5d27a78",
+              "md5": "294c389cb03f95593333fff762f99fa9",
+              "sha1": "31a3e6c6746bfc5a457e53234b8998b6aad4d7b1"
+            }
+          ],
+          "total": {
+            "length": "40:03:24",
+            "sectors": 180249,
+            "size": 423945648,
+            "crc32": "20728f23"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "MK-81101P-339   6/95 3SB1"
+            },
+            {
+              "number": 2,
+              "mastering_code": "MK-81101P-339   9/95 3SB3",
+              "mould_sid": "IFPI 7451"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Pebble Beach Golf Links (Europe) (3S)",
+              "name": "Pebble Beach Golf Links"
+            }
+          ]
+        },
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1995-04-27 00:00:00.00 +09:00",
+            "modification": "1995-04-27 15:00:14.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "39:55:24",
+              "sectors": 179649,
+              "size": 422534448,
+              "crc32": "b446142d",
+              "md5": "dbc4060484ab3c5bc5f7556bd2061f1b",
+              "sha1": "1937a17b2e157607e31e21376fcaaa35dc44adf4"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:08:00",
+              "sectors": 600,
+              "size": 1411200,
+              "crc32": "d3b25768",
+              "md5": "16140b4528bc38d9d27a674cde803a0b",
+              "sha1": "430795ba95676358911d22071b827dcea45144d4"
+            }
+          ],
+          "total": {
+            "length": "40:03:24",
+            "sectors": 180249,
+            "size": 423945648,
+            "crc32": "1612a233"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "MK-81101P-339   8/95 4SA4"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Pebble Beach Golf Links (Europe) (4S)",
+              "name": "Pebble Beach Golf Links"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": ".001",
+      "id": "MK-81101",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "81101"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1995-05-11"
+        }
+      ],
+      "barcodes": [
+        "0 10086 81101 8"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "volume_label": "PEBBLE_BEACH_GOLF_LINKS",
+          "pvd": {
+            "creation": "1995-04-07 00:00:00.00 +09:00",
+            "modification": "1995-04-07 18:13:22.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "39:54:65",
+              "sectors": 179615,
+              "size": 422454480,
+              "crc32": "91e1defa",
+              "md5": "99703d591fcea714da07cd6ac45d598f",
+              "sha1": "d6581f0e5037c348baaa25be6b22de5af1114ba8"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:08:01",
+              "sectors": 601,
+              "size": 1413552,
+              "crc32": "a2cd5912",
+              "md5": "a01c7ecabbfa39b1f564d355a9da10c9",
+              "sha1": "723375b457f066827311fc1a2ec1a9c467629507"
+            }
+          ],
+          "total": {
+            "length": "40:02:66",
+            "sectors": 180216,
+            "size": 423868032,
+            "crc32": "c44d4d23"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "SATURN81101 P3H   MFD BY JVC",
+              "toolstamp": "13"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Pebble Beach Golf Links (USA)",
+              "name": "Pebble Beach Golf Links"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "The Sega Saturn Approach... Golf the way it was meant to be played!\n\n- 3 different golf views including Ball Cam - which follows the shot from the ball perspective.\n- Detailed audio & strategy narrated by Craig Stadler.\n- 7 Play Modes: Tournament, Skins, Match Play, and More!\n- Track Individual & Course Records, Hole-by-Hole Scoring Averages, Handicaps, and Miracle shots.\n- Create your own players and challenge Craig Stadler on the links!\n- Custom Select your own set of clubs."
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "GS-9006",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ペブルビーチゴルフリンクス ～スタドラーに挑戦～"
+        },
+        {
+          "region": "jp",
+          "language": "ja-Latn",
+          "title": "Pebble Beach Golf Links: Stadler ni Chousen"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "GS-9006"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1995-02-24"
+        }
+      ],
+      "barcodes": [
+        "4 974365 090067"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "volume_label": "PEBBLE_BEACH_GOLF_LINKS",
+          "pvd": {
+            "creation": "1994-12-27 00:00:00.00 +09:00",
+            "modification": "1994-12-27 23:33:55.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "40:21:59",
+              "sectors": 181634,
+              "size": 427203168,
+              "crc32": "0b5e9f4f",
+              "md5": "965f2cfa1402ff81fd6b36e831b5f604",
+              "sha1": "65f0d2bde5a8a64ee9e66d5e76ba082bf6a1c8d3"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:08:01",
+              "sectors": 601,
+              "size": 1413552,
+              "crc32": "0fc326ab",
+              "md5": "e92f323da53b17723568c0914a6d5173",
+              "sha1": "c8a94eb2eb51a3fd029ec9150ab81ace7272bf1e"
+            }
+          ],
+          "total": {
+            "length": "40:29:60",
+            "sectors": 182235,
+            "size": 428616720,
+            "crc32": "e46dc78f"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "GS-9006-00276-P1K   V",
+              "mastering_sid": "IFPI L237",
+              "toolstamp": "11, 13"
+            },
+            {
+              "number": 2,
+              "mastering_code": "GS-9006P-00276-P1K   V",
+              "mastering_sid": "IFPI L237",
+              "toolstamp": "15"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Pebble Beach Golf Links - Stadler ni Chousen (Japan)",
+              "name": "Pebble Beach Golf Links: Stadler ni Chousen"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "全米オープン開催コース「ペブルビーチ ゴルフリンクス」で、スタドラーに挑戦！\n\n全米オープンの開催地として有名なペブルビーチ ゴルフリンクス。海に囲まれた美しい自然を持つリゾートコースでありながら、吹きつける強風、変化に富んだホールレイアウトなど、その戦略性の豊かさは、公式戦開催コースにふさわしい。『ペブルビーチ ゴルフリンクス～スタドラーに挑戦～』は詳細設計図と綿密な現地調査によってこの名門コースを徹底シミュレートした、バーチャルゴルフゲームです。あたかもペブルビーチでラウンドしているかのような臨場感と、PGAツアープロ「クレイグ・スタドラー」との白熱した対戦をお楽しみください。"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Take on Stadler at Pebble Beach Golf Links, host course of the U.S. Open!\n\nPebble Beach Golf Links is famous as a host of the U.S. Open. Although it is a resort course with beautiful scenery surrounded by the sea, its strong winds and varied hole layouts give it a strategic depth worthy of a course that hosts official tournaments. \"Pebble Beach Golf Links: The Craig Stadler Challenge\" is a virtual golf game that thoroughly simulates this famous course based on detailed design plans and careful on-site research. Enjoy the realism of feeling as if you are playing a round at Pebble Beach, and heated matches against PGA Tour pro Craig Stadler."
+        }
+      ]
+    }
+  ]
+}

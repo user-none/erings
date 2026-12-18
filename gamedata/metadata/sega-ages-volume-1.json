@@ -1,0 +1,578 @@
+{
+  "title": "Sega Ages Volume 1",
+  "category": "Games",
+  "developer": "Rutubo Games",
+  "genres": [
+    "Compilation"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "K-A"
+    },
+    {
+      "system": "ELSPA",
+      "rating": "3+"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 3
+        },
+        {
+          "category": "Sound",
+          "score": 3
+        },
+        {
+          "category": "Control",
+          "score": 4
+        },
+        {
+          "category": "FunFactor",
+          "score": 3
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.5
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 6.5
+        },
+        {
+          "score": 6
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.75
+        }
+      ]
+    },
+    {
+      "source": "SSM UK",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 91
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 73
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 84
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.001",
+      "id": "T-12707H",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-12707H"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Spaz"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1997-11-07"
+        }
+      ],
+      "barcodes": [
+        "7 35366 12707 7"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1997-06-06 08:02:00.00 +05:00",
+            "modification": "1997-06-06 08:02:00.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "04:56:72",
+              "sectors": 22272,
+              "size": 52383744,
+              "crc32": "ce2f83f9",
+              "md5": "47a0f1dc810e152ed7de06cda3a7bde4",
+              "sha1": "6e98e3f816461b9f1f222ee752891af5d4129dd2"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "06:54:58",
+              "sectors": 31108,
+              "size": 73166016,
+              "crc32": "df130b55",
+              "md5": "e97d0ceb62603c4045fd4abfdb4fa0ad",
+              "sha1": "5be9dba55090a2d76e88ea489692b9869f277886"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "07:29:60",
+              "sectors": 33735,
+              "size": 79344720,
+              "crc32": "fb248e5a",
+              "md5": "dd0266f376034b820e362631acd20c4c",
+              "sha1": "d66f88f00d3cb7734edf2d8b67968a89dc91f9a8"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "07:00:01",
+              "sectors": 31501,
+              "size": 74090352,
+              "crc32": "67a7750c",
+              "md5": "11a6d33bd13d81f6c69cb75574cb1db6",
+              "sha1": "ad402d096b884d59c3985699b05a052dad61d571"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:30:18",
+              "sectors": 6768,
+              "size": 15918336,
+              "crc32": "8e8b7754",
+              "md5": "c04b103446c6a8316f6b96a17ce2263b",
+              "sha1": "b3b2744693e10d4710e388227481a9f31bd7b8b0"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:05:67",
+              "sectors": 9442,
+              "size": 22207584,
+              "crc32": "c9690efa",
+              "md5": "1fab237e8daa7ec6f36ffac439d0a148",
+              "sha1": "167405432e94cc568e00ca52900dee5f9b0980fd"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "06:25:03",
+              "sectors": 28878,
+              "size": 67921056,
+              "crc32": "61ed04a6",
+              "md5": "3cef61749d88bc6b3d18f3a933d9cf0f",
+              "sha1": "6211fc596e165806f5008517aaab287b33eff1d0"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:08:05",
+              "sectors": 18605,
+              "size": 43758960,
+              "crc32": "63aa5a76",
+              "md5": "d6403293be969b0714b3b9b740ff0908",
+              "sha1": "fc240d5153155529f2959b05a9fab9745fc95a23"
+            },
+            {
+              "number": 9,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:08:05",
+              "sectors": 18605,
+              "size": 43758960,
+              "crc32": "89d8456d",
+              "md5": "8e2610e78fbc7ebca8064a3c607d3960",
+              "sha1": "380c60f9e0209ca76c96eaa903eae8259b51dda9"
+            },
+            {
+              "number": 10,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "05:22:36",
+              "sectors": 24186,
+              "size": 56885472,
+              "crc32": "a83ec87c",
+              "md5": "1f30a8db8b924b9c73ed1d5e2d3ac3ee",
+              "sha1": "521670c025d134935204180d1cd110ce75b5eefb"
+            },
+            {
+              "number": 11,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:39:55",
+              "sectors": 11980,
+              "size": 28176960,
+              "crc32": "e51b49d1",
+              "md5": "c6cce4e88671be1b114598e08ca95f4f",
+              "sha1": "b67848b6c3b816498a2464c42c7b0ea790d94257"
+            },
+            {
+              "number": 12,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:09:69",
+              "sectors": 18744,
+              "size": 44085888,
+              "crc32": "5a4d02c3",
+              "md5": "0e909072d3a0842774c296cf2c5d8387",
+              "sha1": "e2dd480167353d78f3a8cd2041719232daab99a8"
+            },
+            {
+              "number": 13,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:21:53",
+              "sectors": 6128,
+              "size": 14413056,
+              "crc32": "82359740",
+              "md5": "86dbe83d538110534efcebedb2357759",
+              "sha1": "3a6a84931dfcdb7cf71157a81c29f5bcd6bb3f5b"
+            },
+            {
+              "number": 14,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:04:64",
+              "sectors": 4864,
+              "size": 11440128,
+              "crc32": "877da34d",
+              "md5": "7fbe1416a904eb7b4b135dc5abc92b2e",
+              "sha1": "887a64fe8ac0e22dd63afe5930b328c35286934d"
+            },
+            {
+              "number": 15,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:37:62",
+              "sectors": 2837,
+              "size": 6672624,
+              "crc32": "b6a2b65b",
+              "md5": "59a7732d50f9371e0a311dfce9d15dbd",
+              "sha1": "4ce4b6c80ca7ea4d290cd5681cd8cd93744a1d86"
+            }
+          ],
+          "total": {
+            "length": "59:55:28",
+            "sectors": 269653,
+            "size": 634223856,
+            "crc32": "795d2053"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "*2S* T-12707H   B",
+              "mastering_sid": "IFPI L434",
+              "toolstamp": "B3"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Sega Ages Volume 1 (USA)",
+              "name": "Sega Ages Volume 1"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "The trend-setting power of the SEGA AM division comes home in this collection of three classic SEGA arcade titles, presented together in arcade-perfect glory for the first time! Otherworldly thrills are yours to be had as you blast your way through 18 pulse-pounding alien landscapes in the trend-setting first-person shooter Space Harrier. If you're still begging for more, Afterburner II will blister your trigger finger as you thrust, blast, and barrel-roll your way to a top-gun finish against hordes of enemy bogies. Once you've proven your air superiority, jump into a hot red sports car and strut your stuff on the road in Outrun, the original multi-path racing game. Whether on the road, in the air, or on other planets, these classic games will prove to you that no one does it better than SEGA."
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.003",
+      "id": "MK-81604",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "MK81604-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1996-12-19"
+        }
+      ],
+      "barcodes": [
+        "4 974365 816049"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "04:54:69",
+              "sectors": 22119,
+              "size": 52023888,
+              "crc32": "0e74a918",
+              "md5": "e0cf86dbf8025bd06c0e73078b2767ef",
+              "sha1": "d6aad98a8bc7fc7cca24774d83d50e04d4757370"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "06:54:58",
+              "sectors": 31108,
+              "size": 73166016,
+              "crc32": "a8bc09bf",
+              "md5": "9a63706cb903d2f944ffce280d9fa3fd",
+              "sha1": "e624bb267cbb3fe3d86fe6acd763a0fc19bbb714"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "07:29:60",
+              "sectors": 33735,
+              "size": 79344720,
+              "crc32": "60342da0",
+              "md5": "873b06cbe0e40c5f62421fb9855d34d4",
+              "sha1": "4ab2b62815041708058b3e2952b0767121ffdd0b"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "07:00:01",
+              "sectors": 31501,
+              "size": 74090352,
+              "crc32": "94ac4f98",
+              "md5": "6429c73ad1d243d843b506a61f71d3e9",
+              "sha1": "e13d124240370cf33cbf81e883d7803d083c29d1"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:30:18",
+              "sectors": 6768,
+              "size": 15918336,
+              "crc32": "c6e03ff0",
+              "md5": "0eff7633d14b4bc7b8849181dbff5f36",
+              "sha1": "d50b3c811e8c67092c7d2503072f08e8a0f2142c"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:05:67",
+              "sectors": 9442,
+              "size": 22207584,
+              "crc32": "07c54b77",
+              "md5": "e8e7f21d634e1eda73d97aff00d77e52",
+              "sha1": "3073c802295c7ee0813028ff5dbe24878ed8d0b7"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "06:25:03",
+              "sectors": 28878,
+              "size": 67921056,
+              "crc32": "d7398dc4",
+              "md5": "dbdea18834ca51eb74bca1dfeeac66d4",
+              "sha1": "05ca206716699efd2240d7052339055f6da6f06a"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:08:05",
+              "sectors": 18605,
+              "size": 43758960,
+              "crc32": "97c8b093",
+              "md5": "d419f1a04b49840b8c2f5e3a07b4227b",
+              "sha1": "f7298c0a295c4f4ce851afe076298ff824b712e5"
+            },
+            {
+              "number": 9,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:08:05",
+              "sectors": 18605,
+              "size": 43758960,
+              "crc32": "82e6fe64",
+              "md5": "2a4ee22232a13c9c2cb08b40656f25c8",
+              "sha1": "5d28e674ba38c0196509242b85468ab383591283"
+            },
+            {
+              "number": 10,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "05:22:36",
+              "sectors": 24186,
+              "size": 56885472,
+              "crc32": "9bcfe8b4",
+              "md5": "35c4a6af63940cb79854f8753c705321",
+              "sha1": "824162481b12bcc707967f305d093fc9f90eb7b4"
+            },
+            {
+              "number": 11,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:39:55",
+              "sectors": 11980,
+              "size": 28176960,
+              "crc32": "9988aa2f",
+              "md5": "339f43edc27d8af80eee89d5ade5cf10",
+              "sha1": "347e1f493e6f0fe038dd28c17649273a78d9d5d1"
+            },
+            {
+              "number": 12,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:09:69",
+              "sectors": 18744,
+              "size": 44085888,
+              "crc32": "08b3e1e3",
+              "md5": "ea47b56f7d0254f6f536faffba887d93",
+              "sha1": "8e3c924a097b53fcf7a1e8adb9cc230989d2d26c"
+            },
+            {
+              "number": 13,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:21:53",
+              "sectors": 6128,
+              "size": 14413056,
+              "crc32": "7e96c932",
+              "md5": "74154c3e67ca0aff72e739abf05c04aa",
+              "sha1": "f2f7db9617ecf5c9750a8056055e19860c546efd"
+            },
+            {
+              "number": 14,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:04:64",
+              "sectors": 4864,
+              "size": 11440128,
+              "crc32": "7315e788",
+              "md5": "a125e479fad2264cbafd9ce686ba7e64",
+              "sha1": "d0a586e91f8dcd9e15f4a6b7a06fca812582251d"
+            },
+            {
+              "number": 15,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:37:62",
+              "sectors": 2837,
+              "size": 6672624,
+              "crc32": "bd823bf6",
+              "md5": "c8957a4896f03723a76a432a312cee72",
+              "sha1": "f7928585fa3e381a0c967bd101ce0a9d4fc04d69"
+            }
+          ],
+          "total": {
+            "length": "59:53:25",
+            "sectors": 269500,
+            "size": 633864000,
+            "crc32": "5d3d9567"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "MK-81604P-01278   A"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Sega Ages Volume 1 (Europe)",
+              "name": "Sega Ages Volume 1"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "Warp back in time and re-live three of the most celebrated arcade stonkers ever! From the winding race tracks of Out Run to the deadly skies of Space Harrier and After Burner II, these authentic arcade conversions are guaranteed to break you out in a sweat and bring memories flooding back!"
+        }
+      ]
+    }
+  ]
+}

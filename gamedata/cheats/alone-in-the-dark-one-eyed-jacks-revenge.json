@@ -1,0 +1,48 @@
+{
+  "master_codes": [
+    {
+      "ids": [
+        "T-10602G"
+      ],
+      "code": "F6000914 C305\nB6002800 0000"
+    },
+    {
+      "ids": [
+        "T-29401H"
+      ],
+      "code": "F6000924 C305"
+    }
+  ],
+  "sets": [
+    {
+      "ids": [
+        "T-10602G"
+      ],
+      "action_replay": [
+        {
+          "name": "Unlimited Health",
+          "code": "102C8770 0064"
+        },
+        {
+          "name": "Unlimited Revolver Bullets",
+          "code": "102C8772 0006"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-29401H"
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Revolver Shots",
+          "code": "102B800A 0009"
+        },
+        {
+          "name": "Infinite Thompson Ammo",
+          "code": "102B7FF8 0009"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1283 @@
+{
+  "title": "Sakura Taisen",
+  "category": "Games",
+  "developer": "Overworks",
+  "genres": [
+    "Adventure",
+    "Strategy"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "All"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 9
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 8
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 9.3755
+        }
+      ]
+    },
+    {
+      "source": "SSM JP",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 9
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.005",
+      "id": "GS-9037",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "サクラ大戦"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "GS-9037"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1996-09-27"
+        }
+      ],
+      "barcodes": [
+        "4 974365 090371"
+      ],
+      "disc_count": 2,
+      "media": [
+        {
+          "disc_number": 1,
+          "volume_label": "SAKURA_CD1",
+          "pvd": {
+            "creation": "1996-08-31 21:58:03.00 +05:00",
+            "modification": "1996-08-31 21:58:03.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "60:04:73",
+              "sectors": 270373,
+              "size": 635917296,
+              "crc32": "edda732e",
+              "md5": "69b12554031b7e3b22ae37aaf03d3c3d",
+              "sha1": "76f3b13c6dc7429b1df475c68edfd9dc37feca27"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:30:28",
+              "sectors": 2278,
+              "size": 5357856,
+              "crc32": "cd352216",
+              "md5": "13a0fdbce9f763e42bf981ceb4cebbf9",
+              "sha1": "47bf9670935ec1310afb6870781b7ca9dbacd065"
+            }
+          ],
+          "total": {
+            "length": "60:35:26",
+            "sectors": 272651,
+            "size": 641275152,
+            "crc32": "265bc417"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "GS-9037P-00958   6M1   C   69",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3912"
+            },
+            {
+              "number": 2,
+              "mastering_code": "GS-9037P-00958   6MB2   C   69",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3978"
+            },
+            {
+              "number": 3,
+              "mastering_code": "GS-9037P-00958   6MB5   C   69",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3979"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Sakura Taisen (Japan) (Disc 1) (6M)",
+              "name": "Sakura Taisen (Disc 1)"
+            }
+          ]
+        },
+        {
+          "disc_number": 1,
+          "volume_label": "SAKURA_CD1",
+          "pvd": {
+            "creation": "1996-08-31 21:58:03.00 +05:00",
+            "modification": "1996-08-31 21:58:03.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "60:04:73",
+              "sectors": 270373,
+              "size": 635917296,
+              "crc32": "edda732e",
+              "md5": "69b12554031b7e3b22ae37aaf03d3c3d",
+              "sha1": "76f3b13c6dc7429b1df475c68edfd9dc37feca27"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:30:28",
+              "sectors": 2278,
+              "size": 5357856,
+              "crc32": "b19e9ad2",
+              "md5": "7cb67156de0c979cf030f8ca704b692a",
+              "sha1": "9bf3e7bd8d895561c37457f452b057043b818598"
+            }
+          ],
+          "total": {
+            "length": "60:35:26",
+            "sectors": 272651,
+            "size": 641275152,
+            "crc32": "5af07cd3"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "GS-9037P-00958   10MB6   C   69",
+              "mastering_sid": "IFPI L223",
+              "toolstamp": "Y   71   3",
+              "mould_sid": "IFPI 3903"
+            },
+            {
+              "number": 2,
+              "mastering_code": "GS-9037P-00958   7M1   C   69",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3909"
+            },
+            {
+              "number": 3,
+              "mastering_code": "GS-9037P-00958   7M2   C   69",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3904"
+            },
+            {
+              "number": 4,
+              "mastering_code": "GS-9037P-00958   9M2   C   69",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3909"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Sakura Taisen (Japan) (Disc 1) (7M, 9M, 10M)",
+              "name": "Sakura Taisen (Disc 1)"
+            }
+          ]
+        },
+        {
+          "disc_number": 1,
+          "volume_label": "SAKURA_CD1",
+          "pvd": {
+            "creation": "1996-08-31 21:58:03.00 +05:00",
+            "modification": "1996-08-31 21:58:03.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "60:04:73",
+              "sectors": 270373,
+              "size": 635917296,
+              "crc32": "edda732e",
+              "md5": "69b12554031b7e3b22ae37aaf03d3c3d",
+              "sha1": "76f3b13c6dc7429b1df475c68edfd9dc37feca27"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:30:28",
+              "sectors": 2278,
+              "size": 5357856,
+              "crc32": "cb90c257",
+              "md5": "015672ed5a83b387a1ce2845d2140f38",
+              "sha1": "694a18a6c04a71341bfe8b8ca5309d46dd6676ca"
+            }
+          ],
+          "total": {
+            "length": "60:35:26",
+            "sectors": 272651,
+            "size": 641275152,
+            "crc32": "20fe2456"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "GS-9037P-00958   13MM1   C   81",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3983"
+            },
+            {
+              "number": 2,
+              "mastering_code": "GS-9037P-00958   8MB1   C   69",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3983"
+            },
+            {
+              "number": 3,
+              "mastering_code": "GS-9037P-00958   8MB12   C   84   5 6",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3982"
+            },
+            {
+              "number": 4,
+              "mastering_code": "GS-9037P-00958   8MB6   C   69",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3912"
+            },
+            {
+              "number": 5,
+              "mastering_code": "GS-9037P-00958   8MB7   C   74   5"
+            },
+            {
+              "number": 6,
+              "mastering_code": "GS-9037P-00958   8MB7   C   74"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Sakura Taisen (Japan) (Disc 1) (8M, 13M)",
+              "name": "Sakura Taisen (Disc 1)"
+            }
+          ]
+        },
+        {
+          "disc_number": 2,
+          "volume_label": "SAKURA_CD2",
+          "pvd": {
+            "creation": "1996-08-31 23:24:04.00 +05:00",
+            "modification": "1996-08-31 23:24:04.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "58:22:61",
+              "sectors": 262711,
+              "size": 617896272,
+              "crc32": "5eb578e5",
+              "md5": "2c68b0b4444dbcc53a29ccea484b63f1",
+              "sha1": "3577ad4f1a02b024bb34d8e823a96b7da0b3b6fe"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:30:28",
+              "sectors": 2278,
+              "size": 5357856,
+              "crc32": "9ceb785e",
+              "md5": "d3379df2aba7ea8e0757032667222e8c",
+              "sha1": "5212e3560eb8d9f796ecc6fb92e23ef97a3335c9"
+            }
+          ],
+          "total": {
+            "length": "58:53:14",
+            "sectors": 264989,
+            "size": 623254128,
+            "crc32": "7267ae08"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "GS-9037P-00959   6M1   C   69",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3911"
+            },
+            {
+              "number": 2,
+              "mastering_code": "GS-9037P-00959   6M5   C   69",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3982"
+            },
+            {
+              "number": 3,
+              "mastering_code": "GS-9037P-00959   6MM1   C   69",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3908"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Sakura Taisen (Japan) (Disc 2) (6M)",
+              "name": "Sakura Taisen (Disc 2)"
+            }
+          ]
+        },
+        {
+          "disc_number": 2,
+          "volume_label": "SAKURA_CD2",
+          "pvd": {
+            "creation": "1996-08-31 23:24:04.00 +05:00",
+            "modification": "1996-08-31 23:24:04.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "58:22:61",
+              "sectors": 262711,
+              "size": 617896272,
+              "crc32": "5eb578e5",
+              "md5": "2c68b0b4444dbcc53a29ccea484b63f1",
+              "sha1": "3577ad4f1a02b024bb34d8e823a96b7da0b3b6fe"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:30:28",
+              "sectors": 2278,
+              "size": 5357856,
+              "crc32": "cb90c257",
+              "md5": "015672ed5a83b387a1ce2845d2140f38",
+              "sha1": "694a18a6c04a71341bfe8b8ca5309d46dd6676ca"
+            }
+          ],
+          "total": {
+            "length": "58:53:14",
+            "sectors": 264989,
+            "size": 623254128,
+            "crc32": "251c1401"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "GS-9037P-00959   7M1   C   69",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3908"
+            },
+            {
+              "number": 2,
+              "mastering_code": "GS-9037P-00959   7MB4   C   69",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3912"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Sakura Taisen (Japan) (Disc 2) (7M)",
+              "name": "Sakura Taisen (Disc 2)"
+            }
+          ]
+        },
+        {
+          "disc_number": 2,
+          "volume_label": "SAKURA_CD2",
+          "pvd": {
+            "creation": "1996-08-31 23:24:04.00 +05:00",
+            "modification": "1996-08-31 23:24:04.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "58:22:61",
+              "sectors": 262711,
+              "size": 617896272,
+              "crc32": "5eb578e5",
+              "md5": "2c68b0b4444dbcc53a29ccea484b63f1",
+              "sha1": "3577ad4f1a02b024bb34d8e823a96b7da0b3b6fe"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:30:28",
+              "sectors": 2278,
+              "size": 5357856,
+              "crc32": "b19e9ad2",
+              "md5": "7cb67156de0c979cf030f8ca704b692a",
+              "sha1": "9bf3e7bd8d895561c37457f452b057043b818598"
+            }
+          ],
+          "total": {
+            "length": "58:53:14",
+            "sectors": 264989,
+            "size": 623254128,
+            "crc32": "5f124c84"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "GS-9037P-00959   8M1   C   69",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3902"
+            },
+            {
+              "number": 2,
+              "mastering_code": "GS-9037P-00959   9M1   C   69",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3925"
+            },
+            {
+              "number": 3,
+              "mastering_code": "GS-9037P-00959   9M3   C   69",
+              "mastering_sid": "IFPI L223",
+              "toolstamp": "NULL, 71   3",
+              "mould_sid": "IFPI 3907, IFPI 3927"
+            },
+            {
+              "number": 4,
+              "mastering_code": "GS-9037P-00959   9MB5   C   69   Y",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3908"
+            },
+            {
+              "number": 5,
+              "mastering_code": "GS-9037P-00959   9MB6   C   69   71 3   X 81",
+              "mastering_sid": "IFPI L223",
+              "toolstamp": "48   9",
+              "mould_sid": "IFPI 3978"
+            },
+            {
+              "number": 6,
+              "mastering_code": "GS-9037P-00959   9MB8   C   75"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Sakura Taisen (Japan) (Disc 2) (8M, 9M)",
+              "name": "Sakura Taisen (Disc 2)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "政府転覆をもくろむ黒之巣会と帝国華撃団・花組の帝都をめぐる戦い・・・"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "The battle for the imperial capital between the Kuronosu-kai, plotting to overthrow the government, and the Imperial Assault Force Flower Division...\n\nIn the imaginary Taisho era, a secret unit protects the imperial capital of Tokyo. By day its members are the stars of the Imperial Theater Troupe at the Grand Imperial Theater. When the alarm sounds, they climb into steam-powered armor called Koubu and fight to defend the city from demonic forces. You play Ichiro Ogami, a young officer fresh from military school, assigned to lead the all-female Flower Division.\n\nIn the adventure part, events unfold inside the Grand Imperial Theater. Wander its rooms and corridors, meet the troupe and answer within a time limit using the LIPS system - your replies build or damage each heroine's trust and change the direction of the story. In the battle part, command your units on the map to plan your strategy.\n\n- Dramatic adventure and strategy simulation\n- Animated scenes with a full voice cast\n- Two discs\n- Shuttle Mouse support\n- Memory backup support"
+        }
+      ]
+    },
+    {
+      "label": "Fukkokuban",
+      "content": "final",
+      "distribution": "rerelease",
+      "revision": "1.005",
+      "id": "GS-9037",
+      "regions": [
+        "jp"
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "GS-9037"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "disc_count": 2,
+      "media": [
+        {
+          "disc_number": 1,
+          "volume_label": "SAKURA_CD1",
+          "pvd": {
+            "creation": "1996-08-31 21:58:03.00 +05:00",
+            "modification": "1996-08-31 21:58:03.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "60:04:73",
+              "sectors": 270373,
+              "size": 635917296,
+              "crc32": "edda732e",
+              "md5": "69b12554031b7e3b22ae37aaf03d3c3d",
+              "sha1": "76f3b13c6dc7429b1df475c68edfd9dc37feca27"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:30:28",
+              "sectors": 2278,
+              "size": 5357856,
+              "crc32": "b19e9ad2",
+              "md5": "7cb67156de0c979cf030f8ca704b692a",
+              "sha1": "9bf3e7bd8d895561c37457f452b057043b818598"
+            }
+          ],
+          "total": {
+            "length": "60:35:26",
+            "sectors": 272651,
+            "size": 641275152,
+            "crc32": "5af07cd3"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "GS-9037P-00958   10MB6   C   69",
+              "mastering_sid": "IFPI L223",
+              "toolstamp": "Y   71   3",
+              "mould_sid": "IFPI 3903"
+            },
+            {
+              "number": 2,
+              "mastering_code": "GS-9037P-00958   7M1   C   69",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3909"
+            },
+            {
+              "number": 3,
+              "mastering_code": "GS-9037P-00958   7M2   C   69",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3904"
+            },
+            {
+              "number": 4,
+              "mastering_code": "GS-9037P-00958   9M2   C   69",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3909"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Sakura Taisen (Japan) (Disc 1) (7M, 9M, 10M)",
+              "name": "Sakura Taisen (Disc 1)"
+            }
+          ]
+        },
+        {
+          "disc_number": 2,
+          "volume_label": "SAKURA_CD2",
+          "pvd": {
+            "creation": "1996-08-31 23:24:04.00 +05:00",
+            "modification": "1996-08-31 23:24:04.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "58:22:61",
+              "sectors": 262711,
+              "size": 617896272,
+              "crc32": "5eb578e5",
+              "md5": "2c68b0b4444dbcc53a29ccea484b63f1",
+              "sha1": "3577ad4f1a02b024bb34d8e823a96b7da0b3b6fe"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:30:28",
+              "sectors": 2278,
+              "size": 5357856,
+              "crc32": "b19e9ad2",
+              "md5": "7cb67156de0c979cf030f8ca704b692a",
+              "sha1": "9bf3e7bd8d895561c37457f452b057043b818598"
+            }
+          ],
+          "total": {
+            "length": "58:53:14",
+            "sectors": 264989,
+            "size": 623254128,
+            "crc32": "5f124c84"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "GS-9037P-00959   8M1   C   69",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3902"
+            },
+            {
+              "number": 2,
+              "mastering_code": "GS-9037P-00959   9M1   C   69",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3925"
+            },
+            {
+              "number": 3,
+              "mastering_code": "GS-9037P-00959   9M3   C   69",
+              "mastering_sid": "IFPI L223",
+              "toolstamp": "NULL, 71   3",
+              "mould_sid": "IFPI 3907, IFPI 3927"
+            },
+            {
+              "number": 4,
+              "mastering_code": "GS-9037P-00959   9MB5   C   69   Y",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3908"
+            },
+            {
+              "number": 5,
+              "mastering_code": "GS-9037P-00959   9MB6   C   69   71 3   X 81",
+              "mastering_sid": "IFPI L223",
+              "toolstamp": "48   9",
+              "mould_sid": "IFPI 3978"
+            },
+            {
+              "number": 6,
+              "mastering_code": "GS-9037P-00959   9MB8   C   75"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Sakura Taisen (Japan) (Disc 2) (8M, 9M)",
+              "name": "Sakura Taisen (Disc 2)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Satakore",
+      "content": "final",
+      "distribution": "rerelease",
+      "revision": "1.005",
+      "id": "GS-9037",
+      "regions": [
+        "jp"
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "GS-9037"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1998-02-11"
+        }
+      ],
+      "barcodes": [
+        "4 974365 091910"
+      ],
+      "disc_count": 2,
+      "media": [
+        {
+          "disc_number": 1,
+          "volume_label": "SAKURA_CD1",
+          "pvd": {
+            "creation": "1996-08-31 21:58:03.00 +05:00",
+            "modification": "1996-08-31 21:58:03.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "60:04:73",
+              "sectors": 270373,
+              "size": 635917296,
+              "crc32": "edda732e",
+              "md5": "69b12554031b7e3b22ae37aaf03d3c3d",
+              "sha1": "76f3b13c6dc7429b1df475c68edfd9dc37feca27"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:30:28",
+              "sectors": 2278,
+              "size": 5357856,
+              "crc32": "cb90c257",
+              "md5": "015672ed5a83b387a1ce2845d2140f38",
+              "sha1": "694a18a6c04a71341bfe8b8ca5309d46dd6676ca"
+            }
+          ],
+          "total": {
+            "length": "60:35:26",
+            "sectors": 272651,
+            "size": 641275152,
+            "crc32": "20fe2456"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "GS-9037P-00958   13MM1   C   81",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3983"
+            },
+            {
+              "number": 2,
+              "mastering_code": "GS-9037P-00958   8MB1   C   69",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3983"
+            },
+            {
+              "number": 3,
+              "mastering_code": "GS-9037P-00958   8MB12   C   84   5 6",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3982"
+            },
+            {
+              "number": 4,
+              "mastering_code": "GS-9037P-00958   8MB6   C   69",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3912"
+            },
+            {
+              "number": 5,
+              "mastering_code": "GS-9037P-00958   8MB7   C   74   5"
+            },
+            {
+              "number": 6,
+              "mastering_code": "GS-9037P-00958   8MB7   C   74"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Sakura Taisen (Japan) (Disc 1) (8M, 13M)",
+              "name": "Sakura Taisen (Disc 1)"
+            }
+          ]
+        },
+        {
+          "disc_number": 2,
+          "volume_label": "SAKURA_CD2",
+          "pvd": {
+            "creation": "1996-08-31 23:24:04.00 +05:00",
+            "modification": "1996-08-31 23:24:04.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "58:22:61",
+              "sectors": 262711,
+              "size": 617896272,
+              "crc32": "5eb578e5",
+              "md5": "2c68b0b4444dbcc53a29ccea484b63f1",
+              "sha1": "3577ad4f1a02b024bb34d8e823a96b7da0b3b6fe"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:30:28",
+              "sectors": 2278,
+              "size": 5357856,
+              "crc32": "b19e9ad2",
+              "md5": "7cb67156de0c979cf030f8ca704b692a",
+              "sha1": "9bf3e7bd8d895561c37457f452b057043b818598"
+            }
+          ],
+          "total": {
+            "length": "58:53:14",
+            "sectors": 264989,
+            "size": 623254128,
+            "crc32": "5f124c84"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "GS-9037P-00959   8M1   C   69",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3902"
+            },
+            {
+              "number": 2,
+              "mastering_code": "GS-9037P-00959   9M1   C   69",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3925"
+            },
+            {
+              "number": 3,
+              "mastering_code": "GS-9037P-00959   9M3   C   69",
+              "mastering_sid": "IFPI L223",
+              "toolstamp": "NULL, 71   3",
+              "mould_sid": "IFPI 3907, IFPI 3927"
+            },
+            {
+              "number": 4,
+              "mastering_code": "GS-9037P-00959   9MB5   C   69   Y",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3908"
+            },
+            {
+              "number": 5,
+              "mastering_code": "GS-9037P-00959   9MB6   C   69   71 3   X 81",
+              "mastering_sid": "IFPI L223",
+              "toolstamp": "48   9",
+              "mould_sid": "IFPI 3978"
+            },
+            {
+              "number": 6,
+              "mastering_code": "GS-9037P-00959   9MB8   C   75"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Sakura Taisen (Japan) (Disc 2) (8M, 9M)",
+              "name": "Sakura Taisen (Disc 2)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Tokubetsu Genteiban A type",
+      "content": "final",
+      "distribution": "edition",
+      "revision": "1.005",
+      "id": "GS-9037",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "サクラ大戦"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "GS-9037"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "disc_count": 2,
+      "media": [
+        {
+          "disc_number": 1,
+          "volume_label": "SAKURA_CD1",
+          "pvd": {
+            "creation": "1996-08-31 21:58:03.00 +05:00",
+            "modification": "1996-08-31 21:58:03.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "60:04:73",
+              "sectors": 270373,
+              "size": 635917296,
+              "crc32": "edda732e",
+              "md5": "69b12554031b7e3b22ae37aaf03d3c3d",
+              "sha1": "76f3b13c6dc7429b1df475c68edfd9dc37feca27"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:30:28",
+              "sectors": 2278,
+              "size": 5357856,
+              "crc32": "b19e9ad2",
+              "md5": "7cb67156de0c979cf030f8ca704b692a",
+              "sha1": "9bf3e7bd8d895561c37457f452b057043b818598"
+            }
+          ],
+          "total": {
+            "length": "60:35:26",
+            "sectors": 272651,
+            "size": 641275152,
+            "crc32": "5af07cd3"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "GS-9037P-00958   10MB6   C   69",
+              "mastering_sid": "IFPI L223",
+              "toolstamp": "Y   71   3",
+              "mould_sid": "IFPI 3903"
+            },
+            {
+              "number": 2,
+              "mastering_code": "GS-9037P-00958   7M1   C   69",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3909"
+            },
+            {
+              "number": 3,
+              "mastering_code": "GS-9037P-00958   7M2   C   69",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3904"
+            },
+            {
+              "number": 4,
+              "mastering_code": "GS-9037P-00958   9M2   C   69",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3909"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Sakura Taisen (Japan) (Disc 1) (7M, 9M, 10M)",
+              "name": "Sakura Taisen (Disc 1)"
+            }
+          ]
+        },
+        {
+          "disc_number": 2,
+          "volume_label": "SAKURA_CD2",
+          "pvd": {
+            "creation": "1996-08-31 23:24:04.00 +05:00",
+            "modification": "1996-08-31 23:24:04.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "58:22:61",
+              "sectors": 262711,
+              "size": 617896272,
+              "crc32": "5eb578e5",
+              "md5": "2c68b0b4444dbcc53a29ccea484b63f1",
+              "sha1": "3577ad4f1a02b024bb34d8e823a96b7da0b3b6fe"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:30:28",
+              "sectors": 2278,
+              "size": 5357856,
+              "crc32": "9ceb785e",
+              "md5": "d3379df2aba7ea8e0757032667222e8c",
+              "sha1": "5212e3560eb8d9f796ecc6fb92e23ef97a3335c9"
+            }
+          ],
+          "total": {
+            "length": "58:53:14",
+            "sectors": 264989,
+            "size": 623254128,
+            "crc32": "7267ae08"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "GS-9037P-00959   6M1   C   69",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3911"
+            },
+            {
+              "number": 2,
+              "mastering_code": "GS-9037P-00959   6M5   C   69",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3982"
+            },
+            {
+              "number": 3,
+              "mastering_code": "GS-9037P-00959   6MM1   C   69",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3908"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Sakura Taisen (Japan) (Disc 2) (6M)",
+              "name": "Sakura Taisen (Disc 2)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Tokubetsu Genteiban B type",
+      "content": "final",
+      "distribution": "edition",
+      "revision": "1.005",
+      "id": "GS-9037",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "サクラ大戦"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "GS-9037"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "disc_count": 2,
+      "media": [
+        {
+          "disc_number": 1,
+          "volume_label": "SAKURA_CD1",
+          "pvd": {
+            "creation": "1996-08-31 21:58:03.00 +05:00",
+            "modification": "1996-08-31 21:58:03.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "60:04:73",
+              "sectors": 270373,
+              "size": 635917296,
+              "crc32": "edda732e",
+              "md5": "69b12554031b7e3b22ae37aaf03d3c3d",
+              "sha1": "76f3b13c6dc7429b1df475c68edfd9dc37feca27"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:30:28",
+              "sectors": 2278,
+              "size": 5357856,
+              "crc32": "b19e9ad2",
+              "md5": "7cb67156de0c979cf030f8ca704b692a",
+              "sha1": "9bf3e7bd8d895561c37457f452b057043b818598"
+            }
+          ],
+          "total": {
+            "length": "60:35:26",
+            "sectors": 272651,
+            "size": 641275152,
+            "crc32": "5af07cd3"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "GS-9037P-00958   10MB6   C   69",
+              "mastering_sid": "IFPI L223",
+              "toolstamp": "Y   71   3",
+              "mould_sid": "IFPI 3903"
+            },
+            {
+              "number": 2,
+              "mastering_code": "GS-9037P-00958   7M1   C   69",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3909"
+            },
+            {
+              "number": 3,
+              "mastering_code": "GS-9037P-00958   7M2   C   69",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3904"
+            },
+            {
+              "number": 4,
+              "mastering_code": "GS-9037P-00958   9M2   C   69",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3909"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Sakura Taisen (Japan) (Disc 1) (7M, 9M, 10M)",
+              "name": "Sakura Taisen (Disc 1)"
+            }
+          ]
+        },
+        {
+          "disc_number": 2,
+          "volume_label": "SAKURA_CD2",
+          "pvd": {
+            "creation": "1996-08-31 23:24:04.00 +05:00",
+            "modification": "1996-08-31 23:24:04.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "58:22:61",
+              "sectors": 262711,
+              "size": 617896272,
+              "crc32": "5eb578e5",
+              "md5": "2c68b0b4444dbcc53a29ccea484b63f1",
+              "sha1": "3577ad4f1a02b024bb34d8e823a96b7da0b3b6fe"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:30:28",
+              "sectors": 2278,
+              "size": 5357856,
+              "crc32": "b19e9ad2",
+              "md5": "7cb67156de0c979cf030f8ca704b692a",
+              "sha1": "9bf3e7bd8d895561c37457f452b057043b818598"
+            }
+          ],
+          "total": {
+            "length": "58:53:14",
+            "sectors": 264989,
+            "size": 623254128,
+            "crc32": "5f124c84"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "GS-9037P-00959   8M1   C   69",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3902"
+            },
+            {
+              "number": 2,
+              "mastering_code": "GS-9037P-00959   9M1   C   69",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3925"
+            },
+            {
+              "number": 3,
+              "mastering_code": "GS-9037P-00959   9M3   C   69",
+              "mastering_sid": "IFPI L223",
+              "toolstamp": "NULL, 71   3",
+              "mould_sid": "IFPI 3907, IFPI 3927"
+            },
+            {
+              "number": 4,
+              "mastering_code": "GS-9037P-00959   9MB5   C   69   Y",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3908"
+            },
+            {
+              "number": 5,
+              "mastering_code": "GS-9037P-00959   9MB6   C   69   71 3   X 81",
+              "mastering_sid": "IFPI L223",
+              "toolstamp": "48   9",
+              "mould_sid": "IFPI 3978"
+            },
+            {
+              "number": 6,
+              "mastering_code": "GS-9037P-00959   9MB8   C   75"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Sakura Taisen (Japan) (Disc 2) (8M, 9M)",
+              "name": "Sakura Taisen (Disc 2)"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "unassigned_barcodes": [
+    "4 974365 091514",
+    "4 974365 091156",
+    "4 974365 091170"
+  ]
+}

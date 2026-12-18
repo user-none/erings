@@ -1,0 +1,656 @@
+{
+  "title": "Panzer Dragoon II Zwei",
+  "category": "Games",
+  "developer": "Team Andromeda",
+  "genres": [
+    "Shooter"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "K-A"
+    },
+    {
+      "system": "ELSPA",
+      "rating": "11+"
+    },
+    {
+      "system": "Sega",
+      "rating": "All"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 5
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Control",
+          "score": 5
+        },
+        {
+          "category": "FunFactor",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 8.5
+        },
+        {
+          "score": 8.5
+        },
+        {
+          "score": 8
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 9
+        }
+      ]
+    },
+    {
+      "source": "SSM UK",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 95
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 92
+        }
+      ]
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 9
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 10
+        },
+        {
+          "score": 8
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 9.2241
+        }
+      ]
+    },
+    {
+      "source": "SSM JP",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 10
+        },
+        {
+          "score": 10
+        },
+        {
+          "score": 9
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "MK-81022",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "81022-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1996-05-10"
+        }
+      ],
+      "barcodes": [
+        "4 974365 810221"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "42:20:08",
+              "sectors": 190508,
+              "size": 448074816,
+              "crc32": "41febd44",
+              "md5": "dd1236c9bd477323a7970a97821ec77e",
+              "sha1": "c2b1dea66c7ee2a7d2664b0bb58896a9ac29bb54"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:54:14",
+              "sectors": 4064,
+              "size": 9558528,
+              "crc32": "ec0eadf2",
+              "md5": "0d0204001a2588f488dabd86627316f6",
+              "sha1": "c580ead2acb1d79affb0c16189b5673c6616e420"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:34:00",
+              "sectors": 2550,
+              "size": 5997600,
+              "crc32": "4c7d4a5a",
+              "md5": "a456427e8379222f3bb839346d56018b",
+              "sha1": "092e8349b79a231100e8a437712f85170f562db8"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:54:65",
+              "sectors": 13115,
+              "size": 30846480,
+              "crc32": "ef4d97c0",
+              "md5": "1cd79ae713b71b7eb4a835ae69b2338d",
+              "sha1": "b52038fc98e2fb2c6baea602e04bb682ca3d317d"
+            }
+          ],
+          "total": {
+            "length": "46:43:12",
+            "sectors": 210237,
+            "size": 494477424,
+            "crc32": "4de1c251"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "MK-81022P-00803   A"
+            },
+            {
+              "number": 2,
+              "mastering_code": "MK-81022P-00803   B"
+            },
+            {
+              "number": 3,
+              "mastering_code": "MK-81022P-00803   E"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Panzer Dragoon II Zwei (Europe)",
+              "name": "Panzer Dragoon II Zwei"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "MK-81022",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "81022"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1996-04-17"
+        }
+      ],
+      "barcodes": [
+        "0 10086 81022 6"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1996-03-22 00:00:00.00 +00:00",
+            "modification": "1996-03-22 00:00:00.00 +00:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "42:16:25",
+              "sectors": 190225,
+              "size": 447409200,
+              "crc32": "158cd426",
+              "md5": "d84611ed5d0c021f2e4af94978cb8c9c",
+              "sha1": "65e46985139ef10e21439f63529e157dee1dbc42"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:54:14",
+              "sectors": 4064,
+              "size": 9558528,
+              "crc32": "44859e29",
+              "md5": "acbf5ba877074455cf92f5f8426630c6",
+              "sha1": "23cc4a68803d359d464931c56fb71e7d10ea773f"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:34:00",
+              "sectors": 2550,
+              "size": 5997600,
+              "crc32": "e1792958",
+              "md5": "807c7770842b18a9982975c672b2e449",
+              "sha1": "08c059bfe14242914a3374710a55420e4e1e2a9a"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:54:66",
+              "sectors": 13116,
+              "size": 30848832,
+              "crc32": "3e563661",
+              "md5": "3e023fdd27d74417637f1f62224a0f2d",
+              "sha1": "bb20cbe5f6988269a11b189c2ece5ac3978b12a0"
+            }
+          ],
+          "total": {
+            "length": "46:39:30",
+            "sectors": 209955,
+            "size": 493814160,
+            "crc32": "1d3052c7"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "SATURN81022 P1H",
+              "mastering_sid": "IFPI L238",
+              "toolstamp": "11",
+              "mould_sid": "IFPI 4011"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Panzer Dragoon II Zwei (USA)",
+              "name": "Panzer Dragoon II Zwei"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "You Take a Dragon to Flight School - He Takes You to Battle School\n\nFlash backwards to several years before the vicious battle against the empire in Panzer Dragoon 1. In the country of Mechania, dragons are bred for the exclusive use of the Dragoons, or Knights. Dragons with wings are normally executed because they are deemed to be a bad omen by the citizens. In the war with the Empire, Mechania has begun to examine the ancient ways rather than to try to fight a futile war using technological advances. The Empire is technologically more advanced. Randy, the hero, and his newfound friend, the dragon he saved, want to turn the tide.\n\n- The dragon's growth depends on you!\n- Go back in time to find out how your fire-breathing friend sprouted his wings.\n- Contains 7 all new levels of even more intense, surreal, 360 degree action than the original.\n- Revolutionary new game dynamic allows you to choose between paths.\n- New Berserk Mode allows the dragon to power up and massacre a barrage of enemies!"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.001",
+      "id": "GS-9049",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "パンツァードラグーン ツヴァイ"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "GS-9049"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1996-03-22"
+        }
+      ],
+      "barcodes": [
+        "4 974365 090494"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "volume_label": "PANZER_DRAGOON_ZWEI",
+          "pvd": {
+            "creation": "1996-03-22 00:00:00.00 +00:00",
+            "modification": "1996-03-22 00:00:00.00 +00:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "40:31:33",
+              "sectors": 182358,
+              "size": 428906016,
+              "crc32": "4e901617",
+              "md5": "ce06c819d8f3575b315ae041838c8a03",
+              "sha1": "efe2ca536ca63a3877ffaa0b909aace282ec0a9c"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:54:15",
+              "sectors": 4065,
+              "size": 9560880,
+              "crc32": "86e6ca69",
+              "md5": "1000adbe52722928f73a1c474bdead1e",
+              "sha1": "05321078a99bb91e96bd335ff1bb88b1e5f2c8a1"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:34:00",
+              "sectors": 2550,
+              "size": 5997600,
+              "crc32": "c2e97b34",
+              "md5": "9710d063b64cdf0b7a35032219a41b4b",
+              "sha1": "4a6f2b5cf1718436139f6eaac33f7c789db87fa6"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "02:54:64",
+              "sectors": 13114,
+              "size": 30844128,
+              "crc32": "5c6da07a",
+              "md5": "9df0838007fb6b98881ccd0796f67be5",
+              "sha1": "11ed9ae7b74cdfc3db7d38d04a156760d468f5b5"
+            }
+          ],
+          "total": {
+            "length": "44:54:37",
+            "sectors": 202087,
+            "size": 475308624,
+            "crc32": "66c0b28a"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "GS-9049P-00760-P5K   V",
+              "mastering_sid": "IFPI L237",
+              "toolstamp": "12, 21",
+              "mould_sid": "IFPI 4011"
+            },
+            {
+              "number": 2,
+              "mastering_code": "GS-9049P-00760-P6K   V",
+              "mastering_sid": "IFPI L237",
+              "toolstamp": "12, 13",
+              "mould_sid": "IFPI 4011"
+            },
+            {
+              "number": 3,
+              "mastering_code": "GS-9049P-00760-P7K   V",
+              "mastering_sid": "IFPI L237",
+              "toolstamp": "11",
+              "mould_sid": "IFPI4011"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Panzer Dragoon II Zwei (Japan)",
+              "name": "Panzer Dragoon II Zwei"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "翼竜、飛翔す!\n\n栄華を誇った文明が滅んで数千年……\n失われた文明の力を手に入れた人類は再び戦乱という滅びの歴史を刻み始めていた。"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "The dragon takes flight!\n\nThousands of years after the fall of a once-glorious civilization... Humanity, having obtained the power of that lost civilization, had once again begun to write a history of ruin through war."
+        }
+      ]
+    },
+    {
+      "label": "Panzer Dragoon I & II",
+      "content": "final",
+      "distribution": "bundle",
+      "revision": "1.001",
+      "id": "GS-9049",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "パンツァードラグーン ツヴァイ"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "GS-9049"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1996-03-22"
+        }
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "volume_label": "PANZER_DRAGOON_ZWEI",
+          "pvd": {
+            "creation": "1996-03-22 00:00:00.00 +00:00",
+            "modification": "1996-03-22 00:00:00.00 +00:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "40:31:33",
+              "sectors": 182358,
+              "size": 428906016,
+              "crc32": "4e901617",
+              "md5": "ce06c819d8f3575b315ae041838c8a03",
+              "sha1": "efe2ca536ca63a3877ffaa0b909aace282ec0a9c"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:54:15",
+              "sectors": 4065,
+              "size": 9560880,
+              "crc32": "86e6ca69",
+              "md5": "1000adbe52722928f73a1c474bdead1e",
+              "sha1": "05321078a99bb91e96bd335ff1bb88b1e5f2c8a1"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:34:00",
+              "sectors": 2550,
+              "size": 5997600,
+              "crc32": "c2e97b34",
+              "md5": "9710d063b64cdf0b7a35032219a41b4b",
+              "sha1": "4a6f2b5cf1718436139f6eaac33f7c789db87fa6"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "02:54:64",
+              "sectors": 13114,
+              "size": 30844128,
+              "crc32": "5c6da07a",
+              "md5": "9df0838007fb6b98881ccd0796f67be5",
+              "sha1": "11ed9ae7b74cdfc3db7d38d04a156760d468f5b5"
+            }
+          ],
+          "total": {
+            "length": "44:54:37",
+            "sectors": 202087,
+            "size": 475308624,
+            "crc32": "66c0b28a"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "GS-9049P-00760-P5K   V",
+              "mastering_sid": "IFPI L237",
+              "toolstamp": "12, 21",
+              "mould_sid": "IFPI 4011"
+            },
+            {
+              "number": 2,
+              "mastering_code": "GS-9049P-00760-P6K   V",
+              "mastering_sid": "IFPI L237",
+              "toolstamp": "12, 13",
+              "mould_sid": "IFPI 4011"
+            },
+            {
+              "number": 3,
+              "mastering_code": "GS-9049P-00760-P7K   V",
+              "mastering_sid": "IFPI L237",
+              "toolstamp": "11",
+              "mould_sid": "IFPI4011"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Panzer Dragoon II Zwei (Japan)",
+              "name": "Panzer Dragoon II Zwei"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

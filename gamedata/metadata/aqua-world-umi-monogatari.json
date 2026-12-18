@@ -1,0 +1,175 @@
+{
+  "title": "Aqua-world: Umi Monogatari",
+  "category": "Applications",
+  "developer": "Mizuki",
+  "genres": [
+    "Education",
+    "Life Simulation"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "All"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 4
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 5
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5.625
+        }
+      ]
+    },
+    {
+      "source": "SSM JP",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 4
+        },
+        {
+          "score": 3
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.100",
+      "id": "T-30301G",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "アクアワールド ～海美物語～"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-30301G"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Masudaya"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1996-07-12"
+        }
+      ],
+      "barcodes": [
+        "4 979092 057581"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1996-06-10 17:03:35.00 +05:00",
+            "modification": "1996-06-10 17:03:35.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "44:26:48",
+              "sectors": 199998,
+              "size": 470395296,
+              "crc32": "7d2e5cf4",
+              "md5": "2d0000fb2e172104a8bc3012f6d08f35",
+              "sha1": "80a526b4902da7725093f8df6abd1381c16e153b"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:10:00",
+              "sectors": 750,
+              "size": 1764000,
+              "crc32": "1fdb725c",
+              "md5": "a8f53ad179b44be405302b268af9adc2",
+              "sha1": "f683a54f4ca14baf8e9c6f99f3a6196039b3d896"
+            }
+          ],
+          "total": {
+            "length": "44:36:48",
+            "sectors": 200748,
+            "size": 472159296,
+            "crc32": "f4ac020d"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-30301GP-00900   1M1   C   66",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3904"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Aqua-world - Umi Monogatari (Japan)",
+              "name": "Aqua-world: Umi Monogatari"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "MERMAID\n好みの魚、環境を設定して自分だけの海を作り上げて海中遊泳。群がるほかの魚たちより先に餌をとって旅を続けます。そしてその先に出会えるものは…\n幻想的なアドベンチャーゲーム・モードです。\n\nELECTRIC BLUE\n全編・全種類・全場面フルポリゴンの３ＤＣＧ映像によるインタラクティブ・ムービー・モードです。実写では得られない不思議な世界を好みの順番を設定して再生していきます。\n\nDATA FISH\n３ＤＣＧによる１９種類の魚を、どんな角度からでも、３６０°観察できるデジタル魚類図鑑モードです。"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Mermaid\nSet up your favorite fish and environment to create your own sea and swim through it. Grab food before the other fish in the school and continue your journey. And what you will meet at the end is... A fantastical adventure game mode.\n\nElectric Blue\nAn interactive movie mode of 3DCG footage, fully polygonal in every episode, every species and every scene. Play back a mysterious world that live footage could never capture, in the order you choose.\n\nData Fish\nA digital fish encyclopedia mode where you can observe 19 species of 3DCG fish from any angle, a full 360 degrees."
+        }
+      ]
+    }
+  ]
+}

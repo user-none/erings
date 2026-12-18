@@ -1,0 +1,49 @@
+{
+  "title": "Star Wars: Rebel Strike",
+  "category": "Prototypes",
+  "releases": [
+    {
+      "label": "Proto",
+      "content": "proto",
+      "id": "GS-9999",
+      "id_use": "retail",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1996-02-20",
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1997-01-30 00:57:31.00 +05:00",
+            "modification": "1997-01-30 00:57:31.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "00:12:03",
+              "sectors": 903,
+              "size": 2123856,
+              "crc32": "dc477cb0",
+              "md5": "b49484b6b2fd79fda995480baee0a5d8",
+              "sha1": "de7b9a82a87b6cb857498cc3a0c13d30c715d54e"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Star Wars - Rebel Strike (USA) (Proto) (1997-01-30)",
+              "name": "Star Wars: Rebel Strike"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

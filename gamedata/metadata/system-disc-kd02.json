@@ -1,0 +1,326 @@
+{
+  "title": "System-Disc (KD02)",
+  "category": "Applications",
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "SEGASYSTEM",
+      "regions": [
+        "jp"
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "610-5732-06"
+        },
+        {
+          "region": "jp",
+          "number": "610-5732-03"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1994"
+        }
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1994-08-23 18:26:41.00 -09:00",
+            "modification": "1994-08-23 18:26:41.00 -09:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "00:06:01",
+              "sectors": 451,
+              "size": 1060752,
+              "crc32": "739de827",
+              "md5": "6c1139012bf2326a953469a3220b86a7",
+              "sha1": "de46b5269d2b0ebefc8214b7bc9d52d9857e1511"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:02",
+              "length": "00:06:07",
+              "sectors": 457,
+              "size": 1074864,
+              "crc32": "77f078fb",
+              "md5": "3aff20c17999b52fd57ca5b4721cce03",
+              "sha1": "991a2b16c1b6f9d0ad537c24817b639047b200f3"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:01:72",
+              "length": "00:06:02",
+              "sectors": 452,
+              "size": 1063104,
+              "crc32": "e760a5a9",
+              "md5": "cf8e1469d90870e3b5b39eb84334550c",
+              "sha1": "acc45eefd887464d6c9d16a7982324bc4a0029f7"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:01:73",
+              "length": "00:06:03",
+              "sectors": 453,
+              "size": 1065456,
+              "crc32": "eb1ad5d8",
+              "md5": "713a37ec88c9cd69428a978464d57fc5",
+              "sha1": "38fb6d09de832b5b411da1f76603b05be0d67504"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:01:72",
+              "length": "00:06:00",
+              "sectors": 450,
+              "size": 1058400,
+              "crc32": "648c227c",
+              "md5": "dc35d6b52ac7add94a6d52f480bf89d4",
+              "sha1": "729c8d0d2eb161d068c48a84826268f9ec790222"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:01:72",
+              "length": "00:06:02",
+              "sectors": 452,
+              "size": 1063104,
+              "crc32": "e760a5a9",
+              "md5": "cf8e1469d90870e3b5b39eb84334550c",
+              "sha1": "acc45eefd887464d6c9d16a7982324bc4a0029f7"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:01:73",
+              "length": "00:06:03",
+              "sectors": 453,
+              "size": 1065456,
+              "crc32": "eb1ad5d8",
+              "md5": "713a37ec88c9cd69428a978464d57fc5",
+              "sha1": "38fb6d09de832b5b411da1f76603b05be0d67504"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:01:72",
+              "length": "00:06:02",
+              "sectors": 452,
+              "size": 1063104,
+              "crc32": "e760a5a9",
+              "md5": "cf8e1469d90870e3b5b39eb84334550c",
+              "sha1": "acc45eefd887464d6c9d16a7982324bc4a0029f7"
+            },
+            {
+              "number": 9,
+              "type": "Audio",
+              "pregap": "00:01:73",
+              "length": "00:06:00",
+              "sectors": 450,
+              "size": 1058400,
+              "crc32": "648c227c",
+              "md5": "dc35d6b52ac7add94a6d52f480bf89d4",
+              "sha1": "729c8d0d2eb161d068c48a84826268f9ec790222"
+            },
+            {
+              "number": 10,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:06:03",
+              "sectors": 453,
+              "size": 1065456,
+              "crc32": "eb1ad5d8",
+              "md5": "713a37ec88c9cd69428a978464d57fc5",
+              "sha1": "38fb6d09de832b5b411da1f76603b05be0d67504"
+            }
+          ],
+          "total": {
+            "length": "01:00:23",
+            "sectors": 4523,
+            "size": 10638096,
+            "crc32": "006b03cf"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "KD-02   16MM1   C   63   6",
+              "mastering_sid": "IFPI L233",
+              "mould_sid": "IFPI 3908"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "System-Disc (KD02) Columbia (Japan) (16M)",
+              "name": "System-Disc (KD02) Columbia"
+            }
+          ]
+        },
+        {
+          "disc_number": 1,
+          "volume_label": "FILE",
+          "pvd": {
+            "creation": "1994-08-23 18:22:40.00 -09:00",
+            "modification": "1994-08-23 18:22:40.00 -09:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "00:06:04",
+              "sectors": 454,
+              "size": 1067808,
+              "crc32": "7c4fddd4",
+              "md5": "bd36196b0d0a9c15d07ff778b234a787",
+              "sha1": "06050e31ff0d7f56a72270ad1a6853f6dbbdeb02"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:06:03",
+              "sectors": 453,
+              "size": 1065456,
+              "crc32": "eb1ad5d8",
+              "md5": "713a37ec88c9cd69428a978464d57fc5",
+              "sha1": "38fb6d09de832b5b411da1f76603b05be0d67504"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:01:72",
+              "length": "00:06:02",
+              "sectors": 452,
+              "size": 1063104,
+              "crc32": "e760a5a9",
+              "md5": "cf8e1469d90870e3b5b39eb84334550c",
+              "sha1": "acc45eefd887464d6c9d16a7982324bc4a0029f7"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:01:72",
+              "length": "00:06:02",
+              "sectors": 452,
+              "size": 1063104,
+              "crc32": "e760a5a9",
+              "md5": "cf8e1469d90870e3b5b39eb84334550c",
+              "sha1": "acc45eefd887464d6c9d16a7982324bc4a0029f7"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:01:72",
+              "length": "00:06:02",
+              "sectors": 452,
+              "size": 1063104,
+              "crc32": "e760a5a9",
+              "md5": "cf8e1469d90870e3b5b39eb84334550c",
+              "sha1": "acc45eefd887464d6c9d16a7982324bc4a0029f7"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:01:72",
+              "length": "00:06:02",
+              "sectors": 452,
+              "size": 1063104,
+              "crc32": "e760a5a9",
+              "md5": "cf8e1469d90870e3b5b39eb84334550c",
+              "sha1": "acc45eefd887464d6c9d16a7982324bc4a0029f7"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:01:72",
+              "length": "00:06:02",
+              "sectors": 452,
+              "size": 1063104,
+              "crc32": "e760a5a9",
+              "md5": "cf8e1469d90870e3b5b39eb84334550c",
+              "sha1": "acc45eefd887464d6c9d16a7982324bc4a0029f7"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:01:72",
+              "length": "00:06:02",
+              "sectors": 452,
+              "size": 1063104,
+              "crc32": "e760a5a9",
+              "md5": "cf8e1469d90870e3b5b39eb84334550c",
+              "sha1": "acc45eefd887464d6c9d16a7982324bc4a0029f7"
+            },
+            {
+              "number": 9,
+              "type": "Audio",
+              "pregap": "00:01:72",
+              "length": "00:06:02",
+              "sectors": 452,
+              "size": 1063104,
+              "crc32": "e760a5a9",
+              "md5": "cf8e1469d90870e3b5b39eb84334550c",
+              "sha1": "acc45eefd887464d6c9d16a7982324bc4a0029f7"
+            },
+            {
+              "number": 10,
+              "type": "Audio",
+              "pregap": "00:01:72",
+              "length": "00:06:00",
+              "sectors": 450,
+              "size": 1058400,
+              "crc32": "648c227c",
+              "md5": "dc35d6b52ac7add94a6d52f480bf89d4",
+              "sha1": "729c8d0d2eb161d068c48a84826268f9ec790222"
+            }
+          ],
+          "total": {
+            "length": "01:00:21",
+            "sectors": 4521,
+            "size": 10633392,
+            "crc32": "4e89085a"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "KD02-JVC-R1K   V",
+              "mastering_sid": "IFPI L237",
+              "mould_sid": "IFPI4001"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "System-Disc (KD02) JVC (Japan)",
+              "name": "System-Disc (KD02) JVC"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "en",
+          "text": "System-Disc (KD02) is a utility disc made for Sega Saturn game developers, not a game. Running it unlocks the console so that it will boot development discs written to ordinary CD-R media until the power is switched off.\n\nThe KD02 disc covers games from third-party publishers, while its companion KD01 disc covers Sega's own titles. It does not remove region locking."
+        }
+      ]
+    }
+  ]
+}

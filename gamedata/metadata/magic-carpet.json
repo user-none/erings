@@ -1,0 +1,623 @@
+{
+  "title": "Magic Carpet",
+  "category": "Games",
+  "developer": "Krisalis Software",
+  "genres": [
+    "Shooter"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "K-A"
+    },
+    {
+      "system": "ELSPA",
+      "rating": "11+"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 4.5
+        },
+        {
+          "category": "Control",
+          "score": 4
+        },
+        {
+          "category": "FunFactor",
+          "score": 4.5
+        }
+      ]
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.5
+        }
+      ]
+    },
+    {
+      "source": "SSM UK",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 90
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 85
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 93
+        }
+      ]
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 4
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5.3703
+        }
+      ]
+    },
+    {
+      "source": "SSM JP",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 8
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "T-5006H",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "T-5006H-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Electronic Arts"
+        }
+      ],
+      "languages": [
+        "en",
+        "fr",
+        "de",
+        "es",
+        "sv"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1996-03-27"
+        }
+      ],
+      "barcodes": [
+        "5 015839 314971"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1996-02-15 12:11:58.00 +05:00",
+            "modification": "1996-02-15 12:11:58.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "07:43:17",
+              "sectors": 34742,
+              "size": 81713184,
+              "crc32": "4005e840",
+              "md5": "5c52ea8d1614fc7f846360aa50d09a7d",
+              "sha1": "8e689320ceeebe77cfa5ffb4ec7c6f2fd6c8efe1"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:39:39",
+              "sectors": 20964,
+              "size": 49307328,
+              "crc32": "775968c2",
+              "md5": "6d85b9ac5acd8ed80f78d55f6a967546",
+              "sha1": "6208e8eaeec88f5124ba73975e87d00e26bcaae5"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:02",
+              "length": "04:39:43",
+              "sectors": 20968,
+              "size": 49316736,
+              "crc32": "d68ffded",
+              "md5": "6585082acdd61efaa326291408c7997d",
+              "sha1": "f43e6d4991abfe1008243b68c8c83c03e9f67f00"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "05:32:52",
+              "sectors": 24952,
+              "size": 58687104,
+              "crc32": "ec8ba760",
+              "md5": "a51d8ac27d0f4cb19c62c524388eb639",
+              "sha1": "a77d8de327fc12e8e8e2ea7356bf7dd3bc45748c"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:02",
+              "length": "05:21:65",
+              "sectors": 24140,
+              "size": 56777280,
+              "crc32": "ea1ad29f",
+              "md5": "42366afefc6555ae2c7fc311333af298",
+              "sha1": "4f6b39174d63a2c530a483677565eec0ce3ff251"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:46:40",
+              "sectors": 16990,
+              "size": 39960480,
+              "crc32": "a31e483c",
+              "md5": "9d078bc109aabc834ddba93e8e8ab949",
+              "sha1": "aad43da269dec33978c81deadf7d88c58889fc87"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:46:40",
+              "sectors": 16990,
+              "size": 39960480,
+              "crc32": "62e24a2c",
+              "md5": "afc2f3275ab358c5e107e69e61d0ea7a",
+              "sha1": "b0f81184a2c150d18344000513b0c19a7464a24a"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:28:19",
+              "sectors": 20119,
+              "size": 47319888,
+              "crc32": "8bf79870",
+              "md5": "405eaea2abf6d7dabb93bb45ddcb9f6e",
+              "sha1": "6becfa7cb3c815c2647d825f786a07c990d8146d"
+            }
+          ],
+          "total": {
+            "length": "39:58:15",
+            "sectors": 179865,
+            "size": 423042480,
+            "crc32": "15aa8302"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "JVC   SATURNT5006H50 P2H",
+              "toolstamp": "11",
+              "mould_sid": "IFPI 4111"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Magic Carpet (Europe) (En,Fr,De,Es,Sv)",
+              "name": "Magic Carpet"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "T-5006H",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-5006H"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Electronic Arts"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1996-03-28"
+        }
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "07:43:17",
+              "sectors": 34742,
+              "size": 81713184,
+              "crc32": "b6cd0306",
+              "md5": "bad3e88c179ef6a2117788551d2ae22a",
+              "sha1": "19f852bd345f5392ab304e674278288ef12347f2"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:39:39",
+              "sectors": 20964,
+              "size": 49307328,
+              "crc32": "81cf4441",
+              "md5": "05d5ea2bd926f2af2e2153130f3286ca",
+              "sha1": "f404136d3aad7a566acc26731d80411f4467ebd8"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:02",
+              "length": "04:39:43",
+              "sectors": 20968,
+              "size": 49316736,
+              "crc32": "ff5f75e3",
+              "md5": "b3209924f71f1d8d3565e721f2ec6670",
+              "sha1": "0c0ce76b0f7a176d8b7c3ca738ceae965996f054"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "05:32:52",
+              "sectors": 24952,
+              "size": 58687104,
+              "crc32": "20566dc8",
+              "md5": "e09ba1d5176ea027ffc4d67552cfe14e",
+              "sha1": "917370036e33cf3d65124cb38d699d1d70017b5e"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:02",
+              "length": "05:21:65",
+              "sectors": 24140,
+              "size": 56777280,
+              "crc32": "ea1ad29f",
+              "md5": "42366afefc6555ae2c7fc311333af298",
+              "sha1": "4f6b39174d63a2c530a483677565eec0ce3ff251"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:46:40",
+              "sectors": 16990,
+              "size": 39960480,
+              "crc32": "70e223b7",
+              "md5": "705f6a5116ec837385facd5380e021ae",
+              "sha1": "fb661a5f4b075256570501a8e0360b0b034d090c"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:46:40",
+              "sectors": 16990,
+              "size": 39960480,
+              "crc32": "ff0c7575",
+              "md5": "d73e9a6d278b981ebfd7f8c24ef5ef21",
+              "sha1": "9c6fbc01e3748870fb5d1eccf3bd70bcfc542f07"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:28:19",
+              "sectors": 20119,
+              "size": 47319888,
+              "crc32": "2c255955",
+              "md5": "cb190e710761530389543f54a352a79d",
+              "sha1": "ac1513bbb059e1aa15ec0b2efc406f0f6375a8de"
+            }
+          ],
+          "total": {
+            "length": "39:58:15",
+            "sectors": 179865,
+            "size": 423042480,
+            "crc32": "7eb6b638"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "SATURNT5006H P1H",
+              "mastering_sid": "IFPI L238",
+              "toolstamp": "21",
+              "mould_sid": "IFPI 4111"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Magic Carpet (USA)",
+              "name": "Magic Carpet"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Fly over marvelous worlds on a magic carpet in your quest to rule Arabia. Battle mythical beasts and evil wizards with an arsenal of powerful spells. Strike your foes with lightning speed as you transform the realms you conquer. Find out what it takes to rid the world of evil!\n\n- Experience Bullfrog's fantastic 3-D flight engine - bringing you incredibly smooth graphics and fast gameplay\n- Breathtakingly realistic, fractal landscapes with Gouraud shading and texture mapping\n- Amazing magical spells, with real-time terrain morphing - watch as volcanoes rise and the ground quakes\n- 70 hazardous missions to complete and a ton of creatures to battle against"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "T-10611G",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "マジック・カーペット"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-10611G"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Electronic Arts Victor"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1996-12-06"
+        }
+      ],
+      "barcodes": [
+        "4 938833 002235"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1996-11-01 22:57:19.00 +05:00",
+            "modification": "1996-11-01 22:57:19.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "09:35:52",
+              "sectors": 43177,
+              "size": 101552304,
+              "crc32": "088564a9",
+              "md5": "7e606b8a252256d0dc40217fd4b0a47a",
+              "sha1": "96d4995862cf68bd1959419e14047e57cd94b7b2"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:39:40",
+              "sectors": 20965,
+              "size": 49309680,
+              "crc32": "50abb93e",
+              "md5": "f72aa25d3ba7ff0919770c701b60f7b2",
+              "sha1": "79f810aae0f7f87305431fbe879bd8cb509c9b4a"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "04:39:39",
+              "sectors": 20964,
+              "size": 49307328,
+              "crc32": "1f820ffc",
+              "md5": "dfea6ea3b6bde8fcd3e97a82c06761d8",
+              "sha1": "a3b3d3c2e2d485c3cc480c86fbd6b390e86f5f3b"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "05:32:53",
+              "sectors": 24953,
+              "size": 58689456,
+              "crc32": "abfb8d55",
+              "md5": "dd65891dbe85406de9f7483f9bd05b25",
+              "sha1": "302fb3a6bbeb911f5460a9c092b48e4388a48b87"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "03:18:55",
+              "sectors": 14905,
+              "size": 35056560,
+              "crc32": "8c63c07d",
+              "md5": "5f02e86be14332337c23e2bcdc523214",
+              "sha1": "b4b81756e1cf539007d4748f65681fffa78cad46"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "03:46:39",
+              "sectors": 16989,
+              "size": 39958128,
+              "crc32": "0b013e4e",
+              "md5": "3e3dfa773df49f65e5aea1a11cfa8bd4",
+              "sha1": "4bbffb8613e3b18c12a2feb090e8ff908e2aa1b4"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "03:46:39",
+              "sectors": 16989,
+              "size": 39958128,
+              "crc32": "8fcf1d80",
+              "md5": "601355fdccbdaa2a0e8298e5b3de543a",
+              "sha1": "5da2983e7f7c567234fece9bd5f20dfca1b76ace"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "04:28:15",
+              "sectors": 20115,
+              "size": 47310480,
+              "crc32": "9cb81a6e",
+              "md5": "44e1a685b519263884c3bdbbe3b258c3",
+              "sha1": "1e47f6b095013e0259f5be450f8b600ad5a7ec0e"
+            }
+          ],
+          "total": {
+            "length": "39:47:32",
+            "sectors": 179057,
+            "size": 421142064,
+            "crc32": "eb3c5c78"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-10611G-P1K   V",
+              "mastering_sid": "IFPI L237",
+              "toolstamp": "11",
+              "mould_sid": "IFPI 4011"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Magic Carpet (Japan)",
+              "name": "Magic Carpet"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "魔法、絨毯、そして冒険。\n空に広がるファンタジー。\n\n魔法エネルギーの悪用により、バランスを失った世界。若者は、魔法の絨毯にのって、世界を救う旅に出かけます。襲い来る怪物、変化に富んだ地形、散りばめられた謎の数々。空と大地の狭間で、かつてない3Dシューティングが展開します。魔法の絨毯は、あなたを壮大な冒険の旅へ、導いてくれるでしょう。"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Magic, carpets, and adventure. A fantasy that spreads across the sky.\n\nA world thrown out of balance by the misuse of magical energy. A young man sets out on a journey to save the world, riding a magic carpet. Attacking monsters, varied terrain, and countless scattered mysteries. Unprecedented 3D shooting unfolds between sky and earth. The magic carpet will surely guide you on a grand journey of adventure."
+        }
+      ]
+    }
+  ]
+}

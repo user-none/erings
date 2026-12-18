@@ -1,0 +1,64 @@
+{
+  "master_codes": [
+    {
+      "ids": [
+        "GS-9174"
+      ],
+      "code": "F6000924 FFFF\nB6002800 0000"
+    },
+    {
+      "ids": [
+        "MK-81803"
+      ],
+      "code": "F6000924 FFFF\nB6002800 0000"
+    }
+  ],
+  "sets": [
+    {
+      "ids": [
+        "GS-9174"
+      ],
+      "action_replay": [
+        {
+          "name": "Unlimited Energy",
+          "code": "160D8DF8 0000\n160D8E2C 0000\n160FFEB8 0000"
+        },
+        {
+          "name": "Unlimited Time",
+          "code": "160FFC12 0000"
+        },
+        {
+          "name": "Unlimited Crystals",
+          "code": "160FFE68 0063"
+        },
+        {
+          "name": "No Random Explosions",
+          "code": "160FFEB8 0000"
+        },
+        {
+          "name": "256 Crystals (Invincibility)",
+          "code": "160FFE68 0100"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "MK-81803"
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Crystals",
+          "code": "160FFE68 0063\n160FFEB8 0006"
+        },
+        {
+          "name": "No Time Limit",
+          "code": "160FFC12 0000"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "160D8DF8 0000\n160D8E2C 0000\n160FFEB8 0000"
+        }
+      ]
+    }
+  ]
+}

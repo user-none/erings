@@ -1,0 +1,676 @@
+{
+  "title": "Myst",
+  "category": "Games",
+  "developer": "Sunsoft",
+  "genres": [
+    "Adventure"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "K-A"
+    },
+    {
+      "system": "ELSPA",
+      "rating": "3+"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 5
+        },
+        {
+          "category": "Sound",
+          "score": 5
+        },
+        {
+          "category": "Control",
+          "score": 4.5
+        },
+        {
+          "category": "FunFactor",
+          "score": 4.5
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 73
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 82
+        }
+      ]
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 5
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.031
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.001",
+      "id": "T-8101H",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-8101H"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Acclaim Entertainment"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1995-08-09"
+        }
+      ],
+      "barcodes": [
+        "0 21481 82040 6"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1995-07-07 11:02:36.00 +05:00",
+            "modification": "1995-07-07 11:02:36.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "55:18:10",
+              "sectors": 248860,
+              "size": 585318720,
+              "crc32": "86363afb",
+              "md5": "a18a7586d7d703ab0891bd88681cc1eb",
+              "sha1": "f26ae2f02565e3c81fba7cceed7a70a281e70e7e"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:01",
+              "length": "00:16:13",
+              "sectors": 1213,
+              "size": 2852976,
+              "crc32": "a14fa4b9",
+              "md5": "2218b258c0578ced366e40e6a86595df",
+              "sha1": "7a2d77fcf0117714f8143ea556d8941c0916dbea"
+            }
+          ],
+          "total": {
+            "length": "55:34:23",
+            "sectors": 250073,
+            "size": 588171696,
+            "crc32": "ce021d2f"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_sid": "IFPI L433",
+              "toolstamp": "T-8101H   8/95 25SB1"
+            },
+            {
+              "number": 2,
+              "mastering_sid": "IFPI L433",
+              "toolstamp": "T-8101H   7/95 20SB1"
+            },
+            {
+              "number": 3,
+              "mastering_sid": "IFPI L433",
+              "toolstamp": "T-8101H   7/95 20SB5"
+            },
+            {
+              "number": 4,
+              "mastering_sid": "IFPI L433",
+              "toolstamp": "T-8101H   7/95 20SA2",
+              "mould_sid": "IFPI 7453"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Myst (USA)",
+              "name": "Myst"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Few are chosen. Fewer succeed. Journey now to an island world surrealistically tinged with mystery... where every vibrant rock, scrap of paper, and sound may hold vital clues to your unraveling a chilling tale of intrigue and injustice that defies all boundaries of time and space. Only your wits and imagination will serve to stay the course and unlock the ancient betrayal of ages past."
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.100",
+      "id": "MK-81081",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "MK81081-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en",
+        "fr",
+        "de",
+        "es"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1995-10-06"
+        }
+      ],
+      "barcodes": [
+        "4 974365 810818"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1995-08-10 21:50:43.00 +05:00",
+            "modification": "1995-08-10 21:50:43.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "59:41:37",
+              "sectors": 268612,
+              "size": 631775424,
+              "crc32": "0e967e64",
+              "md5": "98b2f7332cdfb18c4d2232b9c78dd127",
+              "sha1": "970db0ca8c67186dc19d22052e5c37ca43380449"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:16:13",
+              "sectors": 1213,
+              "size": 2852976,
+              "crc32": "b5e332bd",
+              "md5": "fc6972b35f936a0b14d284df1230951c",
+              "sha1": "d8957b3bbe4ee387d9cddb4cd33b2fa203abec48"
+            }
+          ],
+          "total": {
+            "length": "59:57:50",
+            "sectors": 269825,
+            "size": 634628400,
+            "crc32": "e6a0f940"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "MK81081P346 P2H",
+              "mastering_sid": "IFPI L238",
+              "toolstamp": "12"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Myst (Europe) (En,Fr,De,Es)",
+              "name": "Myst"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "Myst thrusts you into an intriguing and beautiful computer generated land. Left alone it's your task to solve the taxing logic puzzles and mystery which enshrouds this complete virtual island. Breathtaking rendered scenery, CD quality sound effects, narrated story and a game save option ensure this is an adventure you'll never want to leave!"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.050",
+      "id": "T-1501G",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ミスト"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-1501G"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sunsoft"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1994-11-22"
+        }
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1994-10-27 01:49:22.00 +05:00",
+            "modification": "1994-10-27 01:49:22.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "55:03:02",
+              "sectors": 247727,
+              "size": 582653904,
+              "crc32": "8b58de3f",
+              "md5": "305f2012cee46fc4969c5b35dd638612",
+              "sha1": "0daa2da75f419251b04d0582f2ef7de5d05bc9c7"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:11:67",
+              "sectors": 892,
+              "size": 2097984,
+              "crc32": "e24c151a",
+              "md5": "3194c689cfb69e8fd225ff263f0e8de3",
+              "sha1": "e2f4d64b658ac0c0a199ab80300e9e9969f17a52"
+            }
+          ],
+          "total": {
+            "length": "55:14:69",
+            "sectors": 248619,
+            "size": 584751888,
+            "crc32": "0dd28be8"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-1501GP-00264-P1K   V",
+              "mastering_sid": "IFPI L237",
+              "toolstamp": "12"
+            },
+            {
+              "number": 2,
+              "mastering_code": "T-1501GP-00264-P2K   V",
+              "mastering_sid": "IFPI L237",
+              "toolstamp": "11, 12"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Myst (Japan)",
+              "name": "Myst"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "シュール・リアリズム・アドベンチャーが今、君のもとへ…。\n\nある日、貴方が偶然に見つけた「ミスト」と書かれた一冊の古びた本。不思議に思いその本を開くとそこにはある人が描いた「ミスト」と呼ばれる世界が広がっていた。貴方はこの本を読み進めるうちに今現在、貴方が存在する現実の世界から神秘のミスト島に迷い込んでしまった自分と出会うであろう。貴方がその世界で眼にするもの、体験する不思議な出来事は全てこの世界で何かを解き明かす鍵となっている。そして今、いにしえより続けられる悪意に満ちた陰謀の物語を解き明かしていくのは貴方しかいない。貴方の豊かなイマジネーションとちょっとした機転、そして優れた英知でこの時空を越えた真実の姿を解き明かすのだ。"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "A surreal realism adventure now comes to you...\n\nOne day, you happen upon an old book with \"Myst\" written on it. Curious, you open the book, and inside unfolds a world called \"Myst,\" drawn by someone. As you read on, you will find that you have strayed from the real world you now live in onto the mysterious island of Myst. Everything you see and every strange event you experience in that world is a key to uncovering something in this world. And now, only you can unravel the story of a malicious conspiracy that has continued since ancient times. With your rich imagination, a little quick wit, and keen intelligence, uncover the true face of this truth that transcends time and space."
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.100",
+      "id": "T-1501G",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ミスト"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-1501G"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sunsoft"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1994-11-22"
+        }
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "55:03:02",
+              "sectors": 247727,
+              "size": 582653904,
+              "crc32": "1e66f3df",
+              "md5": "70c14bc55fb31223ca8152d467b0223b",
+              "sha1": "2bc6f225374943a39dcb181ea2c966005a838960"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:11:67",
+              "sectors": 892,
+              "size": 2097984,
+              "crc32": "e24c151a",
+              "md5": "3194c689cfb69e8fd225ff263f0e8de3",
+              "sha1": "e2f4d64b658ac0c0a199ab80300e9e9969f17a52"
+            }
+          ],
+          "total": {
+            "length": "55:14:69",
+            "sectors": 248619,
+            "size": 584751888,
+            "crc32": "9443d3fb"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-1501GP-00264A-P1K   V",
+              "mastering_sid": "IFPI L237",
+              "toolstamp": "12",
+              "mould_sid": "IFPI 4001"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Myst (Japan) (Rev A)",
+              "name": "Myst"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "T-26801H08",
+      "regions": [
+        "kr"
+      ],
+      "product_numbers": [
+        {
+          "region": "kr",
+          "number": "T-26801H-08"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "kr",
+          "name": "Acclaim Entertainment"
+        }
+      ],
+      "languages": [
+        "ko"
+      ],
+      "release_dates": [
+        {
+          "region": "kr",
+          "date": "1996-04-18"
+        }
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "56:09:02",
+              "sectors": 252677,
+              "size": 594296304,
+              "crc32": "c5da4021",
+              "md5": "04254cf8d630f2257815c36aa182ff8f",
+              "sha1": "cbe30fbb8c39ce5b875b47965529bc0b22718948"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:38:14",
+              "sectors": 2864,
+              "size": 6736128,
+              "crc32": "51d67f22",
+              "md5": "05c0b2712021526102a3925b30e34c98",
+              "sha1": "64c694167ed9987a4792d337912d621afc0ba94f"
+            }
+          ],
+          "total": {
+            "length": "56:47:16",
+            "sectors": 255541,
+            "size": 601032432,
+            "crc32": "969067e9"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-26801HP-00654-P1K V",
+              "mastering_sid": "IFPI L237"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Myst (Korea)",
+              "name": "Myst"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "kr",
+          "language": "en",
+          "text": "Few are chosen. Fewer succeed. Journey now to an island world surrealistically tinged with mystery... where every vibrant rock, scrap of paper, and sound may hold vital clues to your unraveling a chilling tale of intrigue and injustice that defies all boundaries of time and space. Only your wits and imagination will serve to stay the course and unlock the ancient betrayal of ages past."
+        }
+      ]
+    },
+    {
+      "label": "Zhongwenban",
+      "content": "final",
+      "distribution": "edition",
+      "revision": "1.000",
+      "id": "T-26801H08",
+      "regions": [
+        "tw"
+      ],
+      "product_numbers": [
+        {
+          "region": "tw",
+          "number": "T-26801H-16"
+        }
+      ],
+      "languages": [
+        "zh"
+      ],
+      "release_dates": [
+        {
+          "region": "tw",
+          "date": "1996"
+        }
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1996-09-10 21:01:07.00 +05:00",
+            "modification": "1996-09-10 21:01:07.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "55:31:31",
+              "sectors": 249856,
+              "size": 587661312,
+              "crc32": "17117581",
+              "md5": "d36751de1d195bbd5f36a2ef9426c695",
+              "sha1": "55a552dc48abc0d5a4470de255a60f506d8ef0bb"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:38:14",
+              "sectors": 2864,
+              "size": 6736128,
+              "crc32": "a66e87b1",
+              "md5": "1fafec20c950560c3d0a8e7746a933c9",
+              "sha1": "3f5a69ba131ec9258487e8eaba1e0d63ce8371fd"
+            }
+          ],
+          "total": {
+            "length": "56:09:45",
+            "sectors": 252720,
+            "size": 594397440,
+            "crc32": "ac1d2c86"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-26801HP-01075   1M2   C   6X",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3908"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Myst (Taiwan)",
+              "name": "Myst"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

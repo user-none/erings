@@ -1,0 +1,118 @@
+{
+  "title": "SegaSaturn Internet Vol. 1",
+  "category": "Applications",
+  "developer": "Aplix",
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "All"
+    }
+  ],
+  "releases": [
+    {
+      "label": "Bundled with SegaSaturn Modem",
+      "content": "final",
+      "distribution": "bundle",
+      "revision": "1.000",
+      "id": "T-31301G",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ＳＥＧＡＳＡＴＵＲＮ インターネット Ｖｏｌ．１"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-31301G"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Aplix"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1996"
+        }
+      ],
+      "barcodes": [
+        "4 974365 001278"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "volume_label": "INETSATURN",
+          "pvd": {
+            "creation": "1996-07-08 18:55:29.00 +05:00",
+            "modification": "1996-07-08 18:55:29.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "02:07:68",
+              "sectors": 9593,
+              "size": 22562736,
+              "crc32": "010d5320",
+              "md5": "83d8365e8864c456dd3d84a492d3198c",
+              "sha1": "0a2d17432b21fd1d22171ba5cf5f162ecc73f484"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:10:00",
+              "sectors": 750,
+              "size": 1764000,
+              "crc32": "24ba0f91",
+              "md5": "2a8f6edaccc6b8e5d7aeda704b3bd840",
+              "sha1": "f66774601b2b53129879f7a5708721f48ed1087f"
+            }
+          ],
+          "total": {
+            "length": "02:17:68",
+            "sectors": 10343,
+            "size": 24326736,
+            "crc32": "b1a1eade"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "610-6280P-00848-P1C   V",
+              "mastering_sid": "IFPI L231",
+              "toolstamp": "11, 45",
+              "mould_sid": "IFPI4011"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "SegaSaturn Internet Vol. 1 (Japan)",
+              "name": "SegaSaturn Internet Vol. 1"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "en",
+          "text": "SegaSaturn Internet Vol. 1 is internet software for the Sega Saturn, part of the SegaSaturn Networks line. Used with the Sega Saturn Modem, which plugs into the console's cartridge slot, it lets you browse the World Wide Web and send and receive email from your Saturn through your own internet service provider."
+        }
+      ]
+    }
+  ]
+}

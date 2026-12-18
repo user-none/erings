@@ -14,15 +14,23 @@ import (
 	"github.com/user-none/erings/core"
 )
 
-// loadRumbleEngine loads a rumble file and binds it to the emulator's
-// memory layout. A file that fails to parse or bind is a startup
-// error.
-func loadRumbleEngine(path string, emu *core.Emulator) (*rumble.Engine, error) {
+// loadRumbleEngine loads a rumble file and binds the named variant to
+// the emulator's memory layout. variant may be empty when the file
+// declares at most one variant. A file that fails to parse or bind is a
+// startup error.
+func loadRumbleEngine(path, variant string, emu *core.Emulator) (*rumble.Engine, error) {
 	src, err := os.ReadFile(path)
 	if err != nil {
 		return nil, err
 	}
-	rs, err := rumble.Parse(src)
+	all, err := rumble.Parse(src)
+	if err != nil {
+		return nil, fmt.Errorf("%s: %v", path, err)
+	}
+	if variant == "" && len(all.Variants) == 1 {
+		variant = all.Variants[0].Name
+	}
+	rs, err := rumble.ParseVariant(src, variant)
 	if err != nil {
 		return nil, fmt.Errorf("%s: %v", path, err)
 	}

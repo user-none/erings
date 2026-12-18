@@ -1,0 +1,889 @@
+{
+  "title": "Hexen",
+  "category": "Games",
+  "developer": "Atod",
+  "genres": [
+    "Shooter"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "M"
+    },
+    {
+      "system": "Sega",
+      "rating": "V"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 3
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Control",
+          "score": 3.5
+        },
+        {
+          "category": "FunFactor",
+          "score": 4
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5.5
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 5.5
+        },
+        {
+          "score": 4.5
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 4
+        },
+        {
+          "score": 5
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 7
+        }
+      ]
+    },
+    {
+      "source": "SSM UK",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 88
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 80
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.002",
+      "id": "T-25406H",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-25406H"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "id Software"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1997-03-31"
+        }
+      ],
+      "barcodes": [
+        "7 42725 50001 3"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "13:27:53",
+              "sectors": 60578,
+              "size": 142479456,
+              "crc32": "5cc5e188",
+              "md5": "1d87f7c497f1633c89df8e5cfa03eeff",
+              "sha1": "28ae46aec5e0418e79a0a7ebc6f99a6c704d43c5"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:18:68",
+              "sectors": 1418,
+              "size": 3335136,
+              "crc32": "ead583eb",
+              "md5": "35454c02c5cb925f67102450320184e1",
+              "sha1": "46fc123adbd6a35b407cfe11c56016603d92ba45"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:01:42",
+              "sectors": 18117,
+              "size": 42611184,
+              "crc32": "96aa1abf",
+              "md5": "ca4d4da0c147b049964a0509c06f5bf7",
+              "sha1": "23bf0e4b1152924500dbd7154cb2820f2eb28e21"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:10:64",
+              "sectors": 18814,
+              "size": 44250528,
+              "crc32": "6165f01d",
+              "md5": "3b4771ec8f1065333d3bf5dda54abd0e",
+              "sha1": "ee01470e8a2f5570f943c201efc628f1f50db72f"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:45:26",
+              "sectors": 3401,
+              "size": 7999152,
+              "crc32": "3674ef70",
+              "md5": "a4e7015176be2d917f84e882cb36be8f",
+              "sha1": "474e99d9b9ca3929a874bf8928f1e2dc88a4118d"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:31:67",
+              "sectors": 11392,
+              "size": 26793984,
+              "crc32": "c5085d20",
+              "md5": "d458a87e49c3952d31170e36af335bdf",
+              "sha1": "1f90dc7724fc23d02a5590bc3594de8d1803db1c"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:05:62",
+              "sectors": 13937,
+              "size": 32779824,
+              "crc32": "2af6855f",
+              "md5": "bf9aac70ade7a7704cc08991bd7ca2d4",
+              "sha1": "ce9979b23560f760bcc81501d17f5a0d56321ee2"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:11:33",
+              "sectors": 14358,
+              "size": 33770016,
+              "crc32": "b23e14a1",
+              "md5": "695f373f22964e743ecd160ea25859de",
+              "sha1": "a40ea855f932759bbc188da03889ca9f891d6672"
+            },
+            {
+              "number": 9,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:15:38",
+              "sectors": 14663,
+              "size": 34487376,
+              "crc32": "78a09d62",
+              "md5": "752218cefd2ede08178003f3038ba44b",
+              "sha1": "893318cbda529443287acf5af2034f67579c61f2"
+            },
+            {
+              "number": 10,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:32:08",
+              "sectors": 15908,
+              "size": 37415616,
+              "crc32": "ec136e61",
+              "md5": "2fcc135693dfed51188b16c9ab437dd2",
+              "sha1": "9dab330382e34fa9fe716cc7543277a0363f5bd0"
+            },
+            {
+              "number": 11,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:34:39",
+              "sectors": 16089,
+              "size": 37841328,
+              "crc32": "8b8c6982",
+              "md5": "1c2e1606dc9016966d02adc391ebe53d",
+              "sha1": "23ebae96f83002189ffde4cfedcbf6fb49059f72"
+            },
+            {
+              "number": 12,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:58:16",
+              "sectors": 17866,
+              "size": 42020832,
+              "crc32": "0926554f",
+              "md5": "f2e3e97d68d14731cd28f2cc53fe223b",
+              "sha1": "85150ac32f3c9f33898a05bb68d74bd00723e311"
+            },
+            {
+              "number": 13,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:04:12",
+              "sectors": 18312,
+              "size": 43069824,
+              "crc32": "8ca0cbc9",
+              "md5": "e1632e363bf5afaf85d9709615035eb5",
+              "sha1": "80bb37ffeeb39afc625b2d44747617363cd1f041"
+            },
+            {
+              "number": 14,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:23:46",
+              "sectors": 10771,
+              "size": 25333392,
+              "crc32": "6b0380a3",
+              "md5": "20ca7db89b0166697681c171a293ebea",
+              "sha1": "a4cb2e34921e904f18861c5618a95c59de8aff38"
+            },
+            {
+              "number": 15,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:43:46",
+              "sectors": 12271,
+              "size": 28861392,
+              "crc32": "b107cc2b",
+              "md5": "4fc14bb23d41f2529c22bd62f8c72d08",
+              "sha1": "3bca4c03c60a058e93b2b33d3f86294c06db5530"
+            },
+            {
+              "number": 16,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:06:38",
+              "sectors": 13988,
+              "size": 32899776,
+              "crc32": "6d09e30f",
+              "md5": "56ef29d20b4013a010bbbf474a2a16fe",
+              "sha1": "ca46ce850ba66830c9bc400732de474b1e43b58f"
+            }
+          ],
+          "total": {
+            "length": "58:11:58",
+            "sectors": 261883,
+            "size": 615948816,
+            "crc32": "48c2dfae"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "*2S*   T-25406H",
+              "mastering_sid": "IFPI L433",
+              "toolstamp": "A2"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Hexen (USA)",
+              "name": "Hexen"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "While you were battling the evil forces of D'Sparil, the other Serpent Riders were busy sowing the seeds of destruction in other dimensions. One such dimension is the decaying world where Hexen takes place. A world littered with the mangled corpses of nonbelievers. Only three humans - a warrior, a mage and a cleric - have escaped the leaders' vicious spell. Now these three brave souls have sworn to crush the evil regime that threatens to destroy the world forever.\n\n- Become one of 3 heroes. Wield superhuman powers and lethal weapons.\n- Walk. Run. Fly. Look all around. Inflict serious pain.\n- Pillage your way through earthquakes, crumbling bridges and fog.\n- Track down powerful artifacts and cast wicked spells."
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "T-18612G",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ヘクセン"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "title": "Hexen: Beyond Heretic"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-18612G"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Gamebank"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1998-03-26"
+        }
+      ],
+      "barcodes": [
+        "4 512557 600290"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1997-07-02 14:12:43.00 +05:00",
+            "modification": "1997-07-02 14:12:43.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "13:27:53",
+              "sectors": 60578,
+              "size": 142479456,
+              "crc32": "e6e9a05d",
+              "md5": "c1bc0c4fc531be468a304deb1ed71048",
+              "sha1": "bb1cf50b0b1b75810da841ee5e9cf2d4a95c4523"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:18:68",
+              "sectors": 1418,
+              "size": 3335136,
+              "crc32": "ead583eb",
+              "md5": "35454c02c5cb925f67102450320184e1",
+              "sha1": "46fc123adbd6a35b407cfe11c56016603d92ba45"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:01:42",
+              "sectors": 18117,
+              "size": 42611184,
+              "crc32": "96aa1abf",
+              "md5": "ca4d4da0c147b049964a0509c06f5bf7",
+              "sha1": "23bf0e4b1152924500dbd7154cb2820f2eb28e21"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:10:64",
+              "sectors": 18814,
+              "size": 44250528,
+              "crc32": "6165f01d",
+              "md5": "3b4771ec8f1065333d3bf5dda54abd0e",
+              "sha1": "ee01470e8a2f5570f943c201efc628f1f50db72f"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:45:26",
+              "sectors": 3401,
+              "size": 7999152,
+              "crc32": "3674ef70",
+              "md5": "a4e7015176be2d917f84e882cb36be8f",
+              "sha1": "474e99d9b9ca3929a874bf8928f1e2dc88a4118d"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:31:67",
+              "sectors": 11392,
+              "size": 26793984,
+              "crc32": "c5085d20",
+              "md5": "d458a87e49c3952d31170e36af335bdf",
+              "sha1": "1f90dc7724fc23d02a5590bc3594de8d1803db1c"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:05:62",
+              "sectors": 13937,
+              "size": 32779824,
+              "crc32": "2af6855f",
+              "md5": "bf9aac70ade7a7704cc08991bd7ca2d4",
+              "sha1": "ce9979b23560f760bcc81501d17f5a0d56321ee2"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:11:33",
+              "sectors": 14358,
+              "size": 33770016,
+              "crc32": "b23e14a1",
+              "md5": "695f373f22964e743ecd160ea25859de",
+              "sha1": "a40ea855f932759bbc188da03889ca9f891d6672"
+            },
+            {
+              "number": 9,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:15:38",
+              "sectors": 14663,
+              "size": 34487376,
+              "crc32": "78a09d62",
+              "md5": "752218cefd2ede08178003f3038ba44b",
+              "sha1": "893318cbda529443287acf5af2034f67579c61f2"
+            },
+            {
+              "number": 10,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:32:08",
+              "sectors": 15908,
+              "size": 37415616,
+              "crc32": "ec136e61",
+              "md5": "2fcc135693dfed51188b16c9ab437dd2",
+              "sha1": "9dab330382e34fa9fe716cc7543277a0363f5bd0"
+            },
+            {
+              "number": 11,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:34:39",
+              "sectors": 16089,
+              "size": 37841328,
+              "crc32": "8b8c6982",
+              "md5": "1c2e1606dc9016966d02adc391ebe53d",
+              "sha1": "23ebae96f83002189ffde4cfedcbf6fb49059f72"
+            },
+            {
+              "number": 12,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:58:16",
+              "sectors": 17866,
+              "size": 42020832,
+              "crc32": "0926554f",
+              "md5": "f2e3e97d68d14731cd28f2cc53fe223b",
+              "sha1": "85150ac32f3c9f33898a05bb68d74bd00723e311"
+            },
+            {
+              "number": 13,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:04:12",
+              "sectors": 18312,
+              "size": 43069824,
+              "crc32": "8ca0cbc9",
+              "md5": "e1632e363bf5afaf85d9709615035eb5",
+              "sha1": "80bb37ffeeb39afc625b2d44747617363cd1f041"
+            },
+            {
+              "number": 14,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:23:46",
+              "sectors": 10771,
+              "size": 25333392,
+              "crc32": "6b0380a3",
+              "md5": "20ca7db89b0166697681c171a293ebea",
+              "sha1": "a4cb2e34921e904f18861c5618a95c59de8aff38"
+            },
+            {
+              "number": 15,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:43:46",
+              "sectors": 12271,
+              "size": 28861392,
+              "crc32": "b107cc2b",
+              "md5": "4fc14bb23d41f2529c22bd62f8c72d08",
+              "sha1": "3bca4c03c60a058e93b2b33d3f86294c06db5530"
+            },
+            {
+              "number": 16,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:06:38",
+              "sectors": 13988,
+              "size": 32899776,
+              "crc32": "6d09e30f",
+              "md5": "56ef29d20b4013a010bbbf474a2a16fe",
+              "sha1": "ca46ce850ba66830c9bc400732de474b1e43b58f"
+            }
+          ],
+          "total": {
+            "length": "58:11:58",
+            "sectors": 261883,
+            "size": 615948816,
+            "crc32": "5a3e3030"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-18612GP-01771   A",
+              "mould_sid": "IFPI 3Q0A"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Hexen - Beyond Heretic (Japan)",
+              "name": "Hexen: Beyond Heretic"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "新たな戦いが始まる…\n\n暗黒の世界を創りあげた邪悪の根源「コラックス」を倒せ！\nコラックスの手先を倒し、謎を解き明かせ！\nそして、世界を取り戻すのだ…"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "A new battle begins...\n\nDefeat \"Korax\", the source of evil who created a world of darkness! Defeat Korax's minions and unravel the mysteries! And then, take back the world...\n\nThe realm of Cronos lies under the grip of Korax, one of the Serpent Riders. Choose one of three heroes and fight through this dark fantasy world in first-person 3D action, from elemental dungeons and wilderness to a castle and a necropolis.\n\nThe world is built from hubs: central areas linked to side levels you travel back and forth between, solving puzzles by collecting items and throwing switches before the way to the next hub opens.\n\n- Three classes: the tough, fast Fighter, the balanced Cleric with melee and ranged attacks, and the long-range but fragile Mage\n- Each class has its own weapons, and some items work differently depending on who uses them\n- Carry an inventory of magic items to use when needed"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.002",
+      "id": "T-25405H50",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "T-25405H-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "id Software"
+        }
+      ],
+      "languages": [
+        "en",
+        "fr",
+        "de",
+        "it",
+        "es"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1997-03-21"
+        }
+      ],
+      "barcodes": [
+        "5 029988 000623",
+        "5 603625 405172"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "volume_label": "HEXEN",
+          "pvd": {
+            "creation": "1997-02-13 10:58:47.00 +05:00",
+            "modification": "1997-02-13 10:58:47.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "13:27:53",
+              "sectors": 60578,
+              "size": 142479456,
+              "crc32": "d97b9471",
+              "md5": "ba431e654d02fd07eeaca43c6e4a65f6",
+              "sha1": "7337dbd48e6540ef108aff3f88ea1c4e20477d0a"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:18:68",
+              "sectors": 1418,
+              "size": 3335136,
+              "crc32": "ead583eb",
+              "md5": "35454c02c5cb925f67102450320184e1",
+              "sha1": "46fc123adbd6a35b407cfe11c56016603d92ba45"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:01:42",
+              "sectors": 18117,
+              "size": 42611184,
+              "crc32": "96aa1abf",
+              "md5": "ca4d4da0c147b049964a0509c06f5bf7",
+              "sha1": "23bf0e4b1152924500dbd7154cb2820f2eb28e21"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:10:64",
+              "sectors": 18814,
+              "size": 44250528,
+              "crc32": "6165f01d",
+              "md5": "3b4771ec8f1065333d3bf5dda54abd0e",
+              "sha1": "ee01470e8a2f5570f943c201efc628f1f50db72f"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:45:26",
+              "sectors": 3401,
+              "size": 7999152,
+              "crc32": "3674ef70",
+              "md5": "a4e7015176be2d917f84e882cb36be8f",
+              "sha1": "474e99d9b9ca3929a874bf8928f1e2dc88a4118d"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:31:67",
+              "sectors": 11392,
+              "size": 26793984,
+              "crc32": "c5085d20",
+              "md5": "d458a87e49c3952d31170e36af335bdf",
+              "sha1": "1f90dc7724fc23d02a5590bc3594de8d1803db1c"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:05:62",
+              "sectors": 13937,
+              "size": 32779824,
+              "crc32": "2af6855f",
+              "md5": "bf9aac70ade7a7704cc08991bd7ca2d4",
+              "sha1": "ce9979b23560f760bcc81501d17f5a0d56321ee2"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:11:33",
+              "sectors": 14358,
+              "size": 33770016,
+              "crc32": "b23e14a1",
+              "md5": "695f373f22964e743ecd160ea25859de",
+              "sha1": "a40ea855f932759bbc188da03889ca9f891d6672"
+            },
+            {
+              "number": 9,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:15:38",
+              "sectors": 14663,
+              "size": 34487376,
+              "crc32": "78a09d62",
+              "md5": "752218cefd2ede08178003f3038ba44b",
+              "sha1": "893318cbda529443287acf5af2034f67579c61f2"
+            },
+            {
+              "number": 10,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:32:08",
+              "sectors": 15908,
+              "size": 37415616,
+              "crc32": "ec136e61",
+              "md5": "2fcc135693dfed51188b16c9ab437dd2",
+              "sha1": "9dab330382e34fa9fe716cc7543277a0363f5bd0"
+            },
+            {
+              "number": 11,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:34:39",
+              "sectors": 16089,
+              "size": 37841328,
+              "crc32": "8b8c6982",
+              "md5": "1c2e1606dc9016966d02adc391ebe53d",
+              "sha1": "23ebae96f83002189ffde4cfedcbf6fb49059f72"
+            },
+            {
+              "number": 12,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:58:16",
+              "sectors": 17866,
+              "size": 42020832,
+              "crc32": "0926554f",
+              "md5": "f2e3e97d68d14731cd28f2cc53fe223b",
+              "sha1": "85150ac32f3c9f33898a05bb68d74bd00723e311"
+            },
+            {
+              "number": 13,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:04:12",
+              "sectors": 18312,
+              "size": 43069824,
+              "crc32": "8ca0cbc9",
+              "md5": "e1632e363bf5afaf85d9709615035eb5",
+              "sha1": "80bb37ffeeb39afc625b2d44747617363cd1f041"
+            },
+            {
+              "number": 14,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:23:46",
+              "sectors": 10771,
+              "size": 25333392,
+              "crc32": "6b0380a3",
+              "md5": "20ca7db89b0166697681c171a293ebea",
+              "sha1": "a4cb2e34921e904f18861c5618a95c59de8aff38"
+            },
+            {
+              "number": 15,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:43:46",
+              "sectors": 12271,
+              "size": 28861392,
+              "crc32": "b107cc2b",
+              "md5": "4fc14bb23d41f2529c22bd62f8c72d08",
+              "sha1": "3bca4c03c60a058e93b2b33d3f86294c06db5530"
+            },
+            {
+              "number": 16,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:06:38",
+              "sectors": 13988,
+              "size": 32899776,
+              "crc32": "6d09e30f",
+              "md5": "56ef29d20b4013a010bbbf474a2a16fe",
+              "sha1": "ca46ce850ba66830c9bc400732de474b1e43b58f"
+            }
+          ],
+          "total": {
+            "length": "58:11:58",
+            "sectors": 261883,
+            "size": 615948816,
+            "crc32": "07e80c91"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-25410HP-01447   A   12345"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Hexen (Europe) (En,Fr,De,Es,It)",
+              "name": "Hexen"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "Wield lethal weapons. Possess superhuman powers. Be a hero - either a warrior, a mage or a cleric. Seek powerful artifacts. Cast wicked spells. Pillage your way through earthquakes, crumbling bridges and thick fog. Inflict serious pain. In short, use your head before someone else does. Hexen. Beyond evil. Beyond hope. Beyond any 3D game ever created."
+        }
+      ]
+    }
+  ]
+}

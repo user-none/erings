@@ -1,0 +1,852 @@
+{
+  "title": "Princess Crown",
+  "category": "Games",
+  "developer": "Atlus Osaka Development Office",
+  "genres": [
+    "Action",
+    "Role-Playing"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "All"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 8
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 9.439
+        }
+      ]
+    },
+    {
+      "source": "SSM JP",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 7
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.004",
+      "id": "T-14418G",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "プリンセス・クラウン"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-14418G"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Atlus"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1997-12-11"
+        }
+      ],
+      "barcodes": [
+        "4 984995 800158"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "volume_label": "PRINCESS_CROWN",
+          "pvd": {
+            "creation": "1997-11-02 16:16:50.00 +05:00",
+            "modification": "1997-11-02 16:16:50.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "08:15:09",
+              "sectors": 37134,
+              "size": 87339168,
+              "crc32": "005affaf",
+              "md5": "372041b64f903fb8e2049ed6561f91a9",
+              "sha1": "1c7b9c750b20b6d2d177b429568a05e8a94d0806"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:44:36",
+              "sectors": 3336,
+              "size": 7846272,
+              "crc32": "fd827568",
+              "md5": "5009c164fdcaeab87dcbf4baee896166",
+              "sha1": "b48c64257b5175722a5e8668dfcd0926d4cec9d7"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:10:70",
+              "sectors": 18820,
+              "size": 44264640,
+              "crc32": "ae0d51fd",
+              "md5": "cf81ac05ddca049221f2ab2e7c807260",
+              "sha1": "d6621f0c048057d9fbc28b362a885cd50da31728"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:17:00",
+              "sectors": 14775,
+              "size": 34750800,
+              "crc32": "32025790",
+              "md5": "fff4ea21faffabc8cbb3da299452e889",
+              "sha1": "3d591d439936bcd819ce5ada24d453ecc386442f"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:21:66",
+              "sectors": 15141,
+              "size": 35611632,
+              "crc32": "f9c096a5",
+              "md5": "a8b0a65b6fb8dce3d34fe28e01953066",
+              "sha1": "c4ec73c8d7c7aedef9c333051a17fa35e2632eea"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "06:28:69",
+              "sectors": 29169,
+              "size": 68605488,
+              "crc32": "579ae9c7",
+              "md5": "81132fe0ac15ecfe602bc66ff714772b",
+              "sha1": "f0eb1f1dfd737efcd7676c9fcad0b1f79bde0018"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "05:37:73",
+              "sectors": 25348,
+              "size": 59618496,
+              "crc32": "ad32d52b",
+              "md5": "e6edba0bade6b802dfdf6f50e65b49b2",
+              "sha1": "e0a483a5b504328a319829d0f65e9a85292390dd"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "05:38:37",
+              "sectors": 25387,
+              "size": 59710224,
+              "crc32": "9c28e332",
+              "md5": "8ebcd79566e4f01db98c47d8d0145f2b",
+              "sha1": "ef710e7642c59b692f5c30d68932957466ffcd67"
+            },
+            {
+              "number": 9,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:10:18",
+              "sectors": 14268,
+              "size": 33558336,
+              "crc32": "caf7ec0c",
+              "md5": "5be402ea5c14dbba3362809a09e2c22e",
+              "sha1": "8045c85693551e7ec394f4d457215a7da0f893c1"
+            },
+            {
+              "number": 10,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:51:34",
+              "sectors": 17359,
+              "size": 40828368,
+              "crc32": "9c85affa",
+              "md5": "3ea761cc71bab9d0f1a0d18b85088166",
+              "sha1": "28595ca7c85be2a6bfb64b027176303f11df1805"
+            },
+            {
+              "number": 11,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:21:27",
+              "sectors": 6102,
+              "size": 14351904,
+              "crc32": "91ea7f89",
+              "md5": "af9b2382592484a10a0609f8dec9bd53",
+              "sha1": "a2d6c8ec4957471141e2b4755071845a2151a0cf"
+            },
+            {
+              "number": 12,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:25:40",
+              "sectors": 15415,
+              "size": 36256080,
+              "crc32": "6a294f73",
+              "md5": "28b1f2256b418f07a4732da62c59f8d0",
+              "sha1": "a3b63750efefe8b914d8f19fcf5500ddd6112970"
+            },
+            {
+              "number": 13,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:36:73",
+              "sectors": 16273,
+              "size": 38274096,
+              "crc32": "29f387ae",
+              "md5": "f7ed1e04eae523d90237f852e4c54f90",
+              "sha1": "c837f305379d11d9edff3b21428e9d8feffb7106"
+            },
+            {
+              "number": 14,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:24:03",
+              "sectors": 6303,
+              "size": 14824656,
+              "crc32": "a3bcbc55",
+              "md5": "a32720b7ebc02cefafa62f7a71dc60e4",
+              "sha1": "7421b24ad7f0366db0662cd67629a9284185a246"
+            },
+            {
+              "number": 15,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:54:01",
+              "sectors": 4051,
+              "size": 9527952,
+              "crc32": "f191e2ab",
+              "md5": "3ba526a062a43cf9903b37472c148ad4",
+              "sha1": "e006dc5fad4a61e56845d68ad9a249cc26708fe7"
+            },
+            {
+              "number": 16,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:19:41",
+              "sectors": 10466,
+              "size": 24616032,
+              "crc32": "68a4e804",
+              "md5": "71f4837bc23f534fc786cbb21f41538f",
+              "sha1": "eddd0c4932be27d903770b006fa39ef2318ac5db"
+            },
+            {
+              "number": 17,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:35:29",
+              "sectors": 2654,
+              "size": 6242208,
+              "crc32": "4767033c",
+              "md5": "00db673655dae093b5481373de75a89e",
+              "sha1": "ef6dd265bccee0c839ac56bf54013b4c2559e485"
+            },
+            {
+              "number": 18,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:09:37",
+              "sectors": 9712,
+              "size": 22842624,
+              "crc32": "4dc6bab9",
+              "md5": "d5f2227bbb050cf48c9ff73d635077a8",
+              "sha1": "782f7612e3a3036d82966629e2b6f0bcb71a3e0c"
+            }
+          ],
+          "total": {
+            "length": "60:22:63",
+            "sectors": 271713,
+            "size": 639068976,
+            "crc32": "96ce9a3a"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-14418GP-01732   1M1   C   7Y",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3978"
+            },
+            {
+              "number": 2,
+              "mastering_code": "T-14418GP-01732   1MM1   C   7Y",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3980"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Princess Crown (Japan) (1M)",
+              "name": "Princess Crown"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "母の意志を継ぎ、王女・グラドリエルの冒険が今始まる！\n\n◆全キャラクターの総アニメパターン数は15,000種類\n◆豊富なアニメーションパターンを生み出す「モーフィングシステム」を搭載！\n◆主人公だけではなく、サブキャラクターたちの「物語」も用意！"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Carrying on her mother's will, Princess Gradriel's adventure begins now!\n\n- 15,000 animation patterns in total across all characters\n- Features a \"morphing system\" that produces a wealth of animation patterns!\n- Not just the hero - the sub-characters have their own \"stories\" too!"
+        }
+      ]
+    },
+    {
+      "label": "Satakore",
+      "content": "final",
+      "distribution": "rerelease",
+      "revision": "1.005",
+      "id": "T-14418G",
+      "regions": [
+        "jp"
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-14425G"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1998-12-10"
+        }
+      ],
+      "barcodes": [
+        "4 984995 800233"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "volume_label": "PRINCESS_CROWN",
+          "pvd": {
+            "creation": "1997-12-03 17:56:31.00 +05:00",
+            "modification": "1997-12-03 17:56:31.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "08:15:09",
+              "sectors": 37134,
+              "size": 87339168,
+              "crc32": "e7305871",
+              "md5": "1b070c4c2e108a791e17e0109df168eb",
+              "sha1": "aef5549e5578c410383cbab178ac04b3c4b046e6"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:44:36",
+              "sectors": 3336,
+              "size": 7846272,
+              "crc32": "3f7d40e9",
+              "md5": "c2f90f0ce73976b0158bcb148e50d019",
+              "sha1": "ce3b3803b23234a81c03ce6635773801a6d17221"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:10:70",
+              "sectors": 18820,
+              "size": 44264640,
+              "crc32": "45d182b7",
+              "md5": "64de4c4fc19f0d49c31e25ec53ffd776",
+              "sha1": "36b775db7db337710051616f5478d752f7a3cf1e"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:17:00",
+              "sectors": 14775,
+              "size": 34750800,
+              "crc32": "84c4d020",
+              "md5": "3c371821f537702db1252b9ced068933",
+              "sha1": "957798a92dfa2bb3cf4093e243ac971a98f3c637"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:21:66",
+              "sectors": 15141,
+              "size": 35611632,
+              "crc32": "e66968d6",
+              "md5": "ae5fa635bd6af71ee41a2467c0f4309e",
+              "sha1": "080d94b3b035e4f6d7978113c11833d25a8ece30"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "06:28:69",
+              "sectors": 29169,
+              "size": 68605488,
+              "crc32": "84b7f3da",
+              "md5": "2f572f337935ff844f3082ebd75dfff5",
+              "sha1": "f95121259b53d4fb98ce37f45db6187f5c30d388"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "05:37:73",
+              "sectors": 25348,
+              "size": 59618496,
+              "crc32": "7b1199c3",
+              "md5": "7adf080b5e4bd958dc472ba20da582f1",
+              "sha1": "fd3174cd1618ae8344dce6e838523c4a77e02f03"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "05:38:37",
+              "sectors": 25387,
+              "size": 59710224,
+              "crc32": "c9e2e53a",
+              "md5": "901a1f18ce5fd88b9a2ffe63d2d3eaf1",
+              "sha1": "a6951ba3fab143dea46cd7e8a12b55e4c4592580"
+            },
+            {
+              "number": 9,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:10:18",
+              "sectors": 14268,
+              "size": 33558336,
+              "crc32": "f065a693",
+              "md5": "358c4becf6580d6b07ff19a3d5491223",
+              "sha1": "26089dbdfc9a766427497b3cb8ec1c248b532ea5"
+            },
+            {
+              "number": 10,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:51:34",
+              "sectors": 17359,
+              "size": 40828368,
+              "crc32": "64e153ef",
+              "md5": "6a88495c9eaea723128634f01321301b",
+              "sha1": "fffe03e20cc55aa4df0cfc4c1d221b43b84086f1"
+            },
+            {
+              "number": 11,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:21:27",
+              "sectors": 6102,
+              "size": 14351904,
+              "crc32": "a8787fe7",
+              "md5": "d151272b6af768e0b8af8b057398e33c",
+              "sha1": "29042c8d5ed39d07150f1f43819d6bf94ee1c958"
+            },
+            {
+              "number": 12,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:25:40",
+              "sectors": 15415,
+              "size": 36256080,
+              "crc32": "08ec61f7",
+              "md5": "8ca85e82da3a36bada70cbc4b40615b1",
+              "sha1": "560b9bd735eb8866610d9dfeaf4c68381c8f35b6"
+            },
+            {
+              "number": 13,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:36:73",
+              "sectors": 16273,
+              "size": 38274096,
+              "crc32": "3b87eacc",
+              "md5": "9aa0362a25e515b8a43237f141b20c87",
+              "sha1": "887325d0da7235714e36e05373d4c589b6a694e1"
+            },
+            {
+              "number": 14,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:24:03",
+              "sectors": 6303,
+              "size": 14824656,
+              "crc32": "a89af26a",
+              "md5": "2c78997ec2095f5f300fba10ae5cd0fb",
+              "sha1": "bc013cefa4e4b1ea61f2bbc9a452642f11191620"
+            },
+            {
+              "number": 15,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:54:01",
+              "sectors": 4051,
+              "size": 9527952,
+              "crc32": "15191a0f",
+              "md5": "5879e6a6f3d6a83b4e98201b10fef2ea",
+              "sha1": "4b9d9cba9dbd8804e3524fddd37c5bc5fa3ad21c"
+            },
+            {
+              "number": 16,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:19:41",
+              "sectors": 10466,
+              "size": 24616032,
+              "crc32": "fcd1324d",
+              "md5": "f037b28bba75a8b40ec5304be995a980",
+              "sha1": "039ed728f3022bada38ed305c229ca99264d02de"
+            },
+            {
+              "number": 17,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:35:29",
+              "sectors": 2654,
+              "size": 6242208,
+              "crc32": "df0d5b7e",
+              "md5": "e9a19dadc946e2f0db66f10e550d1e1a",
+              "sha1": "0fbda55648ba6fc0f1e363e9bd608f810c3a414b"
+            },
+            {
+              "number": 18,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:09:37",
+              "sectors": 9712,
+              "size": 22842624,
+              "crc32": "4be98573",
+              "md5": "6c857e491df89dfaace17a832f702e4d",
+              "sha1": "a878d786103d09769fd0f446b00c00c96e61e2bc"
+            }
+          ],
+          "total": {
+            "length": "60:22:63",
+            "sectors": 271713,
+            "size": 639068976,
+            "crc32": "e34f2da3"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-14418GP-01732A   11MM1   C   8Y   Z   92",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3938"
+            },
+            {
+              "number": 2,
+              "mastering_code": "T-14418GP-01732A   11MM1   C   8Y",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 39A4"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Princess Crown (Japan) (Rev A) (11M)",
+              "name": "Princess Crown"
+            }
+          ]
+        },
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1997-12-03 17:56:31.00 +05:00",
+            "modification": "1997-12-03 17:56:31.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "08:15:09",
+              "sectors": 37134,
+              "size": 87339168,
+              "crc32": "e7305871",
+              "md5": "1b070c4c2e108a791e17e0109df168eb",
+              "sha1": "aef5549e5578c410383cbab178ac04b3c4b046e6"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:44:36",
+              "sectors": 3336,
+              "size": 7846272,
+              "crc32": "c50f0206",
+              "md5": "e9ab437e07d0974aa44edd401c66b201",
+              "sha1": "847fe4a49a6df124c504463a97dade552c3b738f"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:10:70",
+              "sectors": 18820,
+              "size": 44264640,
+              "crc32": "30ce05c6",
+              "md5": "88723a837bde7dc310b5da4ed534ed6b",
+              "sha1": "44d579db811354923c7cc612ddfbe2433bd2db13"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:17:00",
+              "sectors": 14775,
+              "size": 34750800,
+              "crc32": "e55f844a",
+              "md5": "7c73abc15c14fb2bcef4444f919b8310",
+              "sha1": "3d32fc1ce7c2404ebfbaa6bb96e3d78830879ff4"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:21:66",
+              "sectors": 15141,
+              "size": 35611632,
+              "crc32": "6d9d920e",
+              "md5": "8904f16bb7ad466ca2dfad52ea0f2a45",
+              "sha1": "b955c1876ed37cfc7c9c6ce84335f70c8e49ef42"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "06:28:69",
+              "sectors": 29169,
+              "size": 68605488,
+              "crc32": "ac39d70c",
+              "md5": "d9e0234cc5fe5bf222fc4e36efca9b14",
+              "sha1": "93f5aae5a2eab03fbd98505c2940658f758eee95"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "05:37:73",
+              "sectors": 25348,
+              "size": 59618496,
+              "crc32": "a1cb3064",
+              "md5": "4eb6c8fb1ab285b335e20dc52a499b7f",
+              "sha1": "d0b5767ea3e6e545ca6cd8e8e65fc635cf958049"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "05:38:37",
+              "sectors": 25387,
+              "size": 59710224,
+              "crc32": "3ffc02e7",
+              "md5": "29ddbe31c4239d7d10bc89783ce60e64",
+              "sha1": "395b12435e0d7448660210c1bfc6aaa18d444805"
+            },
+            {
+              "number": 9,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:10:18",
+              "sectors": 14268,
+              "size": 33558336,
+              "crc32": "ce69551a",
+              "md5": "2789addb23c26e4ae44972b5b358e043",
+              "sha1": "5f0718d61aefe0b119b678a56476fad442ce6dfa"
+            },
+            {
+              "number": 10,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:51:34",
+              "sectors": 17359,
+              "size": 40828368,
+              "crc32": "65ad2fd9",
+              "md5": "c929e9913ad5e0e5c22970ae32112a24",
+              "sha1": "06b49e5ff4fa315c65719ff31b19a87c2758c8db"
+            },
+            {
+              "number": 11,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:21:27",
+              "sectors": 6102,
+              "size": 14351904,
+              "crc32": "e5a7bc77",
+              "md5": "47febc0236b4df859002de8ec76a32dd",
+              "sha1": "fa317819e058cecea94469531976f1f08f3e4218"
+            },
+            {
+              "number": 12,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:25:40",
+              "sectors": 15415,
+              "size": 36256080,
+              "crc32": "8b0a01a0",
+              "md5": "89bac4b2ce80698da1c6bbaeb3d5e6bd",
+              "sha1": "51b5054294de380d1922260e074d717ad95d2e12"
+            },
+            {
+              "number": 13,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:36:73",
+              "sectors": 16273,
+              "size": 38274096,
+              "crc32": "466ac40a",
+              "md5": "4929ba955d45df803f3aab2824df5699",
+              "sha1": "b65f2fe7173eadbc4c176d71a0d1e2e584acec00"
+            },
+            {
+              "number": 14,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:24:03",
+              "sectors": 6303,
+              "size": 14824656,
+              "crc32": "f75f7656",
+              "md5": "63e752a403abd67e9353e71186979c42",
+              "sha1": "c40381058f8840b2e37cbea50b452baa99ae4d8d"
+            },
+            {
+              "number": 15,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:54:01",
+              "sectors": 4051,
+              "size": 9527952,
+              "crc32": "0df23346",
+              "md5": "ad0cc93c6eac523d7fdcd446011006ed",
+              "sha1": "cf4a1ddf5c5ea9fd819c4af22f7802ee2e081292"
+            },
+            {
+              "number": 16,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:19:41",
+              "sectors": 10466,
+              "size": 24616032,
+              "crc32": "a920b511",
+              "md5": "30632d005fb406f90dccade658f8e020",
+              "sha1": "5abc16a728bb40b230dd44d713452a2ee680ccb0"
+            },
+            {
+              "number": 17,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:35:29",
+              "sectors": 2654,
+              "size": 6242208,
+              "crc32": "3c6a4576",
+              "md5": "c021e660599ec1be8f97e307eeb5cb9e",
+              "sha1": "b20daa623a48f9c98baa4bdfb5d9cab454fb3744"
+            },
+            {
+              "number": 18,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:09:37",
+              "sectors": 9712,
+              "size": 22842624,
+              "crc32": "e1f6d7c5",
+              "md5": "7121187205bf6df487512abc10e89c90",
+              "sha1": "5f8c6e24ff8dd7d5eac848086351ef5317c055e6"
+            }
+          ],
+          "total": {
+            "length": "60:22:63",
+            "sectors": 271713,
+            "size": 639068976,
+            "crc32": "7893650c"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-14418GP-01732A   13MM1   C   96",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3983"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Princess Crown (Japan) (Rev A) (13M)",
+              "name": "Princess Crown"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,901 @@
+{
+  "title": "Hang-On GP",
+  "category": "Games",
+  "developer": "Genki",
+  "genres": [
+    "Racing"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "K-A"
+    },
+    {
+      "system": "ELSPA",
+      "rating": "3+"
+    },
+    {
+      "system": "Sega",
+      "rating": "All"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 3
+        },
+        {
+          "category": "Sound",
+          "score": 2
+        },
+        {
+          "category": "Control",
+          "score": 2
+        },
+        {
+          "category": "FunFactor",
+          "score": 2
+        }
+      ]
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        }
+      ]
+    },
+    {
+      "source": "SSM UK",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 67
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 70
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 68
+        }
+      ]
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 7
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6.6083
+        }
+      ]
+    },
+    {
+      "source": "SSM JP",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 3
+        },
+        {
+          "score": 6
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "MK-81202",
+      "regions": [
+        "eu"
+      ],
+      "titles": [
+        {
+          "region": "eu",
+          "language": "en",
+          "title": "Hang On GP '96"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "MK81202-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1996-02-16"
+        }
+      ],
+      "barcodes": [
+        "4 974365 812027"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "01:31:37",
+              "sectors": 6862,
+              "size": 16139424,
+              "crc32": "6e3b5316",
+              "md5": "b0528c46bfd7538c4433a79d5191675e",
+              "sha1": "b9735d55baaeb229d07a8463d16101bd609d167e"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "06:38:47",
+              "sectors": 29897,
+              "size": 70317744,
+              "crc32": "395bcc44",
+              "md5": "f0d1113c2693a9c0189a90198a380ca8",
+              "sha1": "3e58734a86fbc8df3bf5684ab13a7f364451d40b"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "05:43:26",
+              "sectors": 25751,
+              "size": 60566352,
+              "crc32": "de32187d",
+              "md5": "d74dbcb0956097e6054f21dbb8688fb4",
+              "sha1": "fc01fa3dd0734c5e66cc1ed35d9254efef6f2f23"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "07:28:70",
+              "sectors": 33670,
+              "size": 79191840,
+              "crc32": "eb3e4f39",
+              "md5": "0143de53aa744db526c6eabc5e381d3a",
+              "sha1": "a58e5faeb49fbaafd37f320b9c1a13e46e498e43"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "06:11:30",
+              "sectors": 27855,
+              "size": 65514960,
+              "crc32": "47618ba9",
+              "md5": "e46a7831b5ce0ec91e33ab992e34076d",
+              "sha1": "10eef7b6d9a050377165b9b3d047074f0a242cc6"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "06:47:07",
+              "sectors": 30532,
+              "size": 71811264,
+              "crc32": "1aed8a09",
+              "md5": "dfea76a93d18491b33752e4a29b7d671",
+              "sha1": "d10b69cdf9b2ff9b00950e2151a120cbba7d25bd"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "07:01:41",
+              "sectors": 31616,
+              "size": 74360832,
+              "crc32": "6c85a804",
+              "md5": "82eade804f80e6cff470e9082ef65421",
+              "sha1": "a12d88b09be114df12cfaf8d5a10094c14408226"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:37:55",
+              "sectors": 7330,
+              "size": 17240160,
+              "crc32": "e14ea298",
+              "md5": "85e1368d9d447b420b0640dee24e52f9",
+              "sha1": "0d60e5b0011be04688e20257a4e84ed00e19f758"
+            },
+            {
+              "number": 9,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:58:12",
+              "sectors": 13362,
+              "size": 31427424,
+              "crc32": "f8edc12e",
+              "md5": "47f13e5ba897c9459058a1cf5d54105d",
+              "sha1": "502cec4f2616028c557dd51c841fda30932cbd0a"
+            }
+          ],
+          "total": {
+            "length": "45:58:25",
+            "sectors": 206875,
+            "size": 486570000,
+            "crc32": "a533e78e"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "MK-81202P-00664   A"
+            },
+            {
+              "number": 2,
+              "mastering_code": "MK-81202P-00664   B"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Hang On GP '96 (Europe)",
+              "name": "Hang On GP '96"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "MK-81202",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "81202"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1996-01-30"
+        }
+      ],
+      "barcodes": [
+        "0 10086 81202 2"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "volume_label": "HANGON_GP_95",
+          "pvd": {
+            "creation": "1995-11-28 13:24:17.00 +05:00",
+            "modification": "1995-11-28 13:24:17.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "01:31:35",
+              "sectors": 6860,
+              "size": 16134720,
+              "crc32": "3bc42503",
+              "md5": "56c6739ec912e2ef920d699b21e72c99",
+              "sha1": "7e6d2d94239a0f94694edc09b9171fd9fbd0c35c"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "06:38:46",
+              "sectors": 29896,
+              "size": 70315392,
+              "crc32": "889d556e",
+              "md5": "f3dbf7c80198c38b564ae29e7c08e21c",
+              "sha1": "e2978a6487ee88a3a056c30181f97663af8887ca"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "05:43:26",
+              "sectors": 25751,
+              "size": 60566352,
+              "crc32": "3a8b4781",
+              "md5": "094e937d6e513169c2afd901d2ef404b",
+              "sha1": "2617aac2e2cad1099b20246beabf96b65f1c4e51"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "07:28:70",
+              "sectors": 33670,
+              "size": 79191840,
+              "crc32": "7a573328",
+              "md5": "a8660a288a4aff1bab28dfe1677dc300",
+              "sha1": "7b5a3342b22d923de8d19a2a9442f47c95f9c55b"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "06:11:30",
+              "sectors": 27855,
+              "size": 65514960,
+              "crc32": "4f5050d0",
+              "md5": "ea7540ed57ae70c165a02c661ecec0b8",
+              "sha1": "eac60ff05a1fad6110665ff63dd05c10d4928641"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "06:47:07",
+              "sectors": 30532,
+              "size": 71811264,
+              "crc32": "a0ee2f78",
+              "md5": "6285eb8720b762ccd76641a91afd907d",
+              "sha1": "e7f475bb33b33b2fe3f0e4dea8fac2b2f4404c57"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "07:01:41",
+              "sectors": 31616,
+              "size": 74360832,
+              "crc32": "e50e3ea0",
+              "md5": "03631bef5ec5cc5431cc349f7fd049f2",
+              "sha1": "886e3f345a72d5476eb49c650c62c2dcb96f6e9e"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:37:55",
+              "sectors": 7330,
+              "size": 17240160,
+              "crc32": "78759eb6",
+              "md5": "26fb29c33a859a895bb0a4f849402735",
+              "sha1": "13ec7e6e273887af74f5ee969f31f64aa4a1c6de"
+            },
+            {
+              "number": 9,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:58:12",
+              "sectors": 13362,
+              "size": 31427424,
+              "crc32": "d3c50393",
+              "md5": "a2d5342d237666328ace9b930ed9ae1c",
+              "sha1": "fb61f3143e9efca1c1739f85717e32ef500624fe"
+            }
+          ],
+          "total": {
+            "length": "45:58:22",
+            "sectors": 206872,
+            "size": 486562944,
+            "crc32": "f7803200"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "1008681202   1/96 1SA2",
+              "mastering_sid": "IFPI L433"
+            },
+            {
+              "number": 2,
+              "mastering_code": "1008681202   12/95 1SA1",
+              "mastering_sid": "IFPI L433"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Hang-On GP (USA)",
+              "name": "Hang-On GP"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Knee Pucks Required!\n\nGet ready for knee dragging, pavement pounding, GP motorcycle racing action. It's superfast, superbike competition on super challenging courses. It's a race against the clock and twenty other riders all trying to clean your clock.\n\n- Straddle any one of ten powerful GP machines and throttle up.\n- Find the fastest line around 12 tight & twisty tracks.\n- See the road from three different playable views.\n- Use the Arcade Racer to experience real arcade steering action.\n- Save your best times and jump back into the action using the Backup RAM cartridge."
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "GS-9032",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ハング・オンＧＰ ’９５"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "title": "Hang On GP '95"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "GS-9032"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1995-10-27"
+        }
+      ],
+      "barcodes": [
+        "4 974365 090326"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "volume_label": "HANGON_GP_95",
+          "pvd": {
+            "creation": "1995-09-21 17:16:43.00 +05:00",
+            "modification": "1995-09-21 17:16:43.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "01:27:42",
+              "sectors": 6567,
+              "size": 15445584,
+              "crc32": "d774da3a",
+              "md5": "60c36b8c8f309bac57ab8dec497d82a0",
+              "sha1": "9583eb6e78b8fe9e99ca5e303e07711a96108246"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:02",
+              "length": "06:38:49",
+              "sectors": 29899,
+              "size": 70322448,
+              "crc32": "2309c432",
+              "md5": "3ae685bfab0b524c241ebea52108f9dc",
+              "sha1": "ef826f547e2ac8abe1e7eed51cd91fb1003274c2"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "05:43:26",
+              "sectors": 25751,
+              "size": 60566352,
+              "crc32": "503ea81e",
+              "md5": "92ce26269da4ae637fdaf94c39db6b3b",
+              "sha1": "d27235a53416c228fa2f0f191dde000d1c81d363"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "07:28:70",
+              "sectors": 33670,
+              "size": 79191840,
+              "crc32": "16f8d5d0",
+              "md5": "9770407ad699e47069986c065b33750b",
+              "sha1": "9dc905d3c1590ef99f7bcf6401d0b3c790df33fb"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "06:11:30",
+              "sectors": 27855,
+              "size": 65514960,
+              "crc32": "928c7cae",
+              "md5": "336fa0ef79568e16bbd33d0797ae8ccb",
+              "sha1": "42bc2a2016567df4aadf8defb9d646ed1feb5462"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "06:47:07",
+              "sectors": 30532,
+              "size": 71811264,
+              "crc32": "7f0411e0",
+              "md5": "5e23d2888b0130379e680cd858b88e7f",
+              "sha1": "4b12672d56a6f897aa93bdcc9d7cc84976159848"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "07:01:41",
+              "sectors": 31616,
+              "size": 74360832,
+              "crc32": "2aee0e44",
+              "md5": "101dbbc18d21acf60b4d8cbb0c5c613b",
+              "sha1": "dd689127e56ce931a461a54c8e42ffe479031277"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:37:55",
+              "sectors": 7330,
+              "size": 17240160,
+              "crc32": "957578cb",
+              "md5": "8978fe3720cb4936372e84ff941a566e",
+              "sha1": "6dd4567caf1879468f3d1d5e77df5c7714908114"
+            },
+            {
+              "number": 9,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:58:12",
+              "sectors": 13362,
+              "size": 31427424,
+              "crc32": "9c54fab0",
+              "md5": "e4f8f38c0f6d6bc92f7530c24061144e",
+              "sha1": "c74107128bfdf0a58aee00b310b50669d70be437"
+            }
+          ],
+          "total": {
+            "length": "45:54:32",
+            "sectors": 206582,
+            "size": 485880864,
+            "crc32": "765ab8f3"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "GS-9032P-00491   1MB1   C   5X",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3902"
+            },
+            {
+              "number": 2,
+              "mastering_code": "GS-9032P-00491   1MM1   C   5X   Y",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3907"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Hang On GP '95 (Japan) (1M)",
+              "name": "Hang On GP '95"
+            }
+          ]
+        },
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "01:27:42",
+              "sectors": 6567,
+              "size": 15445584,
+              "crc32": "d774da3a",
+              "md5": "60c36b8c8f309bac57ab8dec497d82a0",
+              "sha1": "9583eb6e78b8fe9e99ca5e303e07711a96108246"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:02",
+              "length": "06:38:49",
+              "sectors": 29899,
+              "size": 70322448,
+              "crc32": "688d72fe",
+              "md5": "873cb7dcf850b5a45da3fbce1390fa5b",
+              "sha1": "0c399aab24fd0e1642fe44dc7a2b793d17a2f896"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "05:43:26",
+              "sectors": 25751,
+              "size": 60566352,
+              "crc32": "3a8b4781",
+              "md5": "094e937d6e513169c2afd901d2ef404b",
+              "sha1": "2617aac2e2cad1099b20246beabf96b65f1c4e51"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "07:28:70",
+              "sectors": 33670,
+              "size": 79191840,
+              "crc32": "7a573328",
+              "md5": "a8660a288a4aff1bab28dfe1677dc300",
+              "sha1": "7b5a3342b22d923de8d19a2a9442f47c95f9c55b"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "06:11:30",
+              "sectors": 27855,
+              "size": 65514960,
+              "crc32": "4f5050d0",
+              "md5": "ea7540ed57ae70c165a02c661ecec0b8",
+              "sha1": "eac60ff05a1fad6110665ff63dd05c10d4928641"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "06:47:07",
+              "sectors": 30532,
+              "size": 71811264,
+              "crc32": "a0ee2f78",
+              "md5": "6285eb8720b762ccd76641a91afd907d",
+              "sha1": "e7f475bb33b33b2fe3f0e4dea8fac2b2f4404c57"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "07:01:41",
+              "sectors": 31616,
+              "size": 74360832,
+              "crc32": "e50e3ea0",
+              "md5": "03631bef5ec5cc5431cc349f7fd049f2",
+              "sha1": "886e3f345a72d5476eb49c650c62c2dcb96f6e9e"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:37:55",
+              "sectors": 7330,
+              "size": 17240160,
+              "crc32": "78759eb6",
+              "md5": "26fb29c33a859a895bb0a4f849402735",
+              "sha1": "13ec7e6e273887af74f5ee969f31f64aa4a1c6de"
+            },
+            {
+              "number": 9,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:58:12",
+              "sectors": 13362,
+              "size": 31427424,
+              "crc32": "588894ac",
+              "md5": "f08ebf2e95a294cfbf05905da5bcb9a7",
+              "sha1": "1fcc01286ab37013a8f3c6082ac78bb41f5bd6f8"
+            }
+          ],
+          "total": {
+            "length": "45:54:32",
+            "sectors": 206582,
+            "size": 485880864,
+            "crc32": "771553c5"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "GS-9032P-00491   2MM1   C   5X",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3902"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Hang On GP '95 (Japan) (2M)",
+              "name": "Hang On GP '95"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "華麗なるテクニックを駆使してグランプリ制覇を目指せ!!\n\nウィリー、ハングオン時の動きや、パワースライド、ハイサイドといったバイク特有の挙動もポリゴンを使用することで完全再現！美しいコースとバイクならではのスピード感に圧倒！\n\n片山敬済氏 監修"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Use dazzling technique and aim to conquer the Grand Prix!!\n\nWheelies and hang-on movements, plus bike-specific behavior like power slides and highsides, are fully recreated using polygons! Be overwhelmed by beautiful courses and a sense of speed only a bike can give!\n\nSupervised by Takazumi Katayama"
+        }
+      ]
+    },
+    {
+      "label": "Mihonban",
+      "content": "sample",
+      "distribution": "not_for_sale",
+      "id": "GS-9032",
+      "id_use": "retail",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "en",
+          "title": "Hang On GP '95"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "SGS-9032"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "build_date": "1995-08-10",
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1995-09-20 15:19:58.00 +05:00",
+            "modification": "1995-09-20 15:19:58.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "10:56:47",
+              "sectors": 49247,
+              "size": 115828944,
+              "crc32": "4384e63a",
+              "md5": "e5a5aa012822bf86be900c6f8547f012",
+              "sha1": "e77a5045c1403b8860f883d9674182acca752b0f"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:02",
+              "length": "06:36:49",
+              "sectors": 29749,
+              "size": 69969648,
+              "crc32": "a192fb51",
+              "md5": "31563aaa46093f046003b0c827c98a24",
+              "sha1": "780c1035a0b5eb8c4161f789306e05c72a47e4b9"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:37:55",
+              "sectors": 7330,
+              "size": 17240160,
+              "crc32": "bb738b9f",
+              "md5": "d7b41facd7ce54b69d941a2576abcadd",
+              "sha1": "23edb84903bfce114425892912168a789d783264"
+            }
+          ],
+          "total": {
+            "length": "19:11:01",
+            "sectors": 86326,
+            "size": 203038752,
+            "crc32": "39245346"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "SGS-9032P-00494   2MB1   C   59",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3901"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Hang On GP '95 (Japan) (Demo) (2M)",
+              "name": "Hang On GP '95"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

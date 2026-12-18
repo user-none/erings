@@ -1,0 +1,238 @@
+{
+  "title": "Space Hulk: Vengeance of the Blood Angels",
+  "category": "Games",
+  "developer": "Krisalis Software",
+  "genres": [
+    "Shooter",
+    "Strategy"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "T"
+    },
+    {
+      "system": "ELSPA",
+      "rating": "15+"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "SSM UK",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 90
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 71
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 87
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "T-5007H",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "T-5007H-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Electronic Arts"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1996-09-27"
+        }
+      ],
+      "barcodes": [
+        "5 030935 348972"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "42:29:21",
+              "sectors": 191196,
+              "size": 449692992,
+              "crc32": "01d98d3c",
+              "md5": "a1b62cffec62705b56346cac76e909bd",
+              "sha1": "f918cc71ddbd4983407299578451627604af81ed"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:03:20",
+              "sectors": 4745,
+              "size": 11160240,
+              "crc32": "940fced6",
+              "md5": "68fe1d57f0ff9a01075228e9892e3537",
+              "sha1": "39eb714871fc229a24ff2c266686e6330e71d19a"
+            }
+          ],
+          "total": {
+            "length": "43:32:41",
+            "sectors": 195941,
+            "size": 460853232,
+            "crc32": "f56a5596"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T5007H50 P1H",
+              "mastering_sid": "IFPI L238",
+              "toolstamp": "11",
+              "mould_sid": "IFPI 4111"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Space Hulk - Vengeance of the Blood Angels (Europe)",
+              "name": "Space Hulk: Vengeance of the Blood Angels"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "T-5007H",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-5007H"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Electronic Arts"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1996-09-18"
+        }
+      ],
+      "barcodes": [
+        "0 14633 07693 6"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "volume_label": "SPACE_HULK",
+          "pvd": {
+            "creation": "1996-08-18 12:27:40.00 +05:00",
+            "modification": "1996-08-18 12:27:40.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "42:29:21",
+              "sectors": 191196,
+              "size": 449692992,
+              "crc32": "f69f4cfe",
+              "md5": "8a6f54007995a9aee731c6e9209ec08b",
+              "sha1": "773d1897c77e305f223df203afccfb4ad7cf6164"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:03:20",
+              "sectors": 4745,
+              "size": 11160240,
+              "crc32": "faf481ae",
+              "md5": "57be8f913a14505cab3561fa0073d83c",
+              "sha1": "1403ffc3d70375d65048532d5e538e08380aad79"
+            }
+          ],
+          "total": {
+            "length": "43:32:41",
+            "sectors": 195941,
+            "size": 460853232,
+            "crc32": "bc02e221"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "SATURNT5007H P2H",
+              "mastering_sid": "IFPI L238",
+              "toolstamp": "12, 13",
+              "mould_sid": "IFPI4111"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Space Hulk - Vengeance of the Blood Angels (USA)",
+              "name": "Space Hulk: Vengeance of the Blood Angels"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Cleanse and Burn...\n\nA huge and out of control derelict spaceship is racing towards the Imperial Planet Delvar III.\n\nThe honor has befallen the Blood Angels chapter of Imperial Space Marines to board this gargantuan Space Hulk, battle through hordes of Genestealer Aliens, divert it from its course and save the planet from certain destruction!\n\n- Complete freedom of movement in a full screen, highly detailed 3-D environment\n- Ray-traced character animations\n- Fully interactive, first person, 'in your face' combat\n- Highly interactive Training missions enable easy entry into the game\n- Highly realistic and reactive digitized speech and sound effects\n- A complex Campaign for strategy and depth"
+        }
+      ]
+    }
+  ]
+}

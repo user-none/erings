@@ -1,0 +1,115 @@
+{
+  "title": "Eyeful Home",
+  "category": "Multimedia",
+  "developer": "Eyeful Home Technology",
+  "releases": [
+    {
+      "label": "Hibaihin",
+      "content": "final",
+      "distribution": "not_for_sale",
+      "revision": "1.000",
+      "id": "GS-9083",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "アイフル・ホーム"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "GS-9083"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1995"
+        }
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "00:04:16",
+              "sectors": 316,
+              "size": 743232,
+              "crc32": "3bab8425",
+              "md5": "50c3f5d1cbdd5536fe4c448caec027a5",
+              "sha1": "f335ded15fd2b17311e18773e8db92c146d25e52"
+            },
+            {
+              "number": 2,
+              "type": "Data/Mode 2",
+              "pregap": "00:04:00",
+              "length": "23:36:05",
+              "sectors": 106205,
+              "size": 249794160,
+              "crc32": "ff52e834",
+              "md5": "16f69520a002c93f01cdc3b77672d14f",
+              "sha1": "4c069d76c092b7aafa7238d753a402e3899e3c13"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:10:00",
+              "sectors": 750,
+              "size": 1764000,
+              "crc32": "82437320",
+              "md5": "e03343a8c9f1853d8af2f154b67e2dac",
+              "sha1": "8fd42dae3a71212cb64eb8eb2c7c4c8b037ebfbe"
+            }
+          ],
+          "total": {
+            "length": "23:50:21",
+            "sectors": 107271,
+            "size": 252301392,
+            "crc32": "89e017fe"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "GS-9083P-00587-P1K   V",
+              "mastering_sid": "IFPI L237",
+              "toolstamp": "12",
+              "mould_sid": "IFPI 4001"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Eyeful Home (Japan)",
+              "name": "Eyeful Home"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "en",
+          "text": "Welcome to Eyeful Home: Oregon and Basic is a not-for-sale promotional disc from the home builder Eyeful Home, given out at its showrooms. It is not a game. The disc offers three features:\n- Free Walk\n- Plans\n- CM Theater"
+        }
+      ]
+    }
+  ]
+}

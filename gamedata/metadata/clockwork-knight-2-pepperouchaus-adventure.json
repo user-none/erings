@@ -1,0 +1,685 @@
+{
+  "title": "Clockwork Knight 2: Pepperouchau's Adventure",
+  "category": "Games",
+  "developer": "Sega Enterprises",
+  "genres": [
+    "Platform"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "K-A"
+    },
+    {
+      "system": "Sega",
+      "rating": "All"
+    },
+    {
+      "system": "ELSPA",
+      "rating": "3+"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4.5
+        },
+        {
+          "category": "Sound",
+          "score": 4.5
+        },
+        {
+          "category": "Control",
+          "score": 4
+        },
+        {
+          "category": "FunFactor",
+          "score": 2
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 9
+        },
+        {
+          "score": 8.5
+        },
+        {
+          "score": 9
+        },
+        {
+          "score": 8.5
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.5
+        }
+      ]
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 8
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.5294
+        }
+      ]
+    },
+    {
+      "source": "SSM JP",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 7
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 83
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 73
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "MK-81036",
+      "regions": [
+        "us",
+        "br"
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        },
+        {
+          "region": "br",
+          "name": "Tec Toy"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1996-02-17"
+        },
+        {
+          "region": "br",
+          "date": "1996-06"
+        }
+      ],
+      "barcodes": [
+        "0 10086 81036 3"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1995-12-27 14:36:25.00 +05:00",
+            "modification": "1995-12-27 14:36:25.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "37:55:74",
+              "sectors": 170699,
+              "size": 401484048,
+              "crc32": "b42d3e44",
+              "md5": "018d72cf92cc1fa4faeaac79698f99c7",
+              "sha1": "e888a3af788eeef7e775693760766a755466266d"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "03:49:14",
+              "sectors": 17189,
+              "size": 40428528,
+              "crc32": "53115f5a",
+              "md5": "e0a28d82149fff17fc63f9b6186c9393",
+              "sha1": "49923254200196c33f49cf9909094c928ca7f8ab"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:46:07",
+              "sectors": 3457,
+              "size": 8130864,
+              "crc32": "9bf41cad",
+              "md5": "d7eb1a3e6de311953b12ef686a77be81",
+              "sha1": "cbdfcbd431e5d034d220d76e1fb8bd6859745a78"
+            }
+          ],
+          "total": {
+            "length": "42:31:20",
+            "sectors": 191345,
+            "size": 450043440,
+            "crc32": "70931e39"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "1008681036",
+              "mastering_sid": "IFPI L433",
+              "toolstamp": "3/96 3SA3"
+            },
+            {
+              "number": 2,
+              "mastering_code": "1008681036",
+              "mastering_sid": "IFPI L433",
+              "toolstamp": "1/96 1SX1",
+              "mould_sid": "IFPI 7453"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Clockwork Knight 2 - Pepperouchau's Adventure (USA, Brazil)",
+              "name": "Clockwork Knight 2: Pepperouchau's Adventure"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "The Saga Continues but It's Not All Fun N' Games This Time...\n\nThe quest goes on but now with even more astounding graphics, tough new rooms, rewarding hidden areas, 3-D challenges, puzzles and secrets at every turn. Armed with a toy knight's sword and a critical mission, it is up to you to rescue the Clockwork Fairy Princess once and for all... or you can say goodnight to our fair knight!"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.001",
+      "id": "GS-9029",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "クロックワーク・ナイト ～ペパルーチョの大冒険・下巻～"
+        },
+        {
+          "region": "jp",
+          "language": "ja-Latn",
+          "title": "Clockwork Knight: Pepperouchau no Daibouken Gekan"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "GS-9029"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1995-07-28"
+        }
+      ],
+      "barcodes": [
+        "4 974365 090296"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1995-07-05 07:04:23.00 +05:00",
+            "modification": "1995-07-05 07:04:23.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "27:16:50",
+              "sectors": 122750,
+              "size": 288708000,
+              "crc32": "d7bad9a0",
+              "md5": "7bfd1d0cc2b91a56c3ee9b16c7554322",
+              "sha1": "c74e873ab8b07d77039288b78e1bbbac416bcf4a"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "03:49:14",
+              "sectors": 17189,
+              "size": 40428528,
+              "crc32": "654efb32",
+              "md5": "ac997475cbf6a8e795e7d35d3ca9faa0",
+              "sha1": "e4a4027e517b7c10f75d248236d1e4221bb823db"
+            }
+          ],
+          "total": {
+            "length": "31:05:64",
+            "sectors": 139939,
+            "size": 329136528,
+            "crc32": "09277297"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "GS-9029P-00404   2M2   C   57",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3927"
+            },
+            {
+              "number": 2,
+              "mastering_code": "GS-9029P-00404   2MM1   C   57",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3905"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Clockwork Knight - Pepperouchau no Daibouken Gekan (Japan) (2M)",
+              "name": "Clockwork Knight: Pepperouchau no Daibouken Gekan"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "さらわれてしまった、おもちゃたちのアイドル・チェルシーをついに見つけたトンガラ!!\n\nしかし、そのトンガラに敵の影がまたまた迫る……。\n\nトンガラ・ド・ペパルーチョ三世の大冒険は、まだ始まったばかりなのだった!!\n\n楽し、新し、懐かしい。三次元おもちゃワールド「クロックワーク ナイト」が楽しさいっぱいで再び登場!!"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Tongara has finally found Chelsea, the toys' kidnapped idol!!\n\nBut once again the shadow of an enemy closes in on Tongara...\n\nThe great adventure of Tongara de Pepperouchau III had only just begun!!\n\nFun, new and nostalgic. The three-dimensional toy world of \"Clockwork Knight\" returns, packed with fun!!"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.001",
+      "id": "MK-81021",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "MK81021-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1995-10-27"
+        }
+      ],
+      "barcodes": [
+        "4 974365 810214"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1995-09-08 15:52:14.00 +05:00",
+            "modification": "1995-09-08 15:52:14.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "27:15:50",
+              "sectors": 122675,
+              "size": 288531600,
+              "crc32": "632cca92",
+              "md5": "db892a1825aaa7caabf2a3d6fcc23b06",
+              "sha1": "4de94dff2b5e6a64b9744e68f401ddac2f202958"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "03:49:14",
+              "sectors": 17189,
+              "size": 40428528,
+              "crc32": "c8e56e06",
+              "md5": "7ef9bf722087a688784c7be6f1af3bf8",
+              "sha1": "a8cf6e2ee840fc6e3f443aea22b1a9c38a1f0183"
+            }
+          ],
+          "total": {
+            "length": "31:04:64",
+            "sectors": 139864,
+            "size": 328960128,
+            "crc32": "49524a82"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_sid": "IFPI L433",
+              "toolstamp": "MK-81021P-461   9/95 2SA1"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Clockwork Knight 2 - Pepperouchau's Adventure (Europe) (2S)",
+              "name": "Clockwork Knight 2: Pepperouchau's Adventure"
+            }
+          ]
+        },
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1995-09-08 15:52:14.00 +05:00",
+            "modification": "1995-09-08 15:52:14.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "27:15:50",
+              "sectors": 122675,
+              "size": 288531600,
+              "crc32": "632cca92",
+              "md5": "db892a1825aaa7caabf2a3d6fcc23b06",
+              "sha1": "4de94dff2b5e6a64b9744e68f401ddac2f202958"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "03:49:14",
+              "sectors": 17189,
+              "size": 40428528,
+              "crc32": "654efb32",
+              "md5": "ac997475cbf6a8e795e7d35d3ca9faa0",
+              "sha1": "e4a4027e517b7c10f75d248236d1e4221bb823db"
+            }
+          ],
+          "total": {
+            "length": "31:04:64",
+            "sectors": 139864,
+            "size": 328960128,
+            "crc32": "e4f9dfb6"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_sid": "IFPI L433",
+              "toolstamp": "MK-81021P-461   10/95 3SA4"
+            },
+            {
+              "number": 2,
+              "mastering_sid": "IFPI L433",
+              "toolstamp": "MK-81021P-461   11/95 3SA7"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Clockwork Knight 2 - Pepperouchau's Adventure (Europe) (3S)",
+              "name": "Clockwork Knight 2: Pepperouchau's Adventure"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "Fiendishly difficult from start to finish, the follow-up to the Sega Saturn classic launch title takes view-changing 3D graphics to new heights of sophistication, as you sprint through stunning stages, packed with power-ups and bonus rounds."
+        }
+      ]
+    },
+    {
+      "label": "Promotional Silver Disc",
+      "content": "final",
+      "distribution": "not_for_sale",
+      "revision": "1.001",
+      "id": "MK-81021",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "MK81021-50"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1995-10-27"
+        }
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1995-09-08 15:52:14.00 +05:00",
+            "modification": "1995-09-08 15:52:14.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "27:15:50",
+              "sectors": 122675,
+              "size": 288531600,
+              "crc32": "632cca92",
+              "md5": "db892a1825aaa7caabf2a3d6fcc23b06",
+              "sha1": "4de94dff2b5e6a64b9744e68f401ddac2f202958"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "03:49:14",
+              "sectors": 17189,
+              "size": 40428528,
+              "crc32": "c8e56e06",
+              "md5": "7ef9bf722087a688784c7be6f1af3bf8",
+              "sha1": "a8cf6e2ee840fc6e3f443aea22b1a9c38a1f0183"
+            }
+          ],
+          "total": {
+            "length": "31:04:64",
+            "sectors": 139864,
+            "size": 328960128,
+            "crc32": "49524a82"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_sid": "IFPI L433",
+              "toolstamp": "MK-81021P-461   9/95 2SA1"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Clockwork Knight 2 - Pepperouchau's Adventure (Europe) (2S)",
+              "name": "Clockwork Knight 2: Pepperouchau's Adventure"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "id": "MK-81021",
+      "id_use": "retail",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "MK-81021"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1995-08-30",
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1995-08-30 14:53:35.00 +05:00",
+            "modification": "1995-08-30 14:53:35.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "27:15:15",
+              "sectors": 122640,
+              "size": 288449280,
+              "crc32": "c7011239",
+              "md5": "96da8f8f1b3b5c9299a686e0b9f29970",
+              "sha1": "dec9620e6d34dbf0dbc47e88f68c21e10bc1b402"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:00:00",
+              "length": "03:47:15",
+              "sectors": 17040,
+              "size": 40078080,
+              "crc32": "7919a38c",
+              "md5": "db43f5ad6aaa26735ed2ff23c0423c69",
+              "sha1": "74e946c1fcc31c0bdc10369751818080be4d634d"
+            }
+          ],
+          "total": {
+            "length": "31:02:30",
+            "sectors": 139680,
+            "size": 328527360,
+            "crc32": "fd30a4fe"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "additional_mould_text": "4HO2TH2"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Clockwork Knight 2 - Pepperouchau's Adventure (USA) (Beta) (1995-08-30)",
+              "name": "Clockwork Knight 2: Pepperouchau's Adventure"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

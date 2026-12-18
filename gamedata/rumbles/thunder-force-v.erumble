@@ -1,0 +1,10 @@
+# SPDX-License-Identifier: CC-BY-SA-4.0
+game: Thunder Force V (Japan)
+system: saturn
+---
+variant jp ids T-1811G
+
+watch state word 0x060BCF08
+
+on state changed to 2 or state changed to 3:
+    pulse 1.0 1000ms

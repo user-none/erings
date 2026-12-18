@@ -1,0 +1,160 @@
+{
+  "title": "Gaia Breeder",
+  "category": "Games",
+  "developer": "Aspect",
+  "genres": [
+    "Life Simulation"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "All"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 5
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.001",
+      "id": "T-34801G",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ガイア・ブリーダー"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-34801G"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Aspect"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1997-11-27"
+        }
+      ],
+      "barcodes": [
+        "4 535852 010106"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "01:28:24",
+              "sectors": 6624,
+              "size": 15579648,
+              "crc32": "2b7b75bf",
+              "md5": "c6c8124db2cc24e023ba8be42c0db6f1",
+              "sha1": "d9f3bf0338bf490500e4eac05ad65b5f2e1b947d"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "33:50:07",
+              "sectors": 152257,
+              "size": 358108464,
+              "crc32": "ec9fc905",
+              "md5": "5d56d6556f04c4d4e5aee2240cd35395",
+              "sha1": "30c1d7d9ad28e0655146e9b239564ad05a91b043"
+            }
+          ],
+          "total": {
+            "length": "35:18:31",
+            "sectors": 158881,
+            "size": 373688112,
+            "crc32": "f353d9ba"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-34801GP-01919   1M1   C   7X",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3905"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Gaia Breeder (Japan)",
+              "name": "Gaia Breeder"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "大地をそのまま育成する、ビッグスケールシミュレーション!\n\n★あなたは未来の大富豪。広大な箱庭に絶滅したはずの動物を飼育し年4回のコンテストを勝ち抜くことが目的です!\n★スペシャルモードにすると、環境ソフトとしてもお楽しみいただけます。\n\n育成できる動物はこれ以外にもたくさんいます!偶然から発生する新種もいるから目が放せない!"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "A big-scale simulation where you raise the land itself!\n\n- You are a tycoon of the future. Your goal is to raise animals that should have gone extinct in a vast miniature garden and win the contests held four times a year!\n- In Special Mode, you can also enjoy it as ambient software.\n\nThere are many more animals you can raise besides these! You can't take your eyes off it, since new species can also arise by chance!"
+        }
+      ]
+    }
+  ]
+}

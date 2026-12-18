@@ -1,0 +1,466 @@
+{
+  "title": "PGA Tour 97",
+  "category": "Games",
+  "developer": "Electronic Arts",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 4,
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "K-A"
+    },
+    {
+      "system": "ELSPA",
+      "rating": "3+"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 3
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Control",
+          "score": 4.5
+        },
+        {
+          "category": "FunFactor",
+          "score": 3.5
+        }
+      ]
+    },
+    {
+      "source": "SSM UK",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 68
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 81
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 63
+        }
+      ]
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 5
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 7
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "T-5011H",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "T-5011H-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Electronic Arts"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1996-12-06"
+        }
+      ],
+      "barcodes": [
+        "5 030935 010480"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "26:06:10",
+              "sectors": 117460,
+              "size": 276265920,
+              "crc32": "2a9e5cd8",
+              "md5": "3f39ca629632a4c1b7bc172d8eb47ab7",
+              "sha1": "4869676e7d62d9f99afa9e105dddfbcb8af6b16d"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:16:28",
+              "sectors": 5728,
+              "size": 13472256,
+              "crc32": "056b5870",
+              "md5": "bbd47e6478323afe393d710ac4cd0db0",
+              "sha1": "aeeced5bb158fc1f8a2c41a93733f83836f8b605"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:02",
+              "length": "01:16:30",
+              "sectors": 5730,
+              "size": 13476960,
+              "crc32": "b9f6ee5d",
+              "md5": "91436462faf91e65e45ada766a15c0bd",
+              "sha1": "812c925b15c7c5a0e54336795418b5ec373e4bcc"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:02",
+              "length": "01:28:47",
+              "sectors": 6647,
+              "size": 15633744,
+              "crc32": "0908e5f9",
+              "md5": "a96a36fc509056f3cbe50033cba306c7",
+              "sha1": "7e89dae43f31e4104e5f95da6eaab6969e2e5e0e"
+            }
+          ],
+          "total": {
+            "length": "30:07:40",
+            "sectors": 135565,
+            "size": 318848880,
+            "crc32": "8ea87946"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T5011H50 P1H",
+              "mastering_sid": "IFPI L238",
+              "toolstamp": "13"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "PGA Tour 97 (Europe)",
+              "name": "PGA Tour 97"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "T-5011H",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-5011H"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Electronic Arts"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1996-11-25"
+        }
+      ],
+      "barcodes": [
+        "0 14633 07721 6"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1996-10-27 12:43:57.00 +05:00",
+            "modification": "1996-10-27 12:43:57.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "26:06:52",
+              "sectors": 117502,
+              "size": 276364704,
+              "crc32": "a942d512",
+              "md5": "2dcec89ec171dc45c6b07e84138f8ff0",
+              "sha1": "274269eaea4017807e394804e0f27d608c4f1e93"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:16:30",
+              "sectors": 5730,
+              "size": 13476960,
+              "crc32": "0b8c5939",
+              "md5": "41ebc357ffec0b8c5b73b2a8211f899e",
+              "sha1": "5f93965076d1e03c8eb819249cb370e5d10874de"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:16:30",
+              "sectors": 5730,
+              "size": 13476960,
+              "crc32": "b46935fa",
+              "md5": "acd497d956d9720a7cd96896d5c5ffde",
+              "sha1": "8736379152f0d8c62b8240f2c7781df1c7e3eea8"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:28:45",
+              "sectors": 6645,
+              "size": 15629040,
+              "crc32": "0aace0f3",
+              "md5": "d6a332073666a9382d9ef94b02b190bd",
+              "sha1": "41ad815b617462d28b36e1500d1887fcd44931da"
+            }
+          ],
+          "total": {
+            "length": "30:08:07",
+            "sectors": 135607,
+            "size": 318947664,
+            "crc32": "9bcbfc21"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "SATURNT5011H P1H",
+              "mastering_sid": "IFPI L238",
+              "toolstamp": "15",
+              "mould_sid": "IFPI 4111"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "PGA Tour 97 (USA)",
+              "name": "PGA Tour 97"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "A Bold New Approach to Golf\n\nThe No.1 32-bit golf game debuts on Sega Saturn with a new look and a new attitude.\n\nEA Sports proudly presents the only golf simulation licensed by the PGA TOUR; the only place you can compete with a field of real TOUR golfers on real TOUR courses.\n\n- Fourteen featured PGA TOUR pros - 58 in all!\n- Two incredible championship golf courses.\n- Unrivaled gameplay, graphics, sound effects and music.\n- Unique risk/reward feature factors degree of difficulty into every shot.\n\nPlay a round or a tourney, a shoot-out or Skins. But play to win because this isn't just golf.\n\nThis is the PGA TOUR."
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "T-10619G",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ＰＧＡ ＴＯＵＲ ９７"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-10619G"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Electronic Arts Victor"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1997-06-20"
+        }
+      ],
+      "barcodes": [
+        "4 938833 004574"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "26:02:57",
+              "sectors": 117207,
+              "size": 275670864,
+              "crc32": "d992509c",
+              "md5": "b056e82ce07c307dee03544a87a89baf",
+              "sha1": "8c9272c9b710268dbbcae8c6a2cb5d917128eb2c"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:16:31",
+              "sectors": 5731,
+              "size": 13479312,
+              "crc32": "15704cf5",
+              "md5": "b1990f86a9e0a0a02095b1e75384008f",
+              "sha1": "e0bec65abdec3b837597638f630439044fdd391f"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "01:16:30",
+              "sectors": 5730,
+              "size": 13476960,
+              "crc32": "03fac5d6",
+              "md5": "f957fd62f69fcb2f7a664c579ee7497d",
+              "sha1": "a1730f49d002949eec92c7bce0910015a3f26e6d"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "01:28:43",
+              "sectors": 6643,
+              "size": 15624336,
+              "crc32": "81fba11a",
+              "md5": "cdcb8865a9880030a2f2f40436e39c9a",
+              "sha1": "435aa0c2a140d5776571d368e5e89466d10f1232"
+            }
+          ],
+          "total": {
+            "length": "30:04:11",
+            "sectors": 135311,
+            "size": 318251472,
+            "crc32": "41cc5e40"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-10619G-P1C   V",
+              "mastering_sid": "IFPI L231",
+              "toolstamp": "12",
+              "mould_sid": "IFPI 4011"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "PGA Tour 97 (Japan)",
+              "name": "PGA Tour 97"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "NEW FEATURES\n◆米国PGA TOUR公認。実在する2つの名門ゴルフコースを、最新の3Dグラフィック技術でリアルに再現。従来のゴルフゲームでは表現できなかった立体感ある美しいコースでプレイできます。\n◆有名プロゴルファーが多数実名・実写で登場。プロと一緒にコースをまわることはもちろん、プロプレイヤー自身としてゲームを行うこともできます。\n◆テレビ中継を見ているようなショット後の飛球映像、ピクチャー・イン・ピクチャー画面、リプレイ機能などももちろん充実。ラウンド中には風向きなども変化し、実際のコースでも起こりえるコンディションを再現します。\n◆解説にはテレビのゴルフ番組でおなじみの戸張　捷氏を起用しています。"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "New Features\n- Officially licensed by the US PGA TOUR. Two real famous golf courses are realistically recreated with the latest 3D graphics technology. Play on beautiful courses with a sense of depth that earlier golf games could not express.\n- Many famous pro golfers appear under their real names in live-action footage. Not only can you go around the course with the pros, you can also play the game as a pro player yourself.\n- Of course it is packed with features such as post-shot ball flight footage like watching a TV broadcast, a picture-in-picture screen, and a replay function. Conditions such as wind direction change during a round, recreating situations that can occur on a real course.\n- Commentary is provided by Mr. Takashi Tobari, familiar from TV golf programs."
+        }
+      ]
+    }
+  ]
+}

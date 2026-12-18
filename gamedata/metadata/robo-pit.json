@@ -1,0 +1,779 @@
+{
+  "title": "Robo Pit",
+  "category": "Games",
+  "developer": "Altron",
+  "genres": [
+    "Fighting"
+  ],
+  "max_players": 2,
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "T"
+    },
+    {
+      "system": "Sega",
+      "rating": "All"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Control",
+          "score": 4
+        },
+        {
+          "category": "FunFactor",
+          "score": 4
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 6.5
+        },
+        {
+          "score": 6.5
+        },
+        {
+          "score": 6.5
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 50
+        }
+      ]
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.0364
+        }
+      ]
+    },
+    {
+      "source": "SSM JP",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.004",
+      "id": "T-10002H",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-10002H"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Kokopeli Digital Studios"
+        }
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1996-09-24"
+        }
+      ],
+      "barcodes": [
+        "7 52919 48005 2"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1996-07-24 14:50:30.00 -09:00",
+            "modification": "1996-07-24 14:50:30.00 -09:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "02:52:49",
+              "sectors": 12949,
+              "size": 30456048,
+              "crc32": "3aff8e8f",
+              "md5": "01c8dd236add4bd15620dc4fb5148d82",
+              "sha1": "07e8b37426aec2701376e0fcc3e34ed27896d2b8"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:11:74",
+              "sectors": 14399,
+              "size": 33866448,
+              "crc32": "fb511c62",
+              "md5": "1457b175a421fcf40eb565dd19dd93e6",
+              "sha1": "f3ee55e120e63ac7af5ee77110c096d3b799f3ff"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:02",
+              "length": "03:05:01",
+              "sectors": 13876,
+              "size": 32636352,
+              "crc32": "9038d803",
+              "md5": "7c60aceac0ec0e177422c10bfefc5ac3",
+              "sha1": "7862f2e760eb3d1d679baadda4530f317b4577c9"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:06:74",
+              "sectors": 524,
+              "size": 1232448,
+              "crc32": "b9d18ff3",
+              "md5": "a58be1605b7dd5313b5ae96dcc24c6b8",
+              "sha1": "9e1cf3ba8562589fd5dd7cca179ffd2ec04ffb67"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:02",
+              "length": "03:08:03",
+              "sectors": 14103,
+              "size": 33170256,
+              "crc32": "7f10f62a",
+              "md5": "4de328468309b1afcdadf7d125a2f68c",
+              "sha1": "8e4e997527d1b386df1dd3e2fe278c20266a0135"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:08:01",
+              "sectors": 14101,
+              "size": 33165552,
+              "crc32": "89d0b1ee",
+              "md5": "636550eb5e06e16fed4b318be545c7eb",
+              "sha1": "bcc4e54b62c0324b0cffb0067d0054858291c460"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:07:74",
+              "sectors": 14099,
+              "size": 33160848,
+              "crc32": "14e9c09f",
+              "md5": "e704bfc83186f1398354f104aad59437",
+              "sha1": "fb7d78bab7e3c5eaae665a856cad3826c0239347"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:02:02",
+              "length": "03:08:03",
+              "sectors": 14103,
+              "size": 33170256,
+              "crc32": "7e303ce8",
+              "md5": "c36cf0e41041189354c9560e8ba2f481",
+              "sha1": "c6c439ab17c5c075940da369e92de332903c854d"
+            },
+            {
+              "number": 9,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:07:74",
+              "sectors": 14099,
+              "size": 33160848,
+              "crc32": "28f0fe22",
+              "md5": "3c5b067a86ee4a37d9b59e69fb25d69f",
+              "sha1": "fbde4204aa0efd35d151c197e09c37afca1128d5"
+            },
+            {
+              "number": 10,
+              "type": "Audio",
+              "pregap": "00:02:02",
+              "length": "03:12:03",
+              "sectors": 14403,
+              "size": 33875856,
+              "crc32": "7efb9b12",
+              "md5": "1eed911db4637abe9720ad1752f1be70",
+              "sha1": "6b88b7b6f4bd37712b89983d6de6949da20be4fe"
+            },
+            {
+              "number": 11,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:08:01",
+              "sectors": 14101,
+              "size": 33165552,
+              "crc32": "7e83b126",
+              "md5": "bfb887ddd73f3c37c5ee93f1d869acb5",
+              "sha1": "ce1f24d535bc0646a78919aadfb39aa0900bb6e0"
+            },
+            {
+              "number": 12,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:09:72",
+              "sectors": 5247,
+              "size": 12340944,
+              "crc32": "831763e1",
+              "md5": "47db530217ea5400744816b183429b58",
+              "sha1": "79e78dfc7aa9d15aa3a757048a81ebcfb0329410"
+            },
+            {
+              "number": 13,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:44:44",
+              "sectors": 3344,
+              "size": 7865088,
+              "crc32": "befc35b8",
+              "md5": "bafe9268841ea47096103682ae2ffacd",
+              "sha1": "ccdee26a4821d83ef869db3f8c23d220acf7d13a"
+            }
+          ],
+          "total": {
+            "length": "33:11:23",
+            "sectors": 149348,
+            "size": 351266496,
+            "crc32": "ffccc664"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "SATURNT10002H P1H",
+              "mastering_sid": "IFPI L238",
+              "toolstamp": "11",
+              "mould_sid": "IFPI 4111"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Robo Pit (USA)",
+              "name": "Robo Pit"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Enter the Robo Pit\n\nSmash your way to the top of the future's toughest fighting tournament! Construct a custom mech fighter and battle with deadly weapons scavenged from destroyed opponents!\n\n- Assemble your monster machine using custom parts: body, face, base, and weapon arms.\n- Rattle bolts in incredible interactive arenas - pummel opponents with projectiles or pound them off the edge!\n- Become top Bot by reducing over 100 mechanized killers to scrap metal using special moves and devastating weapons.\n- Create mechanized mayhem with hundreds of weapon combinations: punching arms, swords, grabbers, cutters, missiles, lasers, and more!\n- Save your toughest robots to use in intense 2-Player head-to-head battle!"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.001",
+      "id": "T-10002H50",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "T-1002H-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Kokopeli Digital Studios"
+        }
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1996-10-05"
+        }
+      ],
+      "barcodes": [
+        "7 52919 48005 2"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1996-07-26 03:03:03.00 -09:00",
+            "modification": "1996-07-26 03:03:03.00 -09:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "02:52:63",
+              "sectors": 12963,
+              "size": 30488976,
+              "crc32": "5fbb5eee",
+              "md5": "b24b7bf0d4e393398e6c146f7f2db112",
+              "sha1": "fcff690fd8e46444bdc4bc507134367af8e17883"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:12:01",
+              "sectors": 14401,
+              "size": 33871152,
+              "crc32": "b42183cb",
+              "md5": "65b387cb2beea61515adf230ed26904a",
+              "sha1": "34e9bc62d8a48276712ef7860dbff78e5493919a"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:04:74",
+              "sectors": 13874,
+              "size": 32631648,
+              "crc32": "86021b82",
+              "md5": "4418dd4162eee9437c50ceef716e7da8",
+              "sha1": "6f5a73abbea982586f5499d89d48eed4df8ecc8e"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:07:01",
+              "sectors": 526,
+              "size": 1237152,
+              "crc32": "d06e075b",
+              "md5": "9f3ad2b62581c6cffeefd82ba62ff0c4",
+              "sha1": "b220f0bd20214be0cd14d5948673ac49b014c8a3"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:08:01",
+              "sectors": 14101,
+              "size": 33165552,
+              "crc32": "97c82618",
+              "md5": "5eea1b29b1f1ca3b8b83e8f3cc6f0ea0",
+              "sha1": "ab3fde1f7733f7c7a4891d86bddd1b34f6a6d800"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:08:01",
+              "sectors": 14101,
+              "size": 33165552,
+              "crc32": "3229a584",
+              "md5": "461a6a46742b85e37f2438bbc13d59b4",
+              "sha1": "3d7071ccf08a2875430097ae0d4353d0e4feeaa2"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:08:01",
+              "sectors": 14101,
+              "size": 33165552,
+              "crc32": "5dc14621",
+              "md5": "2701053b375e9c3a98aed70e6fa5ad51",
+              "sha1": "4ea63f0c8a5d907d2fffe0b40a037b7581b3226c"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:08:01",
+              "sectors": 14101,
+              "size": 33165552,
+              "crc32": "76c61e04",
+              "md5": "ba822848cdc61dc75eee2ad75c1baff5",
+              "sha1": "178211dd8fdcdd1acaf757fc85a08ebc2aa843bf"
+            },
+            {
+              "number": 9,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:08:01",
+              "sectors": 14101,
+              "size": 33165552,
+              "crc32": "5691fb37",
+              "md5": "fc6bbb2f5d82a6135aa1f7a0176dc4fb",
+              "sha1": "0a9c1a8b1147508d3a0ae58cef5dfcb3efc68cba"
+            },
+            {
+              "number": 10,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:12:01",
+              "sectors": 14401,
+              "size": 33871152,
+              "crc32": "1a7117c8",
+              "md5": "08e894c864dc5f8208e75b7e8dfa2d74",
+              "sha1": "f997029759915146ea5f93e312181d3b139d58d4"
+            },
+            {
+              "number": 11,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:08:01",
+              "sectors": 14101,
+              "size": 33165552,
+              "crc32": "4935f880",
+              "md5": "4cb8c4a9edf9cc9759ead9e00ea5c9cf",
+              "sha1": "2a069fb8a7970e89bc55147bd3292768a44600e8"
+            },
+            {
+              "number": 12,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:09:72",
+              "sectors": 5247,
+              "size": 12340944,
+              "crc32": "17a07392",
+              "md5": "6eadd6af8fe1114aa309286610e26e09",
+              "sha1": "d3b61f3f303b5a0db022886153ce1ee480dd7ee5"
+            },
+            {
+              "number": 13,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:44:43",
+              "sectors": 3343,
+              "size": 7862736,
+              "crc32": "69b82a0b",
+              "md5": "8b251cad02e64d4959101340ac5b60c1",
+              "sha1": "23ec0eef7293ac0f33fae235cb521e42a1cf4e07"
+            }
+          ],
+          "total": {
+            "length": "33:11:36",
+            "sectors": 149361,
+            "size": 351297072,
+            "crc32": "5c5f42d3"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-10002HP-01062   A"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Robo Pit (Europe)",
+              "name": "Robo Pit"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "Enter the Robo Pit\n\nSmash your way to the top of the future's toughest fighting tournament! Construct a custom mech fighter and battle with deadly weapons scavenged from destroyed opponents!\n\n- Assemble your monster machine using custom parts: body, face, base, and weapon arms.\n- Rattle bolts in incredible interactive arenas - pummel opponents with projectiles or pound them off the edge!\n- Become top Bot by reducing over 100 mechanized killers to scrap metal using special moves and devastating weapons.\n- Create mechanized mayhem with hundreds of weapon combinations: punching arms, swords, grabbers, cutters, missiles, lasers, and more!\n- Save your toughest robots to use in intense 2-Player head-to-head battle!"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "T-16603G",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ロボ・ピット"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-16603G"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Altron"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1996-02-16"
+        }
+      ],
+      "barcodes": [
+        "4 994964 115022"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1995-12-29 22:44:46.00 -09:00",
+            "modification": "1995-12-29 22:44:46.00 -09:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "02:42:33",
+              "sectors": 12183,
+              "size": 28654416,
+              "crc32": "7037473a",
+              "md5": "17a685a142d5f30b2112c8cb05dfd89f",
+              "sha1": "d4a84171c4520fb2a7facccc9467739fd14bd582"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:12:01",
+              "sectors": 14401,
+              "size": 33871152,
+              "crc32": "1abd2563",
+              "md5": "d0bfb1259e6e383efb5cbd08faedceff",
+              "sha1": "052e69669430a072b00a30eb30b1b2cea0ea79f4"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:04:74",
+              "sectors": 13874,
+              "size": 32631648,
+              "crc32": "137a6300",
+              "md5": "4c208b5a3d6faaa14153c591403b94fe",
+              "sha1": "31341c59bcb4f0e5c5779fe546fc6c317b7aca34"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:07:01",
+              "sectors": 526,
+              "size": 1237152,
+              "crc32": "f6f7ce7d",
+              "md5": "4326e2d0c37442671df62e8ce6a87c97",
+              "sha1": "4fb3bd379b31be62f4a8a8122a1c17ac23e2bc13"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:08:01",
+              "sectors": 14101,
+              "size": 33165552,
+              "crc32": "ea82d496",
+              "md5": "f37a68ca90d37cb9cd665a431e022e51",
+              "sha1": "0caa774ab9ef48d1654f4101cec02b4191c15d48"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:08:01",
+              "sectors": 14101,
+              "size": 33165552,
+              "crc32": "640c9dd0",
+              "md5": "8544ba6dd8e5cca96b9dcf4ccd550342",
+              "sha1": "3cf3f07e921d298d6b36476d37424d3e0ca43fa9"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:08:01",
+              "sectors": 14101,
+              "size": 33165552,
+              "crc32": "f51fbe7b",
+              "md5": "ad51885a7b5f1ff42fac80715303fe92",
+              "sha1": "6fc34ec89430a539f2dd4db0c9fcf6786eb36741"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:08:01",
+              "sectors": 14101,
+              "size": 33165552,
+              "crc32": "ae7ad045",
+              "md5": "e718dad6243d8ac693d308c0b68b9a09",
+              "sha1": "4073e193166d15de23918ac7b3b785c4b34dc071"
+            },
+            {
+              "number": 9,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:08:01",
+              "sectors": 14101,
+              "size": 33165552,
+              "crc32": "7513f4d3",
+              "md5": "970f580d1a744a0214937c4d615ef001",
+              "sha1": "e3617c4729a2112719c1820abef3ad161398aa73"
+            },
+            {
+              "number": 10,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:12:01",
+              "sectors": 14401,
+              "size": 33871152,
+              "crc32": "ea27ac16",
+              "md5": "33d72cb99b61b5ef0f810ae3a52d1bb6",
+              "sha1": "f3e0287c9af3084faf83e5f43ce7da0e2541615f"
+            },
+            {
+              "number": 11,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:08:01",
+              "sectors": 14101,
+              "size": 33165552,
+              "crc32": "1fdad468",
+              "md5": "ccd56b4326b93076f6c926a6a6e82144",
+              "sha1": "deb00e8b5dc81b87cddb0556e4b704625cc754a9"
+            },
+            {
+              "number": 12,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:09:72",
+              "sectors": 5247,
+              "size": 12340944,
+              "crc32": "57e7b437",
+              "md5": "16409aa4f499d3115f78295b6785466f",
+              "sha1": "0b6e8935a466b71caf7643e35ba799e4b7393ece"
+            },
+            {
+              "number": 13,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:44:43",
+              "sectors": 3343,
+              "size": 7862736,
+              "crc32": "ff05d162",
+              "md5": "c67efdebd608732a9d2d21c6ecce9df1",
+              "sha1": "4eebfba83224f92a9d626d2df856837ef3a08b1a"
+            }
+          ],
+          "total": {
+            "length": "33:01:06",
+            "sectors": 148581,
+            "size": 349462512,
+            "crc32": "0d918a7c"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-16603GP-00678   1MB1   C   61",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3906"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Robo Pit (Japan)",
+              "name": "Robo Pit"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "君だけのオリジナルロボットでランキングトップを目指せ！\n\n60種類以上のボディパーツを組合わせ、オリジナルロボットを作って激しい戦いを繰り広げろ。戦いに勝てばポイントと同時に相手の腕が手にはいり、さらに攻撃力もアップ。その他にもこんなに楽しめるぞ…\n\n●ポイントランキング制導入。\n●草原や遺跡、宇宙など5種類の戦闘ステージがある。\n●2人対戦プレイ可能、コンピュータ対コンピュータのオートモードも実現。\n●3種類の視点切替機能付き。\n●10体までオリジナルロボット登録可能。捨てるのもＯＫ。\n●同じ腕を使い続ければ、腕の攻撃力がどんどんアップ。"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Aim for the top of the rankings with your very own original robot!\n\nCombine more than 60 kinds of body parts to build an original robot and wage fierce battles. When you win a battle, you get points and your opponent's arm, and your attack power goes up too. And there's so much more to enjoy...\n\n- A point ranking system.\n- Five kinds of battle stages, including grasslands, ruins and space.\n- Two-player battles, plus an auto mode for computer vs. computer.\n- Three switchable camera views.\n- Register up to 10 original robots. Throwing them away is OK too.\n- Keep using the same arm and its attack power keeps going up."
+        }
+      ]
+    }
+  ]
+}

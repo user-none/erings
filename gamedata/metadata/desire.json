@@ -1,0 +1,624 @@
+{
+  "title": "Desire",
+  "category": "Games",
+  "developer": "C's Ware",
+  "genres": [
+    "Adventure"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "18"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 9.0574
+        }
+      ]
+    },
+    {
+      "source": "SSM JP",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 9
+        },
+        {
+          "score": 8
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "T-15031G",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "デザイア"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-15031G"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Imadio"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1997-09-11"
+        }
+      ],
+      "disc_count": 2,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1997-07-28 14:58:31.00 +05:00",
+            "modification": "1997-07-28 14:58:31.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "57:01:48",
+              "sectors": 256623,
+              "size": 603577296,
+              "crc32": "5a66d74f",
+              "md5": "5b7a90e8931a61733e970b578ad51e6d",
+              "sha1": "99f1a27ac1c2929d6b60b7c317e3f796b36eef98"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:01",
+              "length": "00:16:03",
+              "sectors": 1203,
+              "size": 2829456,
+              "crc32": "c2d7ca13",
+              "md5": "92f326a8d0c81d71eb5dbc5fb75bb433",
+              "sha1": "3ca8a03b5304e35a67aa910fd6ff24183e115bb9"
+            }
+          ],
+          "total": {
+            "length": "57:17:51",
+            "sectors": 257826,
+            "size": 606406752,
+            "crc32": "b60b4e84"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-15031GP-01791   1MB1   C   78",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3983"
+            },
+            {
+              "number": 2,
+              "mastering_code": "T-15031GP-01791   2MB4   C   78",
+              "mastering_sid": "IFPI L223",
+              "toolstamp": "9",
+              "mould_sid": "IFPI 3978"
+            },
+            {
+              "number": 3,
+              "mastering_code": "T.15031GP-01791   1M1   C   78",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3980"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Desire (Japan) (Disc 1)",
+              "name": "Desire (Disc 1)"
+            }
+          ]
+        },
+        {
+          "disc_number": 2,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "23:23:70",
+              "sectors": 105295,
+              "size": 247653840,
+              "crc32": "d4b1c0da",
+              "md5": "061b3d54d7e326f17230ca7d9ebc2df3",
+              "sha1": "bf0e94902239702106a79656a98073b13e6a3a61"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:01",
+              "length": "00:16:03",
+              "sectors": 1203,
+              "size": 2829456,
+              "crc32": "8f1c74a3",
+              "md5": "f739e432feaac20ebe3b8797bc8ea778",
+              "sha1": "f5443bef96d705ce489dfd3d6247db83d6ecef28"
+            }
+          ],
+          "total": {
+            "length": "23:39:73",
+            "sectors": 106498,
+            "size": 250483296,
+            "crc32": "c6869700"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-15031GP-01792   1MB2   C   78",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3925"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Desire (Japan) (Disc 2) (1M)",
+              "name": "Desire (Disc 2)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "『EVE burst error』に続くマルチサイトADVの第二弾遂に登場。\n\n禁忌と欲望の孤島への招待\n\nSTORY\n南海の孤島にそびえたつ謎の研究施設〈DESIRE〉。そこに繰り広げられる愛憎劇。脅迫、爆破事件、そして殺人。〈DESIRE〉の真の姿とは一体??\n\n●ルシッドモーション　セガサターン最高レベルのアニメーション\n●AVSS（自動母音判別システム）　より高い感情移入を達成\n●フェイスウィンドウ　キャラクターの感情をリアルに再現"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "The second multi-sight adventure, following \"EVE burst error,\" has finally arrived.\n\nAn invitation to an isolated island of taboo and desire\n\nStory\nA mysterious research facility, <DESIRE>, towers over an isolated island in the southern seas. A drama of love and hate unfolds there. Threats, bombings, and murder. What is the true nature of <DESIRE>??\n\n- Lucid Motion: the highest level of animation on the Sega Saturn\n- AVSS (Automatic Vowel Sound Selection system): achieves deeper emotional immersion\n- Face Window: realistically reproduces the characters' emotions"
+        }
+      ]
+    },
+    {
+      "label": "Eve Burst Error & Desire Value Pack",
+      "content": "final",
+      "distribution": "bundle",
+      "revision": "1.000",
+      "id": "T-15031G",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "デザイア"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-15031G"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Imadio"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "disc_count": 2,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1997-07-28 14:58:31.00 +05:00",
+            "modification": "1997-07-28 14:58:31.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "57:01:48",
+              "sectors": 256623,
+              "size": 603577296,
+              "crc32": "5a66d74f",
+              "md5": "5b7a90e8931a61733e970b578ad51e6d",
+              "sha1": "99f1a27ac1c2929d6b60b7c317e3f796b36eef98"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:01",
+              "length": "00:16:03",
+              "sectors": 1203,
+              "size": 2829456,
+              "crc32": "c2d7ca13",
+              "md5": "92f326a8d0c81d71eb5dbc5fb75bb433",
+              "sha1": "3ca8a03b5304e35a67aa910fd6ff24183e115bb9"
+            }
+          ],
+          "total": {
+            "length": "57:17:51",
+            "sectors": 257826,
+            "size": 606406752,
+            "crc32": "b60b4e84"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-15031GP-01791   1MB1   C   78",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3983"
+            },
+            {
+              "number": 2,
+              "mastering_code": "T-15031GP-01791   2MB4   C   78",
+              "mastering_sid": "IFPI L223",
+              "toolstamp": "9",
+              "mould_sid": "IFPI 3978"
+            },
+            {
+              "number": 3,
+              "mastering_code": "T.15031GP-01791   1M1   C   78",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3980"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Desire (Japan) (Disc 1)",
+              "name": "Desire (Disc 1)"
+            }
+          ]
+        },
+        {
+          "disc_number": 2,
+          "pvd": {
+            "creation": "1997-07-28 15:10:16.00 +05:00",
+            "modification": "1997-07-28 15:10:16.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "23:23:70",
+              "sectors": 105295,
+              "size": 247653840,
+              "crc32": "d4b1c0da",
+              "md5": "061b3d54d7e326f17230ca7d9ebc2df3",
+              "sha1": "bf0e94902239702106a79656a98073b13e6a3a61"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:01",
+              "length": "00:16:03",
+              "sectors": 1203,
+              "size": 2829456,
+              "crc32": "a8c9cb5f",
+              "md5": "c24c196c4b6a403051b51afd95b59868",
+              "sha1": "f41af6dfc4036e7ca43d3651d4aed776c81a6940"
+            }
+          ],
+          "total": {
+            "length": "23:39:73",
+            "sectors": 106498,
+            "size": 250483296,
+            "crc32": "e15328fc"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-15031G-01792   2M1   C   78",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3904"
+            },
+            {
+              "number": 2,
+              "mastering_code": "T-15031GP-01792   2MM1   C   78",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3983"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Desire (Japan) (Disc 2) (2M)",
+              "name": "Desire (Disc 2)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Premium Pack",
+      "content": "final",
+      "distribution": "edition",
+      "revision": "1.000",
+      "id": "T-15031G",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "デザイア"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-15031G"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Imadio"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "disc_count": 2,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1997-07-28 14:58:31.00 +05:00",
+            "modification": "1997-07-28 14:58:31.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "57:01:48",
+              "sectors": 256623,
+              "size": 603577296,
+              "crc32": "5a66d74f",
+              "md5": "5b7a90e8931a61733e970b578ad51e6d",
+              "sha1": "99f1a27ac1c2929d6b60b7c317e3f796b36eef98"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:01",
+              "length": "00:16:03",
+              "sectors": 1203,
+              "size": 2829456,
+              "crc32": "c2d7ca13",
+              "md5": "92f326a8d0c81d71eb5dbc5fb75bb433",
+              "sha1": "3ca8a03b5304e35a67aa910fd6ff24183e115bb9"
+            }
+          ],
+          "total": {
+            "length": "57:17:51",
+            "sectors": 257826,
+            "size": 606406752,
+            "crc32": "b60b4e84"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-15031GP-01791   1MB1   C   78",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3983"
+            },
+            {
+              "number": 2,
+              "mastering_code": "T-15031GP-01791   2MB4   C   78",
+              "mastering_sid": "IFPI L223",
+              "toolstamp": "9",
+              "mould_sid": "IFPI 3978"
+            },
+            {
+              "number": 3,
+              "mastering_code": "T.15031GP-01791   1M1   C   78",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3980"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Desire (Japan) (Disc 1)",
+              "name": "Desire (Disc 1)"
+            }
+          ]
+        },
+        {
+          "disc_number": 2,
+          "pvd": {
+            "creation": "1997-07-28 15:10:16.00 +05:00",
+            "modification": "1997-07-28 15:10:16.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "23:23:70",
+              "sectors": 105295,
+              "size": 247653840,
+              "crc32": "d4b1c0da",
+              "md5": "061b3d54d7e326f17230ca7d9ebc2df3",
+              "sha1": "bf0e94902239702106a79656a98073b13e6a3a61"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:01",
+              "length": "00:16:03",
+              "sectors": 1203,
+              "size": 2829456,
+              "crc32": "a8c9cb5f",
+              "md5": "c24c196c4b6a403051b51afd95b59868",
+              "sha1": "f41af6dfc4036e7ca43d3651d4aed776c81a6940"
+            }
+          ],
+          "total": {
+            "length": "23:39:73",
+            "sectors": 106498,
+            "size": 250483296,
+            "crc32": "e15328fc"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-15031G-01792   2M1   C   78",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3904"
+            },
+            {
+              "number": 2,
+              "mastering_code": "T-15031GP-01792   2MM1   C   78",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3983"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Desire (Japan) (Disc 2) (2M)",
+              "name": "Desire (Disc 2)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Taikenban",
+      "content": "demo",
+      "distribution": "not_for_sale",
+      "id": "610-6729",
+      "id_use": "own",
+      "regions": [
+        "jp"
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "610-6729"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "build_date": "1997-08-06",
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "volume_label": "DESIRE",
+          "pvd": {
+            "creation": "1997-08-04 13:26:01.00 +05:00",
+            "modification": "1997-08-04 13:26:01.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "04:21:68",
+              "sectors": 19643,
+              "size": 46200336,
+              "crc32": "8806c6b4",
+              "md5": "466b33853b38060f16c031f7d13287b8",
+              "sha1": "a89857f97541e405386e3dd4853af8a73492a4c5"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:02",
+              "length": "00:16:04",
+              "sectors": 1204,
+              "size": 2831808,
+              "crc32": "11f8f2c7",
+              "md5": "0f1e8a1a80c1dc8836612629f5c81448",
+              "sha1": "9d9c8ba602c7bc2c517cdda6c939ba4a7612a9b9"
+            }
+          ],
+          "total": {
+            "length": "04:37:72",
+            "sectors": 20847,
+            "size": 49032144,
+            "crc32": "f8e9f5da"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "610-6729P-01832   2MM1   C   78",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3911"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Desire (Japan) (Demo)",
+              "name": "Desire"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

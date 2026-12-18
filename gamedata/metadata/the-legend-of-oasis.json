@@ -1,0 +1,529 @@
+{
+  "title": "The Legend of Oasis",
+  "category": "Games",
+  "developer": "Ancient",
+  "genres": [
+    "Action",
+    "Role-Playing"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "K-A"
+    },
+    {
+      "system": "ELSPA",
+      "rating": "3+"
+    },
+    {
+      "system": "Sega",
+      "rating": "All"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Control",
+          "score": 4.5
+        },
+        {
+          "category": "FunFactor",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.5
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 6.5
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.75
+        }
+      ]
+    },
+    {
+      "source": "SSM UK",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 89
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 64
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 89
+        }
+      ]
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 8
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.5732
+        }
+      ]
+    },
+    {
+      "source": "SSM JP",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 9
+        },
+        {
+          "score": 8
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "MK-81302",
+      "regions": [
+        "eu"
+      ],
+      "titles": [
+        {
+          "region": "eu",
+          "language": "en",
+          "title": "The Story of Thor 2"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "MK81302-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1996-08-22"
+        }
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "07:44:62",
+              "sectors": 34862,
+              "size": 81995424,
+              "crc32": "fa572cf3",
+              "md5": "4d23bbc603d24bd865d7f94265e3fa33",
+              "sha1": "1f8d1169799f88ba64d112a2ac303c788c3bc13f"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:06:00",
+              "sectors": 450,
+              "size": 1058400,
+              "crc32": "38c1368d",
+              "md5": "32c4e767dae54b54df39ea5002c0993f",
+              "sha1": "223dad72a545c89d251d0e8f42c00a020579536b"
+            }
+          ],
+          "total": {
+            "length": "07:50:62",
+            "sectors": 35312,
+            "size": 83053824,
+            "crc32": "9445f3e2"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "MK-81302P-00750 A"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Story of Thor 2, The (Europe)",
+              "name": "The Story of Thor 2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.002",
+      "id": "MK-81302",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "81302"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1996-07-31"
+        }
+      ],
+      "barcodes": [
+        "0 10086 81302 9"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1996-06-05 00:00:00.00 +00:00",
+            "modification": "1996-06-05 00:00:00.00 +00:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "07:44:58",
+              "sectors": 34858,
+              "size": 81986016,
+              "crc32": "e3a15511",
+              "md5": "eb0ba70a984d74fceec62f35b26e999d",
+              "sha1": "9d31c016ce4df2f10a1724d0368bba45feb96158"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:06:00",
+              "sectors": 450,
+              "size": 1058400,
+              "crc32": "38c1368d",
+              "md5": "32c4e767dae54b54df39ea5002c0993f",
+              "sha1": "223dad72a545c89d251d0e8f42c00a020579536b"
+            }
+          ],
+          "total": {
+            "length": "07:50:58",
+            "sectors": 35308,
+            "size": 83044416,
+            "crc32": "e433261f"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "*2S*   1008681302",
+              "mastering_sid": "IFPI L433",
+              "toolstamp": "A4"
+            },
+            {
+              "number": 2,
+              "mastering_code": "*3S*   1008681302",
+              "mastering_sid": "IFPI L433",
+              "toolstamp": "A1",
+              "mould_sid": "IFPI 7453"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Legend of Oasis, The (USA)",
+              "name": "The Legend of Oasis"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Join Leon in his journey to banish Agito, gain control of the Silver Amulet, and become the next Spirit King of Oasis.\n\n- Unbelievable hand drawn animation!\n- More than nine special moves!\n- Use scrolls and Spirits to power up your arsenal!\n- Use the forces of 6 angry spirits to destroy the Undead forces of Agito!\n- Action packed prequel to Beyond Oasis!"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.001",
+      "id": "GS-9053",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "トア ～精霊王紀伝～"
+        },
+        {
+          "region": "jp",
+          "language": "ja-Latn",
+          "title": "Thor: Seireioukiden"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "GS-9053"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1996-04-26"
+        }
+      ],
+      "barcodes": [
+        "4 974365 090531"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1996-03-26 00:00:00.00 +00:00",
+            "modification": "1996-03-26 00:00:00.00 +00:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "09:09:59",
+              "sectors": 41234,
+              "size": 96982368,
+              "crc32": "d3c19d1b",
+              "md5": "57621a6ca529c79f2d1edcadd9b858e0",
+              "sha1": "f2a1ce57158c0040270614f7917e6d2a3281f873"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:10:00",
+              "sectors": 750,
+              "size": 1764000,
+              "crc32": "82437320",
+              "md5": "e03343a8c9f1853d8af2f154b67e2dac",
+              "sha1": "8fd42dae3a71212cb64eb8eb2c7c4c8b037ebfbe"
+            }
+          ],
+          "total": {
+            "length": "09:19:59",
+            "sectors": 41984,
+            "size": 98746368,
+            "crc32": "16bdacc4"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "GS-9053P-00809-P1K   V",
+              "mastering_sid": "IFPI L237",
+              "toolstamp": "12",
+              "mould_sid": "IFPI4011"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Thor - Seireioukiden (Japan)",
+              "name": "Thor: Seireioukiden"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "遥か昔に起こった精霊王と魔人の「戦い」から幾年月。\n運命に導かれ、次代の精霊王となるべくレオンの旅が始まる…。\n\n属性が異なる6体の精霊を従え、多彩なアクションと5タイプの武器を使いこなして襲いかかる敵やさまざまな仕掛けに立ち向かえ!"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Many years have passed since the \"war\" between the Spirit King and the demon long ago. Guided by fate, Leon's journey to become the next Spirit King begins...\n\nCommand six spirits of different elements, master a wide variety of actions and five types of weapons, and stand up to attacking enemies and all kinds of traps!"
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "id": "GS-9053",
+      "id_use": "retail",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja-Latn",
+          "title": "Thor: Seireioukiden"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "build_date": "1996-03-25",
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1996-03-25 00:00:00.00 +00:00",
+            "modification": "1996-03-25 00:00:00.00 +00:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "09:09:57",
+              "sectors": 41232,
+              "size": 96977664,
+              "crc32": "2cca0a9a",
+              "md5": "94b43ca12bfbc14d49b036af7a472041",
+              "sha1": "538d7ebc32d7141799260fb4b57c304ed0185f7d"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:00:00",
+              "length": "00:08:00",
+              "sectors": 600,
+              "size": 1411200,
+              "crc32": "938a720f",
+              "md5": "14a81eec593ddc8b162a0e4fffa04291",
+              "sha1": "7c299fffdb69343e6f97a156828bad648df9ea64"
+            }
+          ],
+          "total": {
+            "length": "09:17:57",
+            "sectors": 41832,
+            "size": 98388864,
+            "crc32": "61872113"
+          },
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Thor - Seireioukiden (Japan) (Beta) (1996-03-25)",
+              "name": "Thor: Seireioukiden"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

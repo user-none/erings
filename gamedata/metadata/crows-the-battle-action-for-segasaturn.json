@@ -1,0 +1,161 @@
+{
+  "title": "Crows: The Battle Action for SegaSaturn",
+  "category": "Games",
+  "developer": "Athena",
+  "genres": [
+    "Beat 'em Up"
+  ],
+  "max_players": 2,
+  "cooperative": true,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "All"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5
+        },
+        {
+          "score": 4
+        },
+        {
+          "score": 4
+        },
+        {
+          "score": 4
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5.3529
+        }
+      ]
+    },
+    {
+      "source": "SSM JP",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5
+        },
+        {
+          "score": 3
+        },
+        {
+          "score": 5
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.001",
+      "id": "T-16806G",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "クローズ －ＴＨＥ ＢＡＴＴＬＥ ＡＣＴＩＯＮ ＦＯＲ ＳＥＧＡＳＡＴＵＲＮ－"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-16806G"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Athena"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1997-12-18"
+        }
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "28:58:37",
+              "sectors": 130387,
+              "size": 306670224,
+              "crc32": "4abf374d",
+              "md5": "2d8be5f1778c89e357c7c61aead7a503",
+              "sha1": "3e45749ffddf4c275e9f392947d5d37731403dd1"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:15:43",
+              "sectors": 1168,
+              "size": 2747136,
+              "crc32": "7daab075",
+              "md5": "36aa343ff04d0d3253119b7da8ca5cf2",
+              "sha1": "e82ab92343ae7518c0212fa58b1d9f0b926185b1"
+            }
+          ],
+          "total": {
+            "length": "29:14:05",
+            "sectors": 131555,
+            "size": 309417360,
+            "crc32": "16a99652"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-16806GP-02024   A",
+              "mould_sid": "IFPI 3Q0E"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Crows - The Battle Action for SegaSaturn (Japan)",
+              "name": "Crows: The Battle Action for SegaSaturn"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "en",
+          "text": "Crows: The Battle Action for SegaSaturn is a 2D street-brawling action game based on Hiroshi Takahashi's delinquent manga Crows, set around the rough students of Suzuran High School. Take control of tough guys such as Harumichi, Bitoh and Ryushin, drawn with big super-deformed heads, and fight your way through stage after stage of hoodlums and rival gangs. Before each stage you choose the kinds of combos you can use. A second player can join in and fight alongside you."
+        }
+      ]
+    }
+  ]
+}

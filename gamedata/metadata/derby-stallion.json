@@ -1,0 +1,162 @@
+{
+  "title": "Derby Stallion",
+  "category": "Games",
+  "developer": "ParityBit",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "All"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 8
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.913
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.001",
+      "id": "T-2113G",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ダービー・スタリオン"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-2113G"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "ASCII"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1999-03-25"
+        }
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "volume_label": "DERBY_STALLION",
+          "pvd": {
+            "creation": "1999-02-17 00:00:00.00 +00:00",
+            "modification": "1999-02-17 00:00:00.00 +00:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "17:04:56",
+              "sectors": 76856,
+              "size": 180765312,
+              "crc32": "d5e81417",
+              "md5": "89500557736520d1ee167c65d7673bcf",
+              "sha1": "bbea1118ad955576448340ac1102d40409aee02f"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:02",
+              "length": "00:10:03",
+              "sectors": 753,
+              "size": 1771056,
+              "crc32": "bc65b90e",
+              "md5": "e828d4d4d6aeaa45fc9901a28aea158d",
+              "sha1": "727518c79de92dac3c6949731a898a0e59ff8e41"
+            }
+          ],
+          "total": {
+            "length": "17:14:59",
+            "sectors": 77609,
+            "size": 182536368,
+            "crc32": "bddd0212"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-2113GP-02528   1MB2   C   92",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 39A7, IFPI 3935"
+            },
+            {
+              "number": 2,
+              "mastering_code": "T-2113GP-02528   2MB3   C   92",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 39A6"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Derby Stallion (Japan)",
+              "name": "Derby Stallion"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "奇跡の名馬をつくりだすのは君だ！\n\n- あの「ダービースタリオン」が遂にセガサターンに登場！\n- 最大出走頭数１８頭、オートセーブ機能、ブリーダーズカップの機能強化など、さらなるパワーアップ！！\n- サラブレットに対する、君の愛情と情熱で奇跡の名馬を作り出せ！！"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "You're the one who will create a miracle champion horse!\n\n- The famous \"Derby Stallion\" finally arrives on the Sega Saturn!\n- Up to 18 horses per race, an auto-save feature, an enhanced Breeders' Cup, and more - powered up even further!!\n- With your love and passion for thoroughbreds, create a miracle champion horse!!"
+        }
+      ]
+    }
+  ]
+}

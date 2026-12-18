@@ -1,0 +1,635 @@
+{
+  "title": "Robotica",
+  "category": "Games",
+  "developer": "Genki",
+  "genres": [
+    "Shooter"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "T"
+    },
+    {
+      "system": "ELSPA",
+      "rating": "3+"
+    },
+    {
+      "system": "Sega",
+      "rating": "All"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 3.5
+        },
+        {
+          "category": "Sound",
+          "score": 3.5
+        },
+        {
+          "category": "Control",
+          "score": 3.5
+        },
+        {
+          "category": "FunFactor",
+          "score": 3.5
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6.5
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 7.5
+        },
+        {
+          "score": 7.5
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 53
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 48
+        }
+      ]
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5.0759
+        }
+      ]
+    },
+    {
+      "source": "SSM JP",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 7
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "T-8104H",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-8104H"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Acclaim Entertainment"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1995-08-16"
+        }
+      ],
+      "barcodes": [
+        "0 21481 82044 4"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1995-07-06 17:23:27.00 +05:00",
+            "modification": "1995-07-06 17:23:27.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "13:18:31",
+              "sectors": 59881,
+              "size": 140840112,
+              "crc32": "c9870c47",
+              "md5": "8f62909b1923cdd78ecdfbf044023136",
+              "sha1": "36b1c751106dcd6d1ae19cf173cae5780659b7ee"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:09:74",
+              "sectors": 749,
+              "size": 1761648,
+              "crc32": "cbf819ab",
+              "md5": "37d7c40ae31cdef99f02015ad8f3ea99",
+              "sha1": "f5f9e63697fbbd6282de7196499f584bc3eb009c"
+            }
+          ],
+          "total": {
+            "length": "13:28:30",
+            "sectors": 60630,
+            "size": 142601760,
+            "crc32": "daeecaee"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_sid": "IFPI L433",
+              "toolstamp": "T-8104H   8/95 12SA1"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Robotica (USA)",
+              "name": "Robotica"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Enter the World of Robotica...\n\nA 29th century metropolis enslaved by the brutal robot enforcers of the WSSS government space station! A world of futuristic 3-D rendered graphics and explosive game play! A world with next-generation music and sound FX, and a first-person shooting perspective! A world where your heavily armed underground organization will do anything to destroy the WSSS space station! A world where Vulcan cannons and blaze lasers just might not be enough..."
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "MK-81008",
+      "regions": [
+        "eu"
+      ],
+      "titles": [
+        {
+          "region": "eu",
+          "language": "en",
+          "title": "Robotica: Cybernation Revolt"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "MK81008-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1995-10-20"
+        }
+      ],
+      "barcodes": [
+        "4 974365 810085"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "13:18:30",
+              "sectors": 59880,
+              "size": 140837760,
+              "crc32": "7839e62a",
+              "md5": "dd72f25cc51f404f0af2a36d53231588",
+              "sha1": "8f20015752348165259cc6e2df55cee18160b485"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:10:01",
+              "sectors": 751,
+              "size": 1766352,
+              "crc32": "8619ef7e",
+              "md5": "61434377e52f99bf87ece611574e0d3a",
+              "sha1": "00a088d47059194c68474505a719e6c5f4b982e1"
+            }
+          ],
+          "total": {
+            "length": "13:28:31",
+            "sectors": 60631,
+            "size": 142604112,
+            "crc32": "9ff1d00c"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "MK81008P447 P1H"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Robotica - Cybernation Revolt (Europe)",
+              "name": "Robotica: Cybernation Revolt"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "Enter a world where virus-stricken robots plan to take over the world. Armed with hi-tech silicon weaponry, this texture-mapped 32-bit blaster will take you on a gripping adventure through some of the most amazing virtual environments ever. Plus, a unique play engine means you get a different game every time!"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "SG-9008",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ダイダロス"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "title": "Deadalus"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "GS-9008"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1995-03-24"
+        }
+      ],
+      "barcodes": [
+        "4 974365 090081"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1995-02-28 14:35:17.00 +05:00",
+            "modification": "1995-02-28 14:35:17.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "13:21:50",
+              "sectors": 60125,
+              "size": 141414000,
+              "crc32": "578d3a96",
+              "md5": "f0a68872839a442cfbf9b2b329a35964",
+              "sha1": "01c0a63285e023dd95284383795fe75fcf252b9c"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:01",
+              "length": "00:10:01",
+              "sectors": 751,
+              "size": 1766352,
+              "crc32": "497a0f14",
+              "md5": "2be437979806a5a5d08ad07aa1c4ab2b",
+              "sha1": "e5ed0046b067c1673804eb8c7711988843ffccad"
+            }
+          ],
+          "total": {
+            "length": "13:31:51",
+            "sectors": 60876,
+            "size": 143180352,
+            "crc32": "f4d11eb9"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "GS-9008P-00303   1MM1   C   53",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3905"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Deadalus (Japan) (1M)",
+              "name": "Deadalus"
+            }
+          ]
+        },
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1995-02-28 14:35:17.00 +05:00",
+            "modification": "1995-02-28 14:35:17.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "13:21:50",
+              "sectors": 60125,
+              "size": 141414000,
+              "crc32": "578d3a96",
+              "md5": "f0a68872839a442cfbf9b2b329a35964",
+              "sha1": "01c0a63285e023dd95284383795fe75fcf252b9c"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:01",
+              "length": "00:10:01",
+              "sectors": 751,
+              "size": 1766352,
+              "crc32": "0b9525d5",
+              "md5": "f9c8f1e6aaf73e16a016b9ed5f7a30fa",
+              "sha1": "4a96460f8911694eba6adb3c0f218d03712e4dca"
+            }
+          ],
+          "total": {
+            "length": "13:31:51",
+            "sectors": 60876,
+            "size": 143180352,
+            "crc32": "b63e3478"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "GS-9008P-00303   2A2   C   53",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3905"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Deadalus (Japan) (2A)",
+              "name": "Deadalus"
+            }
+          ]
+        },
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1995-02-28 14:35:17.00 +05:00",
+            "modification": "1995-02-28 14:35:17.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "13:21:50",
+              "sectors": 60125,
+              "size": 141414000,
+              "crc32": "578d3a96",
+              "md5": "f0a68872839a442cfbf9b2b329a35964",
+              "sha1": "01c0a63285e023dd95284383795fe75fcf252b9c"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:01",
+              "length": "00:10:01",
+              "sectors": 751,
+              "size": 1766352,
+              "crc32": "88600a29",
+              "md5": "5b7dc0e4301be98431ae7ef2ec5ea555",
+              "sha1": "bca7c7c2e8beea1c5f08f2efc5336b6b57cbd413"
+            }
+          ],
+          "total": {
+            "length": "13:31:51",
+            "sectors": 60876,
+            "size": 143180352,
+            "crc32": "35cb1b84"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "GS-9008P-00303   3A2   C   53",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3901",
+              "additional_mould_text": "NULL, SAMPLE   見本盤"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Deadalus (Japan) (3A)",
+              "name": "Deadalus"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "政府中央管理要塞「ダイダロス」\n古き真理と、新たな真理の激突\n\nトライするたびにマップが変化!?\n3D視点で繰り広げられる興奮のバトル"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "The government central control fortress \"Daedalus\"\nA clash between old truth and new truth\n\nThe map changes every time you try!?\nThrilling battles unfold from a 3D viewpoint\n\nDeadalus is a first-person shooter set aboard Daedalus, the orbiting station from which a centuries-old regime rules Earth. As a rebel pilot in an assault robot, you fight your way up through the fortress floor by floor, aiming to destroy the core at its top.\n\nEvery floor is generated anew. Find the key card that unlocks the elevator to the next level, flip light switches to brighten darkened halls, and use the on-screen map to find your way while enemy robots close in. Hang around too long and suicide attackers come after you.\n\n- Arm punch, vulcan, laser and missile launcher, each upgradeable\n- Generator-powered abilities such as hovering, a shield barrier and a screen-clearing laser\n- Monitor your shield level as you go"
+        }
+      ]
+    },
+    {
+      "label": "Sample",
+      "content": "final",
+      "distribution": "not_for_sale",
+      "revision": "1.000",
+      "id": "SG-9008",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "en",
+          "title": "Deadalus"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "GS-9008"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1995-03-24"
+        }
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1995-02-28 14:35:17.00 +05:00",
+            "modification": "1995-02-28 14:35:17.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "13:21:50",
+              "sectors": 60125,
+              "size": 141414000,
+              "crc32": "578d3a96",
+              "md5": "f0a68872839a442cfbf9b2b329a35964",
+              "sha1": "01c0a63285e023dd95284383795fe75fcf252b9c"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:01",
+              "length": "00:10:01",
+              "sectors": 751,
+              "size": 1766352,
+              "crc32": "88600a29",
+              "md5": "5b7dc0e4301be98431ae7ef2ec5ea555",
+              "sha1": "bca7c7c2e8beea1c5f08f2efc5336b6b57cbd413"
+            }
+          ],
+          "total": {
+            "length": "13:31:51",
+            "sectors": 60876,
+            "size": 143180352,
+            "crc32": "35cb1b84"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "GS-9008P-00303   3A2   C   53",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3901",
+              "additional_mould_text": "NULL, SAMPLE   見本盤"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Deadalus (Japan) (3A)",
+              "name": "Deadalus"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,431 @@
+{
+  "title": "Mega Man 8",
+  "category": "Games",
+  "developer": "Capcom",
+  "genres": [
+    "Platform",
+    "Shooter"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "K-A"
+    },
+    {
+      "system": "Sega",
+      "rating": "All"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.5
+        },
+        {
+          "score": 8.5
+        },
+        {
+          "score": 8.5
+        },
+        {
+          "score": 8.5
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 8
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.6923
+        }
+      ]
+    },
+    {
+      "source": "SSM JP",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 9
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 8
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Anniversary Collector's Edition",
+      "content": "final",
+      "distribution": "edition",
+      "revision": "1.000",
+      "id": "T-1216H",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-1216H"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Capcom Entertainment"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1997-03-25"
+        }
+      ],
+      "barcodes": [
+        "0 13388 22022 9"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "volume_label": "MEGA_MAN_8",
+          "pvd": {
+            "creation": "1997-01-09 11:44:01.00 +05:00",
+            "modification": "1997-01-09 11:44:01.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "28:00:04",
+              "sectors": 126004,
+              "size": 296361408,
+              "crc32": "4eea7ae5",
+              "md5": "a4d575cd681b7d7c88b45d639ed7ffb7",
+              "sha1": "047182c8f4f5ace8b4a87d6f55d24a4a44460630"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:26:47",
+              "sectors": 19997,
+              "size": 47032944,
+              "crc32": "7a98687a",
+              "md5": "a2201327867523e4e31de62c445e2996",
+              "sha1": "e959c797d94c8b18feb067301ef838c2a06aed72"
+            }
+          ],
+          "total": {
+            "length": "32:26:51",
+            "sectors": 146001,
+            "size": 343394352,
+            "crc32": "f530a759"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "SATURNT1216H P2H",
+              "mastering_sid": "IFPI L238",
+              "toolstamp": "12",
+              "mould_sid": "IFPI 4111"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Mega Man 8 (USA)",
+              "name": "Mega Man 8"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Mega Man - Mega Legacy - Mega Game\n\nA gigantic space explosion sends two strange meteors crashing to Earth. The call goes out and Mega Man speeds to the site. There he sees his arch-rival, Dr. Wily, fleeing the scene, clutching one of the mysterious metallic meteors. Now Mega Man must uncover the secret of the second meteor in a race to stay one step ahead of Dr. Wily and his new deadly breed of super-powered robots.\n\nWith the whole cast assembled for Mega Man's 32-bit debut and an exclusive on-screen Mega Man 8 Japanese art collection, the 10th Anniversary Edition is the ultimate mega package. The Blue Bomber's back!\n\n- Battle across 14 huge stages to face eight devious new enemies\n- Multiple upgrades for Mega Man - customize to your specifications every game\n- Intense Japanese anime intros, cut scenes and cinema screens\n- Incredibly fluid animation and highly detailed backgrounds\n- Collector's special bonus: exclusive full-color collection on-screen of Mega Man 8 artwork from Japan."
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.001",
+      "id": "T-1214G",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ロックマン８ ～メタル・ヒーローズ～"
+        },
+        {
+          "region": "jp",
+          "language": "ja-Latn",
+          "title": "Rockman 8: Metal Heroes"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-1214G"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Capcom"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1997-01-17"
+        }
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "volume_label": "ROCK_MAN_8",
+          "pvd": {
+            "creation": "1996-11-29 11:22:03.00 +05:00",
+            "modification": "1996-11-29 11:22:03.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "27:57:58",
+              "sectors": 125833,
+              "size": 295959216,
+              "crc32": "64e64a69",
+              "md5": "afa3fc604ddbcb5783f778d2634c5064",
+              "sha1": "ae9f82f96eafcd324b8eca1b2c30974524ebe248"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:52:45",
+              "sectors": 8445,
+              "size": 19862640,
+              "crc32": "7f33d913",
+              "md5": "6edb62869b5d6adf05b4aadebe99d617",
+              "sha1": "0093518aca3470f4d947b78f0b5b26231d2f75e2"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:21:60",
+              "sectors": 10635,
+              "size": 25013520,
+              "crc32": "4cc4c841",
+              "md5": "cdbf5a1dcb5d6c86adda6507177e463a",
+              "sha1": "f850eb74dbc05099dcf81c9d240664f3e09160a8"
+            }
+          ],
+          "total": {
+            "length": "32:12:13",
+            "sectors": 144913,
+            "size": 340835376,
+            "crc32": "c8316bdc"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-1214GP-01287   A",
+              "mould_sid": "IFPI 3Q0C"
+            },
+            {
+              "number": 2,
+              "mastering_code": "T-1214GP-01287   B",
+              "mould_sid": "IFPI 3Q05"
+            },
+            {
+              "number": 3,
+              "mastering_code": "T-1214GP-01287   C",
+              "mould_sid": "IFPI 3Q07"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Rockman 8 - Metal Heroes (Japan)",
+              "name": "Rockman 8: Metal Heroes"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "待望のシリーズ第8作、ますます新しいロックマン！\n\nアニメーションによる迫力のストーリー展開！\nオープニングはもちろん、ゲーム中の見せ場にアニメーションを挿入！\n\nニューキャラクター「デューオ」、今その謎が明かされる！\n謎のニューキャラクター「デューオ」、彼はいったい何者なのか？真実を自分の目で確かめろ！\n\n君だけのオリジナルロックマンで立ち向かえ！\n集めたネジでパワーアップパーツが作れるぞ！攻撃か防御か、その選択は君の手に委ねられている！\n\n仲間との協力でパワー倍増！\nロックマンをサポートしてくれる心強い仲間たちは今回も健在だ！力を合わせてピンチを乗り越えろ！"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "The long-awaited 8th game in the series: an ever newer Rockman!\n\nA powerful story unfolds through animation!\nAnimation is inserted not only in the opening but also at highlight moments during the game!\n\nThe new character \"Duo\": now his mystery is revealed!\nThe mysterious new character \"Duo\" - just who is he? See the truth with your own eyes!\n\nTake them on with your very own original Rockman!\nYou can make power-up parts with the bolts you collect! Attack or defense: the choice is in your hands!\n\nDouble your power by cooperating with allies!\nThe trusty allies who support Rockman are still going strong this time! Join forces and overcome every crisis!"
+        }
+      ]
+    },
+    {
+      "label": "Satakore",
+      "content": "final",
+      "distribution": "rerelease",
+      "revision": "1.001",
+      "id": "T-1214G",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja-Latn",
+          "title": "Rockman 8: Metal Heroes"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-1237G"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1999-02-04"
+        }
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "volume_label": "ROCK_MAN_8",
+          "pvd": {
+            "creation": "1996-11-29 11:22:03.00 +05:00",
+            "modification": "1996-11-29 11:22:03.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "27:57:58",
+              "sectors": 125833,
+              "size": 295959216,
+              "crc32": "64e64a69",
+              "md5": "afa3fc604ddbcb5783f778d2634c5064",
+              "sha1": "ae9f82f96eafcd324b8eca1b2c30974524ebe248"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:52:45",
+              "sectors": 8445,
+              "size": 19862640,
+              "crc32": "7f33d913",
+              "md5": "6edb62869b5d6adf05b4aadebe99d617",
+              "sha1": "0093518aca3470f4d947b78f0b5b26231d2f75e2"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:21:60",
+              "sectors": 10635,
+              "size": 25013520,
+              "crc32": "4cc4c841",
+              "md5": "cdbf5a1dcb5d6c86adda6507177e463a",
+              "sha1": "f850eb74dbc05099dcf81c9d240664f3e09160a8"
+            }
+          ],
+          "total": {
+            "length": "32:12:13",
+            "sectors": 144913,
+            "size": 340835376,
+            "crc32": "c8316bdc"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-1214GP-01287   A",
+              "mould_sid": "IFPI 3Q0C"
+            },
+            {
+              "number": 2,
+              "mastering_code": "T-1214GP-01287   B",
+              "mould_sid": "IFPI 3Q05"
+            },
+            {
+              "number": 3,
+              "mastering_code": "T-1214GP-01287   C",
+              "mould_sid": "IFPI 3Q07"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Rockman 8 - Metal Heroes (Japan)",
+              "name": "Rockman 8: Metal Heroes"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "unassigned_barcodes": [
+    "4 976219 154697"
+  ]
+}

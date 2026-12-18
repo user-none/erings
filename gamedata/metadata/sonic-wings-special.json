@@ -1,0 +1,176 @@
+{
+  "title": "Sonic Wings Special",
+  "category": "Games",
+  "developer": "Video System",
+  "genres": [
+    "Shooter"
+  ],
+  "max_players": 2,
+  "cooperative": true,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "All"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 4
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.2441
+        }
+      ]
+    },
+    {
+      "source": "SSM JP",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5
+        },
+        {
+          "score": 4
+        },
+        {
+          "score": 6
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.001",
+      "id": "T-26402G",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ソニック・ウイングス・スペシャル"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-26402G"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Media Quest"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1996-07-05"
+        }
+      ],
+      "barcodes": [
+        "4 902931 950040"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1996-05-20 03:42:12.00 +05:00",
+            "modification": "1996-05-20 03:42:12.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "07:32:21",
+              "sectors": 33921,
+              "size": 79782192,
+              "crc32": "ab242da6",
+              "md5": "6aa17fe32a13f6ff31e66b5ea01d854f",
+              "sha1": "a517bb41a5487c25f4430f68a7aac46009d1df41"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:10:00",
+              "sectors": 750,
+              "size": 1764000,
+              "crc32": "82437320",
+              "md5": "e03343a8c9f1853d8af2f154b67e2dac",
+              "sha1": "8fd42dae3a71212cb64eb8eb2c7c4c8b037ebfbe"
+            }
+          ],
+          "total": {
+            "length": "07:42:21",
+            "sectors": 34671,
+            "size": 81546192,
+            "crc32": "f28c123a"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-26402GP-00871-P1K   V",
+              "mastering_sid": "IFPI L237",
+              "toolstamp": "11",
+              "mould_sid": "IFPI4011"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Sonic Wings Special (Japan)",
+              "name": "Sonic Wings Special"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "12人の音速野郎、24種類の戦闘機が今、集結！"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "12 supersonic hotshots and 24 kinds of fighter planes gather now!\n\nA secret organization called Fata Morgana has seized military command centers around the world and is close to finishing a weapon of mass destruction. To stop it, the special forces unit Project Blue calls up ace pilots from every corner of the globe for an all-out attack.\n\nIn this vertically scrolling shooter, pick one of twelve pilots, each with a modern jet and a World War II era plane that is unlocked by clearing the game. Fly through stages around the world alone or with a friend.\n\n- 1-2 players simultaneous\n- Vertical screen with vertical scrolling, with a selectable play screen\n- Time Attack mode where you race to defeat the bosses\n- 18 stages and more than 70 endings"
+        }
+      ]
+    }
+  ]
+}

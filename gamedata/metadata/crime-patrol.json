@@ -1,0 +1,55 @@
+{
+  "title": "Crime Patrol",
+  "category": "Prototypes",
+  "releases": [
+    {
+      "label": "Proto",
+      "content": "proto",
+      "id": "T-11102H",
+      "id_use": "retail",
+      "regions": [
+        "us"
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "American Laser Games"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1996-09-24",
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1996-09-25 07:13:06.00 +00:00",
+            "modification": "1996-09-25 07:13:06.00 +00:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "51:32:25",
+              "sectors": 231925,
+              "size": 545487600,
+              "crc32": "a47a11fa",
+              "md5": "3e20934da756b695e7461ad537c881fc",
+              "sha1": "3e63bdcc82a857c1dcc70223abd229d7e977f2d2"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Crime Patrol (USA) (Proto) (1996-09-24)",
+              "name": "Crime Patrol"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

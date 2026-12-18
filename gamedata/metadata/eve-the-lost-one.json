@@ -1,0 +1,685 @@
+{
+  "title": "Eve: The Lost One",
+  "category": "Games",
+  "developer": "C's Ware",
+  "genres": [
+    "Adventure"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "All"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 8
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.7378
+        }
+      ]
+    },
+    {
+      "source": "SSM JP",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 7
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "T-15035G",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "イヴ・ザ・ロストワン"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-15035G"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Imadio"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1998-03-12"
+        }
+      ],
+      "disc_count": 4,
+      "media": [
+        {
+          "disc_number": 1,
+          "volume_label": "EVE2",
+          "pvd": {
+            "creation": "1998-02-03 00:28:52.00 +05:00",
+            "modification": "1998-02-03 00:28:52.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "39:44:21",
+              "sectors": 178821,
+              "size": 420586992,
+              "crc32": "f7f49392",
+              "md5": "94a8e1f1c19b6d21c260ab52d9101e64",
+              "sha1": "5b161a0c1e07e79613de7a92ad248e590bb3144e"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:01",
+              "length": "00:14:54",
+              "sectors": 1104,
+              "size": 2596608,
+              "crc32": "70a0d187",
+              "md5": "d86fccb085fb3fb4dda958f42a545415",
+              "sha1": "21e85e0bb533d696c78fdde48cebdf560cf2ce53"
+            }
+          ],
+          "total": {
+            "length": "39:59:00",
+            "sectors": 179925,
+            "size": 423183600,
+            "crc32": "7d9fe81c"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-15035GP-02199   1M1   C   82",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3916"
+            },
+            {
+              "number": 2,
+              "mastering_code": "T-15035GP-02199   1M5   C   82",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3905"
+            },
+            {
+              "number": 3,
+              "mastering_code": "T-15035GP-02199   1M6   C   82",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3905"
+            },
+            {
+              "number": 4,
+              "mastering_code": "T-15035GP-02199   1MB4   C   82",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3905"
+            },
+            {
+              "number": 5,
+              "mastering_code": "T-15035GP-02199   1MB8   C   82",
+              "mastering_sid": "IFPI L223",
+              "toolstamp": "3",
+              "mould_sid": "IFPI 3911"
+            },
+            {
+              "number": 6,
+              "mastering_code": "T-15035GP-02199   1MM1   C   82",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3905"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Eve - The Lost One (Japan) (Disc 1) (Kyoko Disc) (1M)",
+              "name": "Eve: The Lost One (Disc 1) (Kyoko Disc)"
+            }
+          ]
+        },
+        {
+          "disc_number": 2,
+          "volume_label": "EVE2",
+          "pvd": {
+            "creation": "1998-02-03 00:33:21.00 +05:00",
+            "modification": "1998-02-03 00:33:21.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "42:09:66",
+              "sectors": 189741,
+              "size": 446270832,
+              "crc32": "4dc4e40e",
+              "md5": "271b05eae5c2e58d12d0489ae12ba0f7",
+              "sha1": "24fd499653106954e30bf1eb5cee68b4f09ce410"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:01",
+              "length": "00:14:01",
+              "sectors": 1051,
+              "size": 2471952,
+              "crc32": "c10f8ba4",
+              "md5": "4edba781a44d652db6b992bf491a2514",
+              "sha1": "8207206b7edab86ec7eacc6c1128e59e02b59afc"
+            }
+          ],
+          "total": {
+            "length": "42:23:67",
+            "sectors": 190792,
+            "size": 448742784,
+            "crc32": "42d638d5"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-15035GP-02200   2MB1   C   82",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3967"
+            },
+            {
+              "number": 2,
+              "mastering_code": "T-15035GP-02200   2MB2   C   82",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3914"
+            },
+            {
+              "number": 3,
+              "mastering_code": "T-15035GP-02200   2MB5   C   82",
+              "mastering_sid": "IFPI L223",
+              "toolstamp": "4",
+              "mould_sid": "IFPI 3967"
+            },
+            {
+              "number": 4,
+              "mastering_code": "T-15035GP-02200   2MM1   C   82",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3916"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Eve - The Lost One (Japan) (Disc 2) (Snake Disc) (2M)",
+              "name": "Eve: The Lost One (Disc 2) (Snake Disc)"
+            }
+          ]
+        },
+        {
+          "disc_number": 3,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "13:37:64",
+              "sectors": 61339,
+              "size": 144269328,
+              "crc32": "9a008946",
+              "md5": "5bbac24b07ee11c7c48d4c44b8503022",
+              "sha1": "fa8ef8d8773fb9e641c8d5bcdbe4775e70459c56"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:01",
+              "length": "00:12:74",
+              "sectors": 974,
+              "size": 2290848,
+              "crc32": "48520180",
+              "md5": "36e214ed4d406708e8b36187f3a1d86d",
+              "sha1": "4ef6c27d451f9b6ffe1c50a4315102852f0837ae"
+            }
+          ],
+          "total": {
+            "length": "13:50:63",
+            "sectors": 62313,
+            "size": 146560176,
+            "crc32": "a0fdd159"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-15035GP-02201 1M1 C 82",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3915"
+            },
+            {
+              "number": 2,
+              "mastering_code": "T-15035GP-02201 1MM1 C 82"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Eve - The Lost One (Japan) (Disc 3) (Lost One Disc) (1M)",
+              "name": "Eve: The Lost One (Disc 3) (Lost One Disc)"
+            }
+          ]
+        },
+        {
+          "disc_number": 3,
+          "volume_label": "EVE2",
+          "pvd": {
+            "creation": "1998-02-03 00:37:04.00 +05:00",
+            "modification": "1998-02-03 00:37:04.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "13:37:64",
+              "sectors": 61339,
+              "size": 144269328,
+              "crc32": "9a008946",
+              "md5": "5bbac24b07ee11c7c48d4c44b8503022",
+              "sha1": "fa8ef8d8773fb9e641c8d5bcdbe4775e70459c56"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:01",
+              "length": "00:12:74",
+              "sectors": 974,
+              "size": 2290848,
+              "crc32": "5cd0851f",
+              "md5": "c3056794562a9ca35fa7e8820461b08d",
+              "sha1": "e90f4997c442c7afafb12f6b55d167db776d39eb"
+            }
+          ],
+          "total": {
+            "length": "13:50:63",
+            "sectors": 62313,
+            "size": 146560176,
+            "crc32": "b47f55c6"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-15035GP-02201   2M1   C   82",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3916"
+            },
+            {
+              "number": 2,
+              "mastering_code": "T-15035GP-02201   2MB2   C   82",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3916"
+            },
+            {
+              "number": 3,
+              "mastering_code": "T-15035GP-02201   2MM1   C   82",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3915"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Eve - The Lost One (Japan) (Disc 3) (Lost One Disc) (2M)",
+              "name": "Eve: The Lost One (Disc 3) (Lost One Disc)"
+            }
+          ]
+        },
+        {
+          "disc_number": 4,
+          "pvd": {
+            "creation": "1998-02-03 00:04:17.00 +05:00",
+            "modification": "1998-02-03 00:04:17.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "15:10:23",
+              "sectors": 68273,
+              "size": 160578096,
+              "crc32": "a8d81cd8",
+              "md5": "42ad053f87c5ada68c2919ba762cd71a",
+              "sha1": "c66a2110726c88ef202fc47e932f276a37ed5b4d"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:01",
+              "length": "00:14:59",
+              "sectors": 1109,
+              "size": 2608368,
+              "crc32": "708322b0",
+              "md5": "9458e09a1bb0f20df3c47385a7f8438a",
+              "sha1": "a2a19e0cf8819ae26ab40745b7952e45f8e6a220"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:18:17",
+              "sectors": 5867,
+              "size": 13799184,
+              "crc32": "eb587326",
+              "md5": "82c15a2aacf49593e78d653c9b2cbb8b",
+              "sha1": "c416e1a042e663320d386bb4e1ca20aba8f94f4e"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:19:16",
+              "sectors": 1441,
+              "size": 3389232,
+              "crc32": "fe48f8bf",
+              "md5": "ea992fd63d070dcae9832394b3e1096b",
+              "sha1": "da7a255a0ee71c6be593e015be55828322296b2b"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:48:16",
+              "sectors": 8116,
+              "size": 19088832,
+              "crc32": "f7245e72",
+              "md5": "11bd82f4dc067e40970fd603dc7f92ea",
+              "sha1": "0ac78618e5d1c305be49b1554bcdcfcf75037bc1"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:42:01",
+              "sectors": 7651,
+              "size": 17995152,
+              "crc32": "25a780a9",
+              "md5": "7a19c400d2787867961f0d06bc2416fb",
+              "sha1": "14fbad50f5fc0a51acb56e38ba60c757ee5cf01d"
+            }
+          ],
+          "total": {
+            "length": "20:32:57",
+            "sectors": 92457,
+            "size": 217458864,
+            "crc32": "2f20f3af"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-15035GP-02202   1M3 C 82",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3967"
+            },
+            {
+              "number": 2,
+              "mastering_code": "T-15035GP-02202   1M3 C 82",
+              "mastering_sid": "IFPI L223",
+              "toolstamp": "3",
+              "mould_sid": "IFPI 3978"
+            },
+            {
+              "number": 3,
+              "mastering_code": "T-15035GP-02202   1MB3 C 82",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3983"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Eve - The Lost One (Japan) (Disc 4) (Extra Disc) (1M)",
+              "name": "Eve: The Lost One (Disc 4) (Extra Disc)"
+            }
+          ]
+        },
+        {
+          "disc_number": 4,
+          "volume_label": "SAMPLE_GAME_TITLE",
+          "pvd": {
+            "creation": "1998-02-03 00:04:17.00 +05:00",
+            "modification": "1998-02-03 00:04:17.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "15:10:23",
+              "sectors": 68273,
+              "size": 160578096,
+              "crc32": "a8d81cd8",
+              "md5": "42ad053f87c5ada68c2919ba762cd71a",
+              "sha1": "c66a2110726c88ef202fc47e932f276a37ed5b4d"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:01",
+              "length": "00:14:59",
+              "sectors": 1109,
+              "size": 2608368,
+              "crc32": "68cb9add",
+              "md5": "6de1b00602d1673ede7498d4724771a8",
+              "sha1": "41260aba69fb8d01d21ee2bad43b57c6710263e3"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:18:17",
+              "sectors": 5867,
+              "size": 13799184,
+              "crc32": "a580c9f5",
+              "md5": "943d0d55aab773cb1e795f7770a7889b",
+              "sha1": "8a3fff2670d21b9573da6ddca01f3b51502ca933"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:19:16",
+              "sectors": 1441,
+              "size": 3389232,
+              "crc32": "98dd7fe5",
+              "md5": "261ccc0632b5c2329c5a109f52132698",
+              "sha1": "dfbc4812c2f06ade1f91a3a3e81b32fca6b086ab"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:48:16",
+              "sectors": 8116,
+              "size": 19088832,
+              "crc32": "2f680153",
+              "md5": "e8f5124d215445faf08e124b4994967d",
+              "sha1": "dce63bafdecf58b250c3f85f8c7fa735e4485bd2"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:42:01",
+              "sectors": 7651,
+              "size": 17995152,
+              "crc32": "13a02926",
+              "md5": "d44f647cc7d719557577b6cdce22e13a",
+              "sha1": "82c0c3967081c6665130d96e604385d653f9e21f"
+            }
+          ],
+          "total": {
+            "length": "20:32:57",
+            "sectors": 92457,
+            "size": 217458864,
+            "crc32": "ff13c6e6"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-15035GP-02202 2M1 C 82",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3984"
+            },
+            {
+              "number": 2,
+              "mastering_code": "T-15035GP-02202 2MB1 C 82",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3983"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Eve - The Lost One (Japan) (Disc 4) (Extra Disc) (2M)",
+              "name": "Eve: The Lost One (Disc 4) (Extra Disc)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "「EVE burst error」の待望の続編遂に登場\n\nまだ全ての謎は解かれていない・・・\n\n姿なき爆弾魔SNAKE。SNAKEの正体は謎のままストーリーは進行していきます。しかし彼（彼女）は捜査官桐野杏子のまわりにいる誰かなのです。捜査官と犯人。追う者と追われる者。全く正反対の立場の二人を操りあなたは事件の真相に迫っていきます。"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "The long-awaited sequel to \"EVE burst error\" has finally arrived\n\nNot all the mysteries have been solved yet...\n\nSNAKE, the bomber who leaves no trace. The story unfolds while SNAKE's identity remains a mystery. But he (or she) is someone close to investigator Kyoko Kirino. Investigator and criminal. Hunter and hunted. Controlling two people in completely opposite positions, you close in on the truth of the case."
+        }
+      ]
+    },
+    {
+      "label": "Taikenban",
+      "content": "demo",
+      "distribution": "not_for_sale",
+      "id": "6106837",
+      "id_use": "own",
+      "regions": [
+        "jp"
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "610-6837"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "build_date": "1998-01-28",
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1998-01-27 23:00:27.00 +05:00",
+            "modification": "1998-01-27 23:00:27.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "09:15:30",
+              "sectors": 41655,
+              "size": 97972560,
+              "crc32": "288219c3",
+              "md5": "23ad128763448886d5e7ec402d0c9119",
+              "sha1": "cbd03586201daedd50cf43eb52548830e48bb50b"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:01",
+              "length": "00:14:54",
+              "sectors": 1104,
+              "size": 2596608,
+              "crc32": "b4b7f724",
+              "md5": "e637c7154989f2470879037a9f2ee864",
+              "sha1": "15d4e5134b895c589eba6dad193f56ad61184a32"
+            }
+          ],
+          "total": {
+            "length": "09:30:09",
+            "sectors": 42759,
+            "size": 100569168,
+            "crc32": "8db3dbba"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "610-6837P-2189   1M2   C   82",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3914"
+            },
+            {
+              "number": 2,
+              "mastering_code": "610-6837P-2189   1MM1   C   82",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3916"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Eve - The Lost One (Japan) (Demo)",
+              "name": "Eve: The Lost One"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

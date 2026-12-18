@@ -1,0 +1,120 @@
+{
+  "title": "Mogitate SegaSaturn Vol. 4",
+  "category": "Demos",
+  "releases": [
+    {
+      "label": "Hibaihin",
+      "content": "demo",
+      "distribution": "not_for_sale",
+      "revision": "1.000",
+      "id": "610680504",
+      "id_use": "retail",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "モギタテセガサターン Ｖｏｌ．４ １９９８．８"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "610-6805-04"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "build_date": "1998-07-21",
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1998"
+        }
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "volume_label": "S_PAT4",
+          "pvd": {
+            "creation": "1998-07-21 00:00:00.00 +00:00",
+            "modification": "1998-07-21 00:00:00.00 +00:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "00:05:16",
+              "sectors": 391,
+              "size": 919632,
+              "crc32": "8c085e06",
+              "md5": "0c99685d7b3ed41b8b7ee44f76cb89e5",
+              "sha1": "c5509757efbc553089d8c7fa68c18d1f6cb94c90"
+            },
+            {
+              "number": 2,
+              "type": "Data/Mode 2",
+              "pregap": "00:03:00",
+              "length": "52:15:25",
+              "sectors": 235150,
+              "size": 553072800,
+              "crc32": "107bf9e7",
+              "md5": "97ff5a1733636b80150e704432463946",
+              "sha1": "d75997ad606a978e6ea9bdce6c9ba78c9b3eb3fb"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:10:00",
+              "sectors": 750,
+              "size": 1764000,
+              "crc32": "72baa1d5",
+              "md5": "027484947b68d8a1c312a0db196727d0",
+              "sha1": "a768192c8bef540603f576437e4e31a8f8443017"
+            }
+          ],
+          "total": {
+            "length": "52:30:41",
+            "sectors": 236291,
+            "size": 555756432,
+            "crc32": "d70de574"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "610-6805P-02383   1M1   C   88",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3910, IFPI 3944"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Mogitate SegaSaturn Vol. 4 (Japan)",
+              "name": "Mogitate SegaSaturn Vol. 4"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "en",
+          "text": "The fourth issue of Mogitate Sega Saturn, the members-only information disc sent to Sega Partners, Sega's Saturn fan club. Its video features include footage from the Dreamcast unveiling event and from the presentation of D2."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,166 @@
+{
+  "title": "Guardian Force",
+  "category": "Games",
+  "developer": "Success",
+  "genres": [
+    "Shooter"
+  ],
+  "max_players": 2,
+  "cooperative": true,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "All"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.8461
+        }
+      ]
+    },
+    {
+      "source": "SSM JP",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 8
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.002",
+      "id": "T-9905G",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ガーディアン・フォース"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-9905G"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Success"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1998-08-06"
+        }
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "01:59:36",
+              "sectors": 8961,
+              "size": 21076272,
+              "crc32": "b224c50c",
+              "md5": "bcfc800d2697f324f4092d0f3c0b1286",
+              "sha1": "95dae668cf65bc2a4951106da31435015e1eed51"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:10:00",
+              "sectors": 750,
+              "size": 1764000,
+              "crc32": "a86ec1c7",
+              "md5": "d97dfba2f4a1e0d1272ca1f54eaea63d",
+              "sha1": "0920d1e4116f675c27b0fe8e842076a012c3788d"
+            }
+          ],
+          "total": {
+            "length": "02:09:36",
+            "sectors": 9711,
+            "size": 22840272,
+            "crc32": "9bfe5c9e"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-9905GP-02320 1MM1 C 86786 7"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Guardian Force (Japan)",
+              "name": "Guardian Force"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "360度攻撃せよ！！\n\nタイムアタックでハイスコアを目指せ！！\n多方向強制スクロールシューティングゲーム\n刻々と変化するバラエティ豊かな全8ステージ\n\n2人同時プレー途中参加可能\n“砲塔旋回ボタン”により、360度全方向へ攻撃が可能！5種類のメインショット、スペシャルウェポンを使い分けよう！！"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Attack in 360 Degrees!!\n\nAim for a high score in Time Attack!!\nA multi-directional forced-scrolling shooting game\nA total of 8 richly varied stages that change from moment to moment\n\nTwo-player simultaneous play, with drop-in joining\n\"Turret rotation button\" lets you attack in all directions, a full 360 degrees! Switch between 5 types of main shot and special weapons!!"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1969 @@
+{
+  "title": "Enemy Zero",
+  "category": "Games",
+  "developer": "Warp",
+  "genres": [
+    "Adventure",
+    "Horror",
+    "Shooter",
+    "Stealth"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "T"
+    },
+    {
+      "system": "ELSPA",
+      "rating": "15+"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 5
+        },
+        {
+          "category": "Sound",
+          "score": 3
+        },
+        {
+          "category": "Control",
+          "score": 1
+        },
+        {
+          "category": "FunFactor",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 8.5
+        },
+        {
+          "score": 7.5
+        },
+        {
+          "score": 6.5
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5.75
+        }
+      ]
+    },
+    {
+      "source": "SSM UK",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 88
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 37
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 90
+        }
+      ]
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 8
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.3337
+        }
+      ]
+    },
+    {
+      "source": "SSM JP",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 10
+        },
+        {
+          "score": 9
+        },
+        {
+          "score": 10
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.001",
+      "id": "MK-81076",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "81076"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1997-11-24"
+        }
+      ],
+      "barcodes": [
+        "0 10086 81076 9"
+      ],
+      "disc_count": 4,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1997-10-17 20:57:48.00 +05:00",
+            "modification": "1997-10-17 20:57:48.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "31:05:41",
+              "sectors": 139916,
+              "size": 329082432,
+              "crc32": "fe714cd1",
+              "md5": "9af438c929a3d327d497fe982f574a22",
+              "sha1": "b2a160608df8926e19108482e9347056e94c7d38"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:08:23",
+              "sectors": 623,
+              "size": 1465296,
+              "crc32": "839daefa",
+              "md5": "40b2a28848bb6f770a5df8ab739023be",
+              "sha1": "4c05a7ce02cc8d6cf029249bceb0cb752b1d8a69"
+            }
+          ],
+          "total": {
+            "length": "31:13:64",
+            "sectors": 140539,
+            "size": 330547728,
+            "crc32": "c70a6671"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "*5S*   81076A   B",
+              "mastering_sid": "IFPI L434",
+              "toolstamp": "A2"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Enemy Zero (USA) (Disc 0)",
+              "name": "Enemy Zero (Disc 0)"
+            }
+          ]
+        },
+        {
+          "disc_number": 2,
+          "pvd": {
+            "creation": "1997-10-17 21:11:29.00 +05:00",
+            "modification": "1997-10-17 21:11:29.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "54:03:66",
+              "sectors": 243291,
+              "size": 572220432,
+              "crc32": "c5d8b2eb",
+              "md5": "e4b9a9eac39ecf321c92f3bb9d531615",
+              "sha1": "914a0b75ad31dfa87641c62aaab86a534cf116e1"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:08:23",
+              "sectors": 623,
+              "size": 1465296,
+              "crc32": "f2ba1dd4",
+              "md5": "b8cb67b8d80811c0bb8356483be845c2",
+              "sha1": "8b5becf75d8cf8d83d08b5968ae5260589efc0c6"
+            }
+          ],
+          "total": {
+            "length": "54:12:14",
+            "sectors": 243914,
+            "size": 573685728,
+            "crc32": "10608068"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "*2S*   81076B   B",
+              "mastering_sid": "IFPI L434",
+              "toolstamp": "A2",
+              "mould_sid": "IFPI 7430"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Enemy Zero (USA) (Disc 1)",
+              "name": "Enemy Zero (Disc 1)"
+            }
+          ]
+        },
+        {
+          "disc_number": 3,
+          "pvd": {
+            "creation": "1997-10-17 22:08:45.00 +05:00",
+            "modification": "1997-10-17 22:08:45.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "61:47:53",
+              "sectors": 278078,
+              "size": 654039456,
+              "crc32": "8a6e0e32",
+              "md5": "a2dfa08b60a3fc8fff788a06b99eaf94",
+              "sha1": "75c96b9abd7acb9efa1ca6404e8f4ebbc9c9fe4a"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:08:23",
+              "sectors": 623,
+              "size": 1465296,
+              "crc32": "f2ba1dd4",
+              "md5": "b8cb67b8d80811c0bb8356483be845c2",
+              "sha1": "8b5becf75d8cf8d83d08b5968ae5260589efc0c6"
+            }
+          ],
+          "total": {
+            "length": "61:56:01",
+            "sectors": 278701,
+            "size": 655504752,
+            "crc32": "648515a3"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "*1S*   81076C   B",
+              "mastering_sid": "IFPI L434",
+              "toolstamp": "A3"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Enemy Zero (USA) (Disc 2)",
+              "name": "Enemy Zero (Disc 2)"
+            }
+          ]
+        },
+        {
+          "disc_number": 4,
+          "pvd": {
+            "creation": "1997-10-17 21:48:45.00 +05:00",
+            "modification": "1997-10-17 21:48:45.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "45:45:42",
+              "sectors": 205917,
+              "size": 484316784,
+              "crc32": "9b630fe9",
+              "md5": "faaf0be6e13db28f4f940c189e287a86",
+              "sha1": "8c77258c2bb2319762868f70ecd50df47a0ccd84"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:08:23",
+              "sectors": 623,
+              "size": 1465296,
+              "crc32": "f2ba1dd4",
+              "md5": "b8cb67b8d80811c0bb8356483be845c2",
+              "sha1": "8b5becf75d8cf8d83d08b5968ae5260589efc0c6"
+            }
+          ],
+          "total": {
+            "length": "45:53:65",
+            "sectors": 206540,
+            "size": 485782080,
+            "crc32": "794e3b59"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "*3S*   81076D   B",
+              "mastering_sid": "IFPI L434",
+              "toolstamp": "A2"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Enemy Zero (USA) (Disc 3)",
+              "name": "Enemy Zero (Disc 3)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Your Worst Enemy Is the One You Cannot See.\n\nIt begins with the high-pitched sound of danger and ends with the victim's final breath.\n\nAn invisible force is slaughtering your entire crew on a ship stranded in deep space. Suddenly all conventional combat skills are worthless as you face your greatest challenge: a silent enemy so brutal, you never see it coming. Plus it's 100 times more deadly than any 3 dimensional foe you've ever met face-to-face.\n\nSSShhhhh. Your ears are your allies now and your gun is your savior.\n\n- As Laura Lewis, you wage mental and physical war with an invisible adversary\n- Breakthrough \"audio-intuitive\" game design and intensely graphic cinematics offer challenging gameplay\n- Immersive quality of an RPG strategy game coupled with the intensity of a 1st person shooter\n- Chilling Michael Nyman (\"The Piano\") soundtrack envelopes you in a shroud of mystery and intrigue"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.001",
+      "id": "MK81076-50",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "MK81076-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1997-12-03"
+        }
+      ],
+      "disc_count": 4,
+      "media": [
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "31:05:41",
+              "sectors": 139916,
+              "size": 329082432,
+              "crc32": "dc8861ac",
+              "md5": "8ad17cd01553fe85c31544a695160e6a",
+              "sha1": "c5d720651ea36a092ac15a04690648b5551ab12d"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:08:23",
+              "sectors": 623,
+              "size": 1465296,
+              "crc32": "f2ba1dd4",
+              "md5": "b8cb67b8d80811c0bb8356483be845c2",
+              "sha1": "8b5becf75d8cf8d83d08b5968ae5260589efc0c6"
+            }
+          ],
+          "total": {
+            "length": "31:13:64",
+            "sectors": 140539,
+            "size": 330547728,
+            "crc32": "63f3107d"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "MK-81076P-01985 A"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Enemy Zero (Europe) (Disc 0) (Opening Disc)",
+              "name": "Enemy Zero (Disc 0) (Opening Disc)"
+            }
+          ]
+        },
+        {
+          "disc_number": 2,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "54:03:66",
+              "sectors": 243291,
+              "size": 572220432,
+              "crc32": "9f4741b9",
+              "md5": "9f97e89dc4d1ff5e71436127bbf0b0e9",
+              "sha1": "6460aab3dd194bdb668b9836a279482887268393"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:08:23",
+              "sectors": 623,
+              "size": 1465296,
+              "crc32": "f2ba1dd4",
+              "md5": "b8cb67b8d80811c0bb8356483be845c2",
+              "sha1": "8b5becf75d8cf8d83d08b5968ae5260589efc0c6"
+            }
+          ],
+          "total": {
+            "length": "54:12:14",
+            "sectors": 243914,
+            "size": 573685728,
+            "crc32": "c3e870a7"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "MK-81076P-01986 A"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Enemy Zero (Europe) (Disc 1) (Game Disc)",
+              "name": "Enemy Zero (Disc 1) (Game Disc)"
+            }
+          ]
+        },
+        {
+          "disc_number": 3,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "61:47:53",
+              "sectors": 278078,
+              "size": 654039456,
+              "crc32": "4fd68eaa",
+              "md5": "55a645032d469854c3d11f8ce4f8384d",
+              "sha1": "eceee8e958c50b1e964f83fbf9cbf60f43447a9d"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:08:23",
+              "sectors": 623,
+              "size": 1465296,
+              "crc32": "f2ba1dd4",
+              "md5": "b8cb67b8d80811c0bb8356483be845c2",
+              "sha1": "8b5becf75d8cf8d83d08b5968ae5260589efc0c6"
+            }
+          ],
+          "total": {
+            "length": "61:56:01",
+            "sectors": 278701,
+            "size": 655504752,
+            "crc32": "50d8e9de"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "MK-81076P-01987 A"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Enemy Zero (Europe) (Disc 2) (Game Disc)",
+              "name": "Enemy Zero (Disc 2) (Game Disc)"
+            }
+          ]
+        },
+        {
+          "disc_number": 4,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "45:45:42",
+              "sectors": 205917,
+              "size": 484316784,
+              "crc32": "06fb7085",
+              "md5": "19b102915ac391243c3f8b9bb32a12c2",
+              "sha1": "2f4b06ead35c0ac9a488cc867aee6e96e6fee9f2"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:08:23",
+              "sectors": 623,
+              "size": 1465296,
+              "crc32": "f2ba1dd4",
+              "md5": "b8cb67b8d80811c0bb8356483be845c2",
+              "sha1": "8b5becf75d8cf8d83d08b5968ae5260589efc0c6"
+            }
+          ],
+          "total": {
+            "length": "45:53:65",
+            "sectors": 206540,
+            "size": 485782080,
+            "crc32": "e00d4b47"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "MK-81076P-01993 A"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Enemy Zero (Europe) (Disc 3) (Game Disc)",
+              "name": "Enemy Zero (Disc 3) (Game Disc)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "Waking from her cryogenic sleep, Laura soon discovers something sinister on board the Starship Aki.... A movie-like masterpiece which fuses real-time action with sophisticated puzzle solving. Enemy Zero will test your reflexes and your wits whilst immersing you in an unprecedented Sci-fi experience."
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "T-30001G",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "エネミー・ゼロ"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-30001G"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Warp"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1996-12-13"
+        }
+      ],
+      "barcodes": [
+        "4 974365 091323"
+      ],
+      "disc_count": 4,
+      "media": [
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "29:25:49",
+              "sectors": 132424,
+              "size": 311461248,
+              "crc32": "f3ded9fb",
+              "md5": "560e2109c42292adae0f1bdad22341d7",
+              "sha1": "1c159b1eb911ff8c6b5f1b260c09a72251ccaf79"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:10:00",
+              "sectors": 750,
+              "size": 1764000,
+              "crc32": "82437320",
+              "md5": "e03343a8c9f1853d8af2f154b67e2dac",
+              "sha1": "8fd42dae3a71212cb64eb8eb2c7c4c8b037ebfbe"
+            }
+          ],
+          "total": {
+            "length": "29:35:49",
+            "sectors": 133174,
+            "size": 313225248,
+            "crc32": "df5cfd48"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-30001GP-01270-P1K   V",
+              "mastering_sid": "IFPI L237",
+              "toolstamp": "11, 13",
+              "mould_sid": "IFPI 4011, IFPI 4021"
+            },
+            {
+              "number": 2,
+              "mastering_code": "T-30001GP-01270-P2K   V",
+              "mastering_sid": "IFPI L237",
+              "mould_sid": "IFPI 4011"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Enemy Zero (Japan) (Disc 0) (Opening Disc)",
+              "name": "Enemy Zero (Disc 0) (Opening Disc)"
+            }
+          ]
+        },
+        {
+          "disc_number": 1,
+          "volume_label": "ENEMYZERO",
+          "pvd": {
+            "creation": "1996-11-24 22:40:26.00 +05:00",
+            "modification": "1996-11-24 22:40:26.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "29:25:49",
+              "sectors": 132424,
+              "size": 311461248,
+              "crc32": "f3ded9fb",
+              "md5": "560e2109c42292adae0f1bdad22341d7",
+              "sha1": "1c159b1eb911ff8c6b5f1b260c09a72251ccaf79"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:10:00",
+              "sectors": 750,
+              "size": 1764000,
+              "crc32": "fa25bb76",
+              "md5": "3aa825d0d5e5240ee53facec7abeebf0",
+              "sha1": "e7c37f539072504ba548befba62033e680af23f5"
+            }
+          ],
+          "total": {
+            "length": "29:35:49",
+            "sectors": 133174,
+            "size": 313225248,
+            "crc32": "a73a351e"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-30001GP-01270   1M4   C   6Z",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3904"
+            },
+            {
+              "number": 2,
+              "mastering_code": "T-30001GP-01270   1MB4   C   6Z",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3914"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Enemy Zero (Japan) (Disc 0) (Opening Disc) (1M)",
+              "name": "Enemy Zero (Disc 0) (Opening Disc)"
+            }
+          ]
+        },
+        {
+          "disc_number": 1,
+          "volume_label": "ENEMYZERO",
+          "pvd": {
+            "creation": "1996-11-24 22:40:26.00 +05:00",
+            "modification": "1996-11-24 22:40:26.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "29:25:49",
+              "sectors": 132424,
+              "size": 311461248,
+              "crc32": "f3ded9fb",
+              "md5": "560e2109c42292adae0f1bdad22341d7",
+              "sha1": "1c159b1eb911ff8c6b5f1b260c09a72251ccaf79"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:10:00",
+              "sectors": 750,
+              "size": 1764000,
+              "crc32": "a1aba98b",
+              "md5": "bcfae1cfecac5be5f71bcf8666bf8a4d",
+              "sha1": "08881d1fa860443b7b4f613e05da08685dd95345"
+            }
+          ],
+          "total": {
+            "length": "29:35:49",
+            "sectors": 133174,
+            "size": 313225248,
+            "crc32": "fcb427e3"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-30001GP-01270   2M2   C   6Y",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3904"
+            },
+            {
+              "number": 2,
+              "mastering_code": "T-30001GP-01270 2M1 C 6Y",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3905, IFPI 3915"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Enemy Zero (Japan) (Disc 0) (Opening Disc) (2M)",
+              "name": "Enemy Zero (Disc 0) (Opening Disc)"
+            }
+          ]
+        },
+        {
+          "disc_number": 2,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "54:47:28",
+              "sectors": 246553,
+              "size": 579892656,
+              "crc32": "24b4a293",
+              "md5": "f5e33317836aff0d67905a044c2f5420",
+              "sha1": "5c24e7c696a462ad0f62f2b6352aa176dcea8daa"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:10:00",
+              "sectors": 750,
+              "size": 1764000,
+              "crc32": "82437320",
+              "md5": "e03343a8c9f1853d8af2f154b67e2dac",
+              "sha1": "8fd42dae3a71212cb64eb8eb2c7c4c8b037ebfbe"
+            }
+          ],
+          "total": {
+            "length": "54:57:28",
+            "sectors": 247303,
+            "size": 581656656,
+            "crc32": "190512e0"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-30001GP-01271-P1K   V",
+              "mastering_sid": "IFPI L237",
+              "toolstamp": "21, 24",
+              "mould_sid": "IFPI 4011, IFPI 4021"
+            },
+            {
+              "number": 2,
+              "mastering_code": "T-30001GP-01271-P2K   V",
+              "mastering_sid": "IFPI L237",
+              "toolstamp": "13",
+              "mould_sid": "IFPI 4011"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Enemy Zero (Japan) (Disc 1) (Game Disc)",
+              "name": "Enemy Zero (Disc 1) (Game Disc)"
+            }
+          ]
+        },
+        {
+          "disc_number": 2,
+          "pvd": {
+            "creation": "1996-11-24 06:25:35.00 +05:00",
+            "modification": "1996-11-24 06:25:35.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "54:47:28",
+              "sectors": 246553,
+              "size": 579892656,
+              "crc32": "24b4a293",
+              "md5": "f5e33317836aff0d67905a044c2f5420",
+              "sha1": "5c24e7c696a462ad0f62f2b6352aa176dcea8daa"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:10:00",
+              "sectors": 750,
+              "size": 1764000,
+              "crc32": "28b06590",
+              "md5": "92fd90a37d298edb02e81b7137274384",
+              "sha1": "53ef4d11ffd6e41bdda90f60791a60fbaf264258"
+            }
+          ],
+          "total": {
+            "length": "54:57:28",
+            "sectors": 247303,
+            "size": 581656656,
+            "crc32": "b3f60450"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-30001GP-01271   1M3   C   6Y",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3925"
+            },
+            {
+              "number": 2,
+              "mastering_code": "T-30001GP-01271 1MB4 C 6Z",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3912"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Enemy Zero (Japan) (Disc 1) (Game Disc) (1M)",
+              "name": "Enemy Zero (Disc 1) (Game Disc)"
+            }
+          ]
+        },
+        {
+          "disc_number": 2,
+          "volume_label": "ENEMYZERO",
+          "pvd": {
+            "creation": "1996-11-24 06:25:35.00 +05:00",
+            "modification": "1996-11-24 06:25:35.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "54:47:28",
+              "sectors": 246553,
+              "size": 579892656,
+              "crc32": "24b4a293",
+              "md5": "f5e33317836aff0d67905a044c2f5420",
+              "sha1": "5c24e7c696a462ad0f62f2b6352aa176dcea8daa"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:10:00",
+              "sectors": 750,
+              "size": 1764000,
+              "crc32": "abdc0302",
+              "md5": "7c0f9b105165b013366b534b6f8be141",
+              "sha1": "5b02631e8aaf432f5815225ff1b92d9246c4ccdb"
+            }
+          ],
+          "total": {
+            "length": "54:57:28",
+            "sectors": 247303,
+            "size": 581656656,
+            "crc32": "309a62c2"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-30001GP-01271   2M1   C   6Y",
+              "mastering_sid": "IFPI L223"
+            },
+            {
+              "number": 2,
+              "mastering_code": "T-30001GP-01271   2MB1   C   6Y",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3912"
+            },
+            {
+              "number": 3,
+              "mastering_code": "T-30001GP-01271   2MM1   C   6Y",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3925"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Enemy Zero (Japan) (Disc 1) (Game Disc) (2M)",
+              "name": "Enemy Zero (Disc 1) (Game Disc)"
+            }
+          ]
+        },
+        {
+          "disc_number": 3,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "61:42:31",
+              "sectors": 277681,
+              "size": 653105712,
+              "crc32": "ca8af6c3",
+              "md5": "227b78034f7143d844e1ff3ad8c09f8b",
+              "sha1": "8b6f1e7844724a828392d9fd4893b6b6adc88746"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:10:00",
+              "sectors": 750,
+              "size": 1764000,
+              "crc32": "82437320",
+              "md5": "e03343a8c9f1853d8af2f154b67e2dac",
+              "sha1": "8fd42dae3a71212cb64eb8eb2c7c4c8b037ebfbe"
+            }
+          ],
+          "total": {
+            "length": "61:52:31",
+            "sectors": 278431,
+            "size": 654869712,
+            "crc32": "7a769b72"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-30001GP-01272-P1C   V",
+              "mastering_sid": "IFPI L231",
+              "toolstamp": "11, 13",
+              "mould_sid": "IFPI 4011"
+            },
+            {
+              "number": 2,
+              "mastering_code": "T-30001GP-01272-P2C   V",
+              "mastering_sid": "IFPI L231",
+              "toolstamp": "21",
+              "mould_sid": "IFPI 4011"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Enemy Zero (Japan) (Disc 2) (Game Disc)",
+              "name": "Enemy Zero (Disc 2) (Game Disc)"
+            }
+          ]
+        },
+        {
+          "disc_number": 3,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "61:42:31",
+              "sectors": 277681,
+              "size": 653105712,
+              "crc32": "ca8af6c3",
+              "md5": "227b78034f7143d844e1ff3ad8c09f8b",
+              "sha1": "8b6f1e7844724a828392d9fd4893b6b6adc88746"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:10:00",
+              "sectors": 750,
+              "size": 1764000,
+              "crc32": "28b06590",
+              "md5": "92fd90a37d298edb02e81b7137274384",
+              "sha1": "53ef4d11ffd6e41bdda90f60791a60fbaf264258"
+            }
+          ],
+          "total": {
+            "length": "61:52:31",
+            "sectors": 278431,
+            "size": 654869712,
+            "crc32": "d0858dc2"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-30001GP-01272 1MB7 C 6Z",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3911"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Enemy Zero (Japan) (Disc 2) (Game Disc) (1M)",
+              "name": "Enemy Zero (Disc 2) (Game Disc)"
+            }
+          ]
+        },
+        {
+          "disc_number": 3,
+          "volume_label": "ENEMYZERO",
+          "pvd": {
+            "creation": "1996-11-24 05:13:48.00 +05:00",
+            "modification": "1996-11-24 05:13:48.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "61:42:31",
+              "sectors": 277681,
+              "size": 653105712,
+              "crc32": "ca8af6c3",
+              "md5": "227b78034f7143d844e1ff3ad8c09f8b",
+              "sha1": "8b6f1e7844724a828392d9fd4893b6b6adc88746"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:10:00",
+              "sectors": 750,
+              "size": 1764000,
+              "crc32": "a1aba98b",
+              "md5": "bcfae1cfecac5be5f71bcf8666bf8a4d",
+              "sha1": "08881d1fa860443b7b4f613e05da08685dd95345"
+            }
+          ],
+          "total": {
+            "length": "61:52:31",
+            "sectors": 278431,
+            "size": 654869712,
+            "crc32": "599e41d9"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-30001GP-01272   2M2   C   6Y",
+              "mastering_sid": "IFPI L223"
+            },
+            {
+              "number": 2,
+              "mastering_code": "T-30001GP-01272   2MB2   C   6Y",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3907"
+            },
+            {
+              "number": 3,
+              "mastering_code": "T-30001GP-01272   2MB5   C   6Z",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3907"
+            },
+            {
+              "number": 4,
+              "mastering_code": "T-30001GP-01272   2MM1   C   6Y",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3911"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Enemy Zero (Japan) (Disc 2) (Game Disc) (2M)",
+              "name": "Enemy Zero (Disc 2) (Game Disc)"
+            }
+          ]
+        },
+        {
+          "disc_number": 4,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "44:28:29",
+              "sectors": 200129,
+              "size": 470703408,
+              "crc32": "f6e72036",
+              "md5": "9a28f668bb6f9c53f0c7744414604b23",
+              "sha1": "f3ed12d3d433c28d34d52b0744fcfd79eeaeab8f"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:10:00",
+              "sectors": 750,
+              "size": 1764000,
+              "crc32": "82437320",
+              "md5": "e03343a8c9f1853d8af2f154b67e2dac",
+              "sha1": "8fd42dae3a71212cb64eb8eb2c7c4c8b037ebfbe"
+            }
+          ],
+          "total": {
+            "length": "44:38:29",
+            "sectors": 200879,
+            "size": 472467408,
+            "crc32": "4106a770"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-30001GP-01273-P1K   V",
+              "mastering_sid": "IFPI L237",
+              "toolstamp": "11, 12",
+              "mould_sid": "IFPI 4011, IFPI 4021"
+            },
+            {
+              "number": 2,
+              "mastering_code": "T-30001GP-01273-P2K   V",
+              "mastering_sid": "IFPI L237",
+              "toolstamp": "22, 23",
+              "mould_sid": "IFPI 4001, IFPI 4021"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Enemy Zero (Japan) (Disc 3) (Game Disc)",
+              "name": "Enemy Zero (Disc 3) (Game Disc)"
+            }
+          ]
+        },
+        {
+          "disc_number": 4,
+          "volume_label": "ENEMYZERO",
+          "pvd": {
+            "creation": "1996-11-24 06:56:55.00 +05:00",
+            "modification": "1996-11-24 06:56:55.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "44:28:29",
+              "sectors": 200129,
+              "size": 470703408,
+              "crc32": "f6e72036",
+              "md5": "9a28f668bb6f9c53f0c7744414604b23",
+              "sha1": "f3ed12d3d433c28d34d52b0744fcfd79eeaeab8f"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:10:00",
+              "sectors": 750,
+              "size": 1764000,
+              "crc32": "cec161e5",
+              "md5": "c30078735eebd29de85fa8ef3d5d21e9",
+              "sha1": "957a160b8db265c9a07c85ba462aa608d6f2e0fc"
+            }
+          ],
+          "total": {
+            "length": "44:38:29",
+            "sectors": 200879,
+            "size": 472467408,
+            "crc32": "0d84b5b5"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-30001GP-01273   1MM1   C   6Y",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3913"
+            },
+            {
+              "number": 2,
+              "mastering_code": "T-30001GP-01273 4M1 C 6Z",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3913"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Enemy Zero (Japan) (Disc 3) (Game Disc) (1M, 4M)",
+              "name": "Enemy Zero (Disc 3) (Game Disc)"
+            }
+          ]
+        },
+        {
+          "disc_number": 4,
+          "pvd": {
+            "creation": "1996-11-24 06:56:55.00 +05:00",
+            "modification": "1996-11-24 06:56:55.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "44:28:29",
+              "sectors": 200129,
+              "size": 470703408,
+              "crc32": "f6e72036",
+              "md5": "9a28f668bb6f9c53f0c7744414604b23",
+              "sha1": "f3ed12d3d433c28d34d52b0744fcfd79eeaeab8f"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:10:00",
+              "sectors": 750,
+              "size": 1764000,
+              "crc32": "579cfb08",
+              "md5": "e9b72983c72cbeb7aa0d58bfacc10e1d",
+              "sha1": "e2176884c69c4c7869a108e6ca2aaafa4c2098ed"
+            }
+          ],
+          "total": {
+            "length": "44:38:29",
+            "sectors": 200879,
+            "size": 472467408,
+            "crc32": "94d92f58"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-30001GP-01273   3MM1   C   6Y",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3905"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Enemy Zero (Japan) (Disc 3) (Game Disc) (3M)",
+              "name": "Enemy Zero (Disc 3) (Game Disc)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "巨大な宇宙船「ヴィークル・ジ・アキ」が遥か外宇宙から地球へと帰還していた。突如、船を襲った衝撃により、冷凍睡眠を中断することになった「ローラ」はじめ7人の乗組員。しかし、同時に船内では別のものが目覚めつつあった。禍々しく、計り知れない力を持つそれは、姿の“見えない”ものであった…。「Dの食卓」のWARPが最高のスタッフを結集して贈る、全く新しいインタラクティヴ・ムービー。“見えない敵”とあなたとの、凄絶なドラマが始まる――"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "The giant spaceship AKI was returning to Earth from the far reaches of outer space. A sudden impact strikes the ship, and seven crew members, including Laura, are forced out of cryogenic sleep. But at the same time, something else was awakening aboard the ship. Ominous, with immeasurable power, it was something whose form is \"invisible\"... From WARP, the makers of D no Shokutaku, comes an entirely new interactive movie created by a top-class staff. A fierce drama between you and the \"invisible enemy\" begins."
+        }
+      ]
+    },
+    {
+      "label": "3D Cover",
+      "content": "final",
+      "distribution": "edition",
+      "revision": "1.000",
+      "id": "T-30001G",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "エネミー・ゼロ"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-30001G"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Warp"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1996-12-13"
+        }
+      ],
+      "disc_count": 4,
+      "media": [
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "29:25:49",
+              "sectors": 132424,
+              "size": 311461248,
+              "crc32": "f3ded9fb",
+              "md5": "560e2109c42292adae0f1bdad22341d7",
+              "sha1": "1c159b1eb911ff8c6b5f1b260c09a72251ccaf79"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:10:00",
+              "sectors": 750,
+              "size": 1764000,
+              "crc32": "82437320",
+              "md5": "e03343a8c9f1853d8af2f154b67e2dac",
+              "sha1": "8fd42dae3a71212cb64eb8eb2c7c4c8b037ebfbe"
+            }
+          ],
+          "total": {
+            "length": "29:35:49",
+            "sectors": 133174,
+            "size": 313225248,
+            "crc32": "df5cfd48"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-30001GP-01270-P1K   V",
+              "mastering_sid": "IFPI L237",
+              "toolstamp": "11, 13",
+              "mould_sid": "IFPI 4011, IFPI 4021"
+            },
+            {
+              "number": 2,
+              "mastering_code": "T-30001GP-01270-P2K   V",
+              "mastering_sid": "IFPI L237",
+              "mould_sid": "IFPI 4011"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Enemy Zero (Japan) (Disc 0) (Opening Disc)",
+              "name": "Enemy Zero (Disc 0) (Opening Disc)"
+            }
+          ]
+        },
+        {
+          "disc_number": 2,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "54:47:28",
+              "sectors": 246553,
+              "size": 579892656,
+              "crc32": "24b4a293",
+              "md5": "f5e33317836aff0d67905a044c2f5420",
+              "sha1": "5c24e7c696a462ad0f62f2b6352aa176dcea8daa"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:10:00",
+              "sectors": 750,
+              "size": 1764000,
+              "crc32": "82437320",
+              "md5": "e03343a8c9f1853d8af2f154b67e2dac",
+              "sha1": "8fd42dae3a71212cb64eb8eb2c7c4c8b037ebfbe"
+            }
+          ],
+          "total": {
+            "length": "54:57:28",
+            "sectors": 247303,
+            "size": 581656656,
+            "crc32": "190512e0"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-30001GP-01271-P1K   V",
+              "mastering_sid": "IFPI L237",
+              "toolstamp": "21, 24",
+              "mould_sid": "IFPI 4011, IFPI 4021"
+            },
+            {
+              "number": 2,
+              "mastering_code": "T-30001GP-01271-P2K   V",
+              "mastering_sid": "IFPI L237",
+              "toolstamp": "13",
+              "mould_sid": "IFPI 4011"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Enemy Zero (Japan) (Disc 1) (Game Disc)",
+              "name": "Enemy Zero (Disc 1) (Game Disc)"
+            }
+          ]
+        },
+        {
+          "disc_number": 3,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "61:42:31",
+              "sectors": 277681,
+              "size": 653105712,
+              "crc32": "ca8af6c3",
+              "md5": "227b78034f7143d844e1ff3ad8c09f8b",
+              "sha1": "8b6f1e7844724a828392d9fd4893b6b6adc88746"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:10:00",
+              "sectors": 750,
+              "size": 1764000,
+              "crc32": "82437320",
+              "md5": "e03343a8c9f1853d8af2f154b67e2dac",
+              "sha1": "8fd42dae3a71212cb64eb8eb2c7c4c8b037ebfbe"
+            }
+          ],
+          "total": {
+            "length": "61:52:31",
+            "sectors": 278431,
+            "size": 654869712,
+            "crc32": "7a769b72"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-30001GP-01272-P1C   V",
+              "mastering_sid": "IFPI L231",
+              "toolstamp": "11, 13",
+              "mould_sid": "IFPI 4011"
+            },
+            {
+              "number": 2,
+              "mastering_code": "T-30001GP-01272-P2C   V",
+              "mastering_sid": "IFPI L231",
+              "toolstamp": "21",
+              "mould_sid": "IFPI 4011"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Enemy Zero (Japan) (Disc 2) (Game Disc)",
+              "name": "Enemy Zero (Disc 2) (Game Disc)"
+            }
+          ]
+        },
+        {
+          "disc_number": 4,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "44:28:29",
+              "sectors": 200129,
+              "size": 470703408,
+              "crc32": "f6e72036",
+              "md5": "9a28f668bb6f9c53f0c7744414604b23",
+              "sha1": "f3ed12d3d433c28d34d52b0744fcfd79eeaeab8f"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:10:00",
+              "sectors": 750,
+              "size": 1764000,
+              "crc32": "82437320",
+              "md5": "e03343a8c9f1853d8af2f154b67e2dac",
+              "sha1": "8fd42dae3a71212cb64eb8eb2c7c4c8b037ebfbe"
+            }
+          ],
+          "total": {
+            "length": "44:38:29",
+            "sectors": 200879,
+            "size": 472467408,
+            "crc32": "4106a770"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-30001GP-01273-P1K   V",
+              "mastering_sid": "IFPI L237",
+              "toolstamp": "11, 12",
+              "mould_sid": "IFPI 4011, IFPI 4021"
+            },
+            {
+              "number": 2,
+              "mastering_code": "T-30001GP-01273-P2K   V",
+              "mastering_sid": "IFPI L237",
+              "toolstamp": "22, 23",
+              "mould_sid": "IFPI 4001, IFPI 4021"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Enemy Zero (Japan) (Disc 3) (Game Disc)",
+              "name": "Enemy Zero (Disc 3) (Game Disc)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "id": "T-30001G",
+      "id_use": "retail",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1997-09-14",
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1997-09-16 02:11:56.00 +05:00",
+            "modification": "1997-09-16 02:11:56.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "29:40:10",
+              "sectors": 133510,
+              "size": 314015520,
+              "crc32": "77451798",
+              "md5": "32b470991cd832d9492f61cf6ad273f8",
+              "sha1": "bb8c221db7a30a21b3c3b7ec53905887a98eee3b"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:00:00",
+              "length": "00:08:00",
+              "sectors": 600,
+              "size": 1411200,
+              "crc32": "d498571b",
+              "md5": "ddcdc937e5fe6be9fbb06717a8a37081",
+              "sha1": "f2931f64e9c6d81d60937ff4868f3629e22c3669"
+            }
+          ],
+          "total": {
+            "length": "29:48:10",
+            "sectors": 134110,
+            "size": 315426720,
+            "crc32": "30c5fa2c"
+          },
+          "rings": [
+            {
+              "number": 1
+            },
+            {
+              "number": 1,
+              "additional_mould_text": "A6313TI3"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Enemy Zero (USA, Europe) (Disc 0) (Beta) (1997-09-16)",
+              "name": "Enemy Zero (Disc 0)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Satakore",
+      "content": "final",
+      "distribution": "rerelease",
+      "revision": "1.000",
+      "id": "T-30004G",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "エネミー・ゼロ"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-30004G"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Warp"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1997-12-11"
+        }
+      ],
+      "barcodes": [
+        "4 533992 000025"
+      ],
+      "disc_count": 4,
+      "media": [
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "31:01:73",
+              "sectors": 139648,
+              "size": 328452096,
+              "crc32": "a274c88f",
+              "md5": "c94d31dc9bbc9dd1d1d3ceb23895e255",
+              "sha1": "476a69f66818a6ead3d100dfd64bf0f92df165cf"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:10:00",
+              "sectors": 750,
+              "size": 1764000,
+              "crc32": "82437320",
+              "md5": "e03343a8c9f1853d8af2f154b67e2dac",
+              "sha1": "8fd42dae3a71212cb64eb8eb2c7c4c8b037ebfbe"
+            }
+          ],
+          "total": {
+            "length": "31:11:73",
+            "sectors": 140398,
+            "size": 330216096,
+            "crc32": "3c1cfb9c"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-30004GP-01988-P1K   V",
+              "mastering_sid": "IFPI L237",
+              "toolstamp": "11",
+              "mould_sid": "IFPI 4011"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Enemy Zero (Japan) (Disc 0) (Opening Disc) (Satakore)",
+              "name": "Enemy Zero (Disc 0) (Opening Disc)"
+            }
+          ]
+        },
+        {
+          "disc_number": 2,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "54:47:32",
+              "sectors": 246557,
+              "size": 579902064,
+              "crc32": "ab4b731a",
+              "md5": "e9c85b456f22c1b988d0738d6ef2f964",
+              "sha1": "eaab3760257a5d262be139980c9cfe74d1e428bb"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:10:00",
+              "sectors": 750,
+              "size": 1764000,
+              "crc32": "82437320",
+              "md5": "e03343a8c9f1853d8af2f154b67e2dac",
+              "sha1": "8fd42dae3a71212cb64eb8eb2c7c4c8b037ebfbe"
+            }
+          ],
+          "total": {
+            "length": "54:57:32",
+            "sectors": 247307,
+            "size": 581666064,
+            "crc32": "5eb101a2"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-30004GP-01989-P1C   V",
+              "mastering_sid": "IFPI L231",
+              "toolstamp": "12",
+              "mould_sid": "IFPI 4011"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Enemy Zero (Japan) (Disc 1) (Game Disc) (Satakore)",
+              "name": "Enemy Zero (Disc 1) (Game Disc)"
+            }
+          ]
+        },
+        {
+          "disc_number": 3,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "61:39:40",
+              "sectors": 277465,
+              "size": 652597680,
+              "crc32": "b7718b1f",
+              "md5": "420644755be4932d94b73f654065ba66",
+              "sha1": "ec94f477a8f914fc4648b6b314204b9711312c71"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:10:00",
+              "sectors": 750,
+              "size": 1764000,
+              "crc32": "82437320",
+              "md5": "e03343a8c9f1853d8af2f154b67e2dac",
+              "sha1": "8fd42dae3a71212cb64eb8eb2c7c4c8b037ebfbe"
+            }
+          ],
+          "total": {
+            "length": "61:49:40",
+            "sectors": 278215,
+            "size": 654361680,
+            "crc32": "adbb9324"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-30004GP-01990-P1C   V",
+              "mastering_sid": "IFPI L231",
+              "toolstamp": "12",
+              "mould_sid": "IFPI 4011"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Enemy Zero (Japan) (Disc 2) (Game Disc) (Satakore)",
+              "name": "Enemy Zero (Disc 2) (Game Disc)"
+            }
+          ]
+        },
+        {
+          "disc_number": 4,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "44:28:33",
+              "sectors": 200133,
+              "size": 470712816,
+              "crc32": "c6c86370",
+              "md5": "c2af595c321ca2e99fdacf5789dcc490",
+              "sha1": "5fe62ae169de220a95c848a522df96b20627ad7b"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:10:00",
+              "sectors": 750,
+              "size": 1764000,
+              "crc32": "82437320",
+              "md5": "e03343a8c9f1853d8af2f154b67e2dac",
+              "sha1": "8fd42dae3a71212cb64eb8eb2c7c4c8b037ebfbe"
+            }
+          ],
+          "total": {
+            "length": "44:38:33",
+            "sectors": 200883,
+            "size": 472476816,
+            "crc32": "ef92429f"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-30004GP-01991-P1K   V",
+              "mastering_sid": "IFPI L237",
+              "toolstamp": "11",
+              "mould_sid": "IFPI 4011"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Enemy Zero (Japan) (Disc 3) (Game Disc) (Satakore)",
+              "name": "Enemy Zero (Disc 3) (Game Disc)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "巨大な宇宙船「ヴィークル・ジ・アキ」が遥か外宇宙から地球へと帰還していた。突如、船を襲った衝撃により、冷凍睡眠を中断することになった「ローラ」はじめ7人の乗組員。しかし、同時に船内では別のものが目覚めつつあった。禍々しく、計り知れない力を持つそれは、姿の“見えない”ものであった…。「Dの食卓」のWARPが最高のスタッフを結集して贈る、全く新しいインタラクティヴ・ムービー。“見えない敵”とあなたとの、凄絶なドラマが始まる――"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "The giant spaceship AKI was returning to Earth from the far reaches of outer space. A sudden impact strikes the ship, and seven crew members, including Laura, are forced out of cryogenic sleep. But at the same time, something else was awakening aboard the ship. Ominous, with immeasurable power, it was something whose form is \"invisible\"... From WARP, the makers of D no Shokutaku, comes an entirely new interactive movie created by a top-class staff. A fierce drama between you and the \"invisible enemy\" begins."
+        }
+      ]
+    }
+  ]
+}

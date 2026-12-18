@@ -1,0 +1,133 @@
+{
+  "title": "Discworld II: Missing Presumed...!?",
+  "category": "Games",
+  "developer": "Perfect Entertainment",
+  "genres": [
+    "Adventure"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "ELSPA",
+      "rating": "11+"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "SSM UK",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 82
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 85
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.007",
+      "id": "MK-81093",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "MK81093-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en",
+        "fr",
+        "de",
+        "it",
+        "es"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1997-08-28"
+        }
+      ],
+      "barcodes": [
+        "4 974365 810931"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "52:45:71",
+              "sectors": 237446,
+              "size": 558472992,
+              "crc32": "625b133d",
+              "md5": "c5f990db6a4851b722dfb5051fc02dbd",
+              "sha1": "0c783b33dd84b9019270c32f7b93c25454ac22c7"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:13:23",
+              "sectors": 998,
+              "size": 2347296,
+              "crc32": "52ac1432",
+              "md5": "2725a1859a6510971896e4a09cc37870",
+              "sha1": "9fa903ffc4891a085faef2df564e565cb51b6f2d"
+            }
+          ],
+          "total": {
+            "length": "52:59:19",
+            "sectors": 238444,
+            "size": 560820288,
+            "crc32": "52633af7"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "MK-81093-01774   A   12345"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Discworld II - Missing Presumed...! (Europe) (En,Fr,De,Es,It)",
+              "name": "Discworld II: Missing Presumed...!?"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "This is the second Discworld game. Death has gone missing. A hero is needed to bring him back. But there's only one Rincewind, incompetent wizard and highly trained coward. You won't catch Rincewind running away. He's too fast.. Unfortunately, he's all there is that stands between people and the horrible prospect of immortality. No one wants that, do they?"
+        }
+      ]
+    }
+  ]
+}

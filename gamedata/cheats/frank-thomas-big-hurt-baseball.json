@@ -1,0 +1,31 @@
+{
+  "master_codes": [
+    {
+      "ids": [
+        "T-8138H"
+      ],
+      "code": "F6000914 C305\nB6002800 0000"
+    }
+  ],
+  "sets": [
+    {
+      "ids": [
+        "T-8138H"
+      ],
+      "action_replay": [
+        {
+          "name": "P1 Always Wins",
+          "code": "160ADBA8 0A00"
+        },
+        {
+          "name": "Player 1 Always Wins",
+          "code": "160ADBA8 0500"
+        },
+        {
+          "name": "(Player 2) Always Win",
+          "code": "160ADBA8 000A"
+        }
+      ]
+    }
+  ]
+}

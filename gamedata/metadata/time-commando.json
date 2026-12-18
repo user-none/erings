@@ -1,0 +1,175 @@
+{
+  "title": "Time Commando",
+  "category": "Games",
+  "developer": "Virtual Studio",
+  "genres": [
+    "Action"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "All"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 4
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 4
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 5
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.001",
+      "id": "T-8129G",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "タイム・コマンドー"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-8129G"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Acclaim Japan"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1998-03-12"
+        }
+      ],
+      "barcodes": [
+        "4 992713 021853"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1998-01-20 15:44:13.00 +05:00",
+            "modification": "1998-01-20 15:44:13.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "43:29:61",
+              "sectors": 195736,
+              "size": 460371072,
+              "crc32": "407d62a8",
+              "md5": "7fc9c8958d3a41948ed5ea1c34a70406",
+              "sha1": "464c8e52de53d9751b7d071e0712d61a7e2b6263"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:09:22",
+              "sectors": 14197,
+              "size": 33391344,
+              "crc32": "70ca982a",
+              "md5": "085468460007cfbfbc6f10f3df3b453c",
+              "sha1": "b2123689a21d6c4e6b74069593461838a42f0c9f"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:11:17",
+              "sectors": 14342,
+              "size": 33732384,
+              "crc32": "8fae7ed3",
+              "md5": "c7a1afd3608fb674af72a7b0b63032ef",
+              "sha1": "f1e82590470265c8481fcd9e35c1bc718b1bd40d"
+            }
+          ],
+          "total": {
+            "length": "49:50:25",
+            "sectors": 224275,
+            "size": 527494800,
+            "crc32": "863678d6"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-8129GP-02161   1MM1   C   82",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3917"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Time Commando (Japan)",
+              "name": "Time Commando"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "目的は未来のコンピュータ技術者となり、歴史上の8つの時代のコアを修復すること。従来にないカメラワークとスクロールが注目の3D格闘アクションゲーム。武器45種類以上、敵も80種以上と手応え十分!!"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Your objective: become a computer technician of the future and repair the cores of 8 eras in history. A 3D fighting action game that stands out for its unprecedented camerawork and scrolling. With more than 45 types of weapons and over 80 kinds of enemies, it offers plenty of challenge!!"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,613 @@
+{
+  "title": "Deep Fear",
+  "category": "Games",
+  "developer": "Sega AM7 R&D Division",
+  "genres": [
+    "Action",
+    "Horror"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "ELSPA",
+      "rating": "15+"
+    },
+    {
+      "system": "Sega",
+      "rating": "V"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "SSM UK",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 86
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 73
+        }
+      ]
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 8
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.9859
+        }
+      ]
+    },
+    {
+      "source": "SSM JP",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 9
+        },
+        {
+          "score": 8
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Unlicensed (Lost & Found Volume 3)",
+      "content": "final",
+      "distribution": "rerelease",
+      "revision": "1.000",
+      "id": "MK-81804",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "disc_count": 2,
+      "media": [
+        {
+          "disc_number": 1,
+          "volume_label": "DEEP FEAR",
+          "pvd": {
+            "creation": "1998-07-15 16:39:55.00 +09:00",
+            "modification": "1998-07-15 16:39:55.00 +09:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "60:37:30",
+              "sectors": 272805,
+              "size": 641637360,
+              "crc32": "fc307861",
+              "md5": "0c234ac2f15592d357ac85358cbfd87b",
+              "sha1": "c5514467676a3e2ef30e23970893dc841bb1ef33"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:17:72",
+              "sectors": 1347,
+              "size": 3168144,
+              "crc32": "61b2d703",
+              "md5": "d38b0ab616cc4f7cb572f3e42dc073f0",
+              "sha1": "94543902be9d705b889de014abb24f03bf8ae01f"
+            }
+          ],
+          "total": {
+            "length": "60:55:27",
+            "sectors": 274152,
+            "size": 644805504,
+            "crc32": "41cb09b8"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "R052-0701-6156"
+            },
+            {
+              "number": 1,
+              "additional_mould_text": "7032C18R4   13"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Deep Fear (USA) (Disc 1) (Unl)",
+              "name": "Deep Fear (Disc 1)"
+            }
+          ]
+        },
+        {
+          "disc_number": 2,
+          "pvd": {
+            "creation": "1998-07-15 16:18:35.00 +05:00",
+            "modification": "1998-07-15 16:18:35.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "57:45:64",
+              "sectors": 259939,
+              "size": 611376528,
+              "crc32": "b9a9bfe3",
+              "md5": "3578c4a8ba05c3d3f9b9919dcff6d7b7",
+              "sha1": "6d48d0ad2d11066db232e98cc96295265dfa8322"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:17:72",
+              "sectors": 1347,
+              "size": 3168144,
+              "crc32": "03ceab92",
+              "md5": "9181bb4f34c7a39a995fb6eca1574a40",
+              "sha1": "49e4dbec2ce00481b39f409923972964c9e8fd0c"
+            }
+          ],
+          "total": {
+            "length": "58:03:61",
+            "sectors": 261286,
+            "size": 614544672,
+            "crc32": "ff3b6bcb"
+          },
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Deep Fear (USA) (Disc 2) (Unl)",
+              "name": "Deep Fear (Disc 2)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.001",
+      "id": "MK-81804",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "MK81804-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1998-09-18"
+        }
+      ],
+      "barcodes": [
+        "4 974365 818043"
+      ],
+      "disc_count": 2,
+      "media": [
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "60:37:32",
+              "sectors": 272807,
+              "size": 641642064,
+              "crc32": "7f1334dd",
+              "md5": "a9ab3e4174e4b1c9c6946d2bf74d8e40",
+              "sha1": "13d10b96b34ca69d6dc150abbc43fb2920c0dee3"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:17:72",
+              "sectors": 1347,
+              "size": 3168144,
+              "crc32": "b938364b",
+              "md5": "11580214180e063f8dd3834968854e15",
+              "sha1": "011b01a16b10eae6590db14867a2f7e31ef50bda"
+            }
+          ],
+          "total": {
+            "length": "60:55:29",
+            "sectors": 274154,
+            "size": 644810208,
+            "crc32": "3e29b3db"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "MK-81804E-0023   A   12345",
+              "mould_sid": "IFPI 3T03"
+            },
+            {
+              "number": 2,
+              "mastering_code": "MK-81804E-0023   A"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Deep Fear (Europe) (Disc 1)",
+              "name": "Deep Fear (Disc 1)"
+            }
+          ]
+        },
+        {
+          "disc_number": 2,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "57:45:66",
+              "sectors": 259941,
+              "size": 611381232,
+              "crc32": "dfc9aa2d",
+              "md5": "4cb8b829edbde14c24e9ac27872db53e",
+              "sha1": "b6e64c18bbc6fc4cccca5241d411dfc6c98031e8"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:17:72",
+              "sectors": 1347,
+              "size": 3168144,
+              "crc32": "b938364b",
+              "md5": "11580214180e063f8dd3834968854e15",
+              "sha1": "011b01a16b10eae6590db14867a2f7e31ef50bda"
+            }
+          ],
+          "total": {
+            "length": "58:03:63",
+            "sectors": 261288,
+            "size": 614549376,
+            "crc32": "e9c2b791"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "MK-81804E-0030   A   12345",
+              "mould_sid": "IFPI 3T04"
+            },
+            {
+              "number": 2,
+              "mastering_code": "MK-81804E-0030   A"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Deep Fear (Europe) (Disc 2)",
+              "name": "Deep Fear (Disc 2)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "Deep beneath the ocean reports are coming through that an unidentified object is entering the earth's atmosphere, heading straight for the Pacific ocean. The Naval submarine Seafox is dispatched immediately to investigate. Upon arriving at the refuelling facility it crashes unexpectedly... further investigation is required immediately. The general feeling is one of fear... Deep Fear! A story of drama, suspense and a large dose of action. Expect the unexpected, just don't expect to survive!"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.017",
+      "id": "GS-9189",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ディープ フィアー"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "GS-9189"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1998-07-16"
+        }
+      ],
+      "barcodes": [
+        "4 974365 091897"
+      ],
+      "disc_count": 2,
+      "media": [
+        {
+          "disc_number": 1,
+          "volume_label": "DEEP FEAR",
+          "pvd": {
+            "creation": "1998-06-09 21:42:17.00 +09:00",
+            "modification": "1998-06-09 21:42:17.00 +09:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "60:44:21",
+              "sectors": 273321,
+              "size": 642850992,
+              "crc32": "af4fb155",
+              "md5": "866f0d5324f7df34a89112d1e1b6c9c2",
+              "sha1": "2d8a25879b76d2eb4cd0ee2835d761a1283e2d18"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:10:00",
+              "sectors": 750,
+              "size": 1764000,
+              "crc32": "52e73bb1",
+              "md5": "7c7474f5a1f15592c729953dea5db201",
+              "sha1": "02bafba089a7748849433d5091cf2829b9528183"
+            }
+          ],
+          "total": {
+            "length": "60:54:21",
+            "sectors": 274071,
+            "size": 644614992,
+            "crc32": "fd84c544"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "GS-9189P-02327   1MB1   C   86"
+            },
+            {
+              "number": 2,
+              "mastering_code": "GS-9189P-02327   1MB2   C   86",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3950"
+            },
+            {
+              "number": 3,
+              "mastering_code": "GS-9189P-02327   1MB7   C   86",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3950"
+            },
+            {
+              "number": 4,
+              "mastering_code": "GS-9189P-02327   1MM1 C 86",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3910"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Deep Fear (Japan) (Disc 1)",
+              "name": "Deep Fear (Disc 1)"
+            }
+          ]
+        },
+        {
+          "disc_number": 2,
+          "volume_label": "DEEP FEAR",
+          "pvd": {
+            "creation": "1998-06-10 01:00:43.00 +05:00",
+            "modification": "1998-06-10 01:00:43.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "57:57:19",
+              "sectors": 260794,
+              "size": 613387488,
+              "crc32": "abaf1f24",
+              "md5": "3e75b96d471278051cd818c735fa8d2d",
+              "sha1": "34433b113105c072a23c93f7486a2696d9eb2c43"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:10:00",
+              "sectors": 750,
+              "size": 1764000,
+              "crc32": "28b06590",
+              "md5": "92fd90a37d298edb02e81b7137274384",
+              "sha1": "53ef4d11ffd6e41bdda90f60791a60fbaf264258"
+            }
+          ],
+          "total": {
+            "length": "58:07:19",
+            "sectors": 261544,
+            "size": 615151488,
+            "crc32": "a3e7031e"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "GS-9189P-02328   1MB1   C   86",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3940"
+            },
+            {
+              "number": 2,
+              "mastering_code": "GS-9189P-02328   1MB7   C   86",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3910"
+            },
+            {
+              "number": 3,
+              "mastering_code": "GS-9189P-02328   1MM1   C   86",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3940"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Deep Fear (Japan) (Disc 2)",
+              "name": "Deep Fear (Disc 2)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "太平洋に飛来した謎の物体。そして深海基地での大事故。しかしそれは恐怖と絶望へのプロローグに過ぎなかった…。\n\n21世紀初頭のある日…。大気圏外より謎の物体が接近、そのまま太平洋上に落下した…。マリアナ海溝渕、海面下300mに造られた米軍潜水艦補給基地“ビッグテーブル”。長期の極秘任務を終え、補給中の原子力潜水艦が突如旋回し、極秘セクター“NAVYエリア”に激突、双方とも連絡が取れなくなってしまう。事態を重く見た上層部は、最優先事項として、民間レスキュー会社「ERS」にNAVYエリアに取り残された“ワイズバーグ博士”の救助を依頼した。赴任して間もないERSの新人チーフ“ジョン＝メイヤー”は至急NAVYエリアへ救助に向った。しかしそこには人間はいなかった。人間と呼べる姿は、もう…。\n\nゲーム史上最高のクォリティが恐怖空間をリアルに演出"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "A mysterious object falls into the Pacific Ocean. Then, a major accident at a deep-sea base. But that was only the prologue to terror and despair...\n\nOne day in the early 21st century... A mysterious object approaches from beyond the atmosphere and plunges into the Pacific Ocean... In the Mariana Trench, 300 m below the surface, lies the U.S. military submarine supply base \"Big Table.\" A nuclear submarine resupplying after a long top-secret mission suddenly swerves and slams into the top-secret sector \"Navy Area,\" and contact with both is lost. Viewing the situation as grave, the top brass make it their highest priority to ask the private rescue company \"ERS\" to rescue \"Dr. Weisberg,\" who has been left behind in the Navy Area. \"John Mayor,\" ERS's newly appointed chief, rushes to the Navy Area on the rescue. But there were no humans there. Nothing that could be called human, anymore...\n\nThe highest quality in gaming history brings a space of terror to life."
+        }
+      ]
+    },
+    {
+      "label": "Promotion Disc Movie",
+      "content": "demo",
+      "distribution": "not_for_sale",
+      "id": "6106957",
+      "id_use": "own",
+      "regions": [
+        "jp"
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "610-6957"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "build_date": "1998-06-02",
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "07:09:09",
+              "sectors": 32184,
+              "size": 75696768,
+              "crc32": "6089e127",
+              "md5": "9b0603a265247409b379a9b8de67ae64",
+              "sha1": "ff2a0d69d36c91e75f0e21f1db97d066235ada6d"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:10:00",
+              "sectors": 750,
+              "size": 1764000,
+              "crc32": "a98f024d",
+              "md5": "0dede67093b4e066de5c826cf8770109",
+              "sha1": "08aad97c4911597c0153913fc2423210203c4184"
+            }
+          ],
+          "total": {
+            "length": "07:19:09",
+            "sectors": 32934,
+            "size": 77460768,
+            "crc32": "a19a9ef8"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "610-6957P-02325   1MM1   C   86",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3913"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Deep Fear (Japan) (Demo)",
+              "name": "Deep Fear"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

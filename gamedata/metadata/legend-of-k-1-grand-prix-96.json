@@ -1,0 +1,127 @@
+{
+  "title": "Legend of K-1: Grand Prix '96",
+  "category": "Multimedia",
+  "developer": "Pony Canyon",
+  "genres": [
+    "Fighting",
+    "Sports"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "All"
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.003",
+      "id": "T-7503G",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "レジェンド・オブＫ－１ ～グラン・プリ’９６～"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-7503G"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Pony Canyon"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1997-04-18"
+        }
+      ],
+      "barcodes": [
+        "4 988013 039797"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "57:18:69",
+              "sectors": 257919,
+              "size": 606625488,
+              "crc32": "17ff9df3",
+              "md5": "90cf520c19a1471bcd1146197aa30406",
+              "sha1": "8bdc4b38ddde7724cd4a6ba86c889521353f44f7"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:02:56",
+              "sectors": 13706,
+              "size": 32236512,
+              "crc32": "0c86cad7",
+              "md5": "c32747664be5fa0e1e09f3fca0682279",
+              "sha1": "ecaf7a89bffd6cbbf4408629292871669a913d5b"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:31:48",
+              "sectors": 2373,
+              "size": 5581296,
+              "crc32": "488603ba",
+              "md5": "c2e2e9cac9948e8e53dd136810fe1319",
+              "sha1": "076d4dd1d6a3cab5f573184c1ffedaa3cc4d3c5e"
+            }
+          ],
+          "total": {
+            "length": "60:53:23",
+            "sectors": 273998,
+            "size": 644443296,
+            "crc32": "583a4e98"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-7503GP-01460   B",
+              "mould_sid": "IFPI 3Q0C"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Legend of K-1 - Grand Prix '96 (Japan)",
+              "name": "Legend of K-1: Grand Prix '96"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "en",
+          "text": "Legend of K-1 Grand Prix '96 is a multimedia database of the 1996 K-1 Grand Prix, produced with the cooperation of Seidokaikan and the K-1 Grand Prix office. It is not a fighting game: it is an interactive gallery for one player, presenting the tournament and its fighters on the Sega Saturn."
+        }
+      ]
+    }
+  ]
+}

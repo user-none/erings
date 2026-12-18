@@ -1,0 +1,44 @@
+{
+  "master_codes": [
+    {
+      "ids": [
+        "T-1504H"
+      ],
+      "code": "F6000914 C305\nB6002800 0000"
+    },
+    {
+      "ids": [
+        "T-1510G"
+      ],
+      "code": "F6000924 C305\nB6002800 0000"
+    }
+  ],
+  "sets": [
+    {
+      "ids": [
+        "T-1504H"
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Health P1",
+          "code": "16063258 FFFF"
+        },
+        {
+          "name": "Infinite Health P2",
+          "code": "1606344C FFFF"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-1510G"
+      ],
+      "action_replay": [
+        {
+          "name": "Unlimited Energy",
+          "code": "16063044 FFFF"
+        }
+      ]
+    }
+  ]
+}

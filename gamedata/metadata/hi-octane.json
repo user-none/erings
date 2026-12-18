@@ -1,0 +1,604 @@
+{
+  "title": "Hi-Octane",
+  "category": "Games",
+  "developer": "Bullfrog Productions",
+  "genres": [
+    "Racing",
+    "Shooter"
+  ],
+  "max_players": 2,
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "K-A"
+    },
+    {
+      "system": "ELSPA",
+      "rating": "11+"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 2.5
+        },
+        {
+          "category": "Sound",
+          "score": 2.5
+        },
+        {
+          "category": "Control",
+          "score": 3.5
+        },
+        {
+          "category": "FunFactor",
+          "score": 2.5
+        }
+      ]
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5.75
+        }
+      ]
+    },
+    {
+      "source": "SSM UK",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 90
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 54
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 90
+        }
+      ]
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 4
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 4.7391
+        }
+      ]
+    },
+    {
+      "source": "SSM JP",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 4
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "T-5002H",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "T-5002H-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Electronic Arts"
+        }
+      ],
+      "languages": [
+        "en",
+        "fr",
+        "de",
+        "es"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1995-12-29"
+        }
+      ],
+      "barcodes": [
+        "5 015839 328978"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "01:25:30",
+              "sectors": 6405,
+              "size": 15064560,
+              "crc32": "e1b4220a",
+              "md5": "135bc4efdacd2e11f6b8b9bbd8e86d33",
+              "sha1": "8e8e23844581ebd00d793ab4a830fdf73a5bcdfc"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "10:10:67",
+              "sectors": 45817,
+              "size": 107761584,
+              "crc32": "e57be7ab",
+              "md5": "47979b58f285fe9e183cdb1569840049",
+              "sha1": "c902bc8370879d91fac3c87cee34e8dbc81e593c"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "11:05:19",
+              "sectors": 49894,
+              "size": 117350688,
+              "crc32": "d4aab224",
+              "md5": "cee0a6b21f6e0d88e94c119fe017a1aa",
+              "sha1": "41ae2a2b6614cf27c3fc5a09e4695e2f852d0d19"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "09:55:20",
+              "sectors": 44645,
+              "size": 105005040,
+              "crc32": "ab5882e4",
+              "md5": "1e045c63970ad9b701b2239d2ab897ff",
+              "sha1": "081bae7d5a5bfbf2b95f91e0ffa0c521b8590636"
+            }
+          ],
+          "total": {
+            "length": "32:36:61",
+            "sectors": 146761,
+            "size": 345181872,
+            "crc32": "c3746296"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T5002H50 P2H",
+              "mastering_sid": "IFPI L238",
+              "toolstamp": "11, 13",
+              "mould_sid": "IFPI 4111, NULL"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Hi-Octane (Europe) (En,Fr,De,Es)",
+              "name": "Hi-Octane"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "T-5002H",
+      "regions": [
+        "us"
+      ],
+      "titles": [
+        {
+          "region": "us",
+          "language": "en",
+          "title": "Hi-Octane: The Track Fights Back!"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-5002H"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Electronic Arts"
+        }
+      ],
+      "languages": [
+        "en",
+        "fr",
+        "de",
+        "es"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1995-12-22"
+        }
+      ],
+      "barcodes": [
+        "0 14633 07650 9"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1995-11-17 12:20:41.00 +05:00",
+            "modification": "1995-11-17 12:20:41.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "01:25:30",
+              "sectors": 6405,
+              "size": 15064560,
+              "crc32": "6ed1437e",
+              "md5": "2519351609dd46f973cb71eaa2dd538b",
+              "sha1": "d7520a2731e195529e3f8656721ee7a3bcbb4470"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "10:10:67",
+              "sectors": 45817,
+              "size": 107761584,
+              "crc32": "4c270701",
+              "md5": "a731a07776de465c81d18dc3c8f0861a",
+              "sha1": "4fe22b3c46ea56617e2057a2eec43220cdb7275b"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "11:05:19",
+              "sectors": 49894,
+              "size": 117350688,
+              "crc32": "4868317d",
+              "md5": "2ae08b2799b4e7d036de1db1ef4102a5",
+              "sha1": "d50ff0600deb83bc9759cd2009c2a727d66e34cd"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "09:55:20",
+              "sectors": 44645,
+              "size": 105005040,
+              "crc32": "ee5b0671",
+              "md5": "caa9aed00e0451e4f69f01832669aa7a",
+              "sha1": "d3786609c719d7eebbac587ca5aecc8a602fd403"
+            }
+          ],
+          "total": {
+            "length": "32:36:61",
+            "sectors": 146761,
+            "size": 345181872,
+            "crc32": "66340535"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "SATURNT5002H P1H",
+              "mastering_sid": "IFPI L238",
+              "toolstamp": "11",
+              "mould_sid": "IFPI4111"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Hi-Octane - The Track Fights Back! (USA) (En,Fr,De,Es)",
+              "name": "Hi-Octane: The Track Fights Back!"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "The Track Fights Back!\n\nThis high intensity combat driving game puts you behind the wheel of heavily armed hovercars, competing against other drivers in a death defying competition of high speeds and hot lead. But you'll need to watch more than just your back, because the track can be just as deadly as the hovercar in your rear view mirror."
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "T-10608G",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ハイオクタン"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-10608G"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Electronic Arts Victor"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1996-03-22"
+        }
+      ],
+      "barcodes": [
+        "4 938833 003256"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1996-02-21 15:00:09.00 +05:00",
+            "modification": "1996-02-21 15:00:09.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "02:35:08",
+              "sectors": 11633,
+              "size": 27360816,
+              "crc32": "45c8c03f",
+              "md5": "ec2efadece5f0e4fb5f35cf617de041b",
+              "sha1": "77ced7f968fa2f383e9e0eccdd32ae07f42416f2"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:02:65",
+              "sectors": 4715,
+              "size": 11089680,
+              "crc32": "07ae788e",
+              "md5": "d0aecc5394dd045153011b18459037e5",
+              "sha1": "c69805b6cf4179dd653330a1b27774d0e321b562"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "01:45:73",
+              "sectors": 7948,
+              "size": 18693696,
+              "crc32": "4a0bc87e",
+              "md5": "09a8bea2fae7de6e20beb0cac5906f4e",
+              "sha1": "ea7b3df15d4298e7a7537953a4f184d54d2f5347"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "03:02:23",
+              "sectors": 13673,
+              "size": 32158896,
+              "crc32": "58ff50ed",
+              "md5": "0bd5f969944cbc7f83276bc1ce183762",
+              "sha1": "5686496c94416f954b190959b51533a1d321103e"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "02:46:08",
+              "sectors": 12458,
+              "size": 29301216,
+              "crc32": "03e2e85c",
+              "md5": "116b9c7b3353a97c9dde02170e0d9176",
+              "sha1": "e717b24164f896323e03a07ba781b48d24575fe8"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "03:00:35",
+              "sectors": 13535,
+              "size": 31834320,
+              "crc32": "b37e9efe",
+              "md5": "e3e50a1ba3c673a38758b21284546a66",
+              "sha1": "02bd22d713ac5b06ce97e57151122ff0acd973e4"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "03:17:04",
+              "sectors": 14779,
+              "size": 34760208,
+              "crc32": "d61cd921",
+              "md5": "f86547fc12569c9c489cc80b61e27e5f",
+              "sha1": "a9fb948781ccc8e9ec4b1f34d064925f0f635f60"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "03:03:14",
+              "sectors": 13739,
+              "size": 32314128,
+              "crc32": "34c4187c",
+              "md5": "3a63c45e227e9ef8a189ec2991de2c20",
+              "sha1": "8bcb0f06e37980cc2ddc2f69eb4ed9de4f2bf54f"
+            },
+            {
+              "number": 9,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "03:28:15",
+              "sectors": 15615,
+              "size": 36726480,
+              "crc32": "21e79455",
+              "md5": "53f8cd7c7bf0757dc26691a495eee8eb",
+              "sha1": "7a48effde7d01ce9fe12a33c22430b4c6692ceb0"
+            },
+            {
+              "number": 10,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "02:55:20",
+              "sectors": 13145,
+              "size": 30917040,
+              "crc32": "ebfddf7d",
+              "md5": "0c940b5bb3d2f5557ba5adac957a1391",
+              "sha1": "8eae1aaeaca238d2d558cc80b48cc31ad212c0e4"
+            },
+            {
+              "number": 11,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "03:09:49",
+              "sectors": 14224,
+              "size": 33454848,
+              "crc32": "99001529",
+              "md5": "3dd85eb72db8b5104c5de48a5b7ad7f2",
+              "sha1": "115cc6230606c77724bb072e5eac802579d737f1"
+            },
+            {
+              "number": 12,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "03:08:06",
+              "sectors": 14106,
+              "size": 33177312,
+              "crc32": "fe7adb09",
+              "md5": "1a48f3550adabde2da98e6c391e7da77",
+              "sha1": "191fed174664a9f55b3ec5b8ffa090b5254c166a"
+            },
+            {
+              "number": 13,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "03:18:42",
+              "sectors": 14892,
+              "size": 35025984,
+              "crc32": "7ef6bc22",
+              "md5": "fbfc2b85df3b770602f2e8cbe9fc3bc1",
+              "sha1": "b5db016eb0bb1d499e616c60309a2240fb3b318c"
+            }
+          ],
+          "total": {
+            "length": "36:32:62",
+            "sectors": 164462,
+            "size": 386814624,
+            "crc32": "85a82cdf"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-10608G-P1K   V",
+              "mastering_sid": "IFPI L237",
+              "toolstamp": "11",
+              "mould_sid": "IFPI4011"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Hi-Octane (Japan)",
+              "name": "Hi-Octane"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "驚異のスピードで展開する\n近未来カーアクション\n\n空中を滑走するホバーマシンを駆り、生き残りを賭けたサバイバルレースがはじまる。時にはマシンガンを撃ちまくり、時にはミサイルで敵の機体をふっとばす。スピードとテクニックで相手を抜き去るか、怒濤の攻撃で相手を蹴落として前に出るか。ゴールをめざすだけのレースゲームは、もういらない。"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Near-future car action unfolding at astonishing speed\n\nDrive a hover machine gliding through the air as a survival race with your life on the line begins. Sometimes spray machine-gun fire, sometimes blast enemy machines away with missiles. Will you leave your rivals behind with speed and technique, or kick them aside with a furious assault and take the lead? Racing games where you just aim for the finish line are no longer needed."
+        }
+      ]
+    }
+  ]
+}

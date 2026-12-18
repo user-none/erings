@@ -1,0 +1,872 @@
+{
+  "title": "Powerslave",
+  "category": "Games",
+  "developer": "Lobotomy Software",
+  "genres": [
+    "Shooter"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "M"
+    },
+    {
+      "system": "ELSPA",
+      "rating": "15+"
+    },
+    {
+      "system": "Sega",
+      "rating": "18"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 5
+        },
+        {
+          "category": "Sound",
+          "score": 5
+        },
+        {
+          "category": "Control",
+          "score": 5
+        },
+        {
+          "category": "FunFactor",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 7
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 9
+        }
+      ]
+    },
+    {
+      "source": "SSM UK",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 92
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 85
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 94
+        }
+      ]
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.864
+        }
+      ]
+    },
+    {
+      "source": "SSM JP",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 9
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 9
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "T-13205H",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-13205H"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Playmates Interactive Entertainment"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1996-12-31"
+        }
+      ],
+      "barcodes": [
+        "7 96298 06715 2"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1996-10-08 12:39:25.00 +05:00",
+            "modification": "1996-10-08 12:39:25.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "18:20:15",
+              "sectors": 82515,
+              "size": 194075280,
+              "crc32": "6386ff15",
+              "md5": "f07fc1a5a073337983940da5c86d9762",
+              "sha1": "0962ea2ae2f43635e7a73936712412d18b407f46"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:18:71",
+              "sectors": 10421,
+              "size": 24510192,
+              "crc32": "88d3dfc5",
+              "md5": "46a1471eef4530ac43cded0c817bab5b",
+              "sha1": "96e8211b206af674a8669a27cbe546a3f1fd1176"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:51:45",
+              "sectors": 12870,
+              "size": 30270240,
+              "crc32": "af1fa1f5",
+              "md5": "ea65e3fd5ebbeab7f2186ba0d132bf54",
+              "sha1": "7731e8cdb60d170915be08a6ef7d309a2212c4e2"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:05:63",
+              "sectors": 9438,
+              "size": 22198176,
+              "crc32": "a8ad7ec7",
+              "md5": "58cb7f7b213cb616aaf34c07f6651488",
+              "sha1": "e0be90e100bea837435e4d31216f5ada00473100"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:06:38",
+              "sectors": 9488,
+              "size": 22315776,
+              "crc32": "186c68a6",
+              "md5": "994940b1659edd72c241864ae8efe983",
+              "sha1": "f33d3779a725880ec065c8b5dc86a6d8f6845114"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:21:74",
+              "sectors": 10649,
+              "size": 25046448,
+              "crc32": "d4ac35bd",
+              "md5": "cd2df45b4d92c52d085597a66fb0603f",
+              "sha1": "d7190836816fa94d4194c51afa151ef2a2c76522"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:59:42",
+              "sectors": 13467,
+              "size": 31674384,
+              "crc32": "11e9f383",
+              "md5": "44d0cb0343ea4eecefd83513ea582637",
+              "sha1": "a947efeb05f504850435689aa75370eb26f71dba"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:32:06",
+              "sectors": 11406,
+              "size": 26826912,
+              "crc32": "fb067f83",
+              "md5": "e44513d8decaf91f8944b74a18d9ceae",
+              "sha1": "791b9a1753d4eebe440fd8a7a1fc25e02eaabcf1"
+            },
+            {
+              "number": 9,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:27:27",
+              "sectors": 15552,
+              "size": 36578304,
+              "crc32": "593c5c89",
+              "md5": "9afb87d5fb80c4bf95ad24e12507dacb",
+              "sha1": "3c78c45645efd3f971e476fb4b8a042dfa6403d8"
+            },
+            {
+              "number": 10,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "05:05:05",
+              "sectors": 22880,
+              "size": 53813760,
+              "crc32": "35d2e370",
+              "md5": "35b293fa7c28b71e5725a77a0a528805",
+              "sha1": "a1f3cf7df1bda30a88ab636ade235c62b20aae32"
+            },
+            {
+              "number": 11,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:15:37",
+              "sectors": 19162,
+              "size": 45069024,
+              "crc32": "e12fcf86",
+              "md5": "73afcb8d3440f8d3b332806214524b25",
+              "sha1": "10233a10ca3f57381258e29fb922cb3a16f85c1f"
+            },
+            {
+              "number": 12,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:47:72",
+              "sectors": 8097,
+              "size": 19044144,
+              "crc32": "ec58009e",
+              "md5": "944562007590faa5283a9a4cf67965ed",
+              "sha1": "68f4d804fe65d0f28be6b9b3f3f761079fc1400d"
+            },
+            {
+              "number": 13,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:16:46",
+              "sectors": 10246,
+              "size": 24098592,
+              "crc32": "b2caab6a",
+              "md5": "60a42f24b10b0d9cbb5db8cc71059f51",
+              "sha1": "777c1ef5937f559da6264c155ca0169c097d2f30"
+            },
+            {
+              "number": 14,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:28:45",
+              "sectors": 6645,
+              "size": 15629040,
+              "crc32": "4288e6e1",
+              "md5": "b61c292d3690101ebc40b1adf5f981b3",
+              "sha1": "f4f4c784ca40afc0cf69500246dfba3185571a50"
+            }
+          ],
+          "total": {
+            "length": "53:57:61",
+            "sectors": 242836,
+            "size": 571150272,
+            "crc32": "73c8226f"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "*1S*   T-13205H",
+              "mastering_sid": "IFPI L433",
+              "toolstamp": "A2"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Powerslave (USA)",
+              "name": "Powerslave"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Welcome to the Nightmare of Ramses' Tomb.\n\nDestination: the ancient Egyptian city of Karnak. Alien forces possessing horrifying powers have sealed off the once thriving community from all outside contact. As a covert operations specialist, you have been trained for all forms of contingencies. Nothing can prepare you, however, for the nightmare you are about to enter...\n\nFeatures\n- First person viewpoint action.\n- 20 plus levels of nonstop gameplay through an ancient Egyptian city and the tomb of the Pharaoh Ramses.\n- Real time fully 3D rendered gameplay allows you to move between multiple floors within a single level.\n- Cross bridges, crawl through tunnels and swim through underwater grottos.\n- With just a machete to start, search for 7 other weapons including Amun bombs, a flame thrower, an M-60 machine gun, and a magical cobra staff.\n- Dynamic lighting creates stunning visual effects."
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "MK-81084",
+      "regions": [
+        "eu"
+      ],
+      "titles": [
+        {
+          "region": "eu",
+          "language": "en",
+          "title": "Exhumed"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "81084-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en",
+        "fr",
+        "de",
+        "es"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1996-09-19"
+        }
+      ],
+      "barcodes": [
+        "4 974365 810849"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "0096-08-16 00:01:00.00 +00:00",
+            "modification": "0096-08-16 00:01:00.00 +00:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "18:17:37",
+              "sectors": 82312,
+              "size": 193597824,
+              "crc32": "8e802794",
+              "md5": "4ff1ae639b1db8b14decaa035cf24ad4",
+              "sha1": "a62bcb979eebee7df1979cbac0f5f5e849cb2c10"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:51:45",
+              "sectors": 12870,
+              "size": 30270240,
+              "crc32": "af1fa1f5",
+              "md5": "ea65e3fd5ebbeab7f2186ba0d132bf54",
+              "sha1": "7731e8cdb60d170915be08a6ef7d309a2212c4e2"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:05:63",
+              "sectors": 9438,
+              "size": 22198176,
+              "crc32": "a8ad7ec7",
+              "md5": "58cb7f7b213cb616aaf34c07f6651488",
+              "sha1": "e0be90e100bea837435e4d31216f5ada00473100"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:06:38",
+              "sectors": 9488,
+              "size": 22315776,
+              "crc32": "186c68a6",
+              "md5": "994940b1659edd72c241864ae8efe983",
+              "sha1": "f33d3779a725880ec065c8b5dc86a6d8f6845114"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:21:74",
+              "sectors": 10649,
+              "size": 25046448,
+              "crc32": "d4ac35bd",
+              "md5": "cd2df45b4d92c52d085597a66fb0603f",
+              "sha1": "d7190836816fa94d4194c51afa151ef2a2c76522"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:59:42",
+              "sectors": 13467,
+              "size": 31674384,
+              "crc32": "11e9f383",
+              "md5": "44d0cb0343ea4eecefd83513ea582637",
+              "sha1": "a947efeb05f504850435689aa75370eb26f71dba"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:32:06",
+              "sectors": 11406,
+              "size": 26826912,
+              "crc32": "fb067f83",
+              "md5": "e44513d8decaf91f8944b74a18d9ceae",
+              "sha1": "791b9a1753d4eebe440fd8a7a1fc25e02eaabcf1"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:18:71",
+              "sectors": 10421,
+              "size": 24510192,
+              "crc32": "88d3dfc5",
+              "md5": "46a1471eef4530ac43cded0c817bab5b",
+              "sha1": "96e8211b206af674a8669a27cbe546a3f1fd1176"
+            },
+            {
+              "number": 9,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:27:27",
+              "sectors": 15552,
+              "size": 36578304,
+              "crc32": "593c5c89",
+              "md5": "9afb87d5fb80c4bf95ad24e12507dacb",
+              "sha1": "3c78c45645efd3f971e476fb4b8a042dfa6403d8"
+            },
+            {
+              "number": 10,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "05:05:05",
+              "sectors": 22880,
+              "size": 53813760,
+              "crc32": "35d2e370",
+              "md5": "35b293fa7c28b71e5725a77a0a528805",
+              "sha1": "a1f3cf7df1bda30a88ab636ade235c62b20aae32"
+            },
+            {
+              "number": 11,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:15:37",
+              "sectors": 19162,
+              "size": 45069024,
+              "crc32": "e12fcf86",
+              "md5": "73afcb8d3440f8d3b332806214524b25",
+              "sha1": "10233a10ca3f57381258e29fb922cb3a16f85c1f"
+            },
+            {
+              "number": 12,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:47:72",
+              "sectors": 8097,
+              "size": 19044144,
+              "crc32": "ec58009e",
+              "md5": "944562007590faa5283a9a4cf67965ed",
+              "sha1": "68f4d804fe65d0f28be6b9b3f3f761079fc1400d"
+            },
+            {
+              "number": 13,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:16:46",
+              "sectors": 10246,
+              "size": 24098592,
+              "crc32": "b2caab6a",
+              "md5": "60a42f24b10b0d9cbb5db8cc71059f51",
+              "sha1": "777c1ef5937f559da6264c155ca0169c097d2f30"
+            },
+            {
+              "number": 14,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:28:45",
+              "sectors": 6645,
+              "size": 15629040,
+              "crc32": "568465f7",
+              "md5": "e2759f1b44fad29e1a0c1a113e05de07",
+              "sha1": "6b1caf1e75776be889495e92c3faea724b3dd35b"
+            }
+          ],
+          "total": {
+            "length": "53:55:08",
+            "sectors": 242633,
+            "size": 570672816,
+            "crc32": "55034508"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "MK-81084P-01032   A"
+            },
+            {
+              "number": 2,
+              "mastering_code": "MK-81084P-01032   B"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Exhumed (Europe) (En,Fr,De,Es)",
+              "name": "Exhumed"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "An archeological expedition to unearth long-forgotten treasures revealed a history more dark and depraved than anyone thought possible... a lot more... An ancient evil force, not of this time - or this world - has remained buried since the Egyptians walked the Earth. But now it's Exhumed..."
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.003",
+      "id": "T-18001G",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "西暦１９９９ ～ファラオの復活～"
+        },
+        {
+          "region": "jp",
+          "language": "ja-Latn",
+          "title": "Seireki 1999: Pharaoh no Fukkatsu"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-18001G"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "BMG Japan"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1996-11-29"
+        }
+      ],
+      "barcodes": [
+        "4 988017 203774"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "volume_label": "1999_ROTP",
+          "pvd": {
+            "creation": "1996-10-02 10:46:50.00 +05:00",
+            "modification": "1996-10-02 10:46:50.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "13:53:14",
+              "sectors": 62489,
+              "size": 146974128,
+              "crc32": "5a05b344",
+              "md5": "70844206f5583b29ca0015e45a641d4f",
+              "sha1": "8674ce8fc0daa6641edcd955a10cf791d60b607e"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:18:72",
+              "sectors": 10422,
+              "size": 24512544,
+              "crc32": "8eed1ccf",
+              "md5": "a4ff2de272e576b39205ad447fd3805e",
+              "sha1": "54dbdc6c6c69c74514017d6ab28d3a2a4a2b5e90"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "02:51:45",
+              "sectors": 12870,
+              "size": 30270240,
+              "crc32": "b901cb15",
+              "md5": "e46393a63da38a4c158468f00bc8f24b",
+              "sha1": "f40e6585f9a7055b2529259ed4c70ea661979fd2"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "02:05:63",
+              "sectors": 9438,
+              "size": 22198176,
+              "crc32": "28eea0b9",
+              "md5": "61e64e193deb17eab5dcad57927b6fb7",
+              "sha1": "fb9a755a46a84b846f6ca8089de9131a41439b38"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "02:06:38",
+              "sectors": 9488,
+              "size": 22315776,
+              "crc32": "8b111a3d",
+              "md5": "c3f875fb26cbd4b03b56d6209bfd10a2",
+              "sha1": "05a6844b3efd035106069a7501cfc187f4cbf9f5"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "02:21:74",
+              "sectors": 10649,
+              "size": 25046448,
+              "crc32": "ed22ae43",
+              "md5": "13ec2c15432b45bb65aecdb25fac1d9e",
+              "sha1": "a95a98269b3ad2b10bde0c9b3f7c9935a94bfdbb"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "02:59:42",
+              "sectors": 13467,
+              "size": 31674384,
+              "crc32": "81e1c933",
+              "md5": "2140824f90c9849f785f363821c4606b",
+              "sha1": "a6067e59adf867f11d17f77b9373973a270c59dc"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "02:32:06",
+              "sectors": 11406,
+              "size": 26826912,
+              "crc32": "921a2e25",
+              "md5": "3de6734060ff0ec5ee3778bc088f66ea",
+              "sha1": "21c40899a7c24e5ce4d198444f604e071fdc1489"
+            },
+            {
+              "number": 9,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "03:27:27",
+              "sectors": 15552,
+              "size": 36578304,
+              "crc32": "8b4a0585",
+              "md5": "966d918c89ee4c421d7449f2320d24f2",
+              "sha1": "a2c4610acade64fedac6f0acb7932f78dfd0ab59"
+            },
+            {
+              "number": 10,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "05:05:05",
+              "sectors": 22880,
+              "size": 53813760,
+              "crc32": "d856d6f4",
+              "md5": "8e746a5e0a76dece5c38fcccbdec5806",
+              "sha1": "6dcaaa4b93e9fcf3a1954a9f45e682996853b9d9"
+            },
+            {
+              "number": 11,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "04:15:37",
+              "sectors": 19162,
+              "size": 45069024,
+              "crc32": "96fca7d3",
+              "md5": "dd6f288ac5e2531af0e81bdecdfc7a01",
+              "sha1": "910c77fe6e068470a03d6f82d1abbf4856049ee7"
+            },
+            {
+              "number": 12,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "01:47:72",
+              "sectors": 8097,
+              "size": 19044144,
+              "crc32": "8085c496",
+              "md5": "7896e03abf57fdf06f42692cf26f7da2",
+              "sha1": "bcf13e608216ee4fcac827dfbee4fe74e65d6ca2"
+            },
+            {
+              "number": 13,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "02:16:46",
+              "sectors": 10246,
+              "size": 24098592,
+              "crc32": "97e01fe0",
+              "md5": "320e1d290b4f57607dc9846060444302",
+              "sha1": "2e5ead5c0ab4bccfe7eb89d679386365478c9c92"
+            },
+            {
+              "number": 14,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "01:28:44",
+              "sectors": 6644,
+              "size": 15626688,
+              "crc32": "0c59545b",
+              "md5": "ef6f575097ce9322ffb0dc7f56bc1180",
+              "sha1": "476dbbd93486316efea3e67a590b73a6c57e4995"
+            }
+          ],
+          "total": {
+            "length": "49:30:60",
+            "sectors": 222810,
+            "size": 524049120,
+            "crc32": "3c7edec4"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-18001GP-01070-P1K   V",
+              "mastering_sid": "IFPI L237",
+              "toolstamp": "11",
+              "mould_sid": "IFPI4011"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Seireki 1999 - Pharaoh no Fukkatsu (Japan)",
+              "name": "Seireki 1999: Pharaoh no Fukkatsu"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "1999年、やはりエイリアンが地球に襲来した！\n侵略を始めるエイリアンに、とまどう地球人。\nそして、遂に明かされるピラミッドの謎！"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "In 1999, the aliens came to Earth after all! The people of Earth are thrown into confusion as the aliens begin their invasion. And at last, the mystery of the pyramids is revealed!\n\nSeireki 1999: Pharaoh no Fukkatsu is a first-person shooter set in and around the ancient Egyptian city of Karnak, brought back to life in 3D graphics. The sole survivor of a downed helicopter team, you are guided by the spirit of King Ramses against insect-like aliens and their mummies, Anubis soldiers, scorpions and evil spirits. Stages are linked by a map you can travel freely, and the weapons and ancient artifacts you find - granting powers such as higher jumps, levitation and breathing underwater - open up areas that were out of reach before.\n\n- Hunt down eight hidden transmitter pieces\n- Find every hidden doll to unlock the bonus multiplayer game Death Tank\n- Memory backup save"
+        }
+      ]
+    }
+  ]
+}

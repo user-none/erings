@@ -1,0 +1,983 @@
+{
+  "title": "Rise 2: Resurrection",
+  "category": "Games",
+  "developer": "MIRAGE Technologies",
+  "genres": [
+    "Fighting"
+  ],
+  "max_players": 2,
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "T"
+    },
+    {
+      "system": "Sega",
+      "rating": "All"
+    },
+    {
+      "system": "ELSPA",
+      "rating": "3+"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 4
+        },
+        {
+          "score": 4
+        },
+        {
+          "score": 4
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 2.8055
+        }
+      ]
+    },
+    {
+      "source": "SSM JP",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 4
+        },
+        {
+          "score": 4
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 25
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 35
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "T-8114-H",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-8114H"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Acclaim Entertainment"
+        }
+      ],
+      "languages": [
+        "en",
+        "fr",
+        "de",
+        "it",
+        "es"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1996-05-24"
+        }
+      ],
+      "barcodes": [
+        "0 21481 82049 9"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1996-04-26 17:42:57.00 +05:00",
+            "modification": "1996-04-26 17:42:57.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "13:35:69",
+              "sectors": 61194,
+              "size": 143928288,
+              "crc32": "f01653d6",
+              "md5": "5bf5afca49997fdfc4eb5eabf83c7e96",
+              "sha1": "e09f680322346d0d2164cd0eb2f65716893f6001"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:13:01",
+              "sectors": 14476,
+              "size": 34047552,
+              "crc32": "7bcf3c57",
+              "md5": "5b33142df55d93ef2922e03dfa4cc72d",
+              "sha1": "e77a0ecdf27c413159af37f9ccfcddeae3f8e0c0"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:21:01",
+              "sectors": 15076,
+              "size": 35458752,
+              "crc32": "3a88ea19",
+              "md5": "369d062210704920e14888f42879aac9",
+              "sha1": "85df9e2c3326a99cf456b0f993bc4cda14591566"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:44:31",
+              "sectors": 16831,
+              "size": 39586512,
+              "crc32": "c3e3825a",
+              "md5": "c0f04d5148407495b61c4342da6a4d65",
+              "sha1": "d3aaccf31108107fa7aff58892a7bae0e13fd4a3"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:36:01",
+              "sectors": 16201,
+              "size": 38104752,
+              "crc32": "e8072739",
+              "md5": "90ef80358440c50234eafa395362d26f",
+              "sha1": "c0f435d95b58f54a13216f2a6b1e427ea4ae47a6"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:30:47",
+              "sectors": 15797,
+              "size": 37154544,
+              "crc32": "224be582",
+              "md5": "31f6a6fae7964226e2575324df656940",
+              "sha1": "85a77c940fa04cf273a84d6060bebd1466010f4e"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:00:27",
+              "sectors": 18027,
+              "size": 42399504,
+              "crc32": "0b0fbc34",
+              "md5": "67865a25de7e527ec59cd6fcb7b9da09",
+              "sha1": "40019e8b410fdbaf2f4398ad1883581305166206"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:53:54",
+              "sectors": 17529,
+              "size": 41228208,
+              "crc32": "fe4b1676",
+              "md5": "31567e436073c1bfdf18d407e851a019",
+              "sha1": "38568e905607500aebae2e138268da1fe6706a9f"
+            },
+            {
+              "number": 9,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:23:45",
+              "sectors": 15270,
+              "size": 35915040,
+              "crc32": "ffdd2686",
+              "md5": "3f268d68493caed437ff254ae738ad9f",
+              "sha1": "557e37678fed7be7ae860d491305dc9a2687bec2"
+            },
+            {
+              "number": 10,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:29:51",
+              "sectors": 15726,
+              "size": 36987552,
+              "crc32": "23b22116",
+              "md5": "212d2c5637b85018373a299db518f1e4",
+              "sha1": "b93e26fec54c20aa1e842d40fc7ecf13f7f07c1d"
+            }
+          ],
+          "total": {
+            "length": "45:48:27",
+            "sectors": 206127,
+            "size": 484810704,
+            "crc32": "de5994cf"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "*1S*   T-8114H",
+              "mastering_sid": "IFPI L433",
+              "toolstamp": "A3"
+            },
+            {
+              "number": 2,
+              "mastering_code": "*2S*   T-8114H",
+              "mastering_sid": "IFPI L433",
+              "toolstamp": "A4"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Rise 2 - Resurrection (USA) (En,Fr,De,Es,It)",
+              "name": "Rise 2: Resurrection"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "It's the age of killing machines, and you're armed for warfare: head-mounted freeze lasers, plasma disrupters, electrical ground spikes, molecular distortion blows, acid spits, dismemberment and twin arm-mounted 35mm uranium depleted ammo guns!\n\n18 next generation robots and over 300 devastating moves ensure that without annihilation...there can be no Resurrection!"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "T-8104G",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ライズ・オブ・ザ・ロボット２"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-8104G"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Acclaim Japan"
+        }
+      ],
+      "languages": [
+        "en",
+        "fr",
+        "de",
+        "it",
+        "es"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1996-06-28"
+        }
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1996-05-08 13:57:09.00 +05:00",
+            "modification": "1996-05-08 13:57:09.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "13:35:69",
+              "sectors": 61194,
+              "size": 143928288,
+              "crc32": "eae62b34",
+              "md5": "e79936500a0422309939b3f39643c185",
+              "sha1": "f6827b98cc8a3db8f9be88ba5c02a96dc2cec41a"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:13:01",
+              "sectors": 14476,
+              "size": 34047552,
+              "crc32": "790fbcd1",
+              "md5": "fbf42740d64c7daff971f48f6c1a4f2f",
+              "sha1": "0833655a3aa187ec7387fa6c15a3d0e30190f579"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:21:01",
+              "sectors": 15076,
+              "size": 35458752,
+              "crc32": "68b96c1d",
+              "md5": "41ebf59fa320ac3b0d9963ae4559218c",
+              "sha1": "38588167a49b9cecf37a9ce92b52e4d401f9701a"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:44:31",
+              "sectors": 16831,
+              "size": 39586512,
+              "crc32": "9ca6474d",
+              "md5": "c34bf5e0d52fa02c9e511812f4d56412",
+              "sha1": "4aad7fc3113def463bc98e84bd94437d1846c6a9"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:36:01",
+              "sectors": 16201,
+              "size": 38104752,
+              "crc32": "0eed062b",
+              "md5": "fdd70878d78e44d0ff9f4b640cfce19b",
+              "sha1": "8180a36b36bc85dbca27f918ffe02b7582c742ee"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:30:47",
+              "sectors": 15797,
+              "size": 37154544,
+              "crc32": "5d079f68",
+              "md5": "4644e4a65d03bd7c5e1e386ceeee5597",
+              "sha1": "cdaef171052ff41d4a3a3de103c678ade90ff269"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:00:27",
+              "sectors": 18027,
+              "size": 42399504,
+              "crc32": "b50a2bae",
+              "md5": "964f47e4383472111199c40d9297969e",
+              "sha1": "35316c35fbb7f49129712827a73d5f6fd74dbea0"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:53:54",
+              "sectors": 17529,
+              "size": 41228208,
+              "crc32": "9b66f7fe",
+              "md5": "5ae23f9808044e51f506c3f9f46bc94d",
+              "sha1": "56a93e998b3405a8dbfe8f2b114e15abb42dc2f4"
+            },
+            {
+              "number": 9,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:23:45",
+              "sectors": 15270,
+              "size": 35915040,
+              "crc32": "0bb8e1ba",
+              "md5": "42e3abddf26c27024c08d7adb79911f5",
+              "sha1": "a3c0cc0874262ecaee0721201bbbd10bad0b8f68"
+            },
+            {
+              "number": 10,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:29:51",
+              "sectors": 15726,
+              "size": 36987552,
+              "crc32": "b7c229c6",
+              "md5": "1594400f8335092b0611d4543006e4bc",
+              "sha1": "3ea20c5794c7a4494e8bbe583b4a6c9c34cf8310"
+            }
+          ],
+          "total": {
+            "length": "45:48:27",
+            "sectors": 206127,
+            "size": 484810704,
+            "crc32": "637977ba"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-8104GP-00874   1MM1   C   66",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3908"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Rise 2 - Resurrection (Japan) (En,Fr,De,Es,It)",
+              "name": "Rise 2: Resurrection"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "君も完全武装だ！ヘッドにマウントした冷凍レーザ、プラズマディスラプタ、電気グランドスパイク、分子歪曲ブロー、酸性唾液、アーム総着用35ミリ・ウラニウムツインガンなど！18体の次世代ロボットと300種以上の破壊ムーブによって、たとえ絶滅は免れたとしても、少なくとも「再生」が許されることはない！"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "You're fully armed too! Head-mounted freeze laser, plasma disrupter, electric ground spike, molecular warp blow, acid spit, an arm-mounted 35mm uranium twin gun and more! With 18 next-generation robots and over 300 destructive moves, even if you escape annihilation, you will never be allowed to \"resurrect\"!"
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "id": "T-8104G",
+      "id_use": "retail",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en",
+        "fr",
+        "de",
+        "it",
+        "es"
+      ],
+      "build_date": "1996-05-08",
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1996-05-21 00:00:00.00 +00:00",
+            "modification": "1996-05-22 14:18:08.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "13:35:69",
+              "sectors": 61194,
+              "size": 143928288,
+              "crc32": "704783a9",
+              "md5": "54196e9aa30eb7f8235532ce42218dbb",
+              "sha1": "1bf006f1091c34d27057bbdde41737c360ad227d"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:13:01",
+              "sectors": 14476,
+              "size": 34047552,
+              "crc32": "bd558d59",
+              "md5": "35f6582935bf3b8ce4474eed8cf4af8a",
+              "sha1": "7ea2a03e0d3acc011ce5dbd2645384e9cfc0849a"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:21:01",
+              "sectors": 15076,
+              "size": 35458752,
+              "crc32": "3a88ea19",
+              "md5": "369d062210704920e14888f42879aac9",
+              "sha1": "85df9e2c3326a99cf456b0f993bc4cda14591566"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:44:31",
+              "sectors": 16831,
+              "size": 39586512,
+              "crc32": "c3e3825a",
+              "md5": "c0f04d5148407495b61c4342da6a4d65",
+              "sha1": "d3aaccf31108107fa7aff58892a7bae0e13fd4a3"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:36:01",
+              "sectors": 16201,
+              "size": 38104752,
+              "crc32": "e8072739",
+              "md5": "90ef80358440c50234eafa395362d26f",
+              "sha1": "c0f435d95b58f54a13216f2a6b1e427ea4ae47a6"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:30:47",
+              "sectors": 15797,
+              "size": 37154544,
+              "crc32": "224be582",
+              "md5": "31f6a6fae7964226e2575324df656940",
+              "sha1": "85a77c940fa04cf273a84d6060bebd1466010f4e"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:00:27",
+              "sectors": 18027,
+              "size": 42399504,
+              "crc32": "0b0fbc34",
+              "md5": "67865a25de7e527ec59cd6fcb7b9da09",
+              "sha1": "40019e8b410fdbaf2f4398ad1883581305166206"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:53:54",
+              "sectors": 17529,
+              "size": 41228208,
+              "crc32": "fe4b1676",
+              "md5": "31567e436073c1bfdf18d407e851a019",
+              "sha1": "38568e905607500aebae2e138268da1fe6706a9f"
+            },
+            {
+              "number": 9,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:23:45",
+              "sectors": 15270,
+              "size": 35915040,
+              "crc32": "ffdd2686",
+              "md5": "3f268d68493caed437ff254ae738ad9f",
+              "sha1": "557e37678fed7be7ae860d491305dc9a2687bec2"
+            },
+            {
+              "number": 10,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:29:51",
+              "sectors": 15726,
+              "size": 36987552,
+              "crc32": "23b22116",
+              "md5": "212d2c5637b85018373a299db518f1e4",
+              "sha1": "b93e26fec54c20aa1e842d40fc7ecf13f7f07c1d"
+            }
+          ],
+          "total": {
+            "length": "45:48:27",
+            "sectors": 206127,
+            "size": 484810704,
+            "crc32": "fc64cd5c"
+          },
+          "rings": [
+            {
+              "number": 1
+            },
+            {
+              "number": 1,
+              "additional_mould_text": "5360 2012 0071   74 Min"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Rise 2 - Resurrection (USA) (Beta) (1996-05-22)",
+              "name": "Rise 2: Resurrection"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "T-8114H-50",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "T-8114H-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Acclaim Entertainment"
+        }
+      ],
+      "languages": [
+        "en",
+        "fr",
+        "de",
+        "it",
+        "es"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1996-04-19"
+        }
+      ],
+      "barcodes": [
+        "3 455198 204926"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "13:35:69",
+              "sectors": 61194,
+              "size": 143928288,
+              "crc32": "93d7d178",
+              "md5": "0c6c42ab9a716516bb2fb5e330c9f77e",
+              "sha1": "233e1c7f4df02a619fc3b21ef726fcbdc5a86dc6"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:13:01",
+              "sectors": 14476,
+              "size": 34047552,
+              "crc32": "7bcf3c57",
+              "md5": "5b33142df55d93ef2922e03dfa4cc72d",
+              "sha1": "e77a0ecdf27c413159af37f9ccfcddeae3f8e0c0"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:21:01",
+              "sectors": 15076,
+              "size": 35458752,
+              "crc32": "3a88ea19",
+              "md5": "369d062210704920e14888f42879aac9",
+              "sha1": "85df9e2c3326a99cf456b0f993bc4cda14591566"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:44:31",
+              "sectors": 16831,
+              "size": 39586512,
+              "crc32": "c3e3825a",
+              "md5": "c0f04d5148407495b61c4342da6a4d65",
+              "sha1": "d3aaccf31108107fa7aff58892a7bae0e13fd4a3"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:36:01",
+              "sectors": 16201,
+              "size": 38104752,
+              "crc32": "e8072739",
+              "md5": "90ef80358440c50234eafa395362d26f",
+              "sha1": "c0f435d95b58f54a13216f2a6b1e427ea4ae47a6"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:30:47",
+              "sectors": 15797,
+              "size": 37154544,
+              "crc32": "224be582",
+              "md5": "31f6a6fae7964226e2575324df656940",
+              "sha1": "85a77c940fa04cf273a84d6060bebd1466010f4e"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:00:27",
+              "sectors": 18027,
+              "size": 42399504,
+              "crc32": "0b0fbc34",
+              "md5": "67865a25de7e527ec59cd6fcb7b9da09",
+              "sha1": "40019e8b410fdbaf2f4398ad1883581305166206"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:53:54",
+              "sectors": 17529,
+              "size": 41228208,
+              "crc32": "fe4b1676",
+              "md5": "31567e436073c1bfdf18d407e851a019",
+              "sha1": "38568e905607500aebae2e138268da1fe6706a9f"
+            },
+            {
+              "number": 9,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:23:45",
+              "sectors": 15270,
+              "size": 35915040,
+              "crc32": "ffdd2686",
+              "md5": "3f268d68493caed437ff254ae738ad9f",
+              "sha1": "557e37678fed7be7ae860d491305dc9a2687bec2"
+            },
+            {
+              "number": 10,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:29:51",
+              "sectors": 15726,
+              "size": 36987552,
+              "crc32": "23b22116",
+              "md5": "212d2c5637b85018373a299db518f1e4",
+              "sha1": "b93e26fec54c20aa1e842d40fc7ecf13f7f07c1d"
+            }
+          ],
+          "total": {
+            "length": "45:48:27",
+            "sectors": 206127,
+            "size": 484810704,
+            "crc32": "a209bdde"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "*2S*   T-8114H-50",
+              "mastering_sid": "IFPI L433",
+              "toolstamp": "A2",
+              "mould_sid": "IFPI 7453"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Rise 2 - Resurrection (Europe) (En,Fr,De,Es,It)",
+              "name": "Rise 2: Resurrection"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "It's the age of killing machines, and you're armed for warfare: head-mounted freeze lasers, plasma disrupters, electrical ground spikes, molecular distortion blows, acid spits, dismemberment and twin arm-mounted 35mm uranium depleted ammo guns!\n\n18 next generation robots and over 300 devastating moves ensure that without annihilation... there can be no Resurrection!"
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "id": "T-810000",
+      "id_use": "own",
+      "regions": [
+        "eu"
+      ],
+      "languages": [
+        "en",
+        "fr",
+        "de",
+        "it",
+        "es"
+      ],
+      "build_date": "1995-11-08",
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1996-03-05 10:38:47.00 +05:00",
+            "modification": "1996-03-05 10:38:47.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "13:40:16",
+              "sectors": 61516,
+              "size": 144685632,
+              "crc32": "706f5540",
+              "md5": "04984b7d9f4464bb27792246abe87cf5",
+              "sha1": "c3a598bfb99c290c35756a50450cc54e9e824a45"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:13:01",
+              "sectors": 14476,
+              "size": 34047552,
+              "crc32": "1cd26f31",
+              "md5": "d4e23cf2c98eb6026c16cd5c32085236",
+              "sha1": "1f9b7b09b7e1708265c55572f2d2910da6e6ef06"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:21:01",
+              "sectors": 15076,
+              "size": 35458752,
+              "crc32": "3a88ea19",
+              "md5": "369d062210704920e14888f42879aac9",
+              "sha1": "85df9e2c3326a99cf456b0f993bc4cda14591566"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:44:31",
+              "sectors": 16831,
+              "size": 39586512,
+              "crc32": "c3e3825a",
+              "md5": "c0f04d5148407495b61c4342da6a4d65",
+              "sha1": "d3aaccf31108107fa7aff58892a7bae0e13fd4a3"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:36:01",
+              "sectors": 16201,
+              "size": 38104752,
+              "crc32": "e8072739",
+              "md5": "90ef80358440c50234eafa395362d26f",
+              "sha1": "c0f435d95b58f54a13216f2a6b1e427ea4ae47a6"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:30:47",
+              "sectors": 15797,
+              "size": 37154544,
+              "crc32": "224be582",
+              "md5": "31f6a6fae7964226e2575324df656940",
+              "sha1": "85a77c940fa04cf273a84d6060bebd1466010f4e"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:00:27",
+              "sectors": 18027,
+              "size": 42399504,
+              "crc32": "0b0fbc34",
+              "md5": "67865a25de7e527ec59cd6fcb7b9da09",
+              "sha1": "40019e8b410fdbaf2f4398ad1883581305166206"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:53:54",
+              "sectors": 17529,
+              "size": 41228208,
+              "crc32": "fe4b1676",
+              "md5": "31567e436073c1bfdf18d407e851a019",
+              "sha1": "38568e905607500aebae2e138268da1fe6706a9f"
+            },
+            {
+              "number": 9,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:23:45",
+              "sectors": 15270,
+              "size": 35915040,
+              "crc32": "ffdd2686",
+              "md5": "3f268d68493caed437ff254ae738ad9f",
+              "sha1": "557e37678fed7be7ae860d491305dc9a2687bec2"
+            },
+            {
+              "number": 10,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:29:51",
+              "sectors": 15726,
+              "size": 36987552,
+              "crc32": "23b22116",
+              "md5": "212d2c5637b85018373a299db518f1e4",
+              "sha1": "b93e26fec54c20aa1e842d40fc7ecf13f7f07c1d"
+            }
+          ],
+          "total": {
+            "length": "45:52:49",
+            "sectors": 206449,
+            "size": 485568048,
+            "crc32": "29763c37"
+          },
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Rise 2 - Resurrection (Europe) (En,Fr,De,Es,It) (Beta) (1996-03-05)",
+              "name": "Rise 2: Resurrection"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

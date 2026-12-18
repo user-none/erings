@@ -1,0 +1,634 @@
+{
+  "title": "Star Fighter",
+  "category": "Games",
+  "developer": "Krisalis Software",
+  "genres": [
+    "Flight Simulator",
+    "Shooter"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "K-A"
+    },
+    {
+      "system": "Sega",
+      "rating": "All"
+    },
+    {
+      "system": "ELSPA",
+      "rating": "3+"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 5
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 2.3253
+        }
+      ]
+    },
+    {
+      "source": "SSM JP",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 5
+        }
+      ]
+    },
+    {
+      "source": "SSM UK",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 72
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 80
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.001",
+      "id": "T-8135H",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-8135H"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Acclaim Entertainment"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1996-09-03"
+        }
+      ],
+      "barcodes": [
+        "0 21481 82079 6"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "volume_label": "STAR_FIGHTER",
+          "pvd": {
+            "creation": "1996-08-21 00:00:00.00 +00:00",
+            "modification": "1996-08-21 00:00:00.00 +00:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "14:51:17",
+              "sectors": 66842,
+              "size": 157212384,
+              "crc32": "237fde6f",
+              "md5": "6e2f48a811a4e2c68b1a8b47b327d172",
+              "sha1": "3835d62edf1007a72a07cc3877862e283551a21d"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:47:33",
+              "sectors": 21558,
+              "size": 50704416,
+              "crc32": "8bf8276c",
+              "md5": "a7d47accd611021ab91b0d2d0d6db496",
+              "sha1": "9a1132e0c09cbf670a52cab78a1db718e4f004da"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "05:01:60",
+              "sectors": 22635,
+              "size": 53237520,
+              "crc32": "29bfd891",
+              "md5": "27452d16336ec05f6d0c0078b820b240",
+              "sha1": "8ba63ef61813e904506e27d428a1904c8dee952e"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:31:07",
+              "sectors": 15832,
+              "size": 37236864,
+              "crc32": "fa175fa9",
+              "md5": "0359677b0d3fa6d523a9af6cf11c790d",
+              "sha1": "d9024df2c7c062cb7eafbec581130ba05f7382e2"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:33:39",
+              "sectors": 11514,
+              "size": 27080928,
+              "crc32": "3218de48",
+              "md5": "59a687003ac8f8bad18b3983ab78f4fe",
+              "sha1": "e364ddd81c6586780e7975a449d434251c005ca1"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:47:49",
+              "sectors": 12574,
+              "size": 29574048,
+              "crc32": "a97a2f6d",
+              "md5": "b279c19f20b1f9acf7bd77e0862c9c09",
+              "sha1": "4faab2f7dd9b7d8c47385c328494d20c6f07d9a7"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "05:25:22",
+              "sectors": 24397,
+              "size": 57381744,
+              "crc32": "8271c27e",
+              "md5": "a1f8ca73a3d2a8425b44b4c1fdeecd56",
+              "sha1": "1f632cb81ca78748bc073e036d28514b687b9198"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "05:22:16",
+              "sectors": 24166,
+              "size": 56838432,
+              "crc32": "8a4f706f",
+              "md5": "5f393a6d6c18eff50f38a710edcaf022",
+              "sha1": "6194833f1cc6b57ebbce57e642d71259946b9f63"
+            },
+            {
+              "number": 9,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:05:62",
+              "sectors": 18437,
+              "size": 43363824,
+              "crc32": "0d1cd8b4",
+              "md5": "0a8ec4682d2fe5247a585c61ece09030",
+              "sha1": "1b152270a0d427be4dcbfeb9c103fc543f675cc1"
+            }
+          ],
+          "total": {
+            "length": "48:26:05",
+            "sectors": 217955,
+            "size": 512630160,
+            "crc32": "9a690415"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "*1S*   T-8135H",
+              "mastering_sid": "IFPI L433",
+              "toolstamp": "A1",
+              "mould_sid": "IFPI 7453"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Star Fighter (USA)",
+              "name": "Star Fighter"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "The Future of Firepower.\n\nStar Fighter: One flaming warhawk thrusting you at Mach speed from the Earth's upper atmosphere to the warping vacuum of space! It's a nitro-burning explosion of winged combat where the only thing thinner than the air up here is your chance of survival.\n\nSwarms of enemy birds rip through huge 3-D worlds, while real-time, fully-explodable environments pack enough land-based lock-on firepower to ground you for good!\n\nStrap into Star Fighter for a G-force, air-to-space challenge that'll separate the fly boys from the fly-by-nights!"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "T-15012G",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "スターファイター３０００"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "title": "StarFighter 3000"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-15012G"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Imagineer"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1996-10-25"
+        }
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "14:45:26",
+              "sectors": 66401,
+              "size": 156175152,
+              "crc32": "1f13dbb1",
+              "md5": "4fe90350f7a10505d375d62703307213",
+              "sha1": "832da18c28770c87762990a415282519a6a646f1"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:47:33",
+              "sectors": 21558,
+              "size": 50704416,
+              "crc32": "8bf8276c",
+              "md5": "a7d47accd611021ab91b0d2d0d6db496",
+              "sha1": "9a1132e0c09cbf670a52cab78a1db718e4f004da"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "05:01:60",
+              "sectors": 22635,
+              "size": 53237520,
+              "crc32": "29bfd891",
+              "md5": "27452d16336ec05f6d0c0078b820b240",
+              "sha1": "8ba63ef61813e904506e27d428a1904c8dee952e"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:31:07",
+              "sectors": 15832,
+              "size": 37236864,
+              "crc32": "fa175fa9",
+              "md5": "0359677b0d3fa6d523a9af6cf11c790d",
+              "sha1": "d9024df2c7c062cb7eafbec581130ba05f7382e2"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:33:39",
+              "sectors": 11514,
+              "size": 27080928,
+              "crc32": "09f92594",
+              "md5": "75c050860fd8482cda8f934c7a118059",
+              "sha1": "854d0872a9579ca4d364cd0adece6d5504487a2e"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:47:49",
+              "sectors": 12574,
+              "size": 29574048,
+              "crc32": "a97a2f6d",
+              "md5": "b279c19f20b1f9acf7bd77e0862c9c09",
+              "sha1": "4faab2f7dd9b7d8c47385c328494d20c6f07d9a7"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "05:25:22",
+              "sectors": 24397,
+              "size": 57381744,
+              "crc32": "8271c27e",
+              "md5": "a1f8ca73a3d2a8425b44b4c1fdeecd56",
+              "sha1": "1f632cb81ca78748bc073e036d28514b687b9198"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "05:22:16",
+              "sectors": 24166,
+              "size": 56838432,
+              "crc32": "8a4f706f",
+              "md5": "5f393a6d6c18eff50f38a710edcaf022",
+              "sha1": "6194833f1cc6b57ebbce57e642d71259946b9f63"
+            },
+            {
+              "number": 9,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:05:62",
+              "sectors": 18437,
+              "size": 43363824,
+              "crc32": "19582f42",
+              "md5": "c5521badf9866b53933ca8e63003641c",
+              "sha1": "427591221aadb2482ebc111b27c55f2514311682"
+            }
+          ],
+          "total": {
+            "length": "48:20:14",
+            "sectors": 217514,
+            "size": 511592928,
+            "crc32": "5f2507bf"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-15012GP-01023   A"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "StarFighter 3000 (Japan)",
+              "name": "StarFighter 3000"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "想像を遥かに越えた新次元スペースシューティングゲーム「スターファイター3000」地球上陸！\n\n未来宇宙空間を異次元スピードで駆け抜け、時空の壁をぶち破れ！\n\nこれはただのシューティングゲームではない！\n\n数種類の惑星がステージの舞台、そのステージ数はなんと60ステージという壮大なスケール！最新鋭戦闘機「Star Fighter」は大気圏内、大気圏外いずれも飛行が可能！7機までの友軍機とフォーメーションを組め、臨機応変な作戦展開を繰り広げることができます。単なるシューティングゲームではなく、シミュレーション的要素がプラスされた、ニュータイプのフライトシューティングゲームです！"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "A new-dimension space shooting game far beyond your imagination, \"StarFighter 3000,\" lands on Earth!\n\nRace through future outer space at otherworldly speed and smash through the walls of space and time!\n\nThis is no ordinary shooting game!\n\nThe stages are set on several kinds of planets, on a grand scale of no fewer than 60 stages! The latest elite fighter, the \"Star Fighter,\" can fly both inside and outside the atmosphere! You can form a formation with up to 7 allied craft and carry out flexible tactics as the situation demands. Not just a shooting game, it is a new type of flight shooter with added simulation elements!"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "T-29701H",
+      "regions": [
+        "eu"
+      ],
+      "titles": [
+        {
+          "region": "eu",
+          "language": "en",
+          "title": "StarFighter 3000"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "T-29701H-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Telstar Electronic Studios"
+        }
+      ],
+      "languages": [
+        "en",
+        "fr",
+        "de",
+        "it",
+        "es"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1996-06-21"
+        }
+      ],
+      "barcodes": [
+        "5 014469 801097"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "volume_label": "STARFIGHTER_3000",
+          "pvd": {
+            "creation": "1996-08-08 15:06:26.00 +05:00",
+            "modification": "1996-08-08 15:06:26.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "18:02:62",
+              "sectors": 81212,
+              "size": 191010624,
+              "crc32": "7816c814",
+              "md5": "7dd100eae5369af5ec5a950c6aa05692",
+              "sha1": "c98328778c6193bb48b9171d064d71c1a09e176d"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:47:33",
+              "sectors": 21558,
+              "size": 50704416,
+              "crc32": "8bf8276c",
+              "md5": "a7d47accd611021ab91b0d2d0d6db496",
+              "sha1": "9a1132e0c09cbf670a52cab78a1db718e4f004da"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "05:01:60",
+              "sectors": 22635,
+              "size": 53237520,
+              "crc32": "29bfd891",
+              "md5": "27452d16336ec05f6d0c0078b820b240",
+              "sha1": "8ba63ef61813e904506e27d428a1904c8dee952e"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:31:07",
+              "sectors": 15832,
+              "size": 37236864,
+              "crc32": "fa175fa9",
+              "md5": "0359677b0d3fa6d523a9af6cf11c790d",
+              "sha1": "d9024df2c7c062cb7eafbec581130ba05f7382e2"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:33:39",
+              "sectors": 11514,
+              "size": 27080928,
+              "crc32": "3218de48",
+              "md5": "59a687003ac8f8bad18b3983ab78f4fe",
+              "sha1": "e364ddd81c6586780e7975a449d434251c005ca1"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:47:49",
+              "sectors": 12574,
+              "size": 29574048,
+              "crc32": "a97a2f6d",
+              "md5": "b279c19f20b1f9acf7bd77e0862c9c09",
+              "sha1": "4faab2f7dd9b7d8c47385c328494d20c6f07d9a7"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "05:25:22",
+              "sectors": 24397,
+              "size": 57381744,
+              "crc32": "8271c27e",
+              "md5": "a1f8ca73a3d2a8425b44b4c1fdeecd56",
+              "sha1": "1f632cb81ca78748bc073e036d28514b687b9198"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "05:22:16",
+              "sectors": 24166,
+              "size": 56838432,
+              "crc32": "8a4f706f",
+              "md5": "5f393a6d6c18eff50f38a710edcaf022",
+              "sha1": "6194833f1cc6b57ebbce57e642d71259946b9f63"
+            },
+            {
+              "number": 9,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:05:62",
+              "sectors": 18437,
+              "size": 43363824,
+              "crc32": "19582f42",
+              "md5": "c5521badf9866b53933ca8e63003641c",
+              "sha1": "427591221aadb2482ebc111b27c55f2514311682"
+            }
+          ],
+          "total": {
+            "length": "51:37:50",
+            "sectors": 232325,
+            "size": 546428400,
+            "crc32": "df664c7e"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-29701HP-01063   A"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "StarFighter 3000 (Europe) (En,Fr,De,Es,It)",
+              "name": "StarFighter 3000"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "StarFighter 3000 is the next generation of space combat simulation that puts you in control of the most lethal flying machine the 31st century has ever seen. With enemy fighters, heat-seeking missiles and space cruisers to deal with, not to mention enemy SAM sites and radar installation, StarFighter 3000 is the state-of-the-art.\n\n- 60 varied missions over 4 levels\n- Unique camera viewing system\n- Blistering 3D graphics\n- Control up to 10 wingmen at one time\n- Non-linear mission structure\n- Superb soundtracks\n- Bonus levels, time limits, chain reactions, extra weapons & experimental fighter"
+        }
+      ]
+    }
+  ]
+}

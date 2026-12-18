@@ -1,0 +1,235 @@
+{
+  "title": "Daisuki",
+  "category": "Games",
+  "developer": "Success",
+  "genres": [
+    "Life Simulation"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "All"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 5
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6.4736
+        }
+      ]
+    },
+    {
+      "source": "SSM JP",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 4
+        },
+        {
+          "score": 6
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.002",
+      "id": "T-18510G",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "だいすき"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-18510G"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "GAGA Communications"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1997-07-04"
+        }
+      ],
+      "barcodes": [
+        "4 902333 100104"
+      ],
+      "disc_count": 2,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1997-05-24 15:01:35.00 +05:00",
+            "modification": "1997-05-24 15:01:35.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "62:13:64",
+              "sectors": 280039,
+              "size": 658651728,
+              "crc32": "57b70a26",
+              "md5": "f005becbf53356da2279ea7265dd6c42",
+              "sha1": "0efaae4467269aa13ddb27a9a0f8c5b214a73134"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:22:00",
+              "sectors": 1650,
+              "size": 3880800,
+              "crc32": "9f0c72a9",
+              "md5": "a0504ac125aabae3312a9f61d0becd00",
+              "sha1": "eb8a96c9bd1358cc8606e099bad61762df07790a"
+            }
+          ],
+          "total": {
+            "length": "62:35:64",
+            "sectors": 281689,
+            "size": 662532528,
+            "crc32": "9241bee2"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-18510GP-01640   A",
+              "mould_sid": "IFPI 3Q0C"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Daisuki (Japan) (Disc 1)",
+              "name": "Daisuki (Disc 1)"
+            }
+          ]
+        },
+        {
+          "disc_number": 2,
+          "pvd": {
+            "creation": "1997-05-18 00:48:37.00 +05:00",
+            "modification": "1997-05-18 00:48:37.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "04:47:12",
+              "sectors": 21537,
+              "size": 50655024,
+              "crc32": "fa9ec253",
+              "md5": "a4b8389f97c269abab8db923f5dc3c88",
+              "sha1": "3b2bf6b68fb6c7745dc80b4c4e2408d5b439236a"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:11:47",
+              "sectors": 9872,
+              "size": 23218944,
+              "crc32": "22e54b02",
+              "md5": "fe1d1f351d356660f06378ad2cd0ca2c",
+              "sha1": "b94e19b61787005cf4d96155e573c6da3d653f2b"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:51:54",
+              "sectors": 8379,
+              "size": 19707408,
+              "crc32": "0ebb40a0",
+              "md5": "e6cfc8bd9c36ec53314891083f2e8188",
+              "sha1": "1e49f83f5c70f06e2ed16b9dd905a5217a14d319"
+            }
+          ],
+          "total": {
+            "length": "08:50:38",
+            "sectors": 39788,
+            "size": 93581376,
+            "crc32": "cc853ed1"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-18510GP-01641   B",
+              "mould_sid": "IFPI 3Q03"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Daisuki (Japan) (Disc 2) (Special)",
+              "name": "Daisuki (Disc 2) (Special)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "凛々しい姿に秘められた、やさしさにふれてほしい…\n\n待望の最新作は、アドベンチャータイプの恋愛シミュレーション。主人公は、あなた。まず連邦軍士官学校（ユニオン・アカデミー）に入学。その日から彼女たちとの学園生活が始まる。ここでの生活がどうなるかは、あなたしだい。まずは、入学してみよう。"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "I want you to touch the gentleness hidden within their dignified appearance...\n\nThe long-awaited latest title is an adventure-style romance simulation. The hero is you. First, you enroll in the Federal Military Officer Academy (Union Academy). From that day, your school life with the girls begins. How your life here turns out is up to you. To start, try enrolling."
+        }
+      ]
+    }
+  ]
+}

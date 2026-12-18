@@ -1,0 +1,142 @@
+{
+  "title": "MediaROMancer: DA: Daisuke Asakura",
+  "category": "Multimedia",
+  "developer": "Fun House",
+  "genres": [
+    "Action"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 5
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.55
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "T-25001G",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ｍｅｄｉａＲＯＭａｎｃｅｒ＼浅倉大介"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-25001G"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Fun House"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1996-03-01"
+        }
+      ],
+      "barcodes": [
+        "4 988027 015114"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "38:43:44",
+              "sectors": 174269,
+              "size": 409880688,
+              "crc32": "801d3d40",
+              "md5": "198cb8700301fedb7bd26ca321944b3d",
+              "sha1": "65b02e6a29a9c5b50539027fc564f6e6d0c6802f"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:09:00",
+              "sectors": 675,
+              "size": 1587600,
+              "crc32": "98b87850",
+              "md5": "33457a4675db3c094697b2f10297d591",
+              "sha1": "8b3e47c1d570471cd6f00c8f975e44b7fbef0be3"
+            }
+          ],
+          "total": {
+            "length": "38:52:44",
+            "sectors": 174944,
+            "size": 411468288,
+            "crc32": "4651a216"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-25001GP-00707   1MM1   C   62",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3912"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "MediaROMancer - DA - Daisuke Asakura (Japan)",
+              "name": "MediaROMancer: DA: Daisuke Asakura"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "en",
+          "text": "mediaROMancer DA is a music multimedia disc devoted to Japanese musician and producer Daisuke Asakura. It is not a game, but an interactive collection built around his music, with a discography, interview clips and a look at the equipment in his studio, along with private video footage shot in Mexico.\n\nThere is also a light whack-a-mole style minigame: Asakura's manager has been kidnapped, and hitting the required number of targets sets him free. Runs on the Sega Saturn alone, with no Photo CD or other add-ons needed."
+        }
+      ]
+    }
+  ]
+}

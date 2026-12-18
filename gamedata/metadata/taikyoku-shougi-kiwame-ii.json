@@ -1,0 +1,191 @@
+{
+  "title": "Taikyoku Shougi: Kiwame II",
+  "category": "Games",
+  "developer": "LOG",
+  "genres": [
+    "Board Game"
+  ],
+  "max_players": 2,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "All"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 7
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.2142
+        }
+      ]
+    },
+    {
+      "source": "SSM JP",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 8
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.001",
+      "id": "T-29001G",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "対局将棋 極Ⅱ"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-29001G"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Mainichi Communications"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1996-11-29"
+        }
+      ],
+      "barcodes": [
+        "4 515978 000045"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "00:41:30",
+              "sectors": 3105,
+              "size": 7302960,
+              "crc32": "505b968d",
+              "md5": "e75c167d25fed20aa17d14607ad41897",
+              "sha1": "c157faf6adfa2538183064cffe9e91fa89b7e0bc"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:07:50",
+              "sectors": 575,
+              "size": 1352400,
+              "crc32": "aad96000",
+              "md5": "286c7af7364d8f0572ecd0c02340c68c",
+              "sha1": "192393b98a51abb335677107cc0eb7c67da487c7"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:39:26",
+              "sectors": 7451,
+              "size": 17524752,
+              "crc32": "d23009cc",
+              "md5": "fcaafcc3c4eaf6ca3ca59fcde33fa732",
+              "sha1": "0afc06fc4b042759976c7b9ebe611702a27f362d"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:39:09",
+              "sectors": 7434,
+              "size": 17484768,
+              "crc32": "7cd4daf5",
+              "md5": "610f25eb5346ff03ed267f19a539e5e5",
+              "sha1": "36f9386b008bb50a7412c88c12bffeed059e9933"
+            }
+          ],
+          "total": {
+            "length": "04:07:40",
+            "sectors": 18565,
+            "size": 43664880,
+            "crc32": "c07cc6d5"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-29001GP-01126   A",
+              "mould_sid": "IFPI 3Q0A"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Taikyoku Shougi - Kiwame II (Japan)",
+              "name": "Taikyoku Shougi: Kiwame II"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "「強さ」と「速さ」を誇る本格派将棋ソフトが最新の定跡データと機能充実でパワーアップ！\n\n棋力アップのための新機能が満載！\n・パソコン将棋最強の思考ルーチンに最新定跡データを搭載\n・どんな応じ手にも対応する対戦詰将棋搭載\n・詰将棋300題、次の一手300題、鑑賞曲詰集150題収録"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "The authentic shogi software that prides itself on strength and speed is powered up with the latest joseki data and a full set of features!\n\nPacked with new features to raise your shogi skill!\n- The strongest thinking routine in PC shogi, now with the latest opening data\n- Versus tsume shogi that handles any reply\n- Includes 300 tsume shogi problems, 300 next-move problems, and 150 artistic tsume problems"
+        }
+      ]
+    }
+  ]
+}

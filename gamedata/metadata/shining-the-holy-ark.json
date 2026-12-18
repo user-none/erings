@@ -1,0 +1,497 @@
+{
+  "title": "Shining the Holy Ark",
+  "category": "Games",
+  "developer": "Camelot Software Planning",
+  "genres": [
+    "Role-Playing"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "K-A"
+    },
+    {
+      "system": "ELSPA",
+      "rating": "11+"
+    },
+    {
+      "system": "Sega",
+      "rating": "All"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4.5
+        },
+        {
+          "category": "Sound",
+          "score": 3
+        },
+        {
+          "category": "Control",
+          "score": 4.5
+        },
+        {
+          "category": "FunFactor",
+          "score": 4.5
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 6.5
+        },
+        {
+          "score": 8.5
+        },
+        {
+          "score": 8
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.75
+        }
+      ]
+    },
+    {
+      "source": "SSM UK",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 93
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 82
+        }
+      ]
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 8
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.4983
+        }
+      ]
+    },
+    {
+      "source": "SSM JP",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.002",
+      "id": "MK-81306",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "MK81306-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1997-06-19"
+        }
+      ],
+      "barcodes": [
+        "4 974365 813062"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "24:20:49",
+              "sectors": 109549,
+              "size": 257659248,
+              "crc32": "b0ab7156",
+              "md5": "72b0faea7711d579c43a69af0b67455a",
+              "sha1": "852233b6f94f428ec2dcc215f9c01511c37121bc"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:10:23",
+              "sectors": 773,
+              "size": 1818096,
+              "crc32": "8c119b40",
+              "md5": "d4048c1e705f5c576dbd3dcdda9b9c19",
+              "sha1": "021edf3c2293243d6b6f52028fed44f569946249"
+            }
+          ],
+          "total": {
+            "length": "24:30:72",
+            "sectors": 110322,
+            "size": 259477344,
+            "crc32": "14e634ac"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "MK-81306P-01635   A   12345"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Shining the Holy Ark (Europe)",
+              "name": "Shining the Holy Ark"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.003",
+      "id": "MK-81306",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "81306"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1997-07-02"
+        }
+      ],
+      "barcodes": [
+        "0 10086 81306 7"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "24:20:50",
+              "sectors": 109550,
+              "size": 257661600,
+              "crc32": "f995d006",
+              "md5": "06fea2ffc7f67b4547606889db515504",
+              "sha1": "f55fd6cbea76dbf62a4d973200fa62fc49105936"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:10:23",
+              "sectors": 773,
+              "size": 1818096,
+              "crc32": "8c119b40",
+              "md5": "d4048c1e705f5c576dbd3dcdda9b9c19",
+              "sha1": "021edf3c2293243d6b6f52028fed44f569946249"
+            }
+          ],
+          "total": {
+            "length": "24:30:73",
+            "sectors": 110323,
+            "size": 259479696,
+            "crc32": "77091a05"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "*1S*   81306",
+              "mastering_sid": "IFPI L434",
+              "toolstamp": "A1",
+              "mould_sid": "IFPI 7456"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Shining the Holy Ark (USA)",
+              "name": "Shining the Holy Ark"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "An RPG Beyond Your Wildest Imagination\n\nImmerse yourself in a true multi-character RPG for Sega Saturn.\n\nAs the capable mercenary Arthur, you must summon every ounce of your role-playing prowess and lead your comrades on a do-or-die hunt for the kingdom's sacred artifacts. It's the RPG you've been waiting for, loaded with enough Medieval monsters and challenging \"four character\" control to stretch your role playing skills far beyond your wildest imagination."
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.005",
+      "id": "T-33101G",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "シャイニング・ザ・ホーリィアーク"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-33101G"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1996-12-20"
+        }
+      ],
+      "barcodes": [
+        "4 530098 961212"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "volume_label": "SHINING_THE_HOLY_ARK",
+          "pvd": {
+            "creation": "1996-11-22 06:19:10.00 -09:00",
+            "modification": "1996-11-22 06:19:10.00 -09:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "24:25:65",
+              "sectors": 109940,
+              "size": 258578880,
+              "crc32": "aa8aca9c",
+              "md5": "d9849fd195dd1bfc417856f44774c12d",
+              "sha1": "88ac52abb7faab33f260569870861592b3126bfc"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:10:23",
+              "sectors": 773,
+              "size": 1818096,
+              "crc32": "c19e3329",
+              "md5": "983fe5dac1be1934735c52becd514e9a",
+              "sha1": "f9bc05ea34f23f056060c203f5115b88be3c447b"
+            }
+          ],
+          "total": {
+            "length": "24:36:13",
+            "sectors": 110713,
+            "size": 260396976,
+            "crc32": "11f9f4b6"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-33101GP-01261   1MB1   C   6Y",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3982"
+            },
+            {
+              "number": 2,
+              "mastering_code": "T-33101GP-01261   1MB2   C   6Y",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3979"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Shining the Holy Ark (Japan) (1M)",
+              "name": "Shining the Holy Ark"
+            }
+          ]
+        },
+        {
+          "disc_number": 1,
+          "volume_label": "SHINING_THE_HOLY_ARK",
+          "pvd": {
+            "creation": "1996-11-22 06:19:10.00 -09:00",
+            "modification": "1996-11-22 06:19:10.00 -09:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "24:25:65",
+              "sectors": 109940,
+              "size": 258578880,
+              "crc32": "aa8aca9c",
+              "md5": "d9849fd195dd1bfc417856f44774c12d",
+              "sha1": "88ac52abb7faab33f260569870861592b3126bfc"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:10:23",
+              "sectors": 773,
+              "size": 1818096,
+              "crc32": "b875d3ca",
+              "md5": "2cd8384f79ae17d58acd5944bcf63cfc",
+              "sha1": "59ba9c4ec2631c1079d09066861d25641e327b87"
+            }
+          ],
+          "total": {
+            "length": "24:36:13",
+            "sectors": 110713,
+            "size": 260396976,
+            "crc32": "68121455"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-33101GP-01261   2M1   C   6Y",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3978"
+            },
+            {
+              "number": 2,
+              "mastering_code": "T-33101GP-01261   3M2   C   6Y",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3983"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Shining the Holy Ark (Japan) (2M, 3M)",
+              "name": "Shining the Holy Ark"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "3種の神器で古代の遺産を発動させるのだ!\n\n迷宮革命!\n\n日蝕の時に現われるという伝説の方舟が墜とされた!その目的はホーリィアークか創造主への反抗か?待ち受けるエンリッチ城の魔手や謎の洋館の貴族にアーサーと傭兵たちとの熱い戦いが、切って落とされた!\n\n新シャイニングと呼ぶに相応しい斬新なストーリーとリアルタイムなゲーム性、真に次世代のターン型RPGをここに贈ろう!"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Activate the ancient legacy with the three sacred treasures!\n\nA labyrinth revolution!\n\nThe legendary ark said to appear at the time of the eclipse has been shot down! Is its purpose the Holy Ark, or rebellion against the Creator? The fierce battle of Arthur and his mercenaries against the clutches of Enrich Castle and the nobles of a mysterious mansion that await them has begun!\n\nA fresh story worthy of being called the new Shining and real-time gameplay - we present to you a truly next-generation turn-based RPG!"
+        }
+      ]
+    }
+  ]
+}

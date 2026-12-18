@@ -1,0 +1,564 @@
+{
+  "title": "Defcon 5",
+  "category": "Games",
+  "developer": "Millennium Interactive",
+  "genres": [
+    "Adventure",
+    "Shooter"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "K-A"
+    },
+    {
+      "system": "Sega",
+      "rating": "All"
+    },
+    {
+      "system": "ELSPA",
+      "rating": "11+"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 3.5
+        },
+        {
+          "category": "Sound",
+          "score": 4.5
+        },
+        {
+          "category": "Control",
+          "score": 4
+        },
+        {
+          "category": "FunFactor",
+          "score": 3
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.5
+        },
+        {
+          "score": 6.5
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 7.5
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 4
+        },
+        {
+          "score": 4
+        },
+        {
+          "score": 4
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 2.523
+        }
+      ]
+    },
+    {
+      "source": "SSM JP",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 4
+        }
+      ]
+    },
+    {
+      "source": "SSM UK",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 67
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 74
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "T-1301H",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "デフコン５"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-24101G"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Multisoft"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1996-05-31"
+        }
+      ],
+      "barcodes": [
+        "4 948404 040030"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "21:37:38",
+              "sectors": 97313,
+              "size": 228880176,
+              "crc32": "ce8cbbec",
+              "md5": "ab5c6e7402c070b7eb0670bc7c666d3c",
+              "sha1": "db52080f8c51781d17e56efee77daaddf6106794"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "12:18:53",
+              "sectors": 55403,
+              "size": 130307856,
+              "crc32": "df81a8c2",
+              "md5": "b801c9609bf569e4fa574a1afd0117b0",
+              "sha1": "2a67feda95d18ce1200560302f755897bff1cca7"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "03:08:67",
+              "sectors": 14167,
+              "size": 33320784,
+              "crc32": "cca4b917",
+              "md5": "df2220494afa9a19a503bbe11fb45934",
+              "sha1": "062bea24bd82fd8db707fda2369afcde469479ef"
+            }
+          ],
+          "total": {
+            "length": "37:05:08",
+            "sectors": 166883,
+            "size": 392508816,
+            "crc32": "2391af70"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-24101GP-00751-P1K   V",
+              "mastering_sid": "IFPI L237",
+              "toolstamp": "12",
+              "mould_sid": "IFPI 4001"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Defcon 5 (Japan)",
+              "name": "Defcon 5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "T-1301H",
+      "regions": [
+        "us"
+      ],
+      "titles": [
+        {
+          "region": "us",
+          "language": "en",
+          "title": "Defcon 5: Peace Has a Price..."
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-1301H"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Data East USA"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1996-02-18"
+        }
+      ],
+      "barcodes": [
+        "0 13252 01701 6"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1996-01-05 12:08:55.00 +00:00",
+            "modification": "1996-01-05 12:08:55.00 +00:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "21:35:74",
+              "sectors": 97199,
+              "size": 228612048,
+              "crc32": "0c893243",
+              "md5": "b2f1fc0adfc84965f5bf93d7e3149a7b",
+              "sha1": "e8e9ac5136ff5b5786a604707cea21aed03e8abd"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "11:46:26",
+              "sectors": 52976,
+              "size": 124599552,
+              "crc32": "f8ac7923",
+              "md5": "1258c1de6671ed4bc23e003efd2a5d74",
+              "sha1": "595175531ecda37b850cd1199df49ae56a2d3adb"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:08:68",
+              "sectors": 14168,
+              "size": 33323136,
+              "crc32": "318ab4e4",
+              "md5": "ee71936e644eb4ce2b7082c5c44a7482",
+              "sha1": "104c4e48622cfc9c3b68fea7cfe0f74b67b902bb"
+            }
+          ],
+          "total": {
+            "length": "36:31:18",
+            "sectors": 164343,
+            "size": 386534736,
+            "crc32": "d3239d4a"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-1301H",
+              "mastering_sid": "IFPI L433",
+              "toolstamp": "1/96 1SA2"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Defcon 5 - Peace Has a Price... (USA)",
+              "name": "Defcon 5: Peace Has a Price..."
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "ja",
+          "text": "平和のツケを君はハラえるだろうか。\n\n3Dダンジョン（基地内）ではアクションシューティング、基地外では外敵を迎撃する360度ワイドレンジ高射砲でのシューティングをメインとするリアルタイムアドベンチャーゲーム。"
+        },
+        {
+          "region": "us",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Peace Has a Price...\n\nIntense cinematic action with one big difference - you're in control. Your skills, your experience, and your defense system are your only allies.\n\nFeatures:\n- Unmatched 3D animation with digitized graphics.\n- Dynamic, action-sensitive soundtrack to match the unfolding on screen drama.\n- Play from a defensive perspective - your best offense is your defense."
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.002",
+      "id": "T-25401H",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "T-25401H-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "GT Interactive Software"
+        },
+        {
+          "region": "fr",
+          "name": "GT Interactive Software"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1996-06"
+        }
+      ],
+      "barcodes": [
+        "5 029988 000906"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "21:36:17",
+              "sectors": 97217,
+              "size": 228654384,
+              "crc32": "0f0743c0",
+              "md5": "6798480b0bf7849854c82724aeb1e17d",
+              "sha1": "29f3e6fda18f9ceef1dcf49b32320e0885baa291"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "11:46:27",
+              "sectors": 52977,
+              "size": 124601904,
+              "crc32": "4988d527",
+              "md5": "e2fdb4d35c6accf7623083e9850e4337",
+              "sha1": "291c0c2f34755ea312bbd44eef9ca082d14146c9"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:08:68",
+              "sectors": 14168,
+              "size": 33323136,
+              "crc32": "578c45f6",
+              "md5": "56a29b30d426ea5e0ccf4605cd634f00",
+              "sha1": "5f2bcfda6ef3a0e41a5003e21e2883cc4f1d82e6"
+            }
+          ],
+          "total": {
+            "length": "36:31:37",
+            "sectors": 164362,
+            "size": 386579424,
+            "crc32": "c7402181"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-25401HP-00816 A"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Defcon 5 (Europe)",
+              "name": "Defcon 5"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "2205 Anno Domini\n\nIn the year of grace 2205, humanity mines the asteroids that orbit distant planets. The Tyron Corporation holds the monopoly on the defense of its bases.\n\nYou are alone on one of these bases, lost at the far reaches of space. The Tyron Corporation has put you in charge of locking down the base... when suddenly, after 200 years of peace, the aliens attack.\n\nIt is the start of a real race against the clock. You will have to repel the aliens' assault waves, place the automatic defenses strategically, and save the base. The stakes are high: stay alive and reveal to humanity the greatest deception in its history."
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.002",
+      "id": "T-25401H",
+      "regions": [
+        "fr"
+      ],
+      "product_numbers": [
+        {
+          "region": "fr",
+          "number": "T-25401H-09"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "GT Interactive Software"
+        },
+        {
+          "region": "fr",
+          "name": "GT Interactive Software"
+        }
+      ],
+      "languages": [
+        "fr"
+      ],
+      "release_dates": [
+        {
+          "region": "fr",
+          "date": "1996"
+        }
+      ],
+      "barcodes": [
+        "5 029988 000913"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "21:37:72",
+              "sectors": 97347,
+              "size": 228960144,
+              "crc32": "06fce61e",
+              "md5": "0fe1353adf1b615650e73c7749ffbce9",
+              "sha1": "af9043729d3b96f44ba0057dcb7d8801868f32b6"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "12:05:06",
+              "sectors": 54381,
+              "size": 127904112,
+              "crc32": "3b32a68f",
+              "md5": "d511f9c9e3234aeca93916a150a79c52",
+              "sha1": "ee8c1a6c467c5ad3e8b14fc071b628cf136257dd"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:08:68",
+              "sectors": 14168,
+              "size": 33323136,
+              "crc32": "578c45f6",
+              "md5": "56a29b30d426ea5e0ccf4605cd634f00",
+              "sha1": "5f2bcfda6ef3a0e41a5003e21e2883cc4f1d82e6"
+            }
+          ],
+          "total": {
+            "length": "36:51:71",
+            "sectors": 165896,
+            "size": 390187392,
+            "crc32": "c9d815c9"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-25401HP-00829   A"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Defcon 5 (France)",
+              "name": "Defcon 5"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

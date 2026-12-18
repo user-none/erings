@@ -1,0 +1,576 @@
+{
+  "title": "Moon Cradle",
+  "category": "Games",
+  "developer": "TOSE",
+  "genres": [
+    "Adventure"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "All"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6.6428
+        }
+      ]
+    },
+    {
+      "source": "SSM JP",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.001",
+      "id": "T-9109G",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ムーン・クレイドル"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-9109G"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Pack-In-Soft"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1997-06-27"
+        }
+      ],
+      "disc_count": 3,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1997-05-07 10:56:12.00 -09:00",
+            "modification": "1997-05-07 10:56:12.00 -09:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "27:08:03",
+              "sectors": 122103,
+              "size": 287186256,
+              "crc32": "2cf95557",
+              "md5": "96982d9bbf85a5213e05b19334de91ed",
+              "sha1": "3cf9aa9e43e9d709077fa5193910184ee9725431"
+            },
+            {
+              "number": 2,
+              "type": "Data/Mode 2",
+              "pregap": "00:04:00",
+              "length": "25:15:11",
+              "sectors": 113636,
+              "size": 267271872,
+              "crc32": "415ee535",
+              "md5": "61636559a865ea4b2e50ab0897c4803d",
+              "sha1": "9236c225ba3f308986c889c1d104e2f039348b41"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:14:00",
+              "sectors": 1050,
+              "size": 2469600,
+              "crc32": "c1426d50",
+              "md5": "f3389b407df031a82732257e778b912c",
+              "sha1": "8c41ff12a73057f1e4b173cfef6ce21a8fe64777"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:28:25",
+              "sectors": 2125,
+              "size": 4998000,
+              "crc32": "b2111358",
+              "md5": "8795d083f5e9a36d7b675a0d7f66eebf",
+              "sha1": "257149bc4addeac19506101e36b553ea6b154321"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:37:72",
+              "sectors": 2847,
+              "size": 6696144,
+              "crc32": "f7ce2970",
+              "md5": "ded8113e62ee2631386bf5ebdb6d266d",
+              "sha1": "015dcf38b0cc4adaf8a7b31571ac8fcf585242cb"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "01:00:55",
+              "sectors": 4555,
+              "size": 10713360,
+              "crc32": "43c5e893",
+              "md5": "32a696818774411a02caabeda0f2c089",
+              "sha1": "673f0d43ad02be63cdea6dde2d6cc136ef3de7ad"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:59:38",
+              "sectors": 4463,
+              "size": 10496976,
+              "crc32": "fbf375c9",
+              "md5": "15c6cb6b9d7ca9b3ae939e0a12cea8fd",
+              "sha1": "c26d407d9bf30153065fe1b9cf59a236dc7762b1"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:50:62",
+              "sectors": 3812,
+              "size": 8965824,
+              "crc32": "ee064f87",
+              "md5": "2b7491dc423e38c92c9a15a7f977a208",
+              "sha1": "d42f7b25a75142b68c44c57972a7c3e0a8867093"
+            },
+            {
+              "number": 9,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:42:37",
+              "sectors": 3187,
+              "size": 7495824,
+              "crc32": "2d73b0b8",
+              "md5": "3e79385c3733cbff03abef32a16f5957",
+              "sha1": "e20eb3a949baed17e03473f57c61cf815f89c230"
+            },
+            {
+              "number": 10,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:48:03",
+              "sectors": 3603,
+              "size": 8474256,
+              "crc32": "ce549046",
+              "md5": "216babc79a3c1ff012ecdba722cb5708",
+              "sha1": "1a44c1c65cfb91a73e2a3f7fb112d68dd1c3c075"
+            },
+            {
+              "number": 11,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "01:42:00",
+              "sectors": 7650,
+              "size": 17992800,
+              "crc32": "63f1b14b",
+              "md5": "27ef56c817c51d45d75325351c8eec65",
+              "sha1": "35f6895702c44629d818d63a1960c782a2efc6f3"
+            }
+          ],
+          "total": {
+            "length": "59:47:06",
+            "sectors": 269031,
+            "size": 632760912,
+            "crc32": "770a04ab"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-9109GP-01584-P1C   V",
+              "mastering_sid": "IFPI L231",
+              "toolstamp": "11",
+              "mould_sid": "IFPI4011"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Moon Cradle (Japan) (Disc 1)",
+              "name": "Moon Cradle (Disc 1)"
+            }
+          ]
+        },
+        {
+          "disc_number": 2,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "27:13:53",
+              "sectors": 122528,
+              "size": 288185856,
+              "crc32": "c96baab6",
+              "md5": "c85836c82668ee97bdd71c34f750f429",
+              "sha1": "626772064e1def9a9feb6675d85d0d2bf1053fea"
+            },
+            {
+              "number": 2,
+              "type": "Data/Mode 2",
+              "pregap": "00:04:00",
+              "length": "29:52:44",
+              "sectors": 134444,
+              "size": 316212288,
+              "crc32": "052e2fd7",
+              "md5": "e160bba5bb4ab7b97e6d81066a91c8da",
+              "sha1": "d0c34b65298ec89dc6065fd97b93553d23cb4e26"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:13:74",
+              "sectors": 1049,
+              "size": 2467248,
+              "crc32": "5b72f9cd",
+              "md5": "5105f191188365a65d6379738b618d21",
+              "sha1": "5be9b1cc4042b88c38ad941a366ff8aa1f4058bf"
+            }
+          ],
+          "total": {
+            "length": "57:20:21",
+            "sectors": 258021,
+            "size": 606865392,
+            "crc32": "86da12eb"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-9109GP-01585-P1K V"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Moon Cradle (Japan) (Disc 2)",
+              "name": "Moon Cradle (Disc 2)"
+            }
+          ]
+        },
+        {
+          "disc_number": 3,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "28:52:63",
+              "sectors": 129963,
+              "size": 305672976,
+              "crc32": "7b87ad8e",
+              "md5": "a744a252d970cee920f440902e12b1dd",
+              "sha1": "7baa5550126ebd63f8532fb65a3e6f9fe5763788"
+            },
+            {
+              "number": 2,
+              "type": "Data/Mode 2",
+              "pregap": "00:04:00",
+              "length": "26:09:42",
+              "sectors": 117717,
+              "size": 276870384,
+              "crc32": "866a9196",
+              "md5": "65b53870d4a41194c2fe7aed628fbf87",
+              "sha1": "ba727a04882f10027042946ea3a9fb6031a1b95d"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:14:00",
+              "sectors": 1050,
+              "size": 2469600,
+              "crc32": "c1426d50",
+              "md5": "f3389b407df031a82732257e778b912c",
+              "sha1": "8c41ff12a73057f1e4b173cfef6ce21a8fe64777"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "03:17:74",
+              "sectors": 14849,
+              "size": 34924848,
+              "crc32": "3d610624",
+              "md5": "3553f7e3cd284fcdc02516c248743c8e",
+              "sha1": "4f7bc94064c128b72be16ed3a90222abef1d0aa1"
+            }
+          ],
+          "total": {
+            "length": "58:34:29",
+            "sectors": 263579,
+            "size": 619937808,
+            "crc32": "a62ece26"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-9109GP-01586-P1C V"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Moon Cradle (Japan) (Disc 3)",
+              "name": "Moon Cradle (Disc 3)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "飯田譲治（『NIGHT HEAD』監督、『Gift -ギフト-』脚本）が贈るアドベンチャーゲーム\n\n緊迫のサスペンスゲーム、実写映像がリアルに迫る！CinepakとMPEG映像両収録！\n\n次々に失踪していく少女たち。調査を続けるうちに、不思議な共通点が見えてくる……。\n\n探偵・根来の行動を操作するＣＧ画面と、華麗なキャストで臨場感を盛り上げる豊富な映像を融合。アクションあり、意外なトリックありのマルチエンディングストーリー。\n\nあなたは、この悪夢の真相にたどりつけるか――!?"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "An adventure game from Joji Iida (director of \"Night Head\", screenwriter of \"Gift\")\n\nA tense suspense game where live-action video brings it close to reality! Includes both Cinepak and MPEG video!\n\nOne after another, girls go missing. As the investigation continues, a strange common thread comes into view......\n\nIt fuses CG screens where you control the actions of detective Negoro with rich video featuring a gorgeous cast that heightens the sense of presence. A multi-ending story with action and unexpected tricks.\n\nCan you reach the truth behind this nightmare - !?"
+        }
+      ]
+    },
+    {
+      "label": "Taikenban",
+      "content": "final",
+      "distribution": "not_for_sale",
+      "revision": "1.001",
+      "id": "T-9109G",
+      "regions": [
+        "jp"
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-9109G"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1997-06-27"
+        }
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1997-05-07 10:56:12.00 -09:00",
+            "modification": "1997-05-07 10:56:12.00 -09:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "27:08:03",
+              "sectors": 122103,
+              "size": 287186256,
+              "crc32": "2cf95557",
+              "md5": "96982d9bbf85a5213e05b19334de91ed",
+              "sha1": "3cf9aa9e43e9d709077fa5193910184ee9725431"
+            },
+            {
+              "number": 2,
+              "type": "Data/Mode 2",
+              "pregap": "00:04:00",
+              "length": "25:15:11",
+              "sectors": 113636,
+              "size": 267271872,
+              "crc32": "415ee535",
+              "md5": "61636559a865ea4b2e50ab0897c4803d",
+              "sha1": "9236c225ba3f308986c889c1d104e2f039348b41"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:14:00",
+              "sectors": 1050,
+              "size": 2469600,
+              "crc32": "c1426d50",
+              "md5": "f3389b407df031a82732257e778b912c",
+              "sha1": "8c41ff12a73057f1e4b173cfef6ce21a8fe64777"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:28:25",
+              "sectors": 2125,
+              "size": 4998000,
+              "crc32": "b2111358",
+              "md5": "8795d083f5e9a36d7b675a0d7f66eebf",
+              "sha1": "257149bc4addeac19506101e36b553ea6b154321"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:37:72",
+              "sectors": 2847,
+              "size": 6696144,
+              "crc32": "f7ce2970",
+              "md5": "ded8113e62ee2631386bf5ebdb6d266d",
+              "sha1": "015dcf38b0cc4adaf8a7b31571ac8fcf585242cb"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "01:00:55",
+              "sectors": 4555,
+              "size": 10713360,
+              "crc32": "43c5e893",
+              "md5": "32a696818774411a02caabeda0f2c089",
+              "sha1": "673f0d43ad02be63cdea6dde2d6cc136ef3de7ad"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:59:38",
+              "sectors": 4463,
+              "size": 10496976,
+              "crc32": "fbf375c9",
+              "md5": "15c6cb6b9d7ca9b3ae939e0a12cea8fd",
+              "sha1": "c26d407d9bf30153065fe1b9cf59a236dc7762b1"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:50:62",
+              "sectors": 3812,
+              "size": 8965824,
+              "crc32": "ee064f87",
+              "md5": "2b7491dc423e38c92c9a15a7f977a208",
+              "sha1": "d42f7b25a75142b68c44c57972a7c3e0a8867093"
+            },
+            {
+              "number": 9,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:42:37",
+              "sectors": 3187,
+              "size": 7495824,
+              "crc32": "2d73b0b8",
+              "md5": "3e79385c3733cbff03abef32a16f5957",
+              "sha1": "e20eb3a949baed17e03473f57c61cf815f89c230"
+            },
+            {
+              "number": 10,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:48:03",
+              "sectors": 3603,
+              "size": 8474256,
+              "crc32": "ce549046",
+              "md5": "216babc79a3c1ff012ecdba722cb5708",
+              "sha1": "1a44c1c65cfb91a73e2a3f7fb112d68dd1c3c075"
+            },
+            {
+              "number": 11,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "01:42:00",
+              "sectors": 7650,
+              "size": 17992800,
+              "crc32": "63f1b14b",
+              "md5": "27ef56c817c51d45d75325351c8eec65",
+              "sha1": "35f6895702c44629d818d63a1960c782a2efc6f3"
+            }
+          ],
+          "total": {
+            "length": "59:47:06",
+            "sectors": 269031,
+            "size": 632760912,
+            "crc32": "770a04ab"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-9109GP-01584-P1C   V",
+              "mastering_sid": "IFPI L231",
+              "toolstamp": "11",
+              "mould_sid": "IFPI4011"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Moon Cradle (Japan) (Disc 1)",
+              "name": "Moon Cradle (Disc 1)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,260 @@
+{
+  "title": "Ronde",
+  "category": "Games",
+  "developer": "Multimedia Intelligence Transfer",
+  "genres": [
+    "Role-Playing",
+    "Strategy"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "All"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 4
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6.2608
+        }
+      ]
+    },
+    {
+      "source": "SSM JP",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 4
+        },
+        {
+          "score": 6
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.001",
+      "id": "T-14415G",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "輪舞曲"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-14415G"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Atlus"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1997-10-30"
+        }
+      ],
+      "barcodes": [
+        "4 984995 800189"
+      ],
+      "disc_count": 2,
+      "media": [
+        {
+          "disc_number": 1,
+          "volume_label": "RONDE",
+          "pvd": {
+            "creation": "1997-09-24 03:45:27.00 +05:00",
+            "modification": "1997-09-24 03:45:27.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "57:14:28",
+              "sectors": 257578,
+              "size": 605823456,
+              "crc32": "2b59990f",
+              "md5": "543ddea9e418f823fcf24b3fbfd1632f",
+              "sha1": "ad2ba8ff938cba9c3e28cd238b9f1d6edc17acdf"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:22:00",
+              "sectors": 1650,
+              "size": 3880800,
+              "crc32": "7367dccc",
+              "md5": "2a04ef040f77dcff5900186b0e571695",
+              "sha1": "f8e27f1e4c71295adbb816d432672cba9f331b8e"
+            }
+          ],
+          "total": {
+            "length": "57:36:28",
+            "sectors": 259228,
+            "size": 609704256,
+            "crc32": "73172835"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-14415GP-01872   1MB4   C   7X",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3903"
+            },
+            {
+              "number": 2,
+              "mastering_code": "T-14415GP-01872   1MB5   C   7X",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3903"
+            },
+            {
+              "number": 3,
+              "mastering_code": "T-14415GP-01872   1MM1   C   7X"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Ronde (Japan) (Disc 1)",
+              "name": "Ronde (Disc 1)"
+            }
+          ]
+        },
+        {
+          "disc_number": 2,
+          "volume_label": "RONDE",
+          "pvd": {
+            "creation": "1997-09-24 03:42:45.00 +05:00",
+            "modification": "1997-09-24 03:42:45.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "55:22:59",
+              "sectors": 249209,
+              "size": 586139568,
+              "crc32": "7a2bee9d",
+              "md5": "060ac04fb57a2807f12a9b0c7c9debd9",
+              "sha1": "3a374c96a810b30f748aa25b927cdb02b807aaf2"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:22:00",
+              "sectors": 1650,
+              "size": 3880800,
+              "crc32": "90413f75",
+              "md5": "b3ebf764f6c33a41904b5fc38d8ec6ec",
+              "sha1": "aca7a32a03b0d275f2ab61fe067c3aa61f6049c2"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:52:56",
+              "sectors": 12956,
+              "size": 30472512,
+              "crc32": "a2a05764",
+              "md5": "ee2da0ca97771877f97011e205fa9674",
+              "sha1": "7255d8cdb638d1fafa6d53159125a853ce939b6c"
+            }
+          ],
+          "total": {
+            "length": "58:37:40",
+            "sectors": 263815,
+            "size": 620492880,
+            "crc32": "be025846"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-14415GP-01877   1MB2   C   7X",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3905"
+            },
+            {
+              "number": 2,
+              "mastering_code": "T-14415GP-01877   1MB4   C   7X",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3905"
+            },
+            {
+              "number": 3,
+              "mastering_code": "T-14415GP-01877   1MM1   C   7X"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Ronde (Japan) (Disc 2)",
+              "name": "Ronde (Disc 2)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "輪廻転生それは、輪舞曲のように。\n\n■前作「魔神転生シリーズ」のシステムに加え、悪魔との会話、ユニット化、契約システム、勢力争い、武器封印、そして新合体が搭載！\n■人として…、共存、そして裏切り。まったく異なるマルチストーリー・マルチエンディングを用意！\n■人気漫画家　柳澤一明氏デザインによるキャラクターが独特な世界観を構築！"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Reincarnation, like a rondo.\n\n- On top of the system of the previous \"Majin Tensei series,\" it adds conversations with demons, unit formation, a contract system, power struggles, weapon sealing, and a new fusion system!\n- As a human... coexistence, and betrayal. Completely different multiple stories and multiple endings are included!\n- Characters designed by popular manga artist Kazuaki Yanagisawa build a unique world!"
+        }
+      ]
+    }
+  ]
+}

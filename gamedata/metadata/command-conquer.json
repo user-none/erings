@@ -1,0 +1,2618 @@
+{
+  "title": "Command & Conquer",
+  "category": "Games",
+  "developer": "Westwood Studios",
+  "genres": [
+    "Strategy"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "T"
+    },
+    {
+      "system": "Sega",
+      "rating": "All"
+    },
+    {
+      "system": "ELSPA",
+      "rating": "15+"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 4.5
+        },
+        {
+          "category": "Control",
+          "score": 3
+        },
+        {
+          "category": "FunFactor",
+          "score": 4.5
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 9
+        },
+        {
+          "score": 9
+        },
+        {
+          "score": 9
+        },
+        {
+          "score": 8.5
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 9
+        }
+      ]
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 8
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.5909
+        }
+      ]
+    },
+    {
+      "source": "SSM JP",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 8
+        }
+      ]
+    },
+    {
+      "source": "SSM UK",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 94
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 85
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 90
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "T-7028H",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-7028H"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Virgin Interactive Entertainment"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1996-12-17"
+        }
+      ],
+      "barcodes": [
+        "0 52145 89008 4"
+      ],
+      "disc_count": 2,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1996-10-28 12:00:00.00 +00:00",
+            "modification": "1996-10-28 12:00:00.00 +00:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "36:55:09",
+              "sectors": 166134,
+              "size": 390747168,
+              "crc32": "3bdfff19",
+              "md5": "cc0200f85f46679e7fe1445b56a2a196",
+              "sha1": "dd073bd7e20ec8233718fdff2947bf1ca5c36ed3"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:08:44",
+              "sectors": 644,
+              "size": 1514688,
+              "crc32": "d7c2fb3e",
+              "md5": "484667bfb59d0ee27b02aef47130a082",
+              "sha1": "923eff05bd4fba27cae2a199b54e677b83bb1e87"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:02",
+              "length": "01:03:33",
+              "sectors": 4758,
+              "size": 11190816,
+              "crc32": "2d643319",
+              "md5": "682a7dcc4c728b1fdce3cddf844877ea",
+              "sha1": "5358809d5e1c4528e24c35c2740e2d373596d1bb"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:02",
+              "length": "00:42:15",
+              "sectors": 3165,
+              "size": 7444080,
+              "crc32": "49aee556",
+              "md5": "4d09cfa0fed001b8048aebd7acbc0ff7",
+              "sha1": "450f92f2e5896f887fd171eacce79cb71654b8d7"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:01:01",
+              "sectors": 13576,
+              "size": 31930752,
+              "crc32": "4a4f271e",
+              "md5": "ccb619628903face19da64085a1e07ec",
+              "sha1": "1530dfae1b816a84d1bcc75571236b19ec714d95"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:56:19",
+              "sectors": 13219,
+              "size": 31091088,
+              "crc32": "1e1f4ac9",
+              "md5": "a6f2bdbff080bcf8a89e6ac39f97625b",
+              "sha1": "a8edd2d6bc755c866b3d5616363cf39fb1a83063"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:02:02",
+              "length": "02:22:57",
+              "sectors": 10707,
+              "size": 25182864,
+              "crc32": "eda339c7",
+              "md5": "98b5cc381a794a0c40e99d511994dce5",
+              "sha1": "6111137305d86113ecc07c091d89625d65febe8d"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:02:02",
+              "length": "02:51:06",
+              "sectors": 12831,
+              "size": 30178512,
+              "crc32": "5592cbe9",
+              "md5": "4ece9acd28dbeb5415d3729f997d28b9",
+              "sha1": "9cc85641323f083ed2c4416df4da53ea9941316d"
+            },
+            {
+              "number": 9,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:58:38",
+              "sectors": 13388,
+              "size": 31488576,
+              "crc32": "15c57e8c",
+              "md5": "4ca90f39146b19972ec395135e0029a2",
+              "sha1": "a097d5248d866c41db41590ba32b10cff264474c"
+            },
+            {
+              "number": 10,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:32:59",
+              "sectors": 15959,
+              "size": 37535568,
+              "crc32": "e50aea39",
+              "md5": "5ece9bdd2841e4b1c847e20f2a6e805d",
+              "sha1": "32a017038b4615a7fbef95cf055db1f8c6dcd1c0"
+            },
+            {
+              "number": 11,
+              "type": "Audio",
+              "pregap": "00:02:02",
+              "length": "03:00:23",
+              "sectors": 13523,
+              "size": 31806096,
+              "crc32": "64174dca",
+              "md5": "951fe0586727df2c77dd76efe2075438",
+              "sha1": "29951e43e7e9dd0cd68d587705396f3e9f0d9372"
+            },
+            {
+              "number": 12,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:18:22",
+              "sectors": 14872,
+              "size": 34978944,
+              "crc32": "0c127e95",
+              "md5": "21cb2896f6ba5fe59c05b79a924f151e",
+              "sha1": "dcaa2f470550a306dc7c8082e4ea0be0a9dfdfce"
+            }
+          ],
+          "total": {
+            "length": "62:50:26",
+            "sectors": 282776,
+            "size": 665089152,
+            "crc32": "150daeaf"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "JVC   SATURNT7028HA P1H",
+              "toolstamp": "11",
+              "mould_sid": "IFPI 4111"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Command & Conquer (USA) (Disc 1) (GDI Disc)",
+              "name": "Command & Conquer (Disc 1) (GDI Disc)"
+            }
+          ]
+        },
+        {
+          "disc_number": 2,
+          "pvd": {
+            "creation": "1996-10-28 12:00:00.00 +00:00",
+            "modification": "1996-10-28 12:00:00.00 +00:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "30:27:16",
+              "sectors": 137041,
+              "size": 322320432,
+              "crc32": "7b441190",
+              "md5": "092d28dd20cedaa04d69a9be19b7de4b",
+              "sha1": "1005081671bcaf2db906eea0f5d9174a767e09f1"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:08:45",
+              "sectors": 645,
+              "size": 1517040,
+              "crc32": "a02288bd",
+              "md5": "84ed0d7bc89649b1c439b3907be47977",
+              "sha1": "13fe0e4adf9602b4280488f1e1a9c966129a5519"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:02",
+              "length": "00:21:65",
+              "sectors": 1640,
+              "size": 3857280,
+              "crc32": "b8bf801f",
+              "md5": "b73b5a9c7c25c6dcb519889814cf3a81",
+              "sha1": "9789844c2dd60bbedae3c18e8e06d6ef4cbb42ef"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:02",
+              "length": "01:03:35",
+              "sectors": 4760,
+              "size": 11195520,
+              "crc32": "4a920f48",
+              "md5": "287ea6f17907822a0f19cc2f16a704d7",
+              "sha1": "2a35dd29f02aaa468ccad9058f44e563d31e2e24"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:42:13",
+              "sectors": 3163,
+              "size": 7439376,
+              "crc32": "9136742a",
+              "md5": "5e705e75b252e0f60d087e9bd59f0805",
+              "sha1": "fcbe6db53b90c22faa2267cc658cee30c88a93ca"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:56:19",
+              "sectors": 13219,
+              "size": 31091088,
+              "crc32": "28db49ce",
+              "md5": "cfe60572ec53ad6d1fd68ba961d4db6b",
+              "sha1": "de41da4d1aae5e6c6f3beb45c2f74be06b3bf3d2"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:02:02",
+              "length": "00:51:48",
+              "sectors": 3873,
+              "size": 9109296,
+              "crc32": "dbbad500",
+              "md5": "f2f907143759d7b6c3bccbb7733cc726",
+              "sha1": "bf190a7339e49449e980effc0d5ade42c00a9636"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:02:02",
+              "length": "02:54:57",
+              "sectors": 13107,
+              "size": 30827664,
+              "crc32": "dd666fa2",
+              "md5": "f4efca7067c765457891dff6516a0f21",
+              "sha1": "7b3bcd452a3ff1057008612bc19f2b2cf31788ae"
+            },
+            {
+              "number": 9,
+              "type": "Audio",
+              "pregap": "00:02:02",
+              "length": "02:22:59",
+              "sectors": 10709,
+              "size": 25187568,
+              "crc32": "5144846e",
+              "md5": "e1a95e2755628865c0765bb1356f80c7",
+              "sha1": "a548fbd3d024e7ed0db7fa204c043f02fd9441c6"
+            },
+            {
+              "number": 10,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:04:32",
+              "sectors": 9332,
+              "size": 21948864,
+              "crc32": "9f93e5a0",
+              "md5": "5c9816b63e32d3dd7ca45f9d2f0a7488",
+              "sha1": "bb6083f9cc33d7341adc7eb90c52d8349bac7b61"
+            },
+            {
+              "number": 11,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:34:68",
+              "sectors": 11618,
+              "size": 27325536,
+              "crc32": "88336287",
+              "md5": "f00f0edae987a876838c5541b51752cf",
+              "sha1": "d6096276137f4731fb3f0d41653d309a5dc3e594"
+            },
+            {
+              "number": 12,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:51:04",
+              "sectors": 12829,
+              "size": 30173808,
+              "crc32": "f869cdf8",
+              "md5": "037fcbc4bc22c498e66c7338a9ea10b4",
+              "sha1": "cdf6f321170b242f2acb116b46b6316b4c23eb5d"
+            },
+            {
+              "number": 13,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:17:26",
+              "sectors": 14801,
+              "size": 34811952,
+              "crc32": "4aafccce",
+              "md5": "1c81f237494b6f72e3c07b5b648a4cce",
+              "sha1": "8fff8875bca34739fdb010f80b858fefa798f2dc"
+            },
+            {
+              "number": 14,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:27:59",
+              "sectors": 15584,
+              "size": 36653568,
+              "crc32": "ca24079d",
+              "md5": "5e87ec4fe7594bb248bad1eaee307947",
+              "sha1": "b041093427d8cabcc07b43587900f48f5d07ea60"
+            },
+            {
+              "number": 15,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:09:25",
+              "sectors": 14200,
+              "size": 33398400,
+              "crc32": "38d9c8e0",
+              "md5": "23f260536eb6b04332e0e2813fce8fb9",
+              "sha1": "462e052ee566db08a2d3a453b1b047d962b1ec2c"
+            },
+            {
+              "number": 16,
+              "type": "Audio",
+              "pregap": "00:02:02",
+              "length": "02:40:43",
+              "sectors": 12043,
+              "size": 28325136,
+              "crc32": "49f4609a",
+              "md5": "f850e8300eb3c03fcd66d631482cd1d8",
+              "sha1": "2ce415662129959abd31da366f333961414faaec"
+            }
+          ],
+          "total": {
+            "length": "61:54:14",
+            "sectors": 278564,
+            "size": 655182528,
+            "crc32": "16da3979"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "SATURNT7028HB P1H",
+              "mastering_sid": "IFPI L238",
+              "toolstamp": "12",
+              "mould_sid": "IFPI 4111"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Command & Conquer (USA) (Disc 2) (NOD Disc)",
+              "name": "Command & Conquer (Disc 2) (NOD Disc)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "More than one million sold worldwide!\n\nWelcome to the New World Order\n\nIn this gritty high-tech world, guerrilla strategies, savage combat and merciless destruction are the norm. Choose a side and then prepare for combat on a global scale. Will you rule? Or be ruled?\n\n- Hyper-real combat experience with fast-paced game play of up to 60 frames per second.\n- Dozens of units including stealth tanks, ion cannons and flamethrower infantry.\n- Adrenaline-pumping soundtrack in Red Book audio for incredible stereo sound.\n\nPacked with intense action video and 3-D rendered excitement!\n\nWith more than 1 million units sold worldwide, Command & Conquer is one of the most popular games of all time!"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.005",
+      "id": "GS-9131",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "コマンド＆コンカー"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "GS-9131"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1997-04-25"
+        }
+      ],
+      "barcodes": [
+        "4 974365 091316"
+      ],
+      "disc_count": 2,
+      "media": [
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "36:56:25",
+              "sectors": 166225,
+              "size": 390961200,
+              "crc32": "683c0208",
+              "md5": "8459b6a776ec75872be9b0c51f74fe36",
+              "sha1": "ee0c5628486427efafdb8410ebb3a79e1627e181"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:11:51",
+              "sectors": 876,
+              "size": 2060352,
+              "crc32": "44c83199",
+              "md5": "1ec0fa32c034683010ae3e69c7cb2a28",
+              "sha1": "6fe71bbbc7ec1df2f61e72fc89e671002b5e95b9"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:03:33",
+              "sectors": 4758,
+              "size": 11190816,
+              "crc32": "a8c5f6e3",
+              "md5": "d598c8af05a8f22c4f9a6ec942bf5fa5",
+              "sha1": "a58e2e735b1cef40d069f4a6b55d98889b1b5075"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:42:13",
+              "sectors": 3163,
+              "size": 7439376,
+              "crc32": "a2987214",
+              "md5": "c736d3d8e825ac398ee511c4c9b800d8",
+              "sha1": "524567bba123e919bd4cf124d1e984ffbe51876f"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:01:01",
+              "sectors": 13576,
+              "size": 31930752,
+              "crc32": "3da89784",
+              "md5": "f13bcd84e1c0907428283aae904edd02",
+              "sha1": "89af18d62d0808707bd80b7ca916a23a3ff94a8b"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:56:21",
+              "sectors": 13221,
+              "size": 31095792,
+              "crc32": "afe684b9",
+              "md5": "202050c8d4de4fd1ff8d9587a8589afb",
+              "sha1": "35386fb7bd0765e1c40073e0e994fb9690ea0181"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:22:57",
+              "sectors": 10707,
+              "size": 25182864,
+              "crc32": "7f2988e4",
+              "md5": "374151b27bf6a40765e5553c969d700b",
+              "sha1": "9a3058dbc2ff26bc473341f5ec7b698be2eaab49"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:51:04",
+              "sectors": 12829,
+              "size": 30173808,
+              "crc32": "e9960c92",
+              "md5": "b317d9e1c578b4a9882d138b854ec66d",
+              "sha1": "341d842cc8c8dac8cddc5e72a386a12f5467c8c5"
+            },
+            {
+              "number": 9,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:58:38",
+              "sectors": 13388,
+              "size": 31488576,
+              "crc32": "1fce0fb4",
+              "md5": "163d762b8aed6fab41b5e7dd2870ed42",
+              "sha1": "747a4aabc9b033dad3c8896a2947b047c948dd13"
+            },
+            {
+              "number": 10,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:32:61",
+              "sectors": 15961,
+              "size": 37540272,
+              "crc32": "cd1a98e7",
+              "md5": "30692253b9835e5896c092149e676daf",
+              "sha1": "71ddf7a6b01a72de3444037b545d7486d65e3ab4"
+            },
+            {
+              "number": 11,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:00:21",
+              "sectors": 13521,
+              "size": 31801392,
+              "crc32": "68068e4d",
+              "md5": "eece4731476709316883fb98b3512614",
+              "sha1": "e7b889d138b47ac9ac9a7f33de65fad4e68fc371"
+            },
+            {
+              "number": 12,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:18:21",
+              "sectors": 14871,
+              "size": 34976592,
+              "crc32": "d1f3c9ba",
+              "md5": "843a5ad67eb3e6e233f74eb195a159a0",
+              "sha1": "2d979afecabca724a19884ad3558e5ed42227ca1"
+            }
+          ],
+          "total": {
+            "length": "62:54:46",
+            "sectors": 283096,
+            "size": 665841792,
+            "crc32": "caf393fc"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "GS-9131P-01381   A",
+              "mould_sid": "IFPI 3Q04"
+            },
+            {
+              "number": 2,
+              "mastering_code": "GS-9131P-01381   B",
+              "mould_sid": "IFPI 3Q03"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Command & Conquer (Japan) (Disc 1) (GDI Disc)",
+              "name": "Command & Conquer (Disc 1) (GDI Disc)"
+            }
+          ]
+        },
+        {
+          "disc_number": 2,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "30:27:30",
+              "sectors": 137055,
+              "size": 322353360,
+              "crc32": "6f413538",
+              "md5": "8650e0055f63390b937af5e2a945107b",
+              "sha1": "1771eaeaace8d2c16afdf6aa60ae34be9ed9a5ba"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:10:60",
+              "sectors": 810,
+              "size": 1905120,
+              "crc32": "86d08c3d",
+              "md5": "ea98a9d17f6c79b9518117be7ed953d4",
+              "sha1": "7e11f08672dec4134341c47cf74520e1cfc3adb2"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:17:70",
+              "sectors": 1345,
+              "size": 3163440,
+              "crc32": "7b61fb2f",
+              "md5": "228712af881a6aaaebddc770c3da03e2",
+              "sha1": "be68625a2023bd34eb00064bff2bf19e3641f927"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:03:33",
+              "sectors": 4758,
+              "size": 11190816,
+              "crc32": "a8c5f6e3",
+              "md5": "d598c8af05a8f22c4f9a6ec942bf5fa5",
+              "sha1": "a58e2e735b1cef40d069f4a6b55d98889b1b5075"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:42:13",
+              "sectors": 3163,
+              "size": 7439376,
+              "crc32": "a2987214",
+              "md5": "c736d3d8e825ac398ee511c4c9b800d8",
+              "sha1": "524567bba123e919bd4cf124d1e984ffbe51876f"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:56:21",
+              "sectors": 13221,
+              "size": 31095792,
+              "crc32": "afe684b9",
+              "md5": "202050c8d4de4fd1ff8d9587a8589afb",
+              "sha1": "35386fb7bd0765e1c40073e0e994fb9690ea0181"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:51:48",
+              "sectors": 3873,
+              "size": 9109296,
+              "crc32": "36ddbd25",
+              "md5": "6cd96fd38d5146ebfae7afdac7504425",
+              "sha1": "b2a2f99dd405eda5e56b768998cd41bec0e0e710"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:54:57",
+              "sectors": 13107,
+              "size": 30827664,
+              "crc32": "d9f32a18",
+              "md5": "11ed14a96939039e21a3a4c7f05116ee",
+              "sha1": "c6a4ea55f8dca71f02b74c855f7ebc1767c437fb"
+            },
+            {
+              "number": 9,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:22:57",
+              "sectors": 10707,
+              "size": 25182864,
+              "crc32": "7f2988e4",
+              "md5": "374151b27bf6a40765e5553c969d700b",
+              "sha1": "9a3058dbc2ff26bc473341f5ec7b698be2eaab49"
+            },
+            {
+              "number": 10,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:04:32",
+              "sectors": 9332,
+              "size": 21948864,
+              "crc32": "0c9a4a59",
+              "md5": "f822f347d3e5e95b2c6c662cdd3a0272",
+              "sha1": "8fcf327d5ed3b4b4c61c447e3f66e189d3441e16"
+            },
+            {
+              "number": 11,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:34:68",
+              "sectors": 11618,
+              "size": 27325536,
+              "crc32": "6df1882a",
+              "md5": "52e37609e26a22f8c8446764ce2407fd",
+              "sha1": "63fe458d4415ac3c858185faa7d64be26b884484"
+            },
+            {
+              "number": 12,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:51:04",
+              "sectors": 12829,
+              "size": 30173808,
+              "crc32": "e9960c92",
+              "md5": "b317d9e1c578b4a9882d138b854ec66d",
+              "sha1": "341d842cc8c8dac8cddc5e72a386a12f5467c8c5"
+            },
+            {
+              "number": 13,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:17:26",
+              "sectors": 14801,
+              "size": 34811952,
+              "crc32": "bbc8514d",
+              "md5": "c61736cb93530d54b8d4c1219606b3ab",
+              "sha1": "051b18a79915a10c8982b9ea7ab79dbf8454dba8"
+            },
+            {
+              "number": 14,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:27:59",
+              "sectors": 15584,
+              "size": 36653568,
+              "crc32": "bdac5351",
+              "md5": "a49dde2faefbc3c5311b4b6f06fe3b44",
+              "sha1": "d477dae728fa850309ac74f6cd3b55e679c86fd7"
+            },
+            {
+              "number": 15,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:09:27",
+              "sectors": 14202,
+              "size": 33403104,
+              "crc32": "39fc5f80",
+              "md5": "a70364e38cb4a19aa8dc589afa562bbd",
+              "sha1": "629e9c5827966f6e9d3a3651dc812e840206709e"
+            },
+            {
+              "number": 16,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:40:40",
+              "sectors": 12040,
+              "size": 28318080,
+              "crc32": "21d86d69",
+              "md5": "e46497c2632bf5fb16f488e03dbe4843",
+              "sha1": "e503a213d475b0076faa2556999762c97b5785f7"
+            }
+          ],
+          "total": {
+            "length": "61:52:45",
+            "sectors": 278445,
+            "size": 654902640,
+            "crc32": "bd775ce3"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "GS-9131P-01382   A",
+              "mould_sid": "IFPI 3Q03"
+            },
+            {
+              "number": 2,
+              "mastering_code": "GS-9131P-01382   B",
+              "mould_sid": "IFPI 3Q0E"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Command & Conquer (Japan) (Disc 2) (NOD Disc)",
+              "name": "Command & Conquer (Disc 2) (NOD Disc)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "世界で大ヒットの最強シミュレーション!!\n\n全世界で100万本以上の売り上げを記録した大ヒット作がセガサターンに登場!!\n\nスピーディかつ滑らかな動きはまさに圧巻。\n\nリアルタイムに繰り広げられる、新世代の戦略シミュレーション。\n\nプレイヤーはリアルタイムで戦況を把握。\n\nステージマップ数はGDI軍とNOD軍合わせて45種類登場。何度でも楽しめるゲームシステムは実に魅力的。\n\n臨場感を盛り上げるハイクオリティーなビジュアルシーン。"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "The ultimate simulation, a worldwide smash hit!!\n\nThe smash hit that has sold over 1 million copies worldwide arrives on the Sega Saturn!!\n\nSpeedy, smooth movement that is truly overwhelming.\n\nA next-generation strategy simulation that unfolds in real time.\n\nThe player grasps the battle situation in real time.\n\nThere are 45 stage maps in total across the GDI and NOD forces. A game system you can enjoy again and again is truly appealing.\n\nHigh-quality visual scenes that heighten the sense of immersion."
+        }
+      ]
+    },
+    {
+      "label": "Satakore",
+      "content": "final",
+      "distribution": "rerelease",
+      "revision": "1.005",
+      "id": "GS-9131",
+      "regions": [
+        "jp"
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "GS-9193"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1998-03-12"
+        }
+      ],
+      "barcodes": [
+        "4 974365 091934"
+      ],
+      "disc_count": 2,
+      "media": [
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "36:56:25",
+              "sectors": 166225,
+              "size": 390961200,
+              "crc32": "683c0208",
+              "md5": "8459b6a776ec75872be9b0c51f74fe36",
+              "sha1": "ee0c5628486427efafdb8410ebb3a79e1627e181"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:11:51",
+              "sectors": 876,
+              "size": 2060352,
+              "crc32": "44c83199",
+              "md5": "1ec0fa32c034683010ae3e69c7cb2a28",
+              "sha1": "6fe71bbbc7ec1df2f61e72fc89e671002b5e95b9"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:03:33",
+              "sectors": 4758,
+              "size": 11190816,
+              "crc32": "a8c5f6e3",
+              "md5": "d598c8af05a8f22c4f9a6ec942bf5fa5",
+              "sha1": "a58e2e735b1cef40d069f4a6b55d98889b1b5075"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:42:13",
+              "sectors": 3163,
+              "size": 7439376,
+              "crc32": "a2987214",
+              "md5": "c736d3d8e825ac398ee511c4c9b800d8",
+              "sha1": "524567bba123e919bd4cf124d1e984ffbe51876f"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:01:01",
+              "sectors": 13576,
+              "size": 31930752,
+              "crc32": "3da89784",
+              "md5": "f13bcd84e1c0907428283aae904edd02",
+              "sha1": "89af18d62d0808707bd80b7ca916a23a3ff94a8b"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:56:21",
+              "sectors": 13221,
+              "size": 31095792,
+              "crc32": "afe684b9",
+              "md5": "202050c8d4de4fd1ff8d9587a8589afb",
+              "sha1": "35386fb7bd0765e1c40073e0e994fb9690ea0181"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:22:57",
+              "sectors": 10707,
+              "size": 25182864,
+              "crc32": "7f2988e4",
+              "md5": "374151b27bf6a40765e5553c969d700b",
+              "sha1": "9a3058dbc2ff26bc473341f5ec7b698be2eaab49"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:51:04",
+              "sectors": 12829,
+              "size": 30173808,
+              "crc32": "e9960c92",
+              "md5": "b317d9e1c578b4a9882d138b854ec66d",
+              "sha1": "341d842cc8c8dac8cddc5e72a386a12f5467c8c5"
+            },
+            {
+              "number": 9,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:58:38",
+              "sectors": 13388,
+              "size": 31488576,
+              "crc32": "1fce0fb4",
+              "md5": "163d762b8aed6fab41b5e7dd2870ed42",
+              "sha1": "747a4aabc9b033dad3c8896a2947b047c948dd13"
+            },
+            {
+              "number": 10,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:32:61",
+              "sectors": 15961,
+              "size": 37540272,
+              "crc32": "cd1a98e7",
+              "md5": "30692253b9835e5896c092149e676daf",
+              "sha1": "71ddf7a6b01a72de3444037b545d7486d65e3ab4"
+            },
+            {
+              "number": 11,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:00:21",
+              "sectors": 13521,
+              "size": 31801392,
+              "crc32": "68068e4d",
+              "md5": "eece4731476709316883fb98b3512614",
+              "sha1": "e7b889d138b47ac9ac9a7f33de65fad4e68fc371"
+            },
+            {
+              "number": 12,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:18:21",
+              "sectors": 14871,
+              "size": 34976592,
+              "crc32": "d1f3c9ba",
+              "md5": "843a5ad67eb3e6e233f74eb195a159a0",
+              "sha1": "2d979afecabca724a19884ad3558e5ed42227ca1"
+            }
+          ],
+          "total": {
+            "length": "62:54:46",
+            "sectors": 283096,
+            "size": 665841792,
+            "crc32": "caf393fc"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "GS-9131P-01381   A",
+              "mould_sid": "IFPI 3Q04"
+            },
+            {
+              "number": 2,
+              "mastering_code": "GS-9131P-01381   B",
+              "mould_sid": "IFPI 3Q03"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Command & Conquer (Japan) (Disc 1) (GDI Disc)",
+              "name": "Command & Conquer (Disc 1) (GDI Disc)"
+            }
+          ]
+        },
+        {
+          "disc_number": 2,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "30:27:30",
+              "sectors": 137055,
+              "size": 322353360,
+              "crc32": "6f413538",
+              "md5": "8650e0055f63390b937af5e2a945107b",
+              "sha1": "1771eaeaace8d2c16afdf6aa60ae34be9ed9a5ba"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:10:60",
+              "sectors": 810,
+              "size": 1905120,
+              "crc32": "86d08c3d",
+              "md5": "ea98a9d17f6c79b9518117be7ed953d4",
+              "sha1": "7e11f08672dec4134341c47cf74520e1cfc3adb2"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:17:70",
+              "sectors": 1345,
+              "size": 3163440,
+              "crc32": "7b61fb2f",
+              "md5": "228712af881a6aaaebddc770c3da03e2",
+              "sha1": "be68625a2023bd34eb00064bff2bf19e3641f927"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:03:33",
+              "sectors": 4758,
+              "size": 11190816,
+              "crc32": "a8c5f6e3",
+              "md5": "d598c8af05a8f22c4f9a6ec942bf5fa5",
+              "sha1": "a58e2e735b1cef40d069f4a6b55d98889b1b5075"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:42:13",
+              "sectors": 3163,
+              "size": 7439376,
+              "crc32": "a2987214",
+              "md5": "c736d3d8e825ac398ee511c4c9b800d8",
+              "sha1": "524567bba123e919bd4cf124d1e984ffbe51876f"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:56:21",
+              "sectors": 13221,
+              "size": 31095792,
+              "crc32": "afe684b9",
+              "md5": "202050c8d4de4fd1ff8d9587a8589afb",
+              "sha1": "35386fb7bd0765e1c40073e0e994fb9690ea0181"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:51:48",
+              "sectors": 3873,
+              "size": 9109296,
+              "crc32": "36ddbd25",
+              "md5": "6cd96fd38d5146ebfae7afdac7504425",
+              "sha1": "b2a2f99dd405eda5e56b768998cd41bec0e0e710"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:54:57",
+              "sectors": 13107,
+              "size": 30827664,
+              "crc32": "d9f32a18",
+              "md5": "11ed14a96939039e21a3a4c7f05116ee",
+              "sha1": "c6a4ea55f8dca71f02b74c855f7ebc1767c437fb"
+            },
+            {
+              "number": 9,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:22:57",
+              "sectors": 10707,
+              "size": 25182864,
+              "crc32": "7f2988e4",
+              "md5": "374151b27bf6a40765e5553c969d700b",
+              "sha1": "9a3058dbc2ff26bc473341f5ec7b698be2eaab49"
+            },
+            {
+              "number": 10,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:04:32",
+              "sectors": 9332,
+              "size": 21948864,
+              "crc32": "0c9a4a59",
+              "md5": "f822f347d3e5e95b2c6c662cdd3a0272",
+              "sha1": "8fcf327d5ed3b4b4c61c447e3f66e189d3441e16"
+            },
+            {
+              "number": 11,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:34:68",
+              "sectors": 11618,
+              "size": 27325536,
+              "crc32": "6df1882a",
+              "md5": "52e37609e26a22f8c8446764ce2407fd",
+              "sha1": "63fe458d4415ac3c858185faa7d64be26b884484"
+            },
+            {
+              "number": 12,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:51:04",
+              "sectors": 12829,
+              "size": 30173808,
+              "crc32": "e9960c92",
+              "md5": "b317d9e1c578b4a9882d138b854ec66d",
+              "sha1": "341d842cc8c8dac8cddc5e72a386a12f5467c8c5"
+            },
+            {
+              "number": 13,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:17:26",
+              "sectors": 14801,
+              "size": 34811952,
+              "crc32": "bbc8514d",
+              "md5": "c61736cb93530d54b8d4c1219606b3ab",
+              "sha1": "051b18a79915a10c8982b9ea7ab79dbf8454dba8"
+            },
+            {
+              "number": 14,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:27:59",
+              "sectors": 15584,
+              "size": 36653568,
+              "crc32": "bdac5351",
+              "md5": "a49dde2faefbc3c5311b4b6f06fe3b44",
+              "sha1": "d477dae728fa850309ac74f6cd3b55e679c86fd7"
+            },
+            {
+              "number": 15,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:09:27",
+              "sectors": 14202,
+              "size": 33403104,
+              "crc32": "39fc5f80",
+              "md5": "a70364e38cb4a19aa8dc589afa562bbd",
+              "sha1": "629e9c5827966f6e9d3a3651dc812e840206709e"
+            },
+            {
+              "number": 16,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:40:40",
+              "sectors": 12040,
+              "size": 28318080,
+              "crc32": "21d86d69",
+              "md5": "e46497c2632bf5fb16f488e03dbe4843",
+              "sha1": "e503a213d475b0076faa2556999762c97b5785f7"
+            }
+          ],
+          "total": {
+            "length": "61:52:45",
+            "sectors": 278445,
+            "size": 654902640,
+            "crc32": "bd775ce3"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "GS-9131P-01382   A",
+              "mould_sid": "IFPI 3Q03"
+            },
+            {
+              "number": 2,
+              "mastering_code": "GS-9131P-01382   B",
+              "mould_sid": "IFPI 3Q0E"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Command & Conquer (Japan) (Disc 2) (NOD Disc)",
+              "name": "Command & Conquer (Disc 2) (NOD Disc)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "T-7028H-09",
+      "regions": [
+        "fr"
+      ],
+      "product_numbers": [
+        {
+          "region": "fr",
+          "number": "T-7028H-09"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "fr",
+          "name": "Virgin Interactive Entertainment"
+        }
+      ],
+      "languages": [
+        "fr"
+      ],
+      "release_dates": [
+        {
+          "region": "fr",
+          "date": "1996"
+        }
+      ],
+      "barcodes": [
+        "5 028587 080982"
+      ],
+      "disc_count": 2,
+      "media": [
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "36:56:18",
+              "sectors": 166218,
+              "size": 390944736,
+              "crc32": "d0121565",
+              "md5": "942644a6d3e1f0c4bba14ad62265f86d",
+              "sha1": "73b5db33173935562fd15e6376dd390faecffa1e"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:07:01",
+              "sectors": 526,
+              "size": 1237152,
+              "crc32": "507df873",
+              "md5": "06d3611b14d6893003b30aec3d7588fe",
+              "sha1": "3567d58a15b1d88cadeca75dd648f33be907feb0"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:03:33",
+              "sectors": 4758,
+              "size": 11190816,
+              "crc32": "a8c5f6e3",
+              "md5": "d598c8af05a8f22c4f9a6ec942bf5fa5",
+              "sha1": "a58e2e735b1cef40d069f4a6b55d98889b1b5075"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:42:13",
+              "sectors": 3163,
+              "size": 7439376,
+              "crc32": "a2987214",
+              "md5": "c736d3d8e825ac398ee511c4c9b800d8",
+              "sha1": "524567bba123e919bd4cf124d1e984ffbe51876f"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:01:01",
+              "sectors": 13576,
+              "size": 31930752,
+              "crc32": "3da89784",
+              "md5": "f13bcd84e1c0907428283aae904edd02",
+              "sha1": "89af18d62d0808707bd80b7ca916a23a3ff94a8b"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:56:21",
+              "sectors": 13221,
+              "size": 31095792,
+              "crc32": "afe684b9",
+              "md5": "202050c8d4de4fd1ff8d9587a8589afb",
+              "sha1": "35386fb7bd0765e1c40073e0e994fb9690ea0181"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:22:57",
+              "sectors": 10707,
+              "size": 25182864,
+              "crc32": "7f2988e4",
+              "md5": "374151b27bf6a40765e5553c969d700b",
+              "sha1": "9a3058dbc2ff26bc473341f5ec7b698be2eaab49"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:51:04",
+              "sectors": 12829,
+              "size": 30173808,
+              "crc32": "e9960c92",
+              "md5": "b317d9e1c578b4a9882d138b854ec66d",
+              "sha1": "341d842cc8c8dac8cddc5e72a386a12f5467c8c5"
+            },
+            {
+              "number": 9,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:58:38",
+              "sectors": 13388,
+              "size": 31488576,
+              "crc32": "1fce0fb4",
+              "md5": "163d762b8aed6fab41b5e7dd2870ed42",
+              "sha1": "747a4aabc9b033dad3c8896a2947b047c948dd13"
+            },
+            {
+              "number": 10,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:32:61",
+              "sectors": 15961,
+              "size": 37540272,
+              "crc32": "cd1a98e7",
+              "md5": "30692253b9835e5896c092149e676daf",
+              "sha1": "71ddf7a6b01a72de3444037b545d7486d65e3ab4"
+            },
+            {
+              "number": 11,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:00:21",
+              "sectors": 13521,
+              "size": 31801392,
+              "crc32": "68068e4d",
+              "md5": "eece4731476709316883fb98b3512614",
+              "sha1": "e7b889d138b47ac9ac9a7f33de65fad4e68fc371"
+            },
+            {
+              "number": 12,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:18:21",
+              "sectors": 14871,
+              "size": 34976592,
+              "crc32": "d1f3c9ba",
+              "md5": "843a5ad67eb3e6e233f74eb195a159a0",
+              "sha1": "2d979afecabca724a19884ad3558e5ed42227ca1"
+            }
+          ],
+          "total": {
+            "length": "62:49:64",
+            "sectors": 282739,
+            "size": 665002128,
+            "crc32": "17501988"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-7028HP-01213   A"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Command & Conquer (France) (Disc 1) (GDI)",
+              "name": "Command & Conquer (Disc 1) (GDI)"
+            }
+          ]
+        },
+        {
+          "disc_number": 2,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "30:27:61",
+              "sectors": 137086,
+              "size": 322426272,
+              "crc32": "743af7de",
+              "md5": "132bb2552a19233520ee5303d57f5222",
+              "sha1": "a442a068be0fcb5991001fa90189d9c1bcbe8104"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:07:09",
+              "sectors": 534,
+              "size": 1255968,
+              "crc32": "c638e006",
+              "md5": "827e3a3257ea7235cb608ea91323691a",
+              "sha1": "ce52d8c0bd37868ee7934a2ea3cbc6397744fac1"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:15:11",
+              "sectors": 1136,
+              "size": 2671872,
+              "crc32": "86534f7b",
+              "md5": "d7f05964fdf3a73c9ddf52aa5d2b7a56",
+              "sha1": "965cfd1f1ec052a09f2888b710226f4e3f4c0370"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:03:33",
+              "sectors": 4758,
+              "size": 11190816,
+              "crc32": "a8c5f6e3",
+              "md5": "d598c8af05a8f22c4f9a6ec942bf5fa5",
+              "sha1": "a58e2e735b1cef40d069f4a6b55d98889b1b5075"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:42:13",
+              "sectors": 3163,
+              "size": 7439376,
+              "crc32": "a2987214",
+              "md5": "c736d3d8e825ac398ee511c4c9b800d8",
+              "sha1": "524567bba123e919bd4cf124d1e984ffbe51876f"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:56:21",
+              "sectors": 13221,
+              "size": 31095792,
+              "crc32": "afe684b9",
+              "md5": "202050c8d4de4fd1ff8d9587a8589afb",
+              "sha1": "35386fb7bd0765e1c40073e0e994fb9690ea0181"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:51:48",
+              "sectors": 3873,
+              "size": 9109296,
+              "crc32": "36ddbd25",
+              "md5": "6cd96fd38d5146ebfae7afdac7504425",
+              "sha1": "b2a2f99dd405eda5e56b768998cd41bec0e0e710"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:54:57",
+              "sectors": 13107,
+              "size": 30827664,
+              "crc32": "ebe31dcc",
+              "md5": "dd1b7834d1722b2edba352149de3f90c",
+              "sha1": "2661b8d8e9b44793da0d32237cc5d09e47a118d5"
+            },
+            {
+              "number": 9,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:22:57",
+              "sectors": 10707,
+              "size": 25182864,
+              "crc32": "7f2988e4",
+              "md5": "374151b27bf6a40765e5553c969d700b",
+              "sha1": "9a3058dbc2ff26bc473341f5ec7b698be2eaab49"
+            },
+            {
+              "number": 10,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:04:32",
+              "sectors": 9332,
+              "size": 21948864,
+              "crc32": "0c9a4a59",
+              "md5": "f822f347d3e5e95b2c6c662cdd3a0272",
+              "sha1": "8fcf327d5ed3b4b4c61c447e3f66e189d3441e16"
+            },
+            {
+              "number": 11,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:34:68",
+              "sectors": 11618,
+              "size": 27325536,
+              "crc32": "6df1882a",
+              "md5": "52e37609e26a22f8c8446764ce2407fd",
+              "sha1": "63fe458d4415ac3c858185faa7d64be26b884484"
+            },
+            {
+              "number": 12,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:51:04",
+              "sectors": 12829,
+              "size": 30173808,
+              "crc32": "e9960c92",
+              "md5": "b317d9e1c578b4a9882d138b854ec66d",
+              "sha1": "341d842cc8c8dac8cddc5e72a386a12f5467c8c5"
+            },
+            {
+              "number": 13,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:17:26",
+              "sectors": 14801,
+              "size": 34811952,
+              "crc32": "bbc8514d",
+              "md5": "c61736cb93530d54b8d4c1219606b3ab",
+              "sha1": "051b18a79915a10c8982b9ea7ab79dbf8454dba8"
+            },
+            {
+              "number": 14,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:27:59",
+              "sectors": 15584,
+              "size": 36653568,
+              "crc32": "bdac5351",
+              "md5": "a49dde2faefbc3c5311b4b6f06fe3b44",
+              "sha1": "d477dae728fa850309ac74f6cd3b55e679c86fd7"
+            },
+            {
+              "number": 15,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:09:27",
+              "sectors": 14202,
+              "size": 33403104,
+              "crc32": "39fc5f80",
+              "md5": "a70364e38cb4a19aa8dc589afa562bbd",
+              "sha1": "629e9c5827966f6e9d3a3651dc812e840206709e"
+            },
+            {
+              "number": 16,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:40:40",
+              "sectors": 12040,
+              "size": 28318080,
+              "crc32": "21d86d69",
+              "md5": "e46497c2632bf5fb16f488e03dbe4843",
+              "sha1": "e503a213d475b0076faa2556999762c97b5785f7"
+            }
+          ],
+          "total": {
+            "length": "61:46:41",
+            "sectors": 277991,
+            "size": 653834832,
+            "crc32": "7c139786"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-7028HP-01214   A"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Command & Conquer (France) (Disc 2) (NOD)",
+              "name": "Command & Conquer (Disc 2) (NOD)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "fr",
+          "language": "en",
+          "text": "World Domination in a Box...\n\nCommand & Conquer continues its quest for World Domination on the Saturn.\n\nCommand\n\nBuild and better your bases. Unite or divide your forces. Develop and utilise guerrilla tactics and a wealth of potent electronic hardware in your attempt to crush the opposition.\n\nConquer\n\nEvery action can so easily trigger a fast and violent reaction. Every real time battle can so easily rage long and hard. Do you have the agility and stamina to keep up with the pace?\n\nFeaturing:\n- A powerful soundtrack, eerie atmospherics and musical styles all recorded in Red Book Audio, for superb stereo sound.\n- A wide range of missions determined by your choice of allegiance.\n- Fast-paced gameplay scrolls at 60 frames per second."
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "T-7028H-18",
+      "regions": [
+        "de"
+      ],
+      "titles": [
+        {
+          "region": "de",
+          "language": "de",
+          "title": "Command & Conquer: Teil 1: Der Tiberiumkonflikt"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "de",
+          "number": "T-7028H-18"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "de",
+          "name": "Virgin Interactive Entertainment"
+        }
+      ],
+      "languages": [
+        "de"
+      ],
+      "release_dates": [
+        {
+          "region": "de",
+          "date": "1996-12"
+        }
+      ],
+      "barcodes": [
+        "5 028587 080999"
+      ],
+      "disc_count": 2,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1996-10-28 12:00:00.00 +00:00",
+            "modification": "1996-10-28 12:00:00.00 +00:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "36:21:60",
+              "sectors": 163635,
+              "size": 384869520,
+              "crc32": "ac606970",
+              "md5": "c1e358beca0b3e9f1f9f3b4deffee23a",
+              "sha1": "4642bec8c02a1375b3e6c4fec60574c0569c1879"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:06:52",
+              "sectors": 502,
+              "size": 1180704,
+              "crc32": "f86cdb5d",
+              "md5": "1889aeb35a312e6e976e78e23a942a9e",
+              "sha1": "c2638ad2b4bf9d3073498a006cc2e55261deeda4"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:03:33",
+              "sectors": 4758,
+              "size": 11190816,
+              "crc32": "a8c5f6e3",
+              "md5": "d598c8af05a8f22c4f9a6ec942bf5fa5",
+              "sha1": "a58e2e735b1cef40d069f4a6b55d98889b1b5075"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:42:13",
+              "sectors": 3163,
+              "size": 7439376,
+              "crc32": "a2987214",
+              "md5": "c736d3d8e825ac398ee511c4c9b800d8",
+              "sha1": "524567bba123e919bd4cf124d1e984ffbe51876f"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:01:01",
+              "sectors": 13576,
+              "size": 31930752,
+              "crc32": "3da89784",
+              "md5": "f13bcd84e1c0907428283aae904edd02",
+              "sha1": "89af18d62d0808707bd80b7ca916a23a3ff94a8b"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:56:21",
+              "sectors": 13221,
+              "size": 31095792,
+              "crc32": "afe684b9",
+              "md5": "202050c8d4de4fd1ff8d9587a8589afb",
+              "sha1": "35386fb7bd0765e1c40073e0e994fb9690ea0181"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:22:57",
+              "sectors": 10707,
+              "size": 25182864,
+              "crc32": "7f2988e4",
+              "md5": "374151b27bf6a40765e5553c969d700b",
+              "sha1": "9a3058dbc2ff26bc473341f5ec7b698be2eaab49"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:51:04",
+              "sectors": 12829,
+              "size": 30173808,
+              "crc32": "e9960c92",
+              "md5": "b317d9e1c578b4a9882d138b854ec66d",
+              "sha1": "341d842cc8c8dac8cddc5e72a386a12f5467c8c5"
+            },
+            {
+              "number": 9,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:58:38",
+              "sectors": 13388,
+              "size": 31488576,
+              "crc32": "1fce0fb4",
+              "md5": "163d762b8aed6fab41b5e7dd2870ed42",
+              "sha1": "747a4aabc9b033dad3c8896a2947b047c948dd13"
+            },
+            {
+              "number": 10,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:32:61",
+              "sectors": 15961,
+              "size": 37540272,
+              "crc32": "cd1a98e7",
+              "md5": "30692253b9835e5896c092149e676daf",
+              "sha1": "71ddf7a6b01a72de3444037b545d7486d65e3ab4"
+            },
+            {
+              "number": 11,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:00:21",
+              "sectors": 13521,
+              "size": 31801392,
+              "crc32": "68068e4d",
+              "md5": "eece4731476709316883fb98b3512614",
+              "sha1": "e7b889d138b47ac9ac9a7f33de65fad4e68fc371"
+            },
+            {
+              "number": 12,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:18:21",
+              "sectors": 14871,
+              "size": 34976592,
+              "crc32": "d1f3c9ba",
+              "md5": "843a5ad67eb3e6e233f74eb195a159a0",
+              "sha1": "2d979afecabca724a19884ad3558e5ed42227ca1"
+            }
+          ],
+          "total": {
+            "length": "62:15:07",
+            "sectors": 280132,
+            "size": 658870464,
+            "crc32": "8651de5f"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-7028HP-01211   A"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Command & Conquer - Teil 1 - Der Tiberiumkonflikt (Germany) (Disc 1) (GDI)",
+              "name": "Command & Conquer: Teil 1: Der Tiberiumkonflikt (Disc 1) (GDI)"
+            }
+          ]
+        },
+        {
+          "disc_number": 2,
+          "pvd": {
+            "creation": "1996-10-28 12:00:00.00 +00:00",
+            "modification": "1996-10-28 12:00:00.00 +00:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "29:44:47",
+              "sectors": 133847,
+              "size": 314808144,
+              "crc32": "abeac454",
+              "md5": "08e42994949042de057ad48f75ecce15",
+              "sha1": "a4304247db920750a6a3726c8330051e645b0368"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:06:15",
+              "sectors": 465,
+              "size": 1093680,
+              "crc32": "35dd5937",
+              "md5": "d3c6042dfa183e0ecdea6822a59b498a",
+              "sha1": "3b556f8857ab52502a772e4b2eed9e7fa165f5d0"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:17:33",
+              "sectors": 1308,
+              "size": 3076416,
+              "crc32": "0e8f2f02",
+              "md5": "c0ff32ecd96aa270c5f8bc8b2220dbe5",
+              "sha1": "20079ddc83b004b7c2a0c831ee25b110b378e798"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:03:33",
+              "sectors": 4758,
+              "size": 11190816,
+              "crc32": "a8c5f6e3",
+              "md5": "d598c8af05a8f22c4f9a6ec942bf5fa5",
+              "sha1": "a58e2e735b1cef40d069f4a6b55d98889b1b5075"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:42:13",
+              "sectors": 3163,
+              "size": 7439376,
+              "crc32": "a2987214",
+              "md5": "c736d3d8e825ac398ee511c4c9b800d8",
+              "sha1": "524567bba123e919bd4cf124d1e984ffbe51876f"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:56:21",
+              "sectors": 13221,
+              "size": 31095792,
+              "crc32": "afe684b9",
+              "md5": "202050c8d4de4fd1ff8d9587a8589afb",
+              "sha1": "35386fb7bd0765e1c40073e0e994fb9690ea0181"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:51:48",
+              "sectors": 3873,
+              "size": 9109296,
+              "crc32": "36ddbd25",
+              "md5": "6cd96fd38d5146ebfae7afdac7504425",
+              "sha1": "b2a2f99dd405eda5e56b768998cd41bec0e0e710"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:54:57",
+              "sectors": 13107,
+              "size": 30827664,
+              "crc32": "d9f32a18",
+              "md5": "11ed14a96939039e21a3a4c7f05116ee",
+              "sha1": "c6a4ea55f8dca71f02b74c855f7ebc1767c437fb"
+            },
+            {
+              "number": 9,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:22:57",
+              "sectors": 10707,
+              "size": 25182864,
+              "crc32": "7f2988e4",
+              "md5": "374151b27bf6a40765e5553c969d700b",
+              "sha1": "9a3058dbc2ff26bc473341f5ec7b698be2eaab49"
+            },
+            {
+              "number": 10,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:04:32",
+              "sectors": 9332,
+              "size": 21948864,
+              "crc32": "0c9a4a59",
+              "md5": "f822f347d3e5e95b2c6c662cdd3a0272",
+              "sha1": "8fcf327d5ed3b4b4c61c447e3f66e189d3441e16"
+            },
+            {
+              "number": 11,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:34:68",
+              "sectors": 11618,
+              "size": 27325536,
+              "crc32": "6df1882a",
+              "md5": "52e37609e26a22f8c8446764ce2407fd",
+              "sha1": "63fe458d4415ac3c858185faa7d64be26b884484"
+            },
+            {
+              "number": 12,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:51:04",
+              "sectors": 12829,
+              "size": 30173808,
+              "crc32": "e9960c92",
+              "md5": "b317d9e1c578b4a9882d138b854ec66d",
+              "sha1": "341d842cc8c8dac8cddc5e72a386a12f5467c8c5"
+            },
+            {
+              "number": 13,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:17:26",
+              "sectors": 14801,
+              "size": 34811952,
+              "crc32": "bbc8514d",
+              "md5": "c61736cb93530d54b8d4c1219606b3ab",
+              "sha1": "051b18a79915a10c8982b9ea7ab79dbf8454dba8"
+            },
+            {
+              "number": 14,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:27:59",
+              "sectors": 15584,
+              "size": 36653568,
+              "crc32": "bdac5351",
+              "md5": "a49dde2faefbc3c5311b4b6f06fe3b44",
+              "sha1": "d477dae728fa850309ac74f6cd3b55e679c86fd7"
+            },
+            {
+              "number": 15,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:09:27",
+              "sectors": 14202,
+              "size": 33403104,
+              "crc32": "39fc5f80",
+              "md5": "a70364e38cb4a19aa8dc589afa562bbd",
+              "sha1": "629e9c5827966f6e9d3a3651dc812e840206709e"
+            },
+            {
+              "number": 16,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:40:40",
+              "sectors": 12040,
+              "size": 28318080,
+              "crc32": "21d86d69",
+              "md5": "e46497c2632bf5fb16f488e03dbe4843",
+              "sha1": "e503a213d475b0076faa2556999762c97b5785f7"
+            }
+          ],
+          "total": {
+            "length": "61:04:55",
+            "sectors": 274855,
+            "size": 646458960,
+            "crc32": "dab5fa0a"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-7028HP-01212   A"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Command & Conquer - Teil 1 - Der Tiberiumkonflikt (Germany) (Disc 2) (NOD)",
+              "name": "Command & Conquer: Teil 1: Der Tiberiumkonflikt (Disc 2) (NOD)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "de",
+          "language": "en",
+          "text": "World Domination in a Box...\n\nCommand & Conquer continues its quest for World Domination on the Saturn.\n\nCommand\n\nBuild and better your bases. Unite or divide your forces. Develop and utilise guerrilla tactics and a wealth of potent electronic hardware in your attempt to crush the opposition.\n\nConquer\n\nEvery action can so easily trigger a fast and violent reaction. Every real time battle can so easily rage long and hard. Do you have the agility and stamina to keep up with the pace?\n\nFeaturing:\n- A powerful soundtrack, eerie atmospherics and musical styles all recorded in Red Book Audio, for superb stereo sound.\n- A wide range of missions determined by your choice of allegiance.\n- Fast-paced gameplay scrolls at 60 frames per second."
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "T-7028H-50",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "T-7028H-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Virgin Interactive Entertainment"
+        }
+      ],
+      "languages": [
+        "en",
+        "fr",
+        "de"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1996-11"
+        }
+      ],
+      "barcodes": [
+        "5 028587 080913"
+      ],
+      "disc_count": 2,
+      "media": [
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "36:55:09",
+              "sectors": 166134,
+              "size": 390747168,
+              "crc32": "5b49d23a",
+              "md5": "fba281d030dbaf24f33353a13411655e",
+              "sha1": "2aa12b2efe5665cdad6ad171845efd667659cb7a"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:08:46",
+              "sectors": 646,
+              "size": 1519392,
+              "crc32": "a2949060",
+              "md5": "62b95c8257261c35d55e628515be5324",
+              "sha1": "4498ca79c49997bb8ea08f2e6a9de0dda6f20298"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:03:33",
+              "sectors": 4758,
+              "size": 11190816,
+              "crc32": "a8c5f6e3",
+              "md5": "d598c8af05a8f22c4f9a6ec942bf5fa5",
+              "sha1": "a58e2e735b1cef40d069f4a6b55d98889b1b5075"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:42:13",
+              "sectors": 3163,
+              "size": 7439376,
+              "crc32": "a2987214",
+              "md5": "c736d3d8e825ac398ee511c4c9b800d8",
+              "sha1": "524567bba123e919bd4cf124d1e984ffbe51876f"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:01:01",
+              "sectors": 13576,
+              "size": 31930752,
+              "crc32": "3da89784",
+              "md5": "f13bcd84e1c0907428283aae904edd02",
+              "sha1": "89af18d62d0808707bd80b7ca916a23a3ff94a8b"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:56:21",
+              "sectors": 13221,
+              "size": 31095792,
+              "crc32": "afe684b9",
+              "md5": "202050c8d4de4fd1ff8d9587a8589afb",
+              "sha1": "35386fb7bd0765e1c40073e0e994fb9690ea0181"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:22:57",
+              "sectors": 10707,
+              "size": 25182864,
+              "crc32": "7f2988e4",
+              "md5": "374151b27bf6a40765e5553c969d700b",
+              "sha1": "9a3058dbc2ff26bc473341f5ec7b698be2eaab49"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:51:04",
+              "sectors": 12829,
+              "size": 30173808,
+              "crc32": "e9960c92",
+              "md5": "b317d9e1c578b4a9882d138b854ec66d",
+              "sha1": "341d842cc8c8dac8cddc5e72a386a12f5467c8c5"
+            },
+            {
+              "number": 9,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:58:38",
+              "sectors": 13388,
+              "size": 31488576,
+              "crc32": "1fce0fb4",
+              "md5": "163d762b8aed6fab41b5e7dd2870ed42",
+              "sha1": "747a4aabc9b033dad3c8896a2947b047c948dd13"
+            },
+            {
+              "number": 10,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:32:61",
+              "sectors": 15961,
+              "size": 37540272,
+              "crc32": "cd1a98e7",
+              "md5": "30692253b9835e5896c092149e676daf",
+              "sha1": "71ddf7a6b01a72de3444037b545d7486d65e3ab4"
+            },
+            {
+              "number": 11,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:00:21",
+              "sectors": 13521,
+              "size": 31801392,
+              "crc32": "68068e4d",
+              "md5": "eece4731476709316883fb98b3512614",
+              "sha1": "e7b889d138b47ac9ac9a7f33de65fad4e68fc371"
+            },
+            {
+              "number": 12,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:18:21",
+              "sectors": 14871,
+              "size": 34976592,
+              "crc32": "d1f3c9ba",
+              "md5": "843a5ad67eb3e6e233f74eb195a159a0",
+              "sha1": "2d979afecabca724a19884ad3558e5ed42227ca1"
+            }
+          ],
+          "total": {
+            "length": "62:50:25",
+            "sectors": 282775,
+            "size": 665086800,
+            "crc32": "374f577f"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-7028HP-01209   B"
+            },
+            {
+              "number": 2,
+              "mastering_code": "T-7028HP-01209   C"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Command & Conquer (Europe) (En,Fr,De) (Disc 1) (GDI)",
+              "name": "Command & Conquer (Disc 1) (GDI)"
+            }
+          ]
+        },
+        {
+          "disc_number": 2,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "30:27:16",
+              "sectors": 137041,
+              "size": 322320432,
+              "crc32": "adeb24c9",
+              "md5": "6662def1d608428c5ba4182aff2f4a1b",
+              "sha1": "17fef755c485e367d3ecad8519ddb8cda47e0660"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:08:47",
+              "sectors": 647,
+              "size": 1521744,
+              "crc32": "3b9e07b6",
+              "md5": "deac98c41ffd21b9ce05e16dbe730a0b",
+              "sha1": "c7075d85255c01e6b0e596abfc0aae5b734343a3"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:21:65",
+              "sectors": 1640,
+              "size": 3857280,
+              "crc32": "224629f1",
+              "md5": "82741b78d06ca84401193f283d626cd3",
+              "sha1": "0b13753b669b90d6aec98876487fdae5eb3204c4"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:03:33",
+              "sectors": 4758,
+              "size": 11190816,
+              "crc32": "a8c5f6e3",
+              "md5": "d598c8af05a8f22c4f9a6ec942bf5fa5",
+              "sha1": "a58e2e735b1cef40d069f4a6b55d98889b1b5075"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:42:13",
+              "sectors": 3163,
+              "size": 7439376,
+              "crc32": "a2987214",
+              "md5": "c736d3d8e825ac398ee511c4c9b800d8",
+              "sha1": "524567bba123e919bd4cf124d1e984ffbe51876f"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:56:21",
+              "sectors": 13221,
+              "size": 31095792,
+              "crc32": "afe684b9",
+              "md5": "202050c8d4de4fd1ff8d9587a8589afb",
+              "sha1": "35386fb7bd0765e1c40073e0e994fb9690ea0181"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:51:48",
+              "sectors": 3873,
+              "size": 9109296,
+              "crc32": "36ddbd25",
+              "md5": "6cd96fd38d5146ebfae7afdac7504425",
+              "sha1": "b2a2f99dd405eda5e56b768998cd41bec0e0e710"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:54:57",
+              "sectors": 13107,
+              "size": 30827664,
+              "crc32": "d9f32a18",
+              "md5": "11ed14a96939039e21a3a4c7f05116ee",
+              "sha1": "c6a4ea55f8dca71f02b74c855f7ebc1767c437fb"
+            },
+            {
+              "number": 9,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:22:57",
+              "sectors": 10707,
+              "size": 25182864,
+              "crc32": "7f2988e4",
+              "md5": "374151b27bf6a40765e5553c969d700b",
+              "sha1": "9a3058dbc2ff26bc473341f5ec7b698be2eaab49"
+            },
+            {
+              "number": 10,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:04:32",
+              "sectors": 9332,
+              "size": 21948864,
+              "crc32": "0c9a4a59",
+              "md5": "f822f347d3e5e95b2c6c662cdd3a0272",
+              "sha1": "8fcf327d5ed3b4b4c61c447e3f66e189d3441e16"
+            },
+            {
+              "number": 11,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:34:68",
+              "sectors": 11618,
+              "size": 27325536,
+              "crc32": "6df1882a",
+              "md5": "52e37609e26a22f8c8446764ce2407fd",
+              "sha1": "63fe458d4415ac3c858185faa7d64be26b884484"
+            },
+            {
+              "number": 12,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:51:04",
+              "sectors": 12829,
+              "size": 30173808,
+              "crc32": "e9960c92",
+              "md5": "b317d9e1c578b4a9882d138b854ec66d",
+              "sha1": "341d842cc8c8dac8cddc5e72a386a12f5467c8c5"
+            },
+            {
+              "number": 13,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:17:26",
+              "sectors": 14801,
+              "size": 34811952,
+              "crc32": "bbc8514d",
+              "md5": "c61736cb93530d54b8d4c1219606b3ab",
+              "sha1": "051b18a79915a10c8982b9ea7ab79dbf8454dba8"
+            },
+            {
+              "number": 14,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:27:59",
+              "sectors": 15584,
+              "size": 36653568,
+              "crc32": "bdac5351",
+              "md5": "a49dde2faefbc3c5311b4b6f06fe3b44",
+              "sha1": "d477dae728fa850309ac74f6cd3b55e679c86fd7"
+            },
+            {
+              "number": 15,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:09:27",
+              "sectors": 14202,
+              "size": 33403104,
+              "crc32": "39fc5f80",
+              "md5": "a70364e38cb4a19aa8dc589afa562bbd",
+              "sha1": "629e9c5827966f6e9d3a3651dc812e840206709e"
+            },
+            {
+              "number": 16,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:40:40",
+              "sectors": 12040,
+              "size": 28318080,
+              "crc32": "21d86d69",
+              "md5": "e46497c2632bf5fb16f488e03dbe4843",
+              "sha1": "e503a213d475b0076faa2556999762c97b5785f7"
+            }
+          ],
+          "total": {
+            "length": "61:54:13",
+            "sectors": 278563,
+            "size": 655180176,
+            "crc32": "514967bc"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-7028HP-01210   A"
+            },
+            {
+              "number": 2,
+              "mastering_code": "T-7028HP-01210   B"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Command & Conquer (Europe) (En,Fr,De) (Disc 2) (NOD)",
+              "name": "Command & Conquer (Disc 2) (NOD)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "World Domination in a Box...\n\nCommand & Conquer continues its quest for World Domination on the Saturn.\n\nCommand\n\nBuild and better your bases. Unite or divide your forces. Develop and utilise guerrilla tactics and a wealth of potent electronic hardware in your attempt to crush the opposition.\n\nConquer\n\nEvery action can so easily trigger a fast and violent reaction. Every real time battle can so easily rage long and hard. Do you have the agility and stamina to keep up with the pace?\n\nFeaturing:\n- A powerful soundtrack, eerie atmospherics and musical styles all recorded in Red Book Audio, for superb stereo sound.\n- A wide range of missions determined by your choice of allegiance.\n- Fast-paced gameplay scrolls at 60 frames per second."
+        }
+      ]
+    }
+  ]
+}

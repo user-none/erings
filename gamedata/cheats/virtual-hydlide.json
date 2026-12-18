@@ -1,0 +1,44 @@
+{
+  "master_codes": [
+    {
+      "ids": [
+        "GS-9012"
+      ],
+      "code": "F6000914 C305\nD60050BC 46A0"
+    },
+    {
+      "ids": [
+        "T-14401H"
+      ],
+      "code": "F6000924 FFFF"
+    }
+  ],
+  "sets": [
+    {
+      "ids": [
+        "GS-9012"
+      ],
+      "action_replay": [
+        {
+          "name": "Unlimited Energy",
+          "code": "1605341E 00C8\n160573AE 00C8"
+        },
+        {
+          "name": "Invincibility",
+          "code": "1603234C 0009"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-14401H"
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Life",
+          "code": "16058D26 270F"
+        }
+      ]
+    }
+  ]
+}

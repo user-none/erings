@@ -1,0 +1,754 @@
+{
+  "title": "Sound Novel Machi",
+  "category": "Games",
+  "developer": "Chunsoft",
+  "genres": [
+    "Adventure"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 9
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 9
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 9.4743
+        }
+      ]
+    },
+    {
+      "source": "SSM JP",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 10
+        },
+        {
+          "score": 9
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.001",
+      "id": "T-34001G",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "サウンドノベル 街"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-34001G"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Chunsoft"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1998-01-22"
+        }
+      ],
+      "barcodes": [
+        "4 932345 975063"
+      ],
+      "disc_count": 2,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1997-10-08 00:00:00.00 +09:00",
+            "modification": "1997-12-12 08:30:30.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "57:56:61",
+              "sectors": 260761,
+              "size": 613309872,
+              "crc32": "02e13493",
+              "md5": "9b1a7e02cbb77188b51449f5201212e8",
+              "sha1": "0bb47aba55fd37127d547da9811d85c3c0a57d4c"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:22:00",
+              "sectors": 1650,
+              "size": 3880800,
+              "crc32": "ea2afe21",
+              "md5": "9e3c6c115caf94d6a9fb4c0e528745ec",
+              "sha1": "bab86fcfa5d81bed29f2185973123d43abd9c01f"
+            }
+          ],
+          "total": {
+            "length": "58:18:61",
+            "sectors": 262411,
+            "size": 617190672,
+            "crc32": "d06d3a5d"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-34001GP-02068   1M1   C   7Z",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3905"
+            },
+            {
+              "number": 2,
+              "mastering_code": "T-34001GP-02068   1M3   C   7Z",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3925"
+            },
+            {
+              "number": 3,
+              "mastering_code": "T-34001GP-02068   1MM1   C   7Z",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3912"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Sound Novel Machi (Japan) (Disc 1) (10.11-10.13 Incl.) (1M)",
+              "name": "Sound Novel Machi (Disc 1) (10.11-10.13 Incl.)"
+            }
+          ]
+        },
+        {
+          "disc_number": 2,
+          "pvd": {
+            "creation": "1997-10-08 00:00:00.00 +09:00",
+            "modification": "1997-12-12 10:21:26.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "59:33:07",
+              "sectors": 267982,
+              "size": 630293664,
+              "crc32": "8672b34d",
+              "md5": "fd4d98e66e83ed121e247b26b753b64b",
+              "sha1": "417f4435505b9174535906d637943293eae8d618"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:22:00",
+              "sectors": 1650,
+              "size": 3880800,
+              "crc32": "f335bd36",
+              "md5": "b32d1caeebe83dd63ae9f586947adc84",
+              "sha1": "85527e6c041beb4a7e29c346d5079ec2e6325edc"
+            }
+          ],
+          "total": {
+            "length": "59:55:07",
+            "sectors": 269632,
+            "size": 634174464,
+            "crc32": "2632a00c"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-34001GP-02069   1M1   C   7Z",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3926"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Sound Novel Machi (Japan) (Disc 2) (10.13-10.15 Incl.) (1M)",
+              "name": "Sound Novel Machi (Disc 2) (10.13-10.15 Incl.)"
+            }
+          ]
+        },
+        {
+          "disc_number": 2,
+          "pvd": {
+            "creation": "1997-10-08 00:00:00.00 +09:00",
+            "modification": "1997-12-12 10:21:26.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "59:33:07",
+              "sectors": 267982,
+              "size": 630293664,
+              "crc32": "8672b34d",
+              "md5": "fd4d98e66e83ed121e247b26b753b64b",
+              "sha1": "417f4435505b9174535906d637943293eae8d618"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:22:00",
+              "sectors": 1650,
+              "size": 3880800,
+              "crc32": "8b3d5dce",
+              "md5": "8caf2ce92089f803f7fa05e2e4b4c3f1",
+              "sha1": "d032b23e4349fd9efb20dae6218ca4e0ffe22d0d"
+            }
+          ],
+          "total": {
+            "length": "59:55:07",
+            "sectors": 269632,
+            "size": 634174464,
+            "crc32": "5e3a40f4"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-34001GP-02069   2MM1   C   7Z",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3906"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Sound Novel Machi (Japan) (Disc 2) (10.13-10.15 Incl.) (2M)",
+              "name": "Sound Novel Machi (Disc 2) (10.13-10.15 Incl.)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "あなたにとってただすれ違っただけの通行人でも、その人にはその人が主人公の物語があります。なぜその人がそこにいたのか、何をしているのか?\n\nサウンドノベル「街」では普段であれば気にもしない別の人の物語をザッピング形式で追っていく事が出来ます。目的も性格も全く違いながらも微妙に影響しあう主人公「達」の8つのドラマをお楽しみ下さい。\n\nサウンドノベルとは\n小説の面白さに、効果音による映画のような臨場感が加わった、「読む」ゲームです。反射神経や複雑な操作は必要ありませんので気軽にお楽しみ下さい。"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Even a passerby you merely brushed past has a story of their own in which they are the protagonist. Why was that person there, and what are they doing?\n\nIn the sound novel \"Machi,\" you can follow, in a channel-zapping style, the stories of other people you would normally never give a thought to. Enjoy eight dramas of protagonists whose goals and personalities are completely different, yet who subtly influence one another.\n\nWhat is a sound novel?\nA game you \"read,\" adding film-like immersion through sound effects to the enjoyment of a novel. No reflexes or complicated controls are needed, so you can enjoy it casually."
+        }
+      ]
+    },
+    {
+      "label": "Bundled with Segakore Sega Bible Mogitate SegaSaturn Soukan-gou",
+      "content": "sample",
+      "distribution": "bundle",
+      "revision": "1.001",
+      "id": "6106777",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "街"
+        },
+        {
+          "region": "jp",
+          "language": "ja-Latn",
+          "title": "Machi"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "610-6777"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Chunsoft"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1997"
+        }
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "volume_label": "MACHI",
+          "pvd": {
+            "creation": "1997-10-08 00:00:00.00 +09:00",
+            "modification": "1997-10-08 17:06:29.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "34:41:40",
+              "sectors": 156115,
+              "size": 367182480,
+              "crc32": "442e93ba",
+              "md5": "25a6d3f8a196d6e5ed3f7d933e46c1a5",
+              "sha1": "72ac89ea3704a8b9ce7ec34fff7eb343d826b443"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:22:00",
+              "sectors": 1650,
+              "size": 3880800,
+              "crc32": "f335bd36",
+              "md5": "b32d1caeebe83dd63ae9f586947adc84",
+              "sha1": "85527e6c041beb4a7e29c346d5079ec2e6325edc"
+            }
+          ],
+          "total": {
+            "length": "35:03:40",
+            "sectors": 157765,
+            "size": 371063280,
+            "crc32": "4ff5bb32"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "610-6777P-01931   1MB2   C   7X   Y",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3980, IFPI 3983"
+            },
+            {
+              "number": 2,
+              "mastering_code": "610-6777P-01931   1MB2   C   7X",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3983"
+            },
+            {
+              "number": 3,
+              "mastering_code": "610-6777P-01931   1MB5   C   7Y",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3984"
+            },
+            {
+              "number": 4,
+              "mastering_code": "610-6777P-01931   2MB2   C   7X   T",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3968"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Machi (Japan) (Demo) (1M, 2MB2)",
+              "name": "Machi"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "あなたにとってただすれ違っただけの通行人でも、その人にはその人が主人公の物語があります。なぜその人がそこにいたのか、何をしているのか？\n\nサウンドノベル「街」では普段であれば気にもしない別の人の物語をザッピング形式で追っていく事が出来ます。目的も性格も全く違いながらも微妙に影響しあう主人公「達」の8つのドラマをお楽しみ下さい。\n\nサウンドノベルとは\n小説の面白さに、効果音による映画のような臨場感が加わった、「読む」ゲームです。反射神経や複雑な操作は必要ありませんので気軽にお楽しみ下さい。"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Even a passerby you merely brushed past has a story of their own in which they are the protagonist. Why was that person there, and what are they doing?\n\nIn the sound novel \"Machi,\" you can follow, zapping between them, the stories of other people you would normally never give a thought to. Enjoy eight dramas of protagonists who, though completely different in purpose and personality, subtly influence one another.\n\nWhat is a sound novel?\nA game you \"read,\" combining the enjoyment of a novel with the cinematic sense of presence created by sound effects. No reflexes or complicated controls are required, so just relax and enjoy it."
+        }
+      ]
+    },
+    {
+      "label": "Otanoshimi 3Shiro! Disc",
+      "content": "sample",
+      "distribution": "not_for_sale",
+      "revision": "1.001",
+      "id": "6106777",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "街"
+        },
+        {
+          "region": "jp",
+          "language": "ja-Latn",
+          "title": "Machi"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "610-6777"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Chunsoft"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1997"
+        }
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "volume_label": "MACHI",
+          "pvd": {
+            "creation": "1997-10-08 00:00:00.00 +09:00",
+            "modification": "1997-10-08 17:06:29.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "34:41:40",
+              "sectors": 156115,
+              "size": 367182480,
+              "crc32": "442e93ba",
+              "md5": "25a6d3f8a196d6e5ed3f7d933e46c1a5",
+              "sha1": "72ac89ea3704a8b9ce7ec34fff7eb343d826b443"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:22:00",
+              "sectors": 1650,
+              "size": 3880800,
+              "crc32": "f335bd36",
+              "md5": "b32d1caeebe83dd63ae9f586947adc84",
+              "sha1": "85527e6c041beb4a7e29c346d5079ec2e6325edc"
+            }
+          ],
+          "total": {
+            "length": "35:03:40",
+            "sectors": 157765,
+            "size": 371063280,
+            "crc32": "4ff5bb32"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "610-6777P-01931   1MB2   C   7X   Y",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3980, IFPI 3983"
+            },
+            {
+              "number": 2,
+              "mastering_code": "610-6777P-01931   1MB2   C   7X",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3983"
+            },
+            {
+              "number": 3,
+              "mastering_code": "610-6777P-01931   1MB5   C   7Y",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3984"
+            },
+            {
+              "number": 4,
+              "mastering_code": "610-6777P-01931   2MB2   C   7X   T",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3968"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Machi (Japan) (Demo) (1M, 2MB2)",
+              "name": "Machi"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Sample",
+      "content": "sample",
+      "id": "6106777",
+      "id_use": "retail",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "街"
+        },
+        {
+          "region": "jp",
+          "language": "ja-Latn",
+          "title": "Machi"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "610-6777"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Chunsoft"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "build_date": "1997-10-06",
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1997"
+        }
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "volume_label": "MACHI",
+          "pvd": {
+            "creation": "1997-10-08 00:00:00.00 +09:00",
+            "modification": "1997-10-08 17:06:29.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "34:41:40",
+              "sectors": 156115,
+              "size": 367182480,
+              "crc32": "442e93ba",
+              "md5": "25a6d3f8a196d6e5ed3f7d933e46c1a5",
+              "sha1": "72ac89ea3704a8b9ce7ec34fff7eb343d826b443"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:22:00",
+              "sectors": 1650,
+              "size": 3880800,
+              "crc32": "f335bd36",
+              "md5": "b32d1caeebe83dd63ae9f586947adc84",
+              "sha1": "85527e6c041beb4a7e29c346d5079ec2e6325edc"
+            }
+          ],
+          "total": {
+            "length": "35:03:40",
+            "sectors": 157765,
+            "size": 371063280,
+            "crc32": "4ff5bb32"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "610-6777P-01931   1MB2   C   7X   Y",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3980, IFPI 3983"
+            },
+            {
+              "number": 2,
+              "mastering_code": "610-6777P-01931   1MB2   C   7X",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3983"
+            },
+            {
+              "number": 3,
+              "mastering_code": "610-6777P-01931   1MB5   C   7Y",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3984"
+            },
+            {
+              "number": 4,
+              "mastering_code": "610-6777P-01931   2MB2   C   7X   T",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3968"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Machi (Japan) (Demo) (1M, 2MB2)",
+              "name": "Machi"
+            }
+          ]
+        },
+        {
+          "disc_number": 1,
+          "volume_label": "MACHI",
+          "pvd": {
+            "creation": "1997-10-08 00:00:00.00 +09:00",
+            "modification": "1997-10-08 17:06:29.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "34:41:40",
+              "sectors": 156115,
+              "size": 367182480,
+              "crc32": "442e93ba",
+              "md5": "25a6d3f8a196d6e5ed3f7d933e46c1a5",
+              "sha1": "72ac89ea3704a8b9ce7ec34fff7eb343d826b443"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:22:00",
+              "sectors": 1650,
+              "size": 3880800,
+              "crc32": "ea2afe21",
+              "md5": "9e3c6c115caf94d6a9fb4c0e528745ec",
+              "sha1": "bab86fcfa5d81bed29f2185973123d43abd9c01f"
+            }
+          ],
+          "total": {
+            "length": "35:03:40",
+            "sectors": 157765,
+            "size": 371063280,
+            "crc32": "56eaf825"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "610-6777P-01931   2MM1   C   7X",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3902"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Machi (Japan) (Demo) (2MM1)",
+              "name": "Machi"
+            }
+          ]
+        },
+        {
+          "disc_number": 1,
+          "volume_label": "MACHI",
+          "pvd": {
+            "creation": "1997-10-08 00:00:00.00 +09:00",
+            "modification": "1997-10-08 17:06:29.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "34:41:40",
+              "sectors": 156115,
+              "size": 367182480,
+              "crc32": "442e93ba",
+              "md5": "25a6d3f8a196d6e5ed3f7d933e46c1a5",
+              "sha1": "72ac89ea3704a8b9ce7ec34fff7eb343d826b443"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:22:00",
+              "sectors": 1650,
+              "size": 3880800,
+              "crc32": "8b3d5dce",
+              "md5": "8caf2ce92089f803f7fa05e2e4b4c3f1",
+              "sha1": "d032b23e4349fd9efb20dae6218ca4e0ffe22d0d"
+            }
+          ],
+          "total": {
+            "length": "35:03:40",
+            "sectors": 157765,
+            "size": 371063280,
+            "crc32": "37fd5bca"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "610-6777P-01931   4M1   C   7Y",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3913"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Machi (Japan) (Demo) (4M)",
+              "name": "Machi"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

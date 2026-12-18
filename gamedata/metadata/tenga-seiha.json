@@ -1,0 +1,156 @@
+{
+  "title": "Tenga Seiha",
+  "category": "Games",
+  "genres": [
+    "Adventure",
+    "Strategy"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "All"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 5
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 3.9545
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Shokai Genteiban",
+      "content": "final",
+      "distribution": "edition",
+      "revision": "1.001",
+      "id": "T-15026G",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "天下制覇"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-15030G"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Imagineer"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1997-08-08"
+        }
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1997-05-21 15:35:43.00 +05:00",
+            "modification": "1997-05-21 15:35:43.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "02:03:53",
+              "sectors": 9278,
+              "size": 21821856,
+              "crc32": "c73c671d",
+              "md5": "713e50b711c8b0bbeac474420a2f6d97",
+              "sha1": "feb10a8a5153aab9dda9592f371c6e96f018b2e3"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:10:00",
+              "sectors": 750,
+              "size": 1764000,
+              "crc32": "82437320",
+              "md5": "e03343a8c9f1853d8af2f154b67e2dac",
+              "sha1": "8fd42dae3a71212cb64eb8eb2c7c4c8b037ebfbe"
+            }
+          ],
+          "total": {
+            "length": "02:13:53",
+            "sectors": 10028,
+            "size": 23585856,
+            "crc32": "3e6100b3"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-15026GP-01637-P1K   V",
+              "mastering_sid": "IFPI L237",
+              "toolstamp": "11",
+              "mould_sid": "IFPI4011"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Tenga Seiha (Japan)",
+              "name": "Tenga Seiha"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "天下を統べんと乱世の漢達が猛る！歴史が織りなす豪快戦国絵巻!!\n\n史実に忠実に展開していくストーリー、クオータービュー・リアルタイム制を採用した戦闘システム。徳川家康が天下制覇を成し遂げるまでの人生を豪放に綴る！"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "The men of a turbulent age rage to rule the land! A bold Sengoku picture scroll woven by history!!\n\nA story that unfolds faithfully to historical fact, and a battle system using a quarter view and real-time combat. Boldly told, the life of Tokugawa Ieyasu up to his conquest of the land!"
+        }
+      ]
+    }
+  ]
+}

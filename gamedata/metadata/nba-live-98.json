@@ -1,0 +1,259 @@
+{
+  "title": "NBA Live 98",
+  "category": "Games",
+  "developer": "Realtime Associates Seattle Division",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 8,
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "K-A"
+    },
+    {
+      "system": "ELSPA",
+      "rating": "3+"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 5.5
+        },
+        {
+          "score": 7.5
+        },
+        {
+          "score": 6
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        }
+      ]
+    },
+    {
+      "source": "SSM UK",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 70
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 81
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "T-5027H",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "T-5027H-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Electronic Arts"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1997-12-26"
+        }
+      ],
+      "barcodes": [
+        "5 030935 014587",
+        "5 030936 014586"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "volume_label": "NBA_LIVE_98",
+          "pvd": {
+            "creation": "1997-12-02 15:12:02.00 +05:00",
+            "modification": "1997-12-02 15:12:02.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "48:09:64",
+              "sectors": 216739,
+              "size": 509770128,
+              "crc32": "ef15a03a",
+              "md5": "fccfe8ed3c30947f1613304ad4f7b65a",
+              "sha1": "58157d761a4ee3a369c6b9d3af06e354570e3efa"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:43:05",
+              "sectors": 3230,
+              "size": 7596960,
+              "crc32": "119b5332",
+              "md5": "664464bdd190e07c7c9a264eb627c177",
+              "sha1": "20fb92998e55d4020b8dbb0978963b7d045a2c16"
+            }
+          ],
+          "total": {
+            "length": "48:52:69",
+            "sectors": 219969,
+            "size": 517367088,
+            "crc32": "3a5e3a1c"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-5027HP-14705   A   12345"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "NBA Live 98 (Europe)",
+              "name": "NBA Live 98"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "T-5027H",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-5027H"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Electronic Arts"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1997-12-18"
+        }
+      ],
+      "barcodes": [
+        "0 14633 07841 1"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1997-12-01 12:14:13.00 +05:00",
+            "modification": "1997-12-01 12:14:13.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "48:09:40",
+              "sectors": 216715,
+              "size": 509713680,
+              "crc32": "91f39d80",
+              "md5": "a897cba583d83f616664ca97d45110f1",
+              "sha1": "7aecc534ede098e961d40d616e9cbe7984fed4d4"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:43:06",
+              "sectors": 3231,
+              "size": 7599312,
+              "crc32": "1be10c7c",
+              "md5": "3bdf2097532752a0c5780cc16a59074a",
+              "sha1": "677b5f1f8839205477126d20d6e7501c5ef29188"
+            }
+          ],
+          "total": {
+            "length": "48:52:46",
+            "sectors": 219946,
+            "size": 517312992,
+            "crc32": "d225692b"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "SATURNT5027H P1H",
+              "mastering_sid": "IFPI L238",
+              "toolstamp": "21",
+              "mould_sid": "IFPI4111"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "NBA Live 98 (USA)",
+              "name": "NBA Live 98"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "The Soul of Hoops Returns with Power!\n\nNBA Live 98. Experience the NBA lifestyle. Hip graphics and progressive music combine with the most realistic competitive gameplay available. Live 98 feeds you the raw power of today's NBA. Power control, Power moves, and Power gameplay.\n\nTake Control\n- New: DirectDunking - One Hand, Straight Up, Reverse, Finger Rolls, and More - on command\n- New: DirectPassing - Pass to Any Player, Any Time.\n- Tight Player Moves - Spin, Crossover, Between the Legs, and More - on command\n- New: 3-Point Shootout\n\nNBA Live Gameplay\n- Players play exactly like their real NBA counterparts\n- Real NBA Stats, Real NBA Players, Real NBA Moves."
+        }
+      ]
+    }
+  ]
+}

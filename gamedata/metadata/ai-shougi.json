@@ -1,0 +1,165 @@
+{
+  "title": "AI Shougi",
+  "category": "Games",
+  "developer": "Something Good",
+  "genres": [
+    "Board Game"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 4
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6.7037
+        }
+      ]
+    },
+    {
+      "source": "SSM JP",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.001",
+      "id": "T18602G",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ＡＩ将棋"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-18602G"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "SoftBank"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1995-08-25"
+        }
+      ],
+      "barcodes": [
+        "4 980124 010023"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "00:33:37",
+              "sectors": 2512,
+              "size": 5908224,
+              "crc32": "97f31af5",
+              "md5": "63462853cbc9bdd35b4d0ef991e5ad6f",
+              "sha1": "8e0bd0618991521bf72335a7eaadc700de29eaf5"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:10:00",
+              "sectors": 750,
+              "size": 1764000,
+              "crc32": "82437320",
+              "md5": "e03343a8c9f1853d8af2f154b67e2dac",
+              "sha1": "8fd42dae3a71212cb64eb8eb2c7c4c8b037ebfbe"
+            }
+          ],
+          "total": {
+            "length": "00:43:37",
+            "sectors": 3262,
+            "size": 7672224,
+            "crc32": "936bd810"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-18602GP-00413-P1K   V",
+              "mastering_sid": "IFPI L237",
+              "toolstamp": "11",
+              "mould_sid": "IFPI 4011"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "AI Shougi (Japan)",
+              "name": "AI Shougi"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "将棋ゲームの新たなる時代を切り拓く\n\n思考ルーチンの強さと早指し\n自然な手筋、人間的な対局感\n\n美しいCGと豊富な盤面"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Opening Up a New Era of Shogi Games\n\nA thinking routine that is strong and fast, with natural moves and the feel of playing against a human\n\nBeautiful CG and a wide variety of board designs"
+        }
+      ]
+    }
+  ]
+}

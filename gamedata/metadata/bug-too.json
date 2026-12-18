@@ -1,0 +1,763 @@
+{
+  "title": "Bug Too!",
+  "category": "Games",
+  "developer": "Realtime Associates",
+  "genres": [
+    "Action",
+    "Platform"
+  ],
+  "max_players": 2,
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "K-A"
+    },
+    {
+      "system": "ELSPA",
+      "rating": "3+"
+    },
+    {
+      "system": "Sega",
+      "rating": "All"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4.5
+        },
+        {
+          "category": "Sound",
+          "score": 4.5
+        },
+        {
+          "category": "Control",
+          "score": 4
+        },
+        {
+          "category": "FunFactor",
+          "score": 4.5
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6.5
+        },
+        {
+          "score": 8.5
+        },
+        {
+          "score": 7.5
+        },
+        {
+          "score": 7
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        }
+      ]
+    },
+    {
+      "source": "SSM UK",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 85
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 68
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 83
+        }
+      ]
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5.9444
+        }
+      ]
+    },
+    {
+      "source": "SSM JP",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 6
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "MK-81040",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "MK81040-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1997-04-24"
+        }
+      ],
+      "barcodes": [
+        "4 974365 810405"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1997-02-20 18:05:10.00 +05:00",
+            "modification": "1997-02-20 18:05:10.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "27:45:61",
+              "sectors": 124936,
+              "size": 293849472,
+              "crc32": "3f42a9f9",
+              "md5": "6cbff393c15bdd1f9f49e30663fb39f6",
+              "sha1": "3e093f4da18aaa98b8a437c7f634303a178058fd"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:39:38",
+              "sectors": 16463,
+              "size": 38720976,
+              "crc32": "c4156922",
+              "md5": "626988b41ef6b1d7b8ffa07905b8d648",
+              "sha1": "3a21b7e26ec4011eddde507e84e29ce2ae5b285a"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:22:08",
+              "sectors": 10658,
+              "size": 25067616,
+              "crc32": "1a43dba2",
+              "md5": "af5d513872847d3688dea1850b248875",
+              "sha1": "31f4c7ea0790db4dd6206de1850abf63f7e3e860"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:17:44",
+              "sectors": 10319,
+              "size": 24270288,
+              "crc32": "c0824f45",
+              "md5": "bbbcf48f615116819d69e538b472b314",
+              "sha1": "6ea176530cd6e1197fe2896745cdce037f9eeadf"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:21:25",
+              "sectors": 19600,
+              "size": 46099200,
+              "crc32": "964c1022",
+              "md5": "dbdee54c29fc60d28ef5a8d9140ee5a1",
+              "sha1": "a979735e29440b953506e908311046a13878e800"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:29:15",
+              "sectors": 20190,
+              "size": 47486880,
+              "crc32": "1ab603df",
+              "md5": "5b4505ba23ae19473b25eb50a2b14942",
+              "sha1": "66fec69c69706930abb7abb7930093cf1b6ccf69"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:34:14",
+              "sectors": 11564,
+              "size": 27198528,
+              "crc32": "5c7985ba",
+              "md5": "cab2cc001fe6af7da545ac71c3751b6b",
+              "sha1": "ae21ef1eda6a340200320f1d9feb6506996b6d8d"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:51:56",
+              "sectors": 8381,
+              "size": 19712112,
+              "crc32": "19d325a9",
+              "md5": "d97acc4cf03a7926e823c3e05c0b3ed2",
+              "sha1": "e106d5b130ff4e3b8889d8df1ff7351b76acfa1f"
+            },
+            {
+              "number": 9,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:51:25",
+              "sectors": 21850,
+              "size": 51391200,
+              "crc32": "ea4fdd47",
+              "md5": "cae9f05f9f8fbd10699f5af57a29e728",
+              "sha1": "929a3844f17df4dde8f574271703cd33e62a8268"
+            },
+            {
+              "number": 10,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:33:35",
+              "sectors": 7010,
+              "size": 16487520,
+              "crc32": "c3027976",
+              "md5": "786347e01ce4b62f203761d80439e210",
+              "sha1": "b9427a91d723b77fbb44ef94af0e42c0ef1d1486"
+            },
+            {
+              "number": 11,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:34:06",
+              "sectors": 16056,
+              "size": 37763712,
+              "crc32": "5139792a",
+              "md5": "df1e502898fdcef74f3cfecd86f9380d",
+              "sha1": "23352f2af942870d60b8a8e53da6b6d1ce3facfd"
+            },
+            {
+              "number": 12,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:34:06",
+              "sectors": 16056,
+              "size": 37763712,
+              "crc32": "5139792a",
+              "md5": "df1e502898fdcef74f3cfecd86f9380d",
+              "sha1": "23352f2af942870d60b8a8e53da6b6d1ce3facfd"
+            }
+          ],
+          "total": {
+            "length": "62:54:33",
+            "sectors": 283083,
+            "size": 665811216,
+            "crc32": "e34ed1a9"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "MK-81040P-01367   A   12345"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Bug Too! (Europe)",
+              "name": "Bug Too!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "MK-81040",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "81040"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1996-12-06"
+        }
+      ],
+      "barcodes": [
+        "0 10086 81040 0"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1996-11-19 03:55:17.00 +05:00",
+            "modification": "1996-11-19 03:55:17.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "27:43:38",
+              "sectors": 124763,
+              "size": 293442576,
+              "crc32": "91a26f55",
+              "md5": "c06f6b8f44a438f9bed7f8b57036bb11",
+              "sha1": "ef35cbc949153b1308a9833c7db93789dbb0ba03"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:39:38",
+              "sectors": 16463,
+              "size": 38720976,
+              "crc32": "c4156922",
+              "md5": "626988b41ef6b1d7b8ffa07905b8d648",
+              "sha1": "3a21b7e26ec4011eddde507e84e29ce2ae5b285a"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:22:08",
+              "sectors": 10658,
+              "size": 25067616,
+              "crc32": "1a43dba2",
+              "md5": "af5d513872847d3688dea1850b248875",
+              "sha1": "31f4c7ea0790db4dd6206de1850abf63f7e3e860"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:17:44",
+              "sectors": 10319,
+              "size": 24270288,
+              "crc32": "c0824f45",
+              "md5": "bbbcf48f615116819d69e538b472b314",
+              "sha1": "6ea176530cd6e1197fe2896745cdce037f9eeadf"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:21:25",
+              "sectors": 19600,
+              "size": 46099200,
+              "crc32": "964c1022",
+              "md5": "dbdee54c29fc60d28ef5a8d9140ee5a1",
+              "sha1": "a979735e29440b953506e908311046a13878e800"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:29:15",
+              "sectors": 20190,
+              "size": 47486880,
+              "crc32": "1ab603df",
+              "md5": "5b4505ba23ae19473b25eb50a2b14942",
+              "sha1": "66fec69c69706930abb7abb7930093cf1b6ccf69"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:34:14",
+              "sectors": 11564,
+              "size": 27198528,
+              "crc32": "5c7985ba",
+              "md5": "cab2cc001fe6af7da545ac71c3751b6b",
+              "sha1": "ae21ef1eda6a340200320f1d9feb6506996b6d8d"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:51:56",
+              "sectors": 8381,
+              "size": 19712112,
+              "crc32": "19d325a9",
+              "md5": "d97acc4cf03a7926e823c3e05c0b3ed2",
+              "sha1": "e106d5b130ff4e3b8889d8df1ff7351b76acfa1f"
+            },
+            {
+              "number": 9,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:00:70",
+              "sectors": 9070,
+              "size": 21332640,
+              "crc32": "a5d82a9f",
+              "md5": "4ad70b2f1e37a5487893433e2f0b0be3",
+              "sha1": "7dbfc494bf4fd95fba66e13b71129b96bd9ba440"
+            },
+            {
+              "number": 10,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:33:35",
+              "sectors": 7010,
+              "size": 16487520,
+              "crc32": "c3027976",
+              "md5": "786347e01ce4b62f203761d80439e210",
+              "sha1": "b9427a91d723b77fbb44ef94af0e42c0ef1d1486"
+            },
+            {
+              "number": 11,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:34:06",
+              "sectors": 16056,
+              "size": 37763712,
+              "crc32": "5139792a",
+              "md5": "df1e502898fdcef74f3cfecd86f9380d",
+              "sha1": "23352f2af942870d60b8a8e53da6b6d1ce3facfd"
+            },
+            {
+              "number": 12,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:49:19",
+              "sectors": 21694,
+              "size": 51024288,
+              "crc32": "2f8d559b",
+              "md5": "979a12db5ab7f90baceba024726c7540",
+              "sha1": "e33cc0ee9ab224e5714caeeabbb81de1fb14a1f6"
+            }
+          ],
+          "total": {
+            "length": "61:16:68",
+            "sectors": 275768,
+            "size": 648606336,
+            "crc32": "69b592a9"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "*2S*   # 1008681040",
+              "mastering_sid": "IFPI L433",
+              "toolstamp": "A2, A1"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Bug Too! (USA)",
+              "name": "Bug Too!"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Leaner Meaner Greener\n\nFaster than a cockroach in a New York deli, the world's juiciest action hero returns with a totally unstompable sequel - and two of the most outrageous co-stars to infest a game screen.\n\nPlay as lightning-tongue Maggot Dog or Dr. Funk himself, Superfly. Squash Sandanistan Worms, Amazon Ant Women and Saturn-Headed Space Vampires until you're blue (or green) in the face.\n\nBug is back and it's Boo-Ya time all over again!\n\n- Bug-dacious 2 player mode!\n- Special CD quality music & sound effects!\n- Play as Maggot Dog, a half-breed with a sticky tongue and ears that fly him like a helicopter.\n- Play as Superfly, the hippest, downist, larvae this side of the neighbor's hedge.\n\nUnstompable"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "GS-9128",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "バグ・トゥー！ ～もっともっと・ジャンプ・して、ふんづけちゃって、ぺっちゃんこ～"
+        },
+        {
+          "region": "jp",
+          "language": "ja-Latn",
+          "title": "Bug Too! Motto Motto Jump Shite, Funzukechatte, Petchanko"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "GS-9128"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1997-01-31"
+        }
+      ],
+      "barcodes": [
+        "4 974365 091286"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1996-12-20 05:18:41.00 +05:00",
+            "modification": "1996-12-20 05:18:41.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "27:45:61",
+              "sectors": 124936,
+              "size": 293849472,
+              "crc32": "a604f079",
+              "md5": "20635ed460ecefee0933a7ed7f543e86",
+              "sha1": "02abbac3891beedbbb7a68bbf269f0825b75c332"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:39:38",
+              "sectors": 16463,
+              "size": 38720976,
+              "crc32": "c4156922",
+              "md5": "626988b41ef6b1d7b8ffa07905b8d648",
+              "sha1": "3a21b7e26ec4011eddde507e84e29ce2ae5b285a"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:22:08",
+              "sectors": 10658,
+              "size": 25067616,
+              "crc32": "1a43dba2",
+              "md5": "af5d513872847d3688dea1850b248875",
+              "sha1": "31f4c7ea0790db4dd6206de1850abf63f7e3e860"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:17:44",
+              "sectors": 10319,
+              "size": 24270288,
+              "crc32": "c0824f45",
+              "md5": "bbbcf48f615116819d69e538b472b314",
+              "sha1": "6ea176530cd6e1197fe2896745cdce037f9eeadf"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:21:25",
+              "sectors": 19600,
+              "size": 46099200,
+              "crc32": "964c1022",
+              "md5": "dbdee54c29fc60d28ef5a8d9140ee5a1",
+              "sha1": "a979735e29440b953506e908311046a13878e800"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:29:15",
+              "sectors": 20190,
+              "size": 47486880,
+              "crc32": "1ab603df",
+              "md5": "5b4505ba23ae19473b25eb50a2b14942",
+              "sha1": "66fec69c69706930abb7abb7930093cf1b6ccf69"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:34:14",
+              "sectors": 11564,
+              "size": 27198528,
+              "crc32": "5c7985ba",
+              "md5": "cab2cc001fe6af7da545ac71c3751b6b",
+              "sha1": "ae21ef1eda6a340200320f1d9feb6506996b6d8d"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:51:56",
+              "sectors": 8381,
+              "size": 19712112,
+              "crc32": "19d325a9",
+              "md5": "d97acc4cf03a7926e823c3e05c0b3ed2",
+              "sha1": "e106d5b130ff4e3b8889d8df1ff7351b76acfa1f"
+            },
+            {
+              "number": 9,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:00:70",
+              "sectors": 9070,
+              "size": 21332640,
+              "crc32": "a138ffd3",
+              "md5": "7b51da97e8146efc53f1ffeb95cf04e8",
+              "sha1": "5870ff22ad1e1412d6301bb9f093278da285442b"
+            },
+            {
+              "number": 10,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:33:35",
+              "sectors": 7010,
+              "size": 16487520,
+              "crc32": "c3027976",
+              "md5": "786347e01ce4b62f203761d80439e210",
+              "sha1": "b9427a91d723b77fbb44ef94af0e42c0ef1d1486"
+            },
+            {
+              "number": 11,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:34:06",
+              "sectors": 16056,
+              "size": 37763712,
+              "crc32": "5139792a",
+              "md5": "df1e502898fdcef74f3cfecd86f9380d",
+              "sha1": "23352f2af942870d60b8a8e53da6b6d1ce3facfd"
+            },
+            {
+              "number": 12,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:49:19",
+              "sectors": 21694,
+              "size": 51024288,
+              "crc32": "56e981d0",
+              "md5": "8b6b051b2c79c137cb2a1395d892273d",
+              "sha1": "e892c1da17fec989fb285d57a526316ebacd149b"
+            }
+          ],
+          "total": {
+            "length": "61:19:16",
+            "sectors": 275941,
+            "size": 649013232,
+            "crc32": "bd99958a"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "GS-9128P-01337   A",
+              "mould_sid": "IFPI 3Q01"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Bug Too! Motto Motto Jump Shite, Funzukechatte, Petchanko (Japan)",
+              "name": "Bug Too! Motto Motto Jump Shite, Funzukechatte, Petchanko"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "もっともっとジャンプして、ふんづけちゃって、ぺっちゃんこ\n\n今度の\"BUG\"には仲間が2人(匹?)!!かわいいペットの\"MAGGOT・DOG\"と70年代大好き野郎の\"SUPERFLY\"が、\"BUG\"と一緒に大活躍だ～!!"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Jump even more, stomp on them, and squash them flat.\n\nThis time \"Bug\" has two friends (or two critters?)!! The cute pet \"Maggot Dog\" and the 70s-loving dude \"Superfly\" join \"Bug\" for big action~!!\n\nBug and his co-stars have signed a deal to shoot six movies in a single day. Pick your star and hop along winding 3D tracks floating in the air, stomping enemies, flipping switches and finding the way through maze-like paths to the Bug Stop at the end of each scene.\n\nEach of the six movie-parody worlds lets you choose its scenes in any order from a hub, with a boss waiting once all are cleared. Grab power-ups for a spitting attack and keep an eye on your Bug Juice health meter.\n\n- Three playable characters: Bug, Maggot Dog and Superfly\n- Two-player mode with alternating turns and high-score competition\n- Progress saved to memory backup"
+        }
+      ]
+    }
+  ]
+}

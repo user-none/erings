@@ -1,0 +1,741 @@
+{
+  "title": "Virtual Open Tennis",
+  "category": "Games",
+  "developer": "Arc System Works",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 4,
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "K-A"
+    },
+    {
+      "system": "Sega",
+      "rating": "All"
+    },
+    {
+      "system": "ELSPA",
+      "rating": "3+"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 2.5
+        },
+        {
+          "category": "Sound",
+          "score": 3
+        },
+        {
+          "category": "Control",
+          "score": 4
+        },
+        {
+          "category": "FunFactor",
+          "score": 3.5
+        }
+      ]
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 3.4779
+        }
+      ]
+    },
+    {
+      "source": "SSM JP",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 7
+        }
+      ]
+    },
+    {
+      "source": "SSM UK",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 68
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 78
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "T-8129H",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-8129H"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Acclaim Entertainment"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1996-05-31"
+        }
+      ],
+      "barcodes": [
+        "0 21481 82064 2"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1994-11-11 00:00:00.00 +09:00",
+            "modification": "1996-04-12 03:09:27.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "10:33:26",
+              "sectors": 47501,
+              "size": 111722352,
+              "crc32": "ef886771",
+              "md5": "cd7f1c46b7568c7e72b3693775b7f9f6",
+              "sha1": "b79c67f8c727d823e72bfd5d07dbf1bfb8897880"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:33:17",
+              "sectors": 2492,
+              "size": 5861184,
+              "crc32": "4d45c917",
+              "md5": "d0be8094a204c01dd41ee90c0fee4bcf",
+              "sha1": "a1b72aae799c2fd60930ff3660569a57b75a1821"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:27:14",
+              "sectors": 2039,
+              "size": 4795728,
+              "crc32": "2e8981eb",
+              "md5": "189d39ab96a2e64657d422fec2b67663",
+              "sha1": "1d4730d4f7b5312573a3785798d714e342b766f1"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "05:06:21",
+              "sectors": 22971,
+              "size": 54027792,
+              "crc32": "4c317488",
+              "md5": "527b38ba4b6fd87da84d4f517db9fffa",
+              "sha1": "7cd46968aa909e86e438724296f3322e24be8688"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:21:73",
+              "sectors": 19648,
+              "size": 46212096,
+              "crc32": "add40c55",
+              "md5": "768aa651d659ffce5b61485b8a9278b0",
+              "sha1": "0e401dba0548a79c5841e59daeae2a3024669f31"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:47:59",
+              "sectors": 21584,
+              "size": 50765568,
+              "crc32": "c6394f97",
+              "md5": "5b891f21d7e9de7106ee1fa6614d5804",
+              "sha1": "a00648f685e9de32662e19475d7954c4d1e51589"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:49:61",
+              "sectors": 21736,
+              "size": 51123072,
+              "crc32": "56b2f8c9",
+              "md5": "f06dee74bbb02cf8e016afe8f71c4a50",
+              "sha1": "aee0fef8632a3e23f845422ecdbca37e173a2780"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:47:10",
+              "sectors": 12535,
+              "size": 29482320,
+              "crc32": "07435a8c",
+              "md5": "ec8d09e594fab894ec177b91dd5ef67f",
+              "sha1": "4d106055a405e9841ab904721fbb220602b1dd62"
+            },
+            {
+              "number": 9,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:35:38",
+              "sectors": 20663,
+              "size": 48599376,
+              "crc32": "0a09f1d6",
+              "md5": "76af2cb9ecca1e579fd6053a43d835dc",
+              "sha1": "d15053c29c94ed6c1117fb76796848297aae796c"
+            },
+            {
+              "number": 10,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:30:07",
+              "sectors": 20257,
+              "size": 47644464,
+              "crc32": "eace12c6",
+              "md5": "7280320726df1b215a121b764427abd0",
+              "sha1": "7c080ccbf9f45a501499be4ee769f67861b409f9"
+            },
+            {
+              "number": 11,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "05:09:01",
+              "sectors": 23176,
+              "size": 54509952,
+              "crc32": "1a911ecb",
+              "md5": "b44da2c9509adc2f04830384c43dd73f",
+              "sha1": "149655df38ac905c29aaaa8be442911002b10aff"
+            },
+            {
+              "number": 12,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:41:37",
+              "sectors": 21112,
+              "size": 49655424,
+              "crc32": "b6d640ca",
+              "md5": "ac9ccbb507846b5a7284420b63d7f347",
+              "sha1": "8ac1c49a3d1c57ae0479b802f06ae65ccafd05f8"
+            }
+          ],
+          "total": {
+            "length": "52:22:64",
+            "sectors": 235714,
+            "size": 554399328,
+            "crc32": "b8a1a0fa"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "*1S*   T-8129H",
+              "mastering_sid": "IFPI L433",
+              "toolstamp": "A2"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Virtual Open Tennis (USA)",
+              "name": "Virtual Open Tennis"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Whether you're a tennis fan or not, you'll love Virtual Open Tennis! Because on clay, grass, or hard court, Virtual Open Tennis has all the power, speed, realism and excitement a sports fan could ask for!\n\nPlayers:\n- Select from 10 unique players\n- In-depth stats including points won, serve percent, maximum speed, service aces, slices as percent of all shots\n- 3 modes of play\n\nCourts:\n- 3 court surfaces\n- Choose 1 of 8 camera views\n- Detailed tennis environment\n- Realistic tennis sounds\n\nRealism:\n- 2 simulated tournaments\n- Instant replay\n- 1 to 5 set matches\n- Doubles or singles match-ups\n\nThe Net Generation"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.004",
+      "id": "T-15007G",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "バーチャル・オープン・テニス"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-15007G"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Imagineer"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1995-10-27"
+        }
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "10:21:47",
+              "sectors": 46622,
+              "size": 109654944,
+              "crc32": "74535c9b",
+              "md5": "7eb5678ec74e54833a6bbec53c0467ff",
+              "sha1": "3cfcbc4fb932d8a7f5bf3f9a532ef5fd5b2ead4d"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:33:17",
+              "sectors": 2492,
+              "size": 5861184,
+              "crc32": "af9e149e",
+              "md5": "61b6de692cf1f93a3d78746521c6212b",
+              "sha1": "7482c13f7328f68b79564ebb6ce832f7a53b2fba"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:27:14",
+              "sectors": 2039,
+              "size": 4795728,
+              "crc32": "521e91ff",
+              "md5": "6677e616c78577aa15866a9118320c51",
+              "sha1": "2f73a08957d108b19ccb9ed53b584fd562e4d6d4"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "05:06:21",
+              "sectors": 22971,
+              "size": 54027792,
+              "crc32": "a8c663ad",
+              "md5": "149160189609a05891d3cc4d7476401a",
+              "sha1": "fc72f498940b5dd722f59a4d277b5a01509f8ffc"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:21:73",
+              "sectors": 19648,
+              "size": 46212096,
+              "crc32": "221d6320",
+              "md5": "a4cf881d94cf3f3b3bb34905d6b0cf31",
+              "sha1": "a369b3223820eb23b92224b03d82ed915532b83f"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:47:59",
+              "sectors": 21584,
+              "size": 50765568,
+              "crc32": "3f5e73b2",
+              "md5": "0f7f55877347077305abc5300e4f2708",
+              "sha1": "67cfb5d3a3e69111b88d38f927b24c693c6adce3"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:49:61",
+              "sectors": 21736,
+              "size": 51123072,
+              "crc32": "f18d0d62",
+              "md5": "03dccfb80460f6b760f472332edb219b",
+              "sha1": "9548126fbef6a47f025cfe58b2ab0deda5f49a7f"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:47:10",
+              "sectors": 12535,
+              "size": 29482320,
+              "crc32": "b98d04bc",
+              "md5": "8edede6a43b6280ce0eda359dced35fb",
+              "sha1": "9bcfeaa1039d88d48c5c9ba42b6580f280505aff"
+            },
+            {
+              "number": 9,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:35:38",
+              "sectors": 20663,
+              "size": 48599376,
+              "crc32": "b14dcef9",
+              "md5": "d2212f6d38a1892a5008baac19f62f7b",
+              "sha1": "36baedfdd4fcb74cf08b206d302a18f3ad485184"
+            },
+            {
+              "number": 10,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:30:07",
+              "sectors": 20257,
+              "size": 47644464,
+              "crc32": "b2992e0c",
+              "md5": "b0e70d97dd39c0b2a453a77b9ed132ae",
+              "sha1": "c0efd4a06814bad2c2d4d640c84c4a7b2bbcc157"
+            },
+            {
+              "number": 11,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "05:09:01",
+              "sectors": 23176,
+              "size": 54509952,
+              "crc32": "ba8d5274",
+              "md5": "53de37f6ad8fb0fe801d8bb22baf22f9",
+              "sha1": "aa794eb4cad89247e81087ff482091b1d0981d6c"
+            },
+            {
+              "number": 12,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:41:37",
+              "sectors": 21112,
+              "size": 49655424,
+              "crc32": "376db12f",
+              "md5": "a3578565b8d64ac1c56814813d9c1c33",
+              "sha1": "63227c8d006b6dd738cd944b47ae2838b389c52f"
+            }
+          ],
+          "total": {
+            "length": "52:11:10",
+            "sectors": 234835,
+            "size": 552331920,
+            "crc32": "57c59d38"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-15007GP-00467   1MB1   C   59",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3901"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Virtual Open Tennis (Japan)",
+              "name": "Virtual Open Tennis"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "華麗なフォーム、ダイナミックなプレイがフルポリゴンのコートで再現される!!栄光のファイナルストロークを決めるのは君だ!!"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Gorgeous form and dynamic play recreated on a full-polygon court!! You are the one who will land the glorious final stroke!!\n\nVirtual Open Tennis is a men's tennis game with ten fictional players and polygon courts in several surfaces. Hit lobs, slices, topspin and volleys, and use the on-court marker that shows where the ball will land.\n\n- Tournament mode with the beginner Challengers Cup and the tougher Imagineer World Championship\n- Exhibition matches in singles or doubles, with computer partners filling empty spots\n- Training for serves, smashes and returns\n- Multiple camera views and action replays\n- 1 to 4 players with the multi-terminal 6 adaptor"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "T-8129H-50",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "#T-8129H-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Acclaim Entertainment"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1996-06-06"
+        }
+      ],
+      "barcodes": [
+        "3 455198 206449"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1994-11-11 00:00:00.00 +09:00",
+            "modification": "1996-04-24 20:53:59.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "10:33:26",
+              "sectors": 47501,
+              "size": 111722352,
+              "crc32": "6619f72c",
+              "md5": "cb0254dd9fd21f2a4e0d828d3e843d53",
+              "sha1": "2a07290f3163d664fc000fdd26f37f8fdd399ace"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:33:17",
+              "sectors": 2492,
+              "size": 5861184,
+              "crc32": "88ec38aa",
+              "md5": "cdd0800ec988a974f58b3b78e073e5d9",
+              "sha1": "efe7bed82f57ffcb6799d8833761b63822ad94ba"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:27:14",
+              "sectors": 2039,
+              "size": 4795728,
+              "crc32": "2e8981eb",
+              "md5": "189d39ab96a2e64657d422fec2b67663",
+              "sha1": "1d4730d4f7b5312573a3785798d714e342b766f1"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "05:06:21",
+              "sectors": 22971,
+              "size": 54027792,
+              "crc32": "4c317488",
+              "md5": "527b38ba4b6fd87da84d4f517db9fffa",
+              "sha1": "7cd46968aa909e86e438724296f3322e24be8688"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:21:73",
+              "sectors": 19648,
+              "size": 46212096,
+              "crc32": "add40c55",
+              "md5": "768aa651d659ffce5b61485b8a9278b0",
+              "sha1": "0e401dba0548a79c5841e59daeae2a3024669f31"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:47:59",
+              "sectors": 21584,
+              "size": 50765568,
+              "crc32": "c6394f97",
+              "md5": "5b891f21d7e9de7106ee1fa6614d5804",
+              "sha1": "a00648f685e9de32662e19475d7954c4d1e51589"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:49:61",
+              "sectors": 21736,
+              "size": 51123072,
+              "crc32": "56b2f8c9",
+              "md5": "f06dee74bbb02cf8e016afe8f71c4a50",
+              "sha1": "aee0fef8632a3e23f845422ecdbca37e173a2780"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:47:10",
+              "sectors": 12535,
+              "size": 29482320,
+              "crc32": "07435a8c",
+              "md5": "ec8d09e594fab894ec177b91dd5ef67f",
+              "sha1": "4d106055a405e9841ab904721fbb220602b1dd62"
+            },
+            {
+              "number": 9,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:35:38",
+              "sectors": 20663,
+              "size": 48599376,
+              "crc32": "0a09f1d6",
+              "md5": "76af2cb9ecca1e579fd6053a43d835dc",
+              "sha1": "d15053c29c94ed6c1117fb76796848297aae796c"
+            },
+            {
+              "number": 10,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:30:07",
+              "sectors": 20257,
+              "size": 47644464,
+              "crc32": "eace12c6",
+              "md5": "7280320726df1b215a121b764427abd0",
+              "sha1": "7c080ccbf9f45a501499be4ee769f67861b409f9"
+            },
+            {
+              "number": 11,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "05:09:01",
+              "sectors": 23176,
+              "size": 54509952,
+              "crc32": "1a911ecb",
+              "md5": "b44da2c9509adc2f04830384c43dd73f",
+              "sha1": "149655df38ac905c29aaaa8be442911002b10aff"
+            },
+            {
+              "number": 12,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:41:37",
+              "sectors": 21112,
+              "size": 49655424,
+              "crc32": "4960dedd",
+              "md5": "2bb2b3c44fb555a0c8b89bb9edd50a2b",
+              "sha1": "e3bbe901cb8a3baea74ddf4126fadf720881d83e"
+            }
+          ],
+          "total": {
+            "length": "52:22:64",
+            "sectors": 235714,
+            "size": 554399328,
+            "crc32": "315d4bb1"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "*6S*   T-8129H-50",
+              "mastering_sid": "IFPI L433",
+              "toolstamp": "A2",
+              "mould_sid": "IFPI 7457"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Virtual Open Tennis (Europe)",
+              "name": "Virtual Open Tennis"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "Whether you're a tennis fan or not, you'll love Virtual Open Tennis! Because on clay, grass, or hard court, Virtual Open Tennis has all the power, speed, realism and excitement a sports fan could ask for!\n\nPlayers:\n- Select from 10 unique players\n- In-depth stats including points won, serve percent, maximum speed, service aces, slices as percent of all shots\n- 3 modes of play\n\nCourts:\n- 3 court surfaces\n- Choose 1 of 8 camera views\n- Detailed tennis environment\n- Realistic tennis sounds\n\nRealism:\n- 2 simulated tournaments\n- Instant replay\n- 1 to 5 set matches\n- Doubles or singles match-ups"
+        }
+      ]
+    }
+  ]
+}

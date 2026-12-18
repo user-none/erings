@@ -1,0 +1,175 @@
+{
+  "title": "Daitoride",
+  "category": "Games",
+  "developer": "Metro",
+  "genres": [
+    "Puzzle"
+  ],
+  "max_players": 2,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "All"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.0555
+        }
+      ]
+    },
+    {
+      "source": "SSM JP",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.001",
+      "id": "T-29201G",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "大牌砦"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-29201G"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Metro"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1996-06-28"
+        }
+      ],
+      "barcodes": [
+        "4 516280 130000"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1996-05-18 17:54:44.00 +05:00",
+            "modification": "1996-05-18 17:54:44.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "01:09:19",
+              "sectors": 5194,
+              "size": 12216288,
+              "crc32": "8770255f",
+              "md5": "479e8a3c23f073e8a80b9de8758c11b1",
+              "sha1": "a1285eb54964b1477b7c0e35e8dbeb73a183a1db"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:10:00",
+              "sectors": 750,
+              "size": 1764000,
+              "crc32": "82437320",
+              "md5": "e03343a8c9f1853d8af2f154b67e2dac",
+              "sha1": "8fd42dae3a71212cb64eb8eb2c7c4c8b037ebfbe"
+            }
+          ],
+          "total": {
+            "length": "01:19:19",
+            "sectors": 5944,
+            "size": 13980288,
+            "crc32": "d055f21e"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-29201GP-00870-P1K   V",
+              "mastering_sid": "IFPI L237",
+              "toolstamp": "11",
+              "mould_sid": "IFPI4011"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Daitoride (Japan)",
+              "name": "Daitoride"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "アーケードからサターンへ\n新たな“牌砦”が今始まる。"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "From the arcade to the Saturn: a new \"tile fortress\" begins now.\n\nThis mahjong solitaire puzzle game challenges you to tear down fortresses built from stacked mahjong tiles. Pick out matching pairs of free tiles to clear them away and work through stage after stage of new layouts.\n\nChoose the Standard mode to take on the stages, or go head to head with a friend in the VS mode.\n\n- 1-2 players"
+        }
+      ]
+    }
+  ]
+}

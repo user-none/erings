@@ -67,6 +67,7 @@ func main() {
 	replayPath := flag.String("replay", "", "Replay a recorded input file (JSON). Recorded input is mixed with live input so you can still press buttons.")
 	loadState := flag.String("load-state", "", "Path to a save state file to load at startup. Requires the same disc and BIOS the state was captured with.")
 	rumblePath := flag.String("rumble", "", "Path to a rumble file that drives gamepad vibration from game memory (see eblitui/rumble FORMAT.md).")
+	rumbleVariant := flag.String("rumble-variant", "", "Variant of the -rumble file to bind. Required when the file declares two or more variants.")
 	enableDebugServer := flag.Bool("debug-server", false, "Enable the debug server, bound to 127.0.0.1.")
 	debugServerPort := flag.Int("debug-server-port", 5000, "Debug server TCP port.")
 	p1Pad := flag.String("p1-pad", "0", "Gamepad index for player 1, or \"none\". Keyboard is always player 1.")
@@ -165,7 +166,7 @@ func main() {
 	var rumbleEngine *rumble.Engine
 	if *rumblePath != "" {
 		printStartStage("Loading rumble")
-		rumbleEngine, err = loadRumbleEngine(*rumblePath, emu)
+		rumbleEngine, err = loadRumbleEngine(*rumblePath, *rumbleVariant, emu)
 		if err != nil {
 			log.Fatalf("failed to load rumble file: %v", err)
 		}

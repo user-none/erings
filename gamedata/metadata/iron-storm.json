@@ -1,0 +1,498 @@
+{
+  "title": "Iron Storm",
+  "category": "Games",
+  "developer": "Sega CS2",
+  "genres": [
+    "Strategy"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "K-A"
+    },
+    {
+      "system": "Sega",
+      "rating": "All"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Control",
+          "score": 4
+        },
+        {
+          "category": "FunFactor",
+          "score": 4.5
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 9
+        },
+        {
+          "score": 7.5
+        },
+        {
+          "score": 7.5
+        },
+        {
+          "score": 8
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.25
+        }
+      ]
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 9
+        },
+        {
+          "score": 9
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 7
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.9978
+        }
+      ]
+    },
+    {
+      "source": "SSM JP",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 9
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "T-12701H",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-12701H"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Working Designs"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1996-05-08"
+        }
+      ],
+      "barcodes": [
+        "7 35366 12701 5"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "33:24:32",
+              "sectors": 150332,
+              "size": 353580864,
+              "crc32": "ae08f550",
+              "md5": "b96caaf11dd85fdbd3715389e8d39cc0",
+              "sha1": "ed8c503d60701f44cffb55fe08ea35c8c1b2a81f"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:10:24",
+              "sectors": 774,
+              "size": 1820448,
+              "crc32": "18bbfdbc",
+              "md5": "85e3c7b18b62ca92ac0f1dfabf520c81",
+              "sha1": "37034a7c51fc833e31ef831934173fe193fba170"
+            }
+          ],
+          "total": {
+            "length": "33:34:56",
+            "sectors": 151106,
+            "size": 355401312,
+            "crc32": "fc2690b1"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "SATURNT12701H P3H",
+              "mastering_sid": "IFPI L238",
+              "toolstamp": "14",
+              "mould_sid": "IFPI 4101"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Iron Storm (USA)",
+              "name": "Iron Storm"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Get ready to trip, and we're talking hard! We're putting over 500 weapons, troops, and artillery at your command. We're loading you up with prototype hardware, sporting weaponry never before seen. We're giving you a chance to experience the first realtime 3-D rendered visuals of battles ripped right from the pages of history. And, we're handing you the keys to over 50 of the most crucial confrontations in the biggest war ever fought. We'll even let you pick the country to play (Germany, Japan, or America). But, once you've picked sides, we're cutting you loose. History is in your hands. Lives are at stake. Will you champion freedom, or blow it and screw up the world forever?"
+        }
+      ]
+    },
+    {
+      "label": "Daisenryaku Pack",
+      "content": "final",
+      "distribution": "bundle",
+      "revision": "2.000",
+      "id": "GS-9025",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ワールド・アドバンスド 大戦略 ～鋼鉄の戦風～"
+        },
+        {
+          "region": "jp",
+          "language": "ja-Latn",
+          "title": "World Advanced Daisenryaku: Koutetsu no Senpuu"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "GS-9125"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1995-09-22"
+        }
+      ],
+      "barcodes": [
+        "4 974365 091255"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "33:48:05",
+              "sectors": 152105,
+              "size": 357750960,
+              "crc32": "f14e7a0e",
+              "md5": "d47a87e87aecd6bdedcb8b42cecd0a77",
+              "sha1": "83d65f200e56aced7ff696f482e97ab2015c1fc7"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:22:02",
+              "sectors": 1652,
+              "size": 3885504,
+              "crc32": "35854375",
+              "md5": "4167a5a81e8829c471336801bf8806d7",
+              "sha1": "82d145c660e21c559e210b9811cef9d450fe37b4"
+            }
+          ],
+          "total": {
+            "length": "34:10:07",
+            "sectors": 153757,
+            "size": 361636464,
+            "crc32": "22fd2347"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "GS-9025P-00456A   10M2   C   6Y",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3907"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "World Advanced Daisenryaku - Koutetsu no Senpuu (Japan) (Rev A) (10M)",
+              "name": "World Advanced Daisenryaku: Koutetsu no Senpuu"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "この悲劇が二度と繰り返されないことを願って\n\nキャンペーンモードでは、ドイツ・アメリカ・日本から自国の選択が可能。\n\n約500種類の実在した兵器をリアルに再現。"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "With the wish that this tragedy will never be repeated.\n\nIn Campaign Mode, you can choose your nation from Germany, America, and Japan.\n\nAbout 500 kinds of weapons that really existed, realistically recreated.\n\nA turn-based World War II strategy game. Command land, sea and air units on hex maps through historical battles such as Pearl Harbor, Midway, Stalingrad and Normandy. Win convincingly and the war can take a different course, leading to hypothetical operations that never happened. Choose Standard or Campaign mode, and watch each clash play out in battle scenes.\n\n- For 1 to 5 players\n- Shuttle Mouse compatible\n- Memory backup support"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "GS9025",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ワールド・アドバンスド 大戦略 ～鋼鉄の戦風～"
+        },
+        {
+          "region": "jp",
+          "language": "ja-Latn",
+          "title": "World Advanced Daisenryaku: Koutetsu no Senpuu"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "GS-9025"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1995-09-22"
+        }
+      ],
+      "barcodes": [
+        "4 974365 090258"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "33:48:04",
+              "sectors": 152104,
+              "size": 357748608,
+              "crc32": "268b4623",
+              "md5": "1e34cc12e3aed064c3cce9781a31d1d5",
+              "sha1": "80ff55e726563c0e51d25c76ad16a4a0a85c16f4"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:22:01",
+              "sectors": 1651,
+              "size": 3883152,
+              "crc32": "4c3171bc",
+              "md5": "762dfe6aa3d7b4b2005976dade3f2492",
+              "sha1": "a9e801b0f05aa0796c5a004ab386eb26fc7f383e"
+            }
+          ],
+          "total": {
+            "length": "34:10:05",
+            "sectors": 153755,
+            "size": 361631760,
+            "crc32": "2dc53668"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "GS-9025P-00456   1MB3   C   59",
+              "mastering_sid": "IFPI L223"
+            },
+            {
+              "number": 2,
+              "mastering_code": "GS-9025P-00456   4MM1   C   59",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3901"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "World Advanced Daisenryaku - Koutetsu no Senpuu (Japan) (1M, 4M)",
+              "name": "World Advanced Daisenryaku: Koutetsu no Senpuu"
+            }
+          ]
+        },
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1995-08-24 15:02:34.00 +05:00",
+            "modification": "1995-08-24 15:02:34.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "33:48:04",
+              "sectors": 152104,
+              "size": 357748608,
+              "crc32": "268b4623",
+              "md5": "1e34cc12e3aed064c3cce9781a31d1d5",
+              "sha1": "80ff55e726563c0e51d25c76ad16a4a0a85c16f4"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:22:01",
+              "sectors": 1651,
+              "size": 3883152,
+              "crc32": "b9bf580e",
+              "md5": "631693843ee364f7b8353dcb594f5903",
+              "sha1": "6214972a6e032b5362d590ab826c5870d211cc80"
+            }
+          ],
+          "total": {
+            "length": "34:10:05",
+            "sectors": 153755,
+            "size": 361631760,
+            "crc32": "d84b1fda"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "GS-9025P-00456   2M1   C   58",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3926"
+            },
+            {
+              "number": 2,
+              "mastering_code": "GS-9025P-00456   2M2   C   58",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3905"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "World Advanced Daisenryaku - Koutetsu no Senpuu (Japan) (2M)",
+              "name": "World Advanced Daisenryaku: Koutetsu no Senpuu"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "この悲劇が二度と繰り返されないことを願って\n\nキャンペーンモードでは、ドイツ・アメリカ・日本から自国の選択が可能。\n\n約500種類の実在した兵器をリアルに再現。"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "With the wish that this tragedy will never be repeated.\n\nIn Campaign Mode, you can choose your nation from Germany, America, and Japan.\n\nAbout 500 kinds of weapons that really existed, realistically recreated.\n\nA turn-based World War II strategy game. Command land, sea and air units on hex maps through historical battles such as Pearl Harbor, Midway, Stalingrad and Normandy. Win convincingly and the war can take a different course, leading to hypothetical operations that never happened. Choose Standard or Campaign mode, and watch each clash play out in battle scenes.\n\n- For 1 to 5 players\n- Shuttle Mouse compatible\n- Memory backup support"
+        }
+      ]
+    }
+  ]
+}

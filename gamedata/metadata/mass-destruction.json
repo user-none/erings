@@ -1,0 +1,776 @@
+{
+  "title": "Mass Destruction",
+  "category": "Games",
+  "developer": "NMS Software",
+  "genres": [
+    "Shooter"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "T"
+    },
+    {
+      "system": "ELSPA",
+      "rating": "15+"
+    },
+    {
+      "system": "Sega",
+      "rating": "All"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 4.5
+        },
+        {
+          "category": "Control",
+          "score": 4.5
+        },
+        {
+          "category": "FunFactor",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.5
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 5.5
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "SSM UK",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 87
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 85
+        }
+      ]
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 5
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.9705
+        }
+      ]
+    },
+    {
+      "source": "SSM JP",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 4
+        },
+        {
+          "score": 7
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "T-18007H",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-18007H"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "American Softworks"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1997-11-14"
+        }
+      ],
+      "barcodes": [
+        "7 29627 72016 9"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "volume_label": "MASSDESTRUCTION",
+          "pvd": {
+            "creation": "0097-09-03 00:01:00.00 +00:00",
+            "modification": "0097-09-03 00:01:00.00 +00:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "10:03:06",
+              "sectors": 45231,
+              "size": 106383312,
+              "crc32": "c1ccd3a8",
+              "md5": "73280594c421dfddc700d6ee986c8e81",
+              "sha1": "40dba3b3abdbf37a6e79daed918b5db9f1a4699c"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:16:66",
+              "sectors": 19266,
+              "size": 45313632,
+              "crc32": "cc38d280",
+              "md5": "a7c3457e6b48d65f5c7b5af0f6d52056",
+              "sha1": "b840bdf922802b9e42c8685aa30ee036dc4932bc"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:03:54",
+              "sectors": 18279,
+              "size": 42992208,
+              "crc32": "e77dfa95",
+              "md5": "f7abc53b8f32120293364fe31119fdea",
+              "sha1": "9c745568e6f8b9c86a6889227efa3f91e409c437"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:54:57",
+              "sectors": 17607,
+              "size": 41411664,
+              "crc32": "b4d720df",
+              "md5": "b14e756886b4052e4d45c905f260b0ad",
+              "sha1": "de84f1944a470fd9fe45bd93ff76917447fb71f2"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:22:00",
+              "sectors": 19650,
+              "size": 46216800,
+              "crc32": "0a91dade",
+              "md5": "1d2747e0b208f5460e830c88ba546356",
+              "sha1": "b03adcc5f365200e639709987d9adf92946515c6"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:52:37",
+              "sectors": 17437,
+              "size": 41011824,
+              "crc32": "35c7bcd0",
+              "md5": "1e3fbb95d18e0ba17a2e54e6039ffd6b",
+              "sha1": "94b7a09faadf16e17d81b576b1ad358a87587d1a"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:10:20",
+              "sectors": 18770,
+              "size": 44147040,
+              "crc32": "31d45654",
+              "md5": "e3c5487a5f3e4d6e67ec0d0e2e956e41",
+              "sha1": "ea3c3f5a31b32c1be82d1770e797e3713ffd079c"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:52:02",
+              "sectors": 17402,
+              "size": 40929504,
+              "crc32": "5170f782",
+              "md5": "45f94091ddeec1aed863a6b9aeda5cac",
+              "sha1": "6108025f6c45669b1f7aa7e3abf91a66a33a3e0d"
+            },
+            {
+              "number": 9,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:33:69",
+              "sectors": 16044,
+              "size": 37735488,
+              "crc32": "d49969f6",
+              "md5": "0ea1b31aa502ad8ba349246db509f017",
+              "sha1": "9de61569b1b57a5229383f76ec1bad49d597da61"
+            },
+            {
+              "number": 10,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:56:24",
+              "sectors": 8724,
+              "size": 20518848,
+              "crc32": "8e553cf9",
+              "md5": "def24401e3d5e42675fd5600555033d7",
+              "sha1": "5896368a6d8c082178b5653dfde638302de4ea90"
+            },
+            {
+              "number": 11,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:09:04",
+              "sectors": 679,
+              "size": 1597008,
+              "crc32": "b3d3b307",
+              "md5": "f70a127ee268a3f3c8ddad198cc4d3f0",
+              "sha1": "5d57adeaa82058ddefb4c00081498030c59ca9d5"
+            },
+            {
+              "number": 12,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:08:22",
+              "sectors": 5122,
+              "size": 12046944,
+              "crc32": "81016f92",
+              "md5": "8164b677d06caf36f26c708b93d671c4",
+              "sha1": "cb1ec63ef36a596dddff16a4819da7513a9b6098"
+            }
+          ],
+          "total": {
+            "length": "45:22:61",
+            "sectors": 204211,
+            "size": 480304272,
+            "crc32": "8c77a025"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "*4S* T-18007H   B",
+              "mastering_sid": "IFPI L434",
+              "toolstamp": "A2"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Mass Destruction (USA)",
+              "name": "Mass Destruction"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Don't just sit there... Shoot!\n\nTake command of a battle tank in an overhead action shooter. Each mission sends you after a set target that must be destroyed while enemy forces try to stop you, with optional secondary objectives that earn bonus points and can open up secret bonus missions. The turret turns independently of the hull, so you can drive one way and fire another.\n\n- 24 missions, plus hidden bonus missions\n- Three tank classes - Cheetah, Cobra and Viper - with different firepower, armor and speed\n- Flame throwers, guided missiles, mortars, mines, vortex bombs and more, some with limited ammunition\n- Buildings and terrain can be blown apart"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.200",
+      "id": "MK-81089",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "MK81089-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en",
+        "fr",
+        "de",
+        "es"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1997-03-27"
+        }
+      ],
+      "barcodes": [
+        "4 974365 810894"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "volume_label": "MASSDESTRUCTION",
+          "pvd": {
+            "creation": "0097-03-04 00:01:00.00 +00:00",
+            "modification": "0097-03-04 00:01:00.00 +00:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "08:11:66",
+              "sectors": 36891,
+              "size": 86767632,
+              "crc32": "48f73dc9",
+              "md5": "477553d2eb699b2cbcecabbeed521728",
+              "sha1": "59693953967d3921a197feb0f1d6843fea98c382"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:16:66",
+              "sectors": 19266,
+              "size": 45313632,
+              "crc32": "cc38d280",
+              "md5": "a7c3457e6b48d65f5c7b5af0f6d52056",
+              "sha1": "b840bdf922802b9e42c8685aa30ee036dc4932bc"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:03:54",
+              "sectors": 18279,
+              "size": 42992208,
+              "crc32": "e77dfa95",
+              "md5": "f7abc53b8f32120293364fe31119fdea",
+              "sha1": "9c745568e6f8b9c86a6889227efa3f91e409c437"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:54:57",
+              "sectors": 17607,
+              "size": 41411664,
+              "crc32": "b4d720df",
+              "md5": "b14e756886b4052e4d45c905f260b0ad",
+              "sha1": "de84f1944a470fd9fe45bd93ff76917447fb71f2"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:22:00",
+              "sectors": 19650,
+              "size": 46216800,
+              "crc32": "0a91dade",
+              "md5": "1d2747e0b208f5460e830c88ba546356",
+              "sha1": "b03adcc5f365200e639709987d9adf92946515c6"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:52:37",
+              "sectors": 17437,
+              "size": 41011824,
+              "crc32": "35c7bcd0",
+              "md5": "1e3fbb95d18e0ba17a2e54e6039ffd6b",
+              "sha1": "94b7a09faadf16e17d81b576b1ad358a87587d1a"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:10:20",
+              "sectors": 18770,
+              "size": 44147040,
+              "crc32": "31d45654",
+              "md5": "e3c5487a5f3e4d6e67ec0d0e2e956e41",
+              "sha1": "ea3c3f5a31b32c1be82d1770e797e3713ffd079c"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:52:02",
+              "sectors": 17402,
+              "size": 40929504,
+              "crc32": "5170f782",
+              "md5": "45f94091ddeec1aed863a6b9aeda5cac",
+              "sha1": "6108025f6c45669b1f7aa7e3abf91a66a33a3e0d"
+            },
+            {
+              "number": 9,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:33:69",
+              "sectors": 16044,
+              "size": 37735488,
+              "crc32": "d49969f6",
+              "md5": "0ea1b31aa502ad8ba349246db509f017",
+              "sha1": "9de61569b1b57a5229383f76ec1bad49d597da61"
+            },
+            {
+              "number": 10,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:56:24",
+              "sectors": 8724,
+              "size": 20518848,
+              "crc32": "8e553cf9",
+              "md5": "def24401e3d5e42675fd5600555033d7",
+              "sha1": "5896368a6d8c082178b5653dfde638302de4ea90"
+            },
+            {
+              "number": 11,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:09:04",
+              "sectors": 679,
+              "size": 1597008,
+              "crc32": "b3d3b307",
+              "md5": "f70a127ee268a3f3c8ddad198cc4d3f0",
+              "sha1": "5d57adeaa82058ddefb4c00081498030c59ca9d5"
+            },
+            {
+              "number": 12,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:08:22",
+              "sectors": 5122,
+              "size": 12046944,
+              "crc32": "81016f92",
+              "md5": "8164b677d06caf36f26c708b93d671c4",
+              "sha1": "cb1ec63ef36a596dddff16a4819da7513a9b6098"
+            }
+          ],
+          "total": {
+            "length": "43:31:46",
+            "sectors": 195871,
+            "size": 460688592,
+            "crc32": "003c1201"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "MK-81089-01419   A"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Mass Destruction (Europe) (En,Fr,De,Es)",
+              "name": "Mass Destruction"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "Mass Destruction: the perfect excuse for mindless destruction and mayhem!!! Use your battle-tank's considerable array of high-impact weapons to surgically pick out strategic targets... and then annihilate everything that moves and reduce the horizon to a blazing heap of ruins! 25 missions await your assault in this high-scoring, highly explosive clash of powers."
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.002",
+      "id": "T-18007G",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "マス・デストラクション ～お父さんにもできるソフト～"
+        },
+        {
+          "region": "jp",
+          "language": "ja-Latn",
+          "title": "Mass Destruction: Otousan ni mo Dekiru Soft"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-18007G"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "BMG Japan"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1997-11-20"
+        }
+      ],
+      "barcodes": [
+        "4 988017 203859"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "0097-08-12 00:01:00.00 +00:00",
+            "modification": "0097-08-12 00:01:00.00 +00:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "10:03:06",
+              "sectors": 45231,
+              "size": 106383312,
+              "crc32": "2162ed38",
+              "md5": "4b18aea7a48f2a1304b2548cc4013536",
+              "sha1": "0338a1c007c1f086e68111cbf28ebf3c3ecea6d5"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:16:67",
+              "sectors": 19267,
+              "size": 45315984,
+              "crc32": "e8716ef9",
+              "md5": "b6f7b4c64e2a7242a861b6e69bf01b2b",
+              "sha1": "f42eed2939ada8d5b0625831432bc86cf45ee320"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "04:03:54",
+              "sectors": 18279,
+              "size": 42992208,
+              "crc32": "b5860fa2",
+              "md5": "49f4c8ed2e49dbe922b9e9a93fa523f0",
+              "sha1": "306069eb32988767e947aeec7b3cda4de899e9e1"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "03:54:57",
+              "sectors": 17607,
+              "size": 41411664,
+              "crc32": "aef45663",
+              "md5": "11adfd9cdf2c60d3d069fccb40d672c5",
+              "sha1": "c39e3d042898b1ffe96cd5a6272e70d253cea77c"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "04:22:00",
+              "sectors": 19650,
+              "size": 46216800,
+              "crc32": "e39f127c",
+              "md5": "b6308ff0eedba5f0752a9a76115156df",
+              "sha1": "e53e0248c41ec06201a4dfc6504899b8046673a5"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "03:52:37",
+              "sectors": 17437,
+              "size": 41011824,
+              "crc32": "4895c97c",
+              "md5": "3b5e66e1398a4374add26bdfc7d23785",
+              "sha1": "33daee54cfe652f9deae81c069e53f3907da3237"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "04:10:20",
+              "sectors": 18770,
+              "size": 44147040,
+              "crc32": "79dfecb5",
+              "md5": "f5b59e0693230870156034a39bda5d59",
+              "sha1": "4bacad272a6068596dde5177eb8d2040758c833d"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "03:52:02",
+              "sectors": 17402,
+              "size": 40929504,
+              "crc32": "1ba1caa0",
+              "md5": "5e73a02535448fc8a4a8b98446febc76",
+              "sha1": "79764c745ec16574b46b4b76fcbf392b44c48425"
+            },
+            {
+              "number": 9,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "03:33:69",
+              "sectors": 16044,
+              "size": 37735488,
+              "crc32": "f2fa9b3b",
+              "md5": "5c6a6c25254e19758392761c578d6196",
+              "sha1": "5f1d097a494cc356b88f4ce191ad31c5dbea1b91"
+            },
+            {
+              "number": 10,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "01:56:24",
+              "sectors": 8724,
+              "size": 20518848,
+              "crc32": "8c243dd9",
+              "md5": "e08bc61559610e406da99290caf0a216",
+              "sha1": "3d8d9bc8aada27e14fb1ca7faeef0e7313e77549"
+            },
+            {
+              "number": 11,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:09:04",
+              "sectors": 679,
+              "size": 1597008,
+              "crc32": "b032c90c",
+              "md5": "86f0d2db9c4a56d64c74669169ca73a9",
+              "sha1": "529ebbdaa0cb365f141a8e10f37126ce3652c56a"
+            },
+            {
+              "number": 12,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "01:08:21",
+              "sectors": 5121,
+              "size": 12044592,
+              "crc32": "059803e3",
+              "md5": "f2e4a78aa138b6af0776ce66819715dc",
+              "sha1": "870dbdefe50715db0caf1aff74ba9a39bc7f2512"
+            }
+          ],
+          "total": {
+            "length": "45:22:61",
+            "sectors": 204211,
+            "size": 480304272,
+            "crc32": "13b02ee4"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-18007GP-01669-P1C   V",
+              "mastering_sid": "IFPI L231",
+              "toolstamp": "11",
+              "mould_sid": "IFPI4011"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Mass Destruction - Otousan ni mo Dekiru Soft (Japan)",
+              "name": "Mass Destruction: Otousan ni mo Dekiru Soft"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "すべてを破壊せよ！\n\n3Dポリゴンで綿密に描かれた仮想空間での壮絶な戦闘シーン！"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Destroy everything!\n\nFierce battle scenes in a virtual space drawn in fine detail with 3D polygons!\n\nMass Destruction is an overhead tank action game for one player. Pick one of three tanks - Cheetah, Cobra or Viper - trading speed against armor, and roll through towns, deserts, coastlines and snowfields on mission after mission. Each mission has a main target to destroy while you fight off or avoid enemy forces, plus optional objectives that earn bonus points toward extra missions. The turret turns independently, so you can drive one way and fire another, switching between weapons with limited ammunition. Progress is kept with memory backup."
+        }
+      ]
+    }
+  ]
+}

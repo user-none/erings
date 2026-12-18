@@ -1,0 +1,163 @@
+{
+  "title": "UEFA Euro 96: England",
+  "category": "Games",
+  "developer": "Gremlin Interactive",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 4,
+  "age_ratings": [
+    {
+      "system": "ELSPA",
+      "rating": "3+"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "SSM UK",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 94
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 62
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 91
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "6.200",
+      "id": "MK-81180",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "MK81180-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en",
+        "fr",
+        "de",
+        "it",
+        "pt",
+        "es"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1996-05-30"
+        }
+      ],
+      "barcodes": [
+        "4 974365 811808"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1996-04-30 14:38:15.00 +05:00",
+            "modification": "1996-04-30 14:38:15.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "29:49:41",
+              "sectors": 134216,
+              "size": 315676032,
+              "crc32": "0d5b420b",
+              "md5": "abcf280069ab7cbfc8d3bff318efb55a",
+              "sha1": "099b1936e0f5977e41d0cf389c045b93e2c5baa5"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:04:44",
+              "sectors": 9344,
+              "size": 21977088,
+              "crc32": "1105d568",
+              "md5": "2c007098c166cc56c904315955d0b1ff",
+              "sha1": "89cba45908f75feb5e1e92dd4e214fea32c45519"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:59:06",
+              "sectors": 8931,
+              "size": 21005712,
+              "crc32": "94b00c00",
+              "md5": "65346e27ce1204861efb90c45e164e9a",
+              "sha1": "82931a26f8508363db11f2135bd372deae248fb1"
+            }
+          ],
+          "total": {
+            "length": "33:53:16",
+            "sectors": 152491,
+            "size": 358658832,
+            "crc32": "8351da66"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "MK-81180P-00804   A"
+            },
+            {
+              "number": 2,
+              "mastering_code": "MK-81180P-00804   C"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "UEFA Euro 96 - England (Europe) (En,Fr,De,Es,It,Pt)",
+              "name": "UEFA Euro 96: England"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "- Official licensed product of the European Football Championships 1996.\n- Features all 16 competing squads.\n- Full commentary by Barry Davies.\n- Motion captured international footballers.\n- True 3D lets you view the play from all angles.\n- On-screen statistics.\n- Captures all the action of the tournament!"
+        }
+      ]
+    }
+  ]
+}

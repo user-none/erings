@@ -1,0 +1,121 @@
+{
+  "title": "Mogitate SegaSaturn Vol. 6",
+  "category": "Demos",
+  "releases": [
+    {
+      "label": "Hibaihin",
+      "content": "demo",
+      "distribution": "not_for_sale",
+      "revision": "1.001",
+      "id": "610680506",
+      "id_use": "retail",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "モギタテセガサターン Ｖｏｌ．６ １９９９．２"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "610-6805-06"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "build_date": "1999-01-28",
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1999"
+        }
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "volume_label": "S_PAT6",
+          "pvd": {
+            "creation": "1999-01-28 00:00:00.00 +00:00",
+            "modification": "1999-01-28 00:00:00.00 +00:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "09:23:01",
+              "sectors": 42226,
+              "size": 99315552,
+              "crc32": "ebddcf3d",
+              "md5": "362056669e9b1255d12fd5c65e6c2f32",
+              "sha1": "298879c4f6252a257e753d9aa3f74d62aad6fa08"
+            },
+            {
+              "number": 2,
+              "type": "Data/Mode 2",
+              "pregap": "00:04:00",
+              "length": "28:07:44",
+              "sectors": 126569,
+              "size": 297690288,
+              "crc32": "aabd7165",
+              "md5": "4e086716ee31933e4240a1479f84ad1e",
+              "sha1": "87a7f1c81dfe986312399f1cca946fe0d0f40ecd"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:10:00",
+              "sectors": 750,
+              "size": 1764000,
+              "crc32": "82437320",
+              "md5": "e03343a8c9f1853d8af2f154b67e2dac",
+              "sha1": "8fd42dae3a71212cb64eb8eb2c7c4c8b037ebfbe"
+            }
+          ],
+          "total": {
+            "length": "37:40:45",
+            "sectors": 169545,
+            "size": 398769840,
+            "crc32": "e0dc6ca6"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "610-6805P-02517-P1K   V",
+              "mastering_sid": "IFPI L237",
+              "toolstamp": "12",
+              "mould_sid": "IFPI 4011"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Mogitate SegaSaturn Vol. 6 (Japan)",
+              "name": "Mogitate SegaSaturn Vol. 6"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "en",
+          "text": "The sixth and final issue of Mogitate Sega Saturn, the members-only information disc sent to Sega Partners, Sega's Saturn fan club."
+        }
+      ]
+    }
+  ]
+}

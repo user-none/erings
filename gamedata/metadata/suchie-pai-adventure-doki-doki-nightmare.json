@@ -1,0 +1,594 @@
+{
+  "title": "Suchie-Pai Adventure: Doki Doki Nightmare",
+  "category": "Games",
+  "developer": "Jaleco",
+  "genres": [
+    "Adventure"
+  ],
+  "max_players": 4,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "18"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.7527
+        }
+      ]
+    },
+    {
+      "source": "SSM JP",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 9
+        },
+        {
+          "score": 9
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.003",
+      "id": "T-5713G",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "スーチーパイ・アドベンチャー ～ドキドキ♥ナイトメア～"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-5713G"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Jaleco"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1998-02-26"
+        }
+      ],
+      "disc_count": 2,
+      "media": [
+        {
+          "disc_number": 1,
+          "volume_label": "SUTIEPAI ADVENTURE",
+          "pvd": {
+            "creation": "1998-01-09 05:53:55.00 +05:00",
+            "modification": "1998-01-09 05:53:55.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "41:00:22",
+              "sectors": 184522,
+              "size": 433995744,
+              "crc32": "f3e14668",
+              "md5": "a73be9a8de0fe6e4c995c215202b43c9",
+              "sha1": "5ecaca3ada8b367a3d7ce34292d6cb5534a2a71c"
+            },
+            {
+              "number": 2,
+              "type": "Data/Mode 2",
+              "pregap": "00:04:00",
+              "length": "10:16:29",
+              "sectors": 46229,
+              "size": 108730608,
+              "crc32": "c1885884",
+              "md5": "27e6c5b0ba3bf5492096108dfd505447",
+              "sha1": "ed799d753d25380ffb0c79f2fe1782fa3e56a88e"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:05:69",
+              "sectors": 4944,
+              "size": 11628288,
+              "crc32": "445f29d9",
+              "md5": "fde0c693b21e3fdf6e7acaa2f8c3bad9",
+              "sha1": "40ff92abeccabb3544dc45a8a456545c931da5fe"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:11:17",
+              "sectors": 842,
+              "size": 1980384,
+              "crc32": "fccde692",
+              "md5": "d65647adbca4486c62f4490e8fb48a0a",
+              "sha1": "167a07695fcc85e4b46df59d3cfb849e939c37c1"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:08:57",
+              "sectors": 657,
+              "size": 1545264,
+              "crc32": "ac9b68bb",
+              "md5": "04fbe18628c492bfae267211bbdc2cf2",
+              "sha1": "c10e87fa877d531998d2c7e17467c7c9fbf094b7"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:07:57",
+              "sectors": 582,
+              "size": 1368864,
+              "crc32": "d7ef84f0",
+              "md5": "955df30f002045f3446c82a2e8705fe5",
+              "sha1": "42e98edc4370b87711b097c3c3fd7779ea43b23c"
+            }
+          ],
+          "total": {
+            "length": "52:50:26",
+            "sectors": 237776,
+            "size": 559249152,
+            "crc32": "863512a5"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-5713GP-02100-P4T   V",
+              "mastering_sid": "IFPI L236",
+              "mould_sid": "IFPI 4011"
+            },
+            {
+              "number": 2,
+              "mastering_code": "T-5713GP-02100-P6T   V",
+              "mastering_sid": "IFPI L236",
+              "mould_sid": "IFPI4011"
+            },
+            {
+              "number": 3,
+              "mastering_code": "T-5713GP-02100-P7C   V",
+              "mastering_sid": "IFPI L231",
+              "toolstamp": "12",
+              "mould_sid": "IFPI4011"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Suchie-Pai Adventure - Doki Doki Nightmare (Japan) (Disc 1)",
+              "name": "Suchie-Pai Adventure: Doki Doki Nightmare (Disc 1)"
+            }
+          ]
+        },
+        {
+          "disc_number": 2,
+          "pvd": {
+            "creation": "1998-01-09 02:08:37.00 +05:00",
+            "modification": "1998-01-09 02:08:37.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "46:45:60",
+              "sectors": 210435,
+              "size": 494943120,
+              "crc32": "60bc99ec",
+              "md5": "3b94471dd73efabeede9db6024d9f515",
+              "sha1": "bd5485441ac5689da05b333d0f0110f1cb3b1fc9"
+            },
+            {
+              "number": 2,
+              "type": "Data/Mode 2",
+              "pregap": "00:04:00",
+              "length": "07:54:47",
+              "sectors": 35597,
+              "size": 83724144,
+              "crc32": "1bc105a7",
+              "md5": "f06d68a61e9e260b8fd76410ece6f987",
+              "sha1": "883e559a0e16d2c358c846bf8b4090ef9a1910cb"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:13:23",
+              "sectors": 5498,
+              "size": 12931296,
+              "crc32": "b360d7d3",
+              "md5": "19f61e20242391f226f8b3865b7e398e",
+              "sha1": "450f2700606228fd952508837ce13225d191ae0c"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "01:07:03",
+              "sectors": 5028,
+              "size": 11825856,
+              "crc32": "b3f747c4",
+              "md5": "8c3cbe4566a2a5f187a91a124243bd0c",
+              "sha1": "4a2d1258ad1d7b230891013512424a471633a011"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:11:17",
+              "sectors": 842,
+              "size": 1980384,
+              "crc32": "fccde692",
+              "md5": "d65647adbca4486c62f4490e8fb48a0a",
+              "sha1": "167a07695fcc85e4b46df59d3cfb849e939c37c1"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:08:57",
+              "sectors": 657,
+              "size": 1545264,
+              "crc32": "ac9b68bb",
+              "md5": "04fbe18628c492bfae267211bbdc2cf2",
+              "sha1": "c10e87fa877d531998d2c7e17467c7c9fbf094b7"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:07:57",
+              "sectors": 582,
+              "size": 1368864,
+              "crc32": "d7ef84f0",
+              "md5": "955df30f002045f3446c82a2e8705fe5",
+              "sha1": "42e98edc4370b87711b097c3c3fd7779ea43b23c"
+            }
+          ],
+          "total": {
+            "length": "57:28:39",
+            "sectors": 258639,
+            "size": 608318928,
+            "crc32": "c3afa17e"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-5713GP-02101-P7C   V",
+              "mastering_sid": "IFPI L231",
+              "toolstamp": "11, 13",
+              "mould_sid": "IFPI4011, IFPI 4011"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Suchie-Pai Adventure - Doki Doki Nightmare (Japan) (Disc 2)",
+              "name": "Suchie-Pai Adventure: Doki Doki Nightmare (Disc 2)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "13人の美少女達とのラブストーリーが今始まる！\n\n- ウレシイ～！超大容量CD２枚組！\n- オドロキ！テーマソング７曲収録！\n- ナント！動画枚数７３００枚以上！"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "A love story with 13 beautiful girls begins now!\n\n- Yay! A huge-capacity 2-CD set!\n- Wow! 7 theme songs included!\n- Amazing! Over 7,300 animation frames!\n\nSomething is going to happen in this town tonight. The heroines of Jaleco's Suchie-Pai series star in an adult adventure where you are the hero. On Disc 1, new characters set off a string of incidents in a Tokyo neighborhood, and the story unfolds as you get to know each girl. On Disc 2, you go out on dates to take the romances you started on Disc 1 further.\n\n- High-quality digital animation\n- A cast of 12 voice actors\n- Five mini-games"
+        }
+      ]
+    },
+    {
+      "label": "Special Package-ban",
+      "content": "final",
+      "distribution": "edition",
+      "revision": "1.003",
+      "id": "T-5713G",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "スーチーパイ・アドベンチャー ～ドキドキ♥ナイトメア～"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-5713G"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Jaleco"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "disc_count": 2,
+      "media": [
+        {
+          "disc_number": 1,
+          "volume_label": "SUTIEPAI ADVENTURE",
+          "pvd": {
+            "creation": "1998-01-09 05:53:55.00 +05:00",
+            "modification": "1998-01-09 05:53:55.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "41:00:22",
+              "sectors": 184522,
+              "size": 433995744,
+              "crc32": "f3e14668",
+              "md5": "a73be9a8de0fe6e4c995c215202b43c9",
+              "sha1": "5ecaca3ada8b367a3d7ce34292d6cb5534a2a71c"
+            },
+            {
+              "number": 2,
+              "type": "Data/Mode 2",
+              "pregap": "00:04:00",
+              "length": "10:16:29",
+              "sectors": 46229,
+              "size": 108730608,
+              "crc32": "c1885884",
+              "md5": "27e6c5b0ba3bf5492096108dfd505447",
+              "sha1": "ed799d753d25380ffb0c79f2fe1782fa3e56a88e"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:05:69",
+              "sectors": 4944,
+              "size": 11628288,
+              "crc32": "445f29d9",
+              "md5": "fde0c693b21e3fdf6e7acaa2f8c3bad9",
+              "sha1": "40ff92abeccabb3544dc45a8a456545c931da5fe"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:11:17",
+              "sectors": 842,
+              "size": 1980384,
+              "crc32": "fccde692",
+              "md5": "d65647adbca4486c62f4490e8fb48a0a",
+              "sha1": "167a07695fcc85e4b46df59d3cfb849e939c37c1"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:08:57",
+              "sectors": 657,
+              "size": 1545264,
+              "crc32": "ac9b68bb",
+              "md5": "04fbe18628c492bfae267211bbdc2cf2",
+              "sha1": "c10e87fa877d531998d2c7e17467c7c9fbf094b7"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:07:57",
+              "sectors": 582,
+              "size": 1368864,
+              "crc32": "d7ef84f0",
+              "md5": "955df30f002045f3446c82a2e8705fe5",
+              "sha1": "42e98edc4370b87711b097c3c3fd7779ea43b23c"
+            }
+          ],
+          "total": {
+            "length": "52:50:26",
+            "sectors": 237776,
+            "size": 559249152,
+            "crc32": "863512a5"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-5713GP-02100-P4T   V",
+              "mastering_sid": "IFPI L236",
+              "mould_sid": "IFPI 4011"
+            },
+            {
+              "number": 2,
+              "mastering_code": "T-5713GP-02100-P6T   V",
+              "mastering_sid": "IFPI L236",
+              "mould_sid": "IFPI4011"
+            },
+            {
+              "number": 3,
+              "mastering_code": "T-5713GP-02100-P7C   V",
+              "mastering_sid": "IFPI L231",
+              "toolstamp": "12",
+              "mould_sid": "IFPI4011"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Suchie-Pai Adventure - Doki Doki Nightmare (Japan) (Disc 1)",
+              "name": "Suchie-Pai Adventure: Doki Doki Nightmare (Disc 1)"
+            }
+          ]
+        },
+        {
+          "disc_number": 2,
+          "pvd": {
+            "creation": "1998-01-09 02:08:37.00 +05:00",
+            "modification": "1998-01-09 02:08:37.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "46:45:60",
+              "sectors": 210435,
+              "size": 494943120,
+              "crc32": "60bc99ec",
+              "md5": "3b94471dd73efabeede9db6024d9f515",
+              "sha1": "bd5485441ac5689da05b333d0f0110f1cb3b1fc9"
+            },
+            {
+              "number": 2,
+              "type": "Data/Mode 2",
+              "pregap": "00:04:00",
+              "length": "07:54:47",
+              "sectors": 35597,
+              "size": 83724144,
+              "crc32": "1bc105a7",
+              "md5": "f06d68a61e9e260b8fd76410ece6f987",
+              "sha1": "883e559a0e16d2c358c846bf8b4090ef9a1910cb"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:13:23",
+              "sectors": 5498,
+              "size": 12931296,
+              "crc32": "b360d7d3",
+              "md5": "19f61e20242391f226f8b3865b7e398e",
+              "sha1": "450f2700606228fd952508837ce13225d191ae0c"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "01:07:03",
+              "sectors": 5028,
+              "size": 11825856,
+              "crc32": "b3f747c4",
+              "md5": "8c3cbe4566a2a5f187a91a124243bd0c",
+              "sha1": "4a2d1258ad1d7b230891013512424a471633a011"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:11:17",
+              "sectors": 842,
+              "size": 1980384,
+              "crc32": "fccde692",
+              "md5": "d65647adbca4486c62f4490e8fb48a0a",
+              "sha1": "167a07695fcc85e4b46df59d3cfb849e939c37c1"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:08:57",
+              "sectors": 657,
+              "size": 1545264,
+              "crc32": "ac9b68bb",
+              "md5": "04fbe18628c492bfae267211bbdc2cf2",
+              "sha1": "c10e87fa877d531998d2c7e17467c7c9fbf094b7"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:07:57",
+              "sectors": 582,
+              "size": 1368864,
+              "crc32": "d7ef84f0",
+              "md5": "955df30f002045f3446c82a2e8705fe5",
+              "sha1": "42e98edc4370b87711b097c3c3fd7779ea43b23c"
+            }
+          ],
+          "total": {
+            "length": "57:28:39",
+            "sectors": 258639,
+            "size": 608318928,
+            "crc32": "c3afa17e"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-5713GP-02101-P7C   V",
+              "mastering_sid": "IFPI L231",
+              "toolstamp": "11, 13",
+              "mould_sid": "IFPI4011, IFPI 4011"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Suchie-Pai Adventure - Doki Doki Nightmare (Japan) (Disc 2)",
+              "name": "Suchie-Pai Adventure: Doki Doki Nightmare (Disc 2)"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "unassigned_barcodes": [
+    "4 907859 109112",
+    "4 907859 109136"
+  ]
+}

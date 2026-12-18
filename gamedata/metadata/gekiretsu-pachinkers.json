@@ -1,0 +1,411 @@
+{
+  "title": "Gekiretsu Pachinkers",
+  "category": "Games",
+  "developer": "Planning Office Wada",
+  "genres": [
+    "Adventure",
+    "Casino"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "All"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 5
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6.4285
+        }
+      ]
+    },
+    {
+      "source": "SSM JP",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5
+        },
+        {
+          "score": 3
+        },
+        {
+          "score": 4
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.200",
+      "id": "T-29601G",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "激烈パチンカーズ"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-29601G"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "BMG Victor"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1996-08-02"
+        }
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "01:53:20",
+              "sectors": 8495,
+              "size": 19980240,
+              "crc32": "12998d60",
+              "md5": "5d286f90f0bfea25339dbf6b51d242b7",
+              "sha1": "d948dd5a8cec9fd4e56fbc9f6ed4742d42ce3222"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:19:42",
+              "sectors": 5967,
+              "size": 14034384,
+              "crc32": "d25ade11",
+              "md5": "daf8632ece17fcafba3840d623b5d524",
+              "sha1": "33cc0003ffe5f79279f5cb5f0fd2349321a522af"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:28:67",
+              "sectors": 2167,
+              "size": 5096784,
+              "crc32": "7966edb9",
+              "md5": "ec6052217d8876a48c56e60f866170a1",
+              "sha1": "45c869c4d86f0043f954352ee584f7a5ee2af821"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:31:72",
+              "sectors": 2397,
+              "size": 5637744,
+              "crc32": "bd1770fc",
+              "md5": "a1d1ee83da91fd485e60d75f4a4bc6db",
+              "sha1": "a16be4c77bac95bc1b8e063924e7a36e5874ded2"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:31:47",
+              "sectors": 2372,
+              "size": 5578944,
+              "crc32": "c38a1d6c",
+              "md5": "8cf805f295ad0bcf9d22c4ce60b72a90",
+              "sha1": "ea34caa953b770c5fb55b160d99579a6200a2f03"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:35:04",
+              "sectors": 2629,
+              "size": 6183408,
+              "crc32": "d22e0ed5",
+              "md5": "ecb69c2847564714290b20f67fa60599",
+              "sha1": "c0f4b10f625fcace06f4d4210d5a5faea28ad5de"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:33:25",
+              "sectors": 2500,
+              "size": 5880000,
+              "crc32": "b2eba113",
+              "md5": "76401ead24762ee7db52591607416e41",
+              "sha1": "e39c38a50f26f8109a4d78c88336848a10c553a9"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:15:24",
+              "sectors": 1149,
+              "size": 2702448,
+              "crc32": "0eba9b05",
+              "md5": "8d077fbb1d1afec5ec1be6cfbf56c87f",
+              "sha1": "5992f922e0180705f67cb23700546c4c9ee21eaa"
+            },
+            {
+              "number": 9,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:17:21",
+              "sectors": 1296,
+              "size": 3048192,
+              "crc32": "a73444be",
+              "md5": "5ed032c474864534d27a527549418b9c",
+              "sha1": "9b90c28a87b1df05b9f6ad89fb0d87cc29b6ad82"
+            },
+            {
+              "number": 10,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:25:39",
+              "sectors": 1914,
+              "size": 4501728,
+              "crc32": "2cc55051",
+              "md5": "9b75b737ff57c133495e0cc2b69ac9b3",
+              "sha1": "8eef35edc19836c220ec7cd0e744328419d2e9e9"
+            },
+            {
+              "number": 11,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:17:33",
+              "sectors": 1308,
+              "size": 3076416,
+              "crc32": "ca917c39",
+              "md5": "226950f3c1137bc6b53de0abf65f42fb",
+              "sha1": "2330a2d32c23223650ab59f94eef485e248bc27c"
+            },
+            {
+              "number": 12,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "01:13:66",
+              "sectors": 5541,
+              "size": 13032432,
+              "crc32": "93d2ea32",
+              "md5": "8fe5b2c998da9b9484c6a9a5a8c70df3",
+              "sha1": "1ea87d0f224738762278fba77cc839375cdb46ba"
+            },
+            {
+              "number": 13,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:52:50",
+              "sectors": 3950,
+              "size": 9290400,
+              "crc32": "a126ee15",
+              "md5": "26250e4dfb0eb2832cfac7a0f70ddec7",
+              "sha1": "7a519f106b258fcf45d9746f1195f65fdb9b44d5"
+            },
+            {
+              "number": 14,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "01:14:58",
+              "sectors": 5608,
+              "size": 13190016,
+              "crc32": "100f1e85",
+              "md5": "76466dbde4edd150ac77ccc6ff5588fe",
+              "sha1": "d89398c70bfbbcec1001f7697e1890c7640cf160"
+            },
+            {
+              "number": 15,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:54:64",
+              "sectors": 4114,
+              "size": 9676128,
+              "crc32": "97153e16",
+              "md5": "9a58ba9978cc8a00e0d69f9b82922c72",
+              "sha1": "4da4451b00d0b4a3bbc22a50878bc4bceab3fff8"
+            },
+            {
+              "number": 16,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:53:71",
+              "sectors": 4046,
+              "size": 9516192,
+              "crc32": "86af7057",
+              "md5": "927f483c19c55b093e5f0a18d2a28811",
+              "sha1": "34d10f164a1c52d215ce47f437448173b191a385"
+            },
+            {
+              "number": 17,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:46:73",
+              "sectors": 3523,
+              "size": 8286096,
+              "crc32": "800b099f",
+              "md5": "b5927d6e60cbf9c6133bf501a072b5ee",
+              "sha1": "0b4405b6a8d935ddcb2c735c14175510594efb19"
+            },
+            {
+              "number": 18,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:53:09",
+              "sectors": 3984,
+              "size": 9370368,
+              "crc32": "6db58d05",
+              "md5": "c0f6d57c76a256cebb153030fcc3d7a9",
+              "sha1": "fff990bd09cf3541a837e95682380f5e6cc02ffd"
+            },
+            {
+              "number": 19,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "01:26:27",
+              "sectors": 6477,
+              "size": 15233904,
+              "crc32": "8bb9e387",
+              "md5": "8e0f025496c20c14a1512461902dc4a5",
+              "sha1": "7f9ab42e0cb86d309d9a02dcfadc0ce1dfe321a5"
+            },
+            {
+              "number": 20,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:34:52",
+              "sectors": 2602,
+              "size": 6119904,
+              "crc32": "5040cde7",
+              "md5": "9b2324cc1045f1f0110b8034bba5f042",
+              "sha1": "2cafadb2b65e4643222efd63900aafb566d595af"
+            },
+            {
+              "number": 21,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:41:06",
+              "sectors": 3081,
+              "size": 7246512,
+              "crc32": "c5a56f3c",
+              "md5": "8c8a8d8ebe1682b2585e938c42c12d18",
+              "sha1": "bed82227dbedc9efc15cd4f0aecadab56430f767"
+            },
+            {
+              "number": 22,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:24:41",
+              "sectors": 1841,
+              "size": 4330032,
+              "crc32": "6d794f7c",
+              "md5": "f19f1b63081bf6382a52cfd3bcb1cfbc",
+              "sha1": "fed966f01fb052049f9a5759d4375e65b6a12371"
+            },
+            {
+              "number": 23,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:38:23",
+              "sectors": 2873,
+              "size": 6757296,
+              "crc32": "2ad6442d",
+              "md5": "699ae150a72b488018e1d95709f339c9",
+              "sha1": "8e5db11f6e00d45ab4f2685619201eac7a6d27f8"
+            },
+            {
+              "number": 24,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:35:15",
+              "sectors": 2640,
+              "size": 6209280,
+              "crc32": "f42ccb10",
+              "md5": "ee099c42a924cb70f27cf6c6aa0efdb1",
+              "sha1": "5041e9929e833a9c9b17cf11c829576fbbed6577"
+            }
+          ],
+          "total": {
+            "length": "18:19:49",
+            "sectors": 82474,
+            "size": 193978848,
+            "crc32": "dc0d8871"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-29601GP-00893-P1C   V",
+              "mastering_sid": "IFPI L231",
+              "toolstamp": "12",
+              "mould_sid": "IFPI 4011"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Gekiretsu Pachinkers (Japan)",
+              "name": "Gekiretsu Pachinkers"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "パチンコ・パチスロ完全攻略ソフトがついに登場！\n\nパチンコを3Dポリゴン＆テクスチャーマッピング！\n■人気全8機種を中までバッチリ研究攻略！\nパチスロは超リアルCGでよりバーチャルに完全再現！\n■連チャンの糸口をつかもう！\n魅惑のストーリーモードで勝負に勝ちまくれ！\n■デートや宝くじなど、イベントも充実！"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "The complete pachinko and pachislot strategy software is finally here!\n\n- Pachinko in 3D polygons and texture mapping!\n- Thoroughly research and master all 8 popular machines, inside and out!\n- Pachislot fully recreated more virtually than ever with ultra-real CG!\n- Find the key to winning streaks!\n- Win bet after bet in the captivating story mode!\n- Packed with events too, like dates and lottery tickets!"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,342 @@
+{
+  "title": "Langrisser V: The End of Legend",
+  "category": "Games",
+  "developer": "Career Soft",
+  "genres": [
+    "Role-Playing",
+    "Strategy"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "All"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 9.4844
+        }
+      ]
+    },
+    {
+      "source": "SSM JP",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 9
+        },
+        {
+          "score": 7
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.004",
+      "id": "T-2509G",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ラングリッサーⅤ ～ジ・エンド・オフ・レジェンド～"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-2513G"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Nippon Computer Systems"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1998-06-18"
+        }
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1998-04-15 15:37:23.00 +05:00",
+            "modification": "1998-04-15 15:37:23.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "13:45:26",
+              "sectors": 61901,
+              "size": 145591152,
+              "crc32": "ef034bde",
+              "md5": "37685a3ac74ac252abb2d01ea6987c73",
+              "sha1": "b90529e379efde5787693ffda6fff53fddd7c2ee"
+            },
+            {
+              "number": 2,
+              "type": "Data/Mode 2",
+              "pregap": "00:03:00",
+              "length": "25:35:61",
+              "sectors": 115186,
+              "size": 270917472,
+              "crc32": "a1593a73",
+              "md5": "67e39925aeaa8b914a819aceba2394e5",
+              "sha1": "324edb78e9bf070dded9f1473d349998ebe3a66a"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:29:31",
+              "sectors": 2206,
+              "size": 5188512,
+              "crc32": "650fb265",
+              "md5": "bc9a2a6129f4355e5071ff1fc8fedcbb",
+              "sha1": "03f20ed9b65551302aa91ee237fc1535087bc496"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:25:24",
+              "sectors": 6399,
+              "size": 15050448,
+              "crc32": "240af706",
+              "md5": "6cb5891ea442f3a469d23c2542571df8",
+              "sha1": "6a731a0a53e45e7134269ca5d465433e5c88fcda"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "05:17:65",
+              "sectors": 23840,
+              "size": 56071680,
+              "crc32": "c758f7d2",
+              "md5": "b809d81a91af8686adda2ad4f7779ed1",
+              "sha1": "4282510b8401e142c486c0cf0f0ba6e5eed99033"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:25:61",
+              "sectors": 6436,
+              "size": 15137472,
+              "crc32": "87f678f6",
+              "md5": "c316d9fbd0317b4eb52bda0d791108e7",
+              "sha1": "e06091d8fc8e62dcd162af66998b68a8d3fbd551"
+            }
+          ],
+          "total": {
+            "length": "47:59:43",
+            "sectors": 215968,
+            "size": 507956736,
+            "crc32": "fb9816b7"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-2509GP-02292   1M1   C   85",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 39A3"
+            },
+            {
+              "number": 2,
+              "mastering_code": "T-2509GP-02292   1MM1   C   85",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 39A5"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Langrisser V - The End of Legend (Japan) (1M)",
+              "name": "Langrisser V: The End of Legend"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "ラングリッサー伝説、ここに完結。\n\n●キャラクターデザイン うるし原智志 アニメーション監督 よしもときんじによるハイクオリティアニメーション！\n●ゲーム中のイベントシーンにフルサイズビジュアルを採用！\n●シリーズ最終作を彩る豪華声優陣！"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "The Langrisser legend concludes here.\n\n- High-quality animation by character designer Satoshi Urushihara and animation director Kinji Yoshimoto!\n- Full-size visuals used for in-game event scenes!\n- A lavish voice cast to adorn the final installment of the series!\n\nLangrisser V: The End of Legend is the strategy RPG that closes the saga of the holy sword, picking up shortly after Langrisser IV. You play as Sigma, an artificial soldier created by the wizard Gizlof, who awakens knowing almost nothing of the world. Guided by Lambda, another of Gizlof's creations, he is hunted by the ambitious lord Rainforce while meeting allies such as Claret, a girl searching for a legendary sorceress, and the mercenary leader Brenda.\n\nBefore each battle, hire troops for every commander, then lead them across the battlefield in turn-based combat as the long war between light and darkness reaches its final chapter and the mysteries of the series are laid bare."
+        }
+      ]
+    },
+    {
+      "label": "Langrisser Tribute",
+      "content": "final",
+      "distribution": "compilation",
+      "revision": "1.004",
+      "id": "T-2509G",
+      "regions": [
+        "jp"
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-2513G"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1998-06-18"
+        }
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "13:45:26",
+              "sectors": 61901,
+              "size": 145591152,
+              "crc32": "ef034bde",
+              "md5": "37685a3ac74ac252abb2d01ea6987c73",
+              "sha1": "b90529e379efde5787693ffda6fff53fddd7c2ee"
+            },
+            {
+              "number": 2,
+              "type": "Data/Mode 2",
+              "pregap": "00:03:00",
+              "length": "25:35:61",
+              "sectors": 115186,
+              "size": 270917472,
+              "crc32": "a1593a73",
+              "md5": "67e39925aeaa8b914a819aceba2394e5",
+              "sha1": "324edb78e9bf070dded9f1473d349998ebe3a66a"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:29:31",
+              "sectors": 2206,
+              "size": 5188512,
+              "crc32": "e17e61bc",
+              "md5": "51380c81f3bf5190f63ff319fa06abdf",
+              "sha1": "34d987ea331ca3089b2de52c414e8c75cc286619"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:25:24",
+              "sectors": 6399,
+              "size": 15050448,
+              "crc32": "250e8fa8",
+              "md5": "ceba457050cc8233170757eb4936580d",
+              "sha1": "1419bbb0b83a88ecbaf181712ad457cfa85b1c37"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "05:17:65",
+              "sectors": 23840,
+              "size": 56071680,
+              "crc32": "642ae355",
+              "md5": "f39c9933a41e024e605056ba5c17c421",
+              "sha1": "5e2379f044d6cd84369d86144504c2070e476d9b"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:25:61",
+              "sectors": 6436,
+              "size": 15137472,
+              "crc32": "6c68962d",
+              "md5": "e4a6199483588394c57930b65215cd98",
+              "sha1": "ab29cb58dda342c2101f2a813b00acf7e5708e05"
+            }
+          ],
+          "total": {
+            "length": "47:59:43",
+            "sectors": 215968,
+            "size": 507956736,
+            "crc32": "156cd615"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-2509GP-02292   3M1   C   8Z",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 39A5"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Langrisser V - The End of Legend (Japan) (3M)",
+              "name": "Langrisser V: The End of Legend"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,156 @@
+{
+  "title": "Druid: Yami e no Tsuisekisha",
+  "category": "Games",
+  "developer": "Synthetic Dimensions",
+  "genres": [
+    "Role-Playing"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "All"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 4
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 5
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 4
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.001",
+      "id": "T-7670G",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ドルイド ～闇への追跡者～"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-7670G"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Koei"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1998-07-02"
+        }
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1998-05-01 14:25:01.00 +05:00",
+            "modification": "1998-05-01 14:25:01.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "06:48:39",
+              "sectors": 30639,
+              "size": 72062928,
+              "crc32": "e07c0ec7",
+              "md5": "5da55fb2543f83bbca68d9234fba436d",
+              "sha1": "cebefe501e5363e26836be0bf0266103153f3182"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:10:00",
+              "sectors": 750,
+              "size": 1764000,
+              "crc32": "82437320",
+              "md5": "e03343a8c9f1853d8af2f154b67e2dac",
+              "sha1": "8fd42dae3a71212cb64eb8eb2c7c4c8b037ebfbe"
+            }
+          ],
+          "total": {
+            "length": "06:58:39",
+            "sectors": 31389,
+            "size": 73826928,
+            "crc32": "1a2e13a2"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-7670GP-02305-P1K   V",
+              "mastering_sid": "IFPI L237",
+              "toolstamp": "11",
+              "mould_sid": "IFPI 4011"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Druid - Yami e no Tsuisekisha (Japan)",
+              "name": "Druid: Yami e no Tsuisekisha"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "en",
+          "text": "The island world of Navan is ruled by four druid brothers, Lawson, Curak, Havnar and Astor, each devoted to a different element and each governing his own island. When Lawson disappears, his brothers cannot search one another's lands, so they send you, the grandson of a druid, to find him.\n\nThis action role-playing game mixes battles against monsters with adventure-style exploration. Talk with the people of Navan, gather and use items to solve puzzles, piece together the history of the druids, and cast spells by combining the four elements of earth, fire, air and water.\n\n- Single-player action RPG with adventure elements"
+        }
+      ]
+    }
+  ]
+}

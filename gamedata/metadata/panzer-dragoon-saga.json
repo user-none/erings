@@ -1,0 +1,1525 @@
+{
+  "title": "Panzer Dragoon Saga",
+  "category": "Games",
+  "developer": "Team Andromeda",
+  "genres": [
+    "Role-Playing"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "T"
+    },
+    {
+      "system": "ELSPA",
+      "rating": "11+"
+    },
+    {
+      "system": "Sega",
+      "rating": "All"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4.5
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Control",
+          "score": 4
+        },
+        {
+          "category": "FunFactor",
+          "score": 4
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 9.5
+        },
+        {
+          "score": 9.5
+        },
+        {
+          "score": 9.5
+        },
+        {
+          "score": 10
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 9
+        }
+      ]
+    },
+    {
+      "source": "SSM UK",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 96
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 80
+        }
+      ]
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 9
+        },
+        {
+          "score": 9
+        },
+        {
+          "score": 9
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 9.4304
+        }
+      ]
+    },
+    {
+      "source": "SSM JP",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 9
+        },
+        {
+          "score": 9
+        },
+        {
+          "score": 9
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "MK-81307",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "MK81307-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1998-04-10"
+        }
+      ],
+      "barcodes": [
+        "4 974365 813079"
+      ],
+      "disc_count": 4,
+      "media": [
+        {
+          "disc_number": 1,
+          "volume_label": "AZEL_1",
+          "pvd": {
+            "creation": "1998-01-29 00:00:00.00 +09:00",
+            "modification": "1998-01-29 00:00:00.00 +09:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "60:59:25",
+              "sectors": 274450,
+              "size": 645506400,
+              "crc32": "bc5aff1f",
+              "md5": "907b5351e9ebbad0b458af42518a3230",
+              "sha1": "54abf937fe17851423f3cd1ad09cac5c2166cc00"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:10:37",
+              "sectors": 787,
+              "size": 1851024,
+              "crc32": "1ee1d681",
+              "md5": "d73d84286937b77ba1bebda38431f002",
+              "sha1": "083bea446170f5b94894e6ad05632e0768baa4fe"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:33:48",
+              "sectors": 7023,
+              "size": 16518096,
+              "crc32": "221b9c0e",
+              "md5": "5bb88218b53b406b81110b1f030fbed2",
+              "sha1": "5ab0a72ec93ac5236a41bc3f7220b494dfb3d1a5"
+            }
+          ],
+          "total": {
+            "length": "62:43:35",
+            "sectors": 282260,
+            "size": 663875520,
+            "crc32": "67785a87"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "MK-81307E-0016   A   12345",
+              "mould_sid": "IFPI 3T05"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Panzer Dragoon Saga (Europe) (Disc 1)",
+              "name": "Panzer Dragoon Saga (Disc 1)"
+            }
+          ]
+        },
+        {
+          "disc_number": 2,
+          "volume_label": "AZEL_2",
+          "pvd": {
+            "creation": "1998-01-29 00:00:00.00 +09:00",
+            "modification": "1998-01-29 00:00:00.00 +09:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "52:50:73",
+              "sectors": 237823,
+              "size": 559359696,
+              "crc32": "ca501f15",
+              "md5": "96cf5ab15fdb60bd980cee26579b55b3",
+              "sha1": "bbf0be526029eb2a635d6dac325e21822b5b13cc"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:13:28",
+              "sectors": 1003,
+              "size": 2359056,
+              "crc32": "c693fc6e",
+              "md5": "7f70d45506bc030b7d17139fb2e47bad",
+              "sha1": "b3570c910eba5d623c7c529e7d9be233020d34ed"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:33:48",
+              "sectors": 7023,
+              "size": 16518096,
+              "crc32": "221b9c0e",
+              "md5": "5bb88218b53b406b81110b1f030fbed2",
+              "sha1": "5ab0a72ec93ac5236a41bc3f7220b494dfb3d1a5"
+            }
+          ],
+          "total": {
+            "length": "54:37:74",
+            "sectors": 245849,
+            "size": 578236848,
+            "crc32": "5938a94e"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "MK-81307E-0017   A   12345",
+              "mould_sid": "IFPI 3T02"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Panzer Dragoon Saga (Europe) (Disc 2)",
+              "name": "Panzer Dragoon Saga (Disc 2)"
+            }
+          ]
+        },
+        {
+          "disc_number": 3,
+          "volume_label": "AZEL_3",
+          "pvd": {
+            "creation": "1998-01-29 00:00:00.00 +09:00",
+            "modification": "1998-01-29 00:00:00.00 +09:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "59:44:15",
+              "sectors": 268815,
+              "size": 632252880,
+              "crc32": "039b0719",
+              "md5": "81f45f95f960f005d7939b10f7f00e9f",
+              "sha1": "486bec9f3d966f1be2e1deecac849394bf5cd9dc"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:19:57",
+              "sectors": 1482,
+              "size": 3485664,
+              "crc32": "db09122d",
+              "md5": "e80c1f70badbbf88aef84af250c8aaf2",
+              "sha1": "ddd15fbdc37c90d449c6865ba2a777ea15802f8e"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:33:48",
+              "sectors": 7023,
+              "size": 16518096,
+              "crc32": "221b9c0e",
+              "md5": "5bb88218b53b406b81110b1f030fbed2",
+              "sha1": "5ab0a72ec93ac5236a41bc3f7220b494dfb3d1a5"
+            }
+          ],
+          "total": {
+            "length": "61:37:45",
+            "sectors": 277320,
+            "size": 652256640,
+            "crc32": "c1ae664e"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "MK-81307E-0018   A   12345",
+              "mould_sid": "IFPI 3T05"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Panzer Dragoon Saga (Europe) (Disc 3)",
+              "name": "Panzer Dragoon Saga (Disc 3)"
+            }
+          ]
+        },
+        {
+          "disc_number": 4,
+          "volume_label": "AZEL_4",
+          "pvd": {
+            "creation": "1998-01-29 00:00:00.00 +09:00",
+            "modification": "1998-01-29 00:00:00.00 +09:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "55:03:07",
+              "sectors": 247732,
+              "size": 582665664,
+              "crc32": "5b991d30",
+              "md5": "1500b6db73337075f8e9861f23d52b24",
+              "sha1": "cabf3b3cb7f83a4d57f2af2157e3a413be5f30bb"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:10:62",
+              "sectors": 812,
+              "size": 1909824,
+              "crc32": "a16f88a0",
+              "md5": "97bbede41cd536481c3efbf454dd5a23",
+              "sha1": "6f4ed92d1f898e269b3ed90c3ee59241ebdbddf4"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:33:48",
+              "sectors": 7023,
+              "size": 16518096,
+              "crc32": "221b9c0e",
+              "md5": "5bb88218b53b406b81110b1f030fbed2",
+              "sha1": "5ab0a72ec93ac5236a41bc3f7220b494dfb3d1a5"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:15:20",
+              "sectors": 19145,
+              "size": 45029040,
+              "crc32": "1cf5cc95",
+              "md5": "fb5ba227dc68e749b48686577364f813",
+              "sha1": "f622965067e0cac560b89eb20471a5f914665388"
+            }
+          ],
+          "total": {
+            "length": "61:02:62",
+            "sectors": 274712,
+            "size": 646122624,
+            "crc32": "b2e3b996"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "MK-81307E-0019   A   12345",
+              "mould_sid": "IFPI 3T01"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Panzer Dragoon Saga (Europe) (Disc 4)",
+              "name": "Panzer Dragoon Saga (Disc 4)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Demo Disc",
+      "content": "final",
+      "distribution": "not_for_sale",
+      "revision": "1.000",
+      "id": "MK-81307",
+      "regions": [
+        "eu"
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1998-04-10"
+        }
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "volume_label": "AZEL_1",
+          "pvd": {
+            "creation": "1998-01-29 00:00:00.00 +09:00",
+            "modification": "1998-01-29 00:00:00.00 +09:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "60:59:25",
+              "sectors": 274450,
+              "size": 645506400,
+              "crc32": "bc5aff1f",
+              "md5": "907b5351e9ebbad0b458af42518a3230",
+              "sha1": "54abf937fe17851423f3cd1ad09cac5c2166cc00"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:10:37",
+              "sectors": 787,
+              "size": 1851024,
+              "crc32": "1ee1d681",
+              "md5": "d73d84286937b77ba1bebda38431f002",
+              "sha1": "083bea446170f5b94894e6ad05632e0768baa4fe"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:33:48",
+              "sectors": 7023,
+              "size": 16518096,
+              "crc32": "221b9c0e",
+              "md5": "5bb88218b53b406b81110b1f030fbed2",
+              "sha1": "5ab0a72ec93ac5236a41bc3f7220b494dfb3d1a5"
+            }
+          ],
+          "total": {
+            "length": "62:43:35",
+            "sectors": 282260,
+            "size": 663875520,
+            "crc32": "67785a87"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "MK-81307E-0016   A   12345",
+              "mould_sid": "IFPI 3T05"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Panzer Dragoon Saga (Europe) (Disc 1)",
+              "name": "Panzer Dragoon Saga (Disc 1)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "MK-81307",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "81307"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1998-05-06"
+        }
+      ],
+      "barcodes": [
+        "0 10086 81307 4"
+      ],
+      "disc_count": 4,
+      "media": [
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "60:59:23",
+              "sectors": 274448,
+              "size": 645501696,
+              "crc32": "37481032",
+              "md5": "0ec7992f3c06916b1260c465beec60d5",
+              "sha1": "bddd53e1877e733b0117a79ba811a4701ac2e41d"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:10:37",
+              "sectors": 787,
+              "size": 1851024,
+              "crc32": "222fb0e1",
+              "md5": "130a91fe00c7ea62d24645d16e9c2b49",
+              "sha1": "48b29b2ac05f654ef718cd67fdd2538f391c529f"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:33:48",
+              "sectors": 7023,
+              "size": 16518096,
+              "crc32": "8b07281c",
+              "md5": "58c37061a718a6a97b90cdda8a958ec0",
+              "sha1": "22d71b220d24edadc3d60cfafa911da14e78fc85"
+            }
+          ],
+          "total": {
+            "length": "62:43:33",
+            "sectors": 282258,
+            "size": 663870816,
+            "crc32": "89ddaed4"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "*1S*   81307-1S   B",
+              "mastering_sid": "IFPI L434",
+              "toolstamp": "A2, A3"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Panzer Dragoon Saga (USA) (Disc 1)",
+              "name": "Panzer Dragoon Saga (Disc 1)"
+            }
+          ]
+        },
+        {
+          "disc_number": 2,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "52:50:71",
+              "sectors": 237821,
+              "size": 559354992,
+              "crc32": "4b175909",
+              "md5": "8d3ca4799ed3fba24623af15b86f582d",
+              "sha1": "50a7cb8c5ec1bc7c586e6385cd8ac0694cd970eb"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:13:28",
+              "sectors": 1003,
+              "size": 2359056,
+              "crc32": "6747ba1d",
+              "md5": "f9b1e93209e1a158756f4134ea73e0ca",
+              "sha1": "8fe98412bc79317a8a8e7bdef6a48f34587223f7"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:33:48",
+              "sectors": 7023,
+              "size": 16518096,
+              "crc32": "d0e2b605",
+              "md5": "5f4146135b880cdc9c9ec995ea4a458d",
+              "sha1": "2f5aae5a903fb6d854101830a87ece071c86af9d"
+            }
+          ],
+          "total": {
+            "length": "54:37:72",
+            "sectors": 245847,
+            "size": 578232144,
+            "crc32": "490f89d0"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "*3S*   81307-2S   B",
+              "mastering_sid": "IFPI L434",
+              "toolstamp": "A1, A2"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Panzer Dragoon Saga (USA) (Disc 2)",
+              "name": "Panzer Dragoon Saga (Disc 2)"
+            }
+          ]
+        },
+        {
+          "disc_number": 3,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "59:44:13",
+              "sectors": 268813,
+              "size": 632248176,
+              "crc32": "3d113c52",
+              "md5": "eaade108e99cdefc93d391e7e00b04bd",
+              "sha1": "a9f73785a671d9b3857711de27635f0c9e77b195"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:19:57",
+              "sectors": 1482,
+              "size": 3485664,
+              "crc32": "83d7aba0",
+              "md5": "f9836268738c8306761f76df6ffee910",
+              "sha1": "45ccef56995e4c93e61adccf5852934990a7e009"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:33:48",
+              "sectors": 7023,
+              "size": 16518096,
+              "crc32": "970d3e99",
+              "md5": "836d2c9a1dff4c9b458e738f26fbfbc0",
+              "sha1": "837ccb0fe1fab6298f544d72fd81369689e49dbc"
+            }
+          ],
+          "total": {
+            "length": "61:37:43",
+            "sectors": 277318,
+            "size": 652251936,
+            "crc32": "f4d8859c"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "*2S*   81307-3S   B",
+              "mastering_sid": "IFPI L434",
+              "toolstamp": "A1"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Panzer Dragoon Saga (USA) (Disc 3)",
+              "name": "Panzer Dragoon Saga (Disc 3)"
+            }
+          ]
+        },
+        {
+          "disc_number": 4,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "55:03:05",
+              "sectors": 247730,
+              "size": 582660960,
+              "crc32": "266bf5ae",
+              "md5": "665e16ab6958f3b045dfc010c7f2146b",
+              "sha1": "11a8f4e8786cd85f1adc1aa042b54b3599be1308"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:10:62",
+              "sectors": 812,
+              "size": 1909824,
+              "crc32": "d5098cd0",
+              "md5": "90efe6194bb7a4731635ca9758b2491d",
+              "sha1": "3e46ff18129b59b740e96a4309199f61fae83c91"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:33:48",
+              "sectors": 7023,
+              "size": 16518096,
+              "crc32": "070b2227",
+              "md5": "8095e6437b49ad6646b9ef017fea6f74",
+              "sha1": "7896ab5f4661cafe6cba24bbe73d298e7914ba66"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:15:20",
+              "sectors": 19145,
+              "size": 45029040,
+              "crc32": "c3ad089a",
+              "md5": "57948c45cdeadbf709659c07651fd551",
+              "sha1": "c3efda316f8710eea913da6b8d719ef8dfaca937"
+            }
+          ],
+          "total": {
+            "length": "61:02:60",
+            "sectors": 274710,
+            "size": 646117920,
+            "crc32": "b9a6a293"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "*1S*   81307-4S   B",
+              "mastering_sid": "IFPI L434",
+              "toolstamp": "B1, B2"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Panzer Dragoon Saga (USA) (Disc 4)",
+              "name": "Panzer Dragoon Saga (Disc 4)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "The Epic Conclusion.....\n\nEnter the world of Panzer Dragoon Saga and experience a game like no other: a fusion of classic Panzer action with the most technologically advanced RPG to come to Saturn. Board your morphing dragon and behold as the mysteries of the Panzer world unfurl across 4 massive CDs. The new \"rail free\" 3D engine lets you soar deeper into role-playing adventure than you ever before imagined. Your destiny awaits.\n\n- Classic Panzer action fused with deep RPG gameplay.\n- \"Rail free\" real-time 360° flight.\n- Dynamic Metamorphosis system enables real-time dragon morphing. Your dragon will grow and mature during your adventure.\n- Epic adventure spans 4 CDs.\n- Uncompromising conclusion to the classic Panzer Dragoon saga."
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.001",
+      "id": "GS-9076",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "アゼル ～パンツァー・ドラグーンＲＰＧ～"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "title": "Azel: Panzer Dragoon RPG"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "GS-9076"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1998-01-29"
+        }
+      ],
+      "barcodes": [
+        "4 974365 090760"
+      ],
+      "disc_count": 4,
+      "media": [
+        {
+          "disc_number": 1,
+          "volume_label": "AZEL_1",
+          "pvd": {
+            "creation": "1998-01-29 00:00:00.00 +09:00",
+            "modification": "1998-01-29 00:00:00.00 +09:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "60:58:61",
+              "sectors": 274411,
+              "size": 645414672,
+              "crc32": "708828ee",
+              "md5": "5d27593babac69e7ca03bd87c909db4f",
+              "sha1": "24cd238de0fb417680eee7855f83d04663309740"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:10:37",
+              "sectors": 787,
+              "size": 1851024,
+              "crc32": "daa05afd",
+              "md5": "d81ce37373c986086d9df35e55580848",
+              "sha1": "2f169e926412b3c3b5f3f5b8d441897acde2ca4f"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:33:48",
+              "sectors": 7023,
+              "size": 16518096,
+              "crc32": "5fd78539",
+              "md5": "f09e9fabb3a0b3ccfa67f0a2ac547704",
+              "sha1": "81e2e2a9aa89308655184b890788f38ee51a0a28"
+            }
+          ],
+          "total": {
+            "length": "62:42:71",
+            "sectors": 282221,
+            "size": 663783792,
+            "crc32": "10259fee"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "GS-9076P-02082   1MB3   C   7Z",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3910"
+            },
+            {
+              "number": 2,
+              "mastering_code": "GS-9076P-02082   1MM1   C   7Z",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3938"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Azel - Panzer Dragoon RPG (Japan) (Disc 1) (1M)",
+              "name": "Azel: Panzer Dragoon RPG (Disc 1)"
+            }
+          ]
+        },
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "60:58:61",
+              "sectors": 274411,
+              "size": 645414672,
+              "crc32": "708828ee",
+              "md5": "5d27593babac69e7ca03bd87c909db4f",
+              "sha1": "24cd238de0fb417680eee7855f83d04663309740"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:10:37",
+              "sectors": 787,
+              "size": 1851024,
+              "crc32": "3b21cfc3",
+              "md5": "b99d4dce3028ba71e2c39c4b8988fa3b",
+              "sha1": "97a65fd9d3094038cc448012fc01b0c1b547db01"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:33:48",
+              "sectors": 7023,
+              "size": 16518096,
+              "crc32": "c552fd92",
+              "md5": "d60ffc78023e9ac7d005c3f0d0081c28",
+              "sha1": "6ca4eef963c124d3c0114c33c2d51f11ac55bad9"
+            }
+          ],
+          "total": {
+            "length": "62:42:71",
+            "sectors": 282221,
+            "size": 663783792,
+            "crc32": "e423229d"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "GS-9076P-02082   2M2   C   7Z",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3910"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Azel - Panzer Dragoon RPG (Japan) (Disc 1) (2M)",
+              "name": "Azel: Panzer Dragoon RPG (Disc 1)"
+            }
+          ]
+        },
+        {
+          "disc_number": 2,
+          "volume_label": "AZEL_2",
+          "pvd": {
+            "creation": "1998-01-29 00:00:00.00 +09:00",
+            "modification": "1998-01-29 00:00:00.00 +09:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "52:50:34",
+              "sectors": 237784,
+              "size": 559267968,
+              "crc32": "da1f95ac",
+              "md5": "e9d9f69fe1aed234b1d042f059866022",
+              "sha1": "e442c82158484460660f99f5ef5776402163fd08"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:13:28",
+              "sectors": 1003,
+              "size": 2359056,
+              "crc32": "a80137d2",
+              "md5": "0780a762f6ee650f9387da5336790640",
+              "sha1": "8c2d44f8105a132398a871a321b96232884f8df7"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:33:48",
+              "sectors": 7023,
+              "size": 16518096,
+              "crc32": "b788c144",
+              "md5": "fc7742b639b7f19b63b927adba7242fc",
+              "sha1": "8a0dfcf10741f3b6696f82f4b5dec9e4ac5a73f6"
+            }
+          ],
+          "total": {
+            "length": "54:37:35",
+            "sectors": 245810,
+            "size": 578145120,
+            "crc32": "b64230a5"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "GS-9076P-02083   1MB4   C   7Z",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3910"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Azel - Panzer Dragoon RPG (Japan) (Disc 2) (1M)",
+              "name": "Azel: Panzer Dragoon RPG (Disc 2)"
+            }
+          ]
+        },
+        {
+          "disc_number": 2,
+          "pvd": {
+            "creation": "1998-01-29 00:00:00.00 +09:00",
+            "modification": "1998-01-29 00:00:00.00 +09:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "52:50:34",
+              "sectors": 237784,
+              "size": 559267968,
+              "crc32": "da1f95ac",
+              "md5": "e9d9f69fe1aed234b1d042f059866022",
+              "sha1": "e442c82158484460660f99f5ef5776402163fd08"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:13:28",
+              "sectors": 1003,
+              "size": 2359056,
+              "crc32": "133dcac4",
+              "md5": "8bbcc0fdb11f67a210ee0997e30e9a20",
+              "sha1": "f7a2f56fd80a68a1d3294398b480d3fc453e4e1d"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:33:48",
+              "sectors": 7023,
+              "size": 16518096,
+              "crc32": "79401db5",
+              "md5": "63e1529d75b803e8abebd8761aac503a",
+              "sha1": "9d447a02e9761c2b6b8310c0e031c14fa23c3c7d"
+            }
+          ],
+          "total": {
+            "length": "54:37:35",
+            "sectors": 245810,
+            "size": 578145120,
+            "crc32": "69f2da13"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "GS-9076P-02083   2M1   C   7Z",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 39A0, IFPI 3935"
+            },
+            {
+              "number": 2,
+              "mastering_code": "GS-9076P-02083   2MM1   C   7Z",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3935"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Azel - Panzer Dragoon RPG (Japan) (Disc 2) (2M)",
+              "name": "Azel: Panzer Dragoon RPG (Disc 2)"
+            }
+          ]
+        },
+        {
+          "disc_number": 3,
+          "pvd": {
+            "creation": "1998-01-29 00:00:00.00 +09:00",
+            "modification": "1998-01-29 00:00:00.00 +09:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "59:43:51",
+              "sectors": 268776,
+              "size": 632161152,
+              "crc32": "353c3a39",
+              "md5": "f1e5658315ddd11c7d11783443aea918",
+              "sha1": "538555faa5c358af8d588eae41eb37bb20f965c6"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:19:57",
+              "sectors": 1482,
+              "size": 3485664,
+              "crc32": "4ff4ff41",
+              "md5": "01f3037688b1eeae8ec28bfc87eac6c9",
+              "sha1": "6ec029d92cc42fa7c721588319757a4cd7930872"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:33:48",
+              "sectors": 7023,
+              "size": 16518096,
+              "crc32": "aa6cd65d",
+              "md5": "5f91d66b930aabaee0b2f94f3753052c",
+              "sha1": "ef2cb24127d8411a40982823ca1adf8f4f1559f6"
+            }
+          ],
+          "total": {
+            "length": "61:37:06",
+            "sectors": 277281,
+            "size": 652164912,
+            "crc32": "31277b0b"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "GS-9076P-02084   1MB1   C   7Z"
+            },
+            {
+              "number": 2,
+              "mastering_code": "GS-9076P-02084   1MB4   C   7Z",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3910"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Azel - Panzer Dragoon RPG (Japan) (Disc 3) (1M)",
+              "name": "Azel: Panzer Dragoon RPG (Disc 3)"
+            }
+          ]
+        },
+        {
+          "disc_number": 3,
+          "volume_label": "AZEL_3",
+          "pvd": {
+            "creation": "1998-01-29 00:00:00.00 +09:00",
+            "modification": "1998-01-29 00:00:00.00 +09:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "59:43:51",
+              "sectors": 268776,
+              "size": 632161152,
+              "crc32": "353c3a39",
+              "md5": "f1e5658315ddd11c7d11783443aea918",
+              "sha1": "538555faa5c358af8d588eae41eb37bb20f965c6"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:19:57",
+              "sectors": 1482,
+              "size": 3485664,
+              "crc32": "a911d526",
+              "md5": "915092d13d262cc1792463f35fbab0e7",
+              "sha1": "70d229318e2b8a31a99185f5a50b3972f4617bfd"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:33:48",
+              "sectors": 7023,
+              "size": 16518096,
+              "crc32": "2551a74d",
+              "md5": "a2d0fad1805c5f57d6abb1599bdbd95d",
+              "sha1": "538cfa62ab67f5829f6435fe2895fb0d6b79785e"
+            }
+          ],
+          "total": {
+            "length": "61:37:06",
+            "sectors": 277281,
+            "size": 652164912,
+            "crc32": "a9282835"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "GS-9076P-02084   2MB6   C   81",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3910"
+            },
+            {
+              "number": 2,
+              "mastering_code": "GS-9076P-02084   2MM1   C   7Z",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 39A0"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Azel - Panzer Dragoon RPG (Japan) (Disc 3) (2M)",
+              "name": "Azel: Panzer Dragoon RPG (Disc 3)"
+            }
+          ]
+        },
+        {
+          "disc_number": 4,
+          "pvd": {
+            "creation": "1998-01-29 00:00:00.00 +09:00",
+            "modification": "1998-01-29 00:00:00.00 +09:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "55:02:09",
+              "sectors": 247659,
+              "size": 582493968,
+              "crc32": "ae25113e",
+              "md5": "955fff0b1b00a24e8c7e2713e8aab90e",
+              "sha1": "d039b53491dceac55a7133baf1deea2f6a3f3e37"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:10:62",
+              "sectors": 812,
+              "size": 1909824,
+              "crc32": "af8e61f6",
+              "md5": "fc0dc0397a46eb2d8213b1fad908b906",
+              "sha1": "139d0449ea85e5131151bef85d501ad67ffbb071"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:33:48",
+              "sectors": 7023,
+              "size": 16518096,
+              "crc32": "be568791",
+              "md5": "a3152e3493a144e5534138fb12f5b07e",
+              "sha1": "fefcf29b0c06b3d8ae648130f57c80ebd1843964"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:15:20",
+              "sectors": 19145,
+              "size": 45029040,
+              "crc32": "fcdfdafc",
+              "md5": "ea7446202cb69a052b422dfab45d2666",
+              "sha1": "2c4f513a0cf3493c8f3d080218bc9d052cbe592e"
+            }
+          ],
+          "total": {
+            "length": "61:01:64",
+            "sectors": 274639,
+            "size": 645950928,
+            "crc32": "995e202f"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "GS-9076P-02085   2MB1   C   7Z",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3938"
+            },
+            {
+              "number": 2,
+              "mastering_code": "GS-9076P-02085   2MB2   C   7Z",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3910"
+            },
+            {
+              "number": 3,
+              "mastering_code": "GS-9076P-02085   3MB1   C   7Z"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Azel - Panzer Dragoon RPG (Japan) (Disc 4) (2M, 3M)",
+              "name": "Azel: Panzer Dragoon RPG (Disc 4)"
+            }
+          ]
+        },
+        {
+          "disc_number": 4,
+          "volume_label": "AZEL_4",
+          "pvd": {
+            "creation": "1998-01-29 00:00:00.00 +09:00",
+            "modification": "1998-01-29 00:00:00.00 +09:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "55:02:09",
+              "sectors": 247659,
+              "size": 582493968,
+              "crc32": "ae25113e",
+              "md5": "955fff0b1b00a24e8c7e2713e8aab90e",
+              "sha1": "d039b53491dceac55a7133baf1deea2f6a3f3e37"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:10:62",
+              "sectors": 812,
+              "size": 1909824,
+              "crc32": "758818cc",
+              "md5": "02cb8864c25e64fc0033fbb1d3686d21",
+              "sha1": "b425319cc9fcd4e039e60849e50e977b3fbb07a0"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:33:48",
+              "sectors": 7023,
+              "size": 16518096,
+              "crc32": "982d618d",
+              "md5": "3a763a2d75255ebb97a610db4d8bb36c",
+              "sha1": "74c826435260bc583e7015ed9d2f2dce4e2c4d36"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:15:20",
+              "sectors": 19145,
+              "size": 45029040,
+              "crc32": "095913f5",
+              "md5": "c0f7842967552c99a8f859955fcb5f77",
+              "sha1": "1efa9a19395a41be6fb850ca6881c2441a85f3ab"
+            }
+          ],
+          "total": {
+            "length": "61:01:64",
+            "sectors": 274639,
+            "size": 645950928,
+            "crc32": "bbc1d0a5"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "GS-9076P-02085   4M1   C   7Z",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3910"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Azel - Panzer Dragoon RPG (Japan) (Disc 4) (4M)",
+              "name": "Azel: Panzer Dragoon RPG (Disc 4)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "すべてを失った時、少年は「翼」を得た――。\n\n完全3D空間で織りなす壮大な物語。\nドラゴンは物語とともに成長し、さらにモーフィングによる無段階の変形が可能。\nRPG史上初!画期的な戦闘システム「位置取りバトル」が熱い。"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "When he had lost everything, the boy gained \"wings\".\n\nA grand story woven in a fully 3D world. The dragon grows along with the story, and can transform seamlessly through morphing. A first in RPG history! The groundbreaking battle system, \"Positioning Battle\", is red-hot."
+        }
+      ]
+    },
+    {
+      "label": "Taikenban",
+      "content": "demo",
+      "distribution": "not_for_sale",
+      "id": "6106749",
+      "id_use": "own",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "en",
+          "title": "Azel: Panzer Dragoon RPG"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "610-6749"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "build_date": "1997-08-26",
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1997-10-10 00:00:00.00 +09:00",
+            "modification": "1997-10-10 00:00:00.00 +09:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "08:03:05",
+              "sectors": 36230,
+              "size": 85212960,
+              "crc32": "bbe912b3",
+              "md5": "eca80c40244e6ffc0222d9f3515b9cc0",
+              "sha1": "47d9a815c95c92bdeb22aa2722ed1e86f41f8518"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:22:00",
+              "sectors": 1650,
+              "size": 3880800,
+              "crc32": "9f0c72a9",
+              "md5": "a0504ac125aabae3312a9f61d0becd00",
+              "sha1": "eb8a96c9bd1358cc8606e099bad61762df07790a"
+            }
+          ],
+          "total": {
+            "length": "08:25:05",
+            "sectors": 37880,
+            "size": 89093760,
+            "crc32": "e447da2c"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "610-6749P-01858-P1K   V",
+              "mastering_sid": "IFPI L237",
+              "toolstamp": "11",
+              "mould_sid": "IFPI4011"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Azel - Panzer Dragoon RPG (Japan) (Demo)",
+              "name": "Azel: Panzer Dragoon RPG"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

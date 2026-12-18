@@ -1,0 +1,175 @@
+{
+  "title": "Darkseed",
+  "category": "Games",
+  "developer": "Cyberdreams",
+  "genres": [
+    "Adventure"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "18"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 8
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 2.8571
+        }
+      ]
+    },
+    {
+      "source": "SSM JP",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5
+        },
+        {
+          "score": 3
+        },
+        {
+          "score": 5
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.001",
+      "id": "T-18501G",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ダークシード"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-18501G"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "GAGA Communications"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1995-07-07"
+        }
+      ],
+      "barcodes": [
+        "4 902333 100012"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "volume_label": "DARKSEED",
+          "pvd": {
+            "creation": "1995-05-26 17:31:31.00 +05:00",
+            "modification": "1995-05-26 17:31:31.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "03:38:44",
+              "sectors": 16394,
+              "size": 38558688,
+              "crc32": "3c09c445",
+              "md5": "b156a55a47fb186ae70f917174138eab",
+              "sha1": "ea9a70da90c749c7962b31e77d4ee6b19a5d2c2e"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:09:38",
+              "sectors": 713,
+              "size": 1676976,
+              "crc32": "5837a6f2",
+              "md5": "9a0ae06937e939bd1483def6707026d4",
+              "sha1": "b9fb1f8e595d4ef9c7ae405e2781b7fd54086917"
+            }
+          ],
+          "total": {
+            "length": "03:48:07",
+            "sectors": 17107,
+            "size": 40235664,
+            "crc32": "c5b0b9aa"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-18501GP-00350-P1K   V",
+              "mastering_sid": "IFPI L237",
+              "toolstamp": "11, 14, 13"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Darkseed (Japan)",
+              "name": "Darkseed"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "ウッドランドヒル郊外の住居を購入し、そこで1年間の休暇を満喫しようとしたマイク・ドーソン。\n\nしかし、住み始めてみると悪夢と激しい頭痛に襲われ始めるこの家には何かがある。悪魔か、それとも死霊か。毎晩の悪夢から逃れるためには原因を解明しなければならない。しかも、3日間という限られた時間のなかで。"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Mike Dawson bought a house on the outskirts of Woodland Hills, intending to enjoy a year-long vacation there.\n\nBut once he moves in, he begins to suffer from nightmares and severe headaches - something is in this house. A demon, or a ghost? To escape the nightly nightmares, he must uncover the cause. And he has only a limited time of three days to do it."
+        }
+      ]
+    }
+  ]
+}

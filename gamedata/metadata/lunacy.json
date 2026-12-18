@@ -1,0 +1,818 @@
+{
+  "title": "Lunacy",
+  "category": "Games",
+  "developer": "System Sacom",
+  "genres": [
+    "Adventure"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "K-A"
+    },
+    {
+      "system": "Sega",
+      "rating": "All"
+    },
+    {
+      "system": "ELSPA",
+      "rating": "3+"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 5
+        },
+        {
+          "category": "Control",
+          "score": 5
+        },
+        {
+          "category": "FunFactor",
+          "score": 4
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 4
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 6.5
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5.75
+        }
+      ]
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 8
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.9678
+        }
+      ]
+    },
+    {
+      "source": "SSM JP",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 7
+        }
+      ]
+    },
+    {
+      "source": "SSM UK",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 66
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 60
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.002",
+      "id": "T-14403H",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-14403H"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Atlus Software"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1997-03-26"
+        }
+      ],
+      "barcodes": [
+        "7 30865 51003 0"
+      ],
+      "disc_count": 2,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1997-02-13 20:10:45.00 +05:00",
+            "modification": "1997-02-13 20:10:45.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "61:59:14",
+              "sectors": 278939,
+              "size": 656064528,
+              "crc32": "da286fa6",
+              "md5": "8ae8e0ec0076d54cbbd94b02cf259a92",
+              "sha1": "bfcfa141c4a3ebe6c7b26c417a7e7bd5ddda47df"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:10:00",
+              "sectors": 750,
+              "size": 1764000,
+              "crc32": "f31ec3d5",
+              "md5": "0406538f6aec80e38ded1bdfc2701456",
+              "sha1": "a921007349de9c36349b93b96765dab47353f691"
+            }
+          ],
+          "total": {
+            "length": "62:09:14",
+            "sectors": 279689,
+            "size": 657828528,
+            "crc32": "41425930"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "*4S*   T-14403H-1S",
+              "mastering_sid": "IFPI L433",
+              "toolstamp": "A1"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Lunacy (USA) (Disc 1)",
+              "name": "Lunacy (Disc 1)"
+            }
+          ]
+        },
+        {
+          "disc_number": 2,
+          "pvd": {
+            "creation": "1997-02-13 20:29:07.00 +05:00",
+            "modification": "1997-02-13 20:29:07.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "62:46:07",
+              "sectors": 282457,
+              "size": 664338864,
+              "crc32": "2d373f4c",
+              "md5": "0887097a1cb2aaa3be624251b33c0a91",
+              "sha1": "617c670fd73d250fe13e68ccc7b52285877d4920"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:10:00",
+              "sectors": 750,
+              "size": 1764000,
+              "crc32": "e6437105",
+              "md5": "68f3061665f6085f6177d9738b179b2e",
+              "sha1": "649b363ce10c910b0735b5cf91050871e915a0f4"
+            }
+          ],
+          "total": {
+            "length": "62:56:07",
+            "sectors": 283207,
+            "size": 666102864,
+            "crc32": "b64b1c65"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "*4S*   T-14403H-2S",
+              "mastering_sid": "IFPI L433",
+              "toolstamp": "A1"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Lunacy (USA) (Disc 2)",
+              "name": "Lunacy (Disc 2)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "There exists a legendary city where your every wish is granted. But wishes have a price. Those who have walked into the magical city wear a special mark upon their foreheads - and have no memory of who they once were.\n\nThe gateway to this mysterious realm lies in the City of Mists. You too wear the mark of a wishmaker. Your past is a blur but your future is set.\n\nNow, you must discover how to keep the magical realm from destroying itself and your homeland as you try to regain your most precious possession - your memory.\n\n- Discover eerie supernatural worlds of excitement in this 2 CD adventure!\n- Impressive ray traced graphics add incredible levels of detail!\n- Intriguing puzzles that will challenge your skills as a gamer!\n- Video sequences seamlessly spliced into the action that takes you deeper into the game!"
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "id": "T-14403H",
+      "id_use": "retail",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1997-01-12",
+      "disc_count": 2,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1997-01-11 15:02:11.00 +05:00",
+            "modification": "1997-01-11 15:02:11.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "64:54:51",
+              "sectors": 292101,
+              "size": 687021552,
+              "crc32": "8a767541",
+              "md5": "4446b69425902d4570b300f75cfb73d6",
+              "sha1": "9a3d1634e145b3366571484af7bfb693e7ef7ed6"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:00:00",
+              "length": "00:08:00",
+              "sectors": 600,
+              "size": 1411200,
+              "crc32": "51680a52",
+              "md5": "284597ac811c37cf5d17f9c20832156a",
+              "sha1": "14e581245216f7808ffdf00dfe52917b27670470"
+            }
+          ],
+          "total": {
+            "length": "65:02:51",
+            "sectors": 292701,
+            "size": 688432752,
+            "crc32": "337acc64"
+          },
+          "rings": [
+            {
+              "number": 1
+            },
+            {
+              "number": 1,
+              "additional_mould_text": "5H21TA8"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Lunacy (USA) (Disc 1) (Beta) (1997-01-11)",
+              "name": "Lunacy (Disc 1)"
+            }
+          ]
+        },
+        {
+          "disc_number": 2,
+          "pvd": {
+            "creation": "1997-01-11 16:46:44.00 +05:00",
+            "modification": "1997-01-11 16:46:44.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "62:58:36",
+              "sectors": 283386,
+              "size": 666523872,
+              "crc32": "cc480f1a",
+              "md5": "7c1cb221c7cdaa6577c5b6a5e653653a",
+              "sha1": "6c4ea24ae5ae11effacc44f8a02f24cbc5618d89"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:00:00",
+              "length": "00:08:01",
+              "sectors": 601,
+              "size": 1413552,
+              "crc32": "a31d41dc",
+              "md5": "395df25f64bbcba3a22a820927324b07",
+              "sha1": "f594e0eef523ebee58850c63526013762a1d6c6c"
+            }
+          ],
+          "total": {
+            "length": "63:06:37",
+            "sectors": 283987,
+            "size": 667937424,
+            "crc32": "0e6ad887"
+          },
+          "rings": [
+            {
+              "number": 1
+            },
+            {
+              "number": 1,
+              "additional_mould_text": "5F26TA5"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Lunacy (USA) (Disc 2) (Beta) (1997-11-01)",
+              "name": "Lunacy (Disc 2)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "GS-9056",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "月花霧幻譚 ＴＯＲＩＣＯ"
+        },
+        {
+          "region": "jp",
+          "language": "ja-Latn",
+          "title": "Gekka Mugentan Torico"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "GS-9056"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1996-06-28"
+        }
+      ],
+      "barcodes": [
+        "4 974365 090562"
+      ],
+      "disc_count": 2,
+      "media": [
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "62:37:07",
+              "sectors": 281782,
+              "size": 662751264,
+              "crc32": "84e9f8a2",
+              "md5": "4b3992a709efa11166cf21beb70a803c",
+              "sha1": "e16f4d05d013788146b9385dfcb55bee08c46756"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:10:00",
+              "sectors": 750,
+              "size": 1764000,
+              "crc32": "bdd79f9c",
+              "md5": "9698ea09f1eb96bc33ce13e11b8c6c17",
+              "sha1": "dd38dd7b613f96a133a26d0ed24ffbd684273913"
+            }
+          ],
+          "total": {
+            "length": "62:47:07",
+            "sectors": 282532,
+            "size": 664515264,
+            "crc32": "52211981"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "GS-9056P-00883   1MB2   C   66",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3912"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Gekka Mugentan Torico (Japan) (Disc A) (Kyouchou-hen) (1M)",
+              "name": "Gekka Mugentan Torico (Disc A) (Kyouchou-hen)"
+            }
+          ]
+        },
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "62:37:07",
+              "sectors": 281782,
+              "size": 662751264,
+              "crc32": "84e9f8a2",
+              "md5": "4b3992a709efa11166cf21beb70a803c",
+              "sha1": "e16f4d05d013788146b9385dfcb55bee08c46756"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:10:00",
+              "sectors": 750,
+              "size": 1764000,
+              "crc32": "cec161e5",
+              "md5": "c30078735eebd29de85fa8ef3d5d21e9",
+              "sha1": "957a160b8db265c9a07c85ba462aa608d6f2e0fc"
+            }
+          ],
+          "total": {
+            "length": "62:47:07",
+            "sectors": 282532,
+            "size": 664515264,
+            "crc32": "2137e7f8"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "GS-9056P-00883   2MB2   C   66",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3913"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Gekka Mugentan Torico (Japan) (Disc A) (Kyouchou-hen) (2M)",
+              "name": "Gekka Mugentan Torico (Disc A) (Kyouchou-hen)"
+            }
+          ]
+        },
+        {
+          "disc_number": 2,
+          "pvd": {
+            "creation": "1996-05-30 01:15:25.00 +05:00",
+            "modification": "1996-05-30 01:15:25.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "62:50:71",
+              "sectors": 282821,
+              "size": 665194992,
+              "crc32": "5f87215e",
+              "md5": "cb70bd0499a876cca2d2de849d100103",
+              "sha1": "27e4393e0016409259443b79a5deac0c0a84274a"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:10:00",
+              "sectors": 750,
+              "size": 1764000,
+              "crc32": "e968e794",
+              "md5": "58a7d1a759f9f8b6bf26195efe2a9441",
+              "sha1": "4314f1500bfb5610aee15f70db9e6f950b7258d9"
+            }
+          ],
+          "total": {
+            "length": "63:00:71",
+            "sectors": 283571,
+            "size": 666958992,
+            "crc32": "28e6df71"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "GS-9056P-00884   1M1   C   66",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3908"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Gekka Mugentan Torico (Japan) (Disc B) (Houkai-hen) (1M)",
+              "name": "Gekka Mugentan Torico (Disc B) (Houkai-hen)"
+            }
+          ]
+        },
+        {
+          "disc_number": 2,
+          "pvd": {
+            "creation": "1996-05-30 01:15:25.00 +05:00",
+            "modification": "1996-05-30 01:15:25.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "62:50:71",
+              "sectors": 282821,
+              "size": 665194992,
+              "crc32": "5f87215e",
+              "md5": "cb70bd0499a876cca2d2de849d100103",
+              "sha1": "27e4393e0016409259443b79a5deac0c0a84274a"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:10:00",
+              "sectors": 750,
+              "size": 1764000,
+              "crc32": "cec161e5",
+              "md5": "c30078735eebd29de85fa8ef3d5d21e9",
+              "sha1": "957a160b8db265c9a07c85ba462aa608d6f2e0fc"
+            }
+          ],
+          "total": {
+            "length": "63:00:71",
+            "sectors": 283571,
+            "size": 666958992,
+            "crc32": "0f4f5900"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "GS-9056P-00884   2MB1   C   66",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3925"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Gekka Mugentan Torico (Japan) (Disc B) (Houkai-hen) (2M)",
+              "name": "Gekka Mugentan Torico (Disc B) (Houkai-hen)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "月の街……。\nその街へ足を踏み入れし者は現世に戻らんとする時その額には紋章が描かれ一切の記憶を奪われる……。\n\n人間たちの希望と欲望が交錯するこの世ならざる街……。\nハイクオリティCGと人間の心理に迫るイベントがリアルに演出する、神秘と幻想のアドベンチャーの世界。"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "The city of the moon...... When one who has set foot in that city tries to return to the world of the living, a crest is drawn upon their forehead and all of their memories are taken away......\n\nAn otherworldly city where human hopes and desires intertwine...... A world of mystery and fantasy adventure, brought to life with high-quality CG and events that probe the human psyche."
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.002",
+      "id": "MK81053-50",
+      "regions": [
+        "eu"
+      ],
+      "titles": [
+        {
+          "region": "eu",
+          "language": "en",
+          "title": "Torico"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "MK81053-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1997-03-27"
+        }
+      ],
+      "disc_count": 2,
+      "media": [
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "61:59:64",
+              "sectors": 278989,
+              "size": 656182128,
+              "crc32": "23cd2672",
+              "md5": "65e9c5453c3b4cb2c7971ec96de471ee",
+              "sha1": "412143d88d7c3b1b9d02bbc5869c9982566c2947"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:10:00",
+              "sectors": 750,
+              "size": 1764000,
+              "crc32": "82437320",
+              "md5": "e03343a8c9f1853d8af2f154b67e2dac",
+              "sha1": "8fd42dae3a71212cb64eb8eb2c7c4c8b037ebfbe"
+            }
+          ],
+          "total": {
+            "length": "62:09:64",
+            "sectors": 279739,
+            "size": 657946128,
+            "crc32": "c87de1fe"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "MK-81053P-01428 A"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Torico (Europe) (Disc 1)",
+              "name": "Torico (Disc 1)"
+            }
+          ]
+        },
+        {
+          "disc_number": 2,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "62:47:13",
+              "sectors": 282538,
+              "size": 664529376,
+              "crc32": "b92fac43",
+              "md5": "4e706aaa1093237833285d9e25e6e94c",
+              "sha1": "89eef1765a95e0b5928a66dab0236b56f2d8ba7e"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:10:00",
+              "sectors": 750,
+              "size": 1764000,
+              "crc32": "82437320",
+              "md5": "e03343a8c9f1853d8af2f154b67e2dac",
+              "sha1": "8fd42dae3a71212cb64eb8eb2c7c4c8b037ebfbe"
+            }
+          ],
+          "total": {
+            "length": "62:57:13",
+            "sectors": 283288,
+            "size": 666293376,
+            "crc32": "77f13009"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "MK-81053P-01429   A"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Torico (Europe) (Disc 2)",
+              "name": "Torico (Disc 2)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "Alone and without memory, a solitary traveller arrives in the Misty town. He bears the symbol of the City of Moons, a place without ageing or death. Legend tells of a hidden passage to this fabled city, but its secret is well kept. Play through 2 discs of stunningly rendered locations and characters as you unravel the secrets of this compelling adventure and search for the key to your past."
+        }
+      ]
+    }
+  ]
+}

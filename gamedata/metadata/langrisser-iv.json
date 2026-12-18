@@ -1,0 +1,697 @@
+{
+  "title": "Langrisser IV",
+  "category": "Games",
+  "developer": "Career Soft",
+  "genres": [
+    "Role-Playing",
+    "Strategy"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 5
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 9.0371
+        }
+      ]
+    },
+    {
+      "source": "SSM JP",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 9
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 9
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.005",
+      "id": "T-2505G",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ラングリッサーⅣ"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-2505G"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Nippon Computer Systems"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1997-08-01"
+        }
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1997-06-24 10:23:51.00 +05:00",
+            "modification": "1997-06-24 10:23:51.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "09:08:64",
+              "sectors": 41164,
+              "size": 96817728,
+              "crc32": "74cd685c",
+              "md5": "399c41e0a05cc80255cbde4d780f1632",
+              "sha1": "31b3f3efe7d37d9172da5034019dfcacb9a01193"
+            },
+            {
+              "number": 2,
+              "type": "Data/Mode 2",
+              "pregap": "00:03:00",
+              "length": "33:26:36",
+              "sectors": 150486,
+              "size": 353943072,
+              "crc32": "86cb7b8b",
+              "md5": "2a1db44fb7ca2f2ce979dc53b42bd51c",
+              "sha1": "74de68f58caf427575c3b12053941907e885e47e"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:12:58",
+              "sectors": 9958,
+              "size": 23421216,
+              "crc32": "0fd36b38",
+              "md5": "c2579e33b0a6cac8be80ba27b71e3fa9",
+              "sha1": "b43c4796d1ef567c7c667d47f1f86d57b6c56466"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:00:23",
+              "sectors": 13523,
+              "size": 31806096,
+              "crc32": "f5ce067d",
+              "md5": "450530a404e784e70fcc34f5c1bb8e86",
+              "sha1": "1fd18becb082b0a760cc7ccc34d1666063758741"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:16:30",
+              "sectors": 14730,
+              "size": 34644960,
+              "crc32": "a6e70062",
+              "md5": "11ffcb2a3b7dd76a5c189dce127f6180",
+              "sha1": "be0f3e32b7bd1267c52d2251f57e4a544ff65372"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:41:63",
+              "sectors": 21138,
+              "size": 49716576,
+              "crc32": "5b59e310",
+              "md5": "53183a38e717038353f1f29e7796c2fa",
+              "sha1": "1f5387d475cfabc0e88bb330afa7f470ab01232d"
+            }
+          ],
+          "total": {
+            "length": "55:46:49",
+            "sectors": 250999,
+            "size": 590349648,
+            "crc32": "9a35df58"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-2505GP-01661   1M4   C   77   9",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3926"
+            },
+            {
+              "number": 2,
+              "mastering_code": "T-2505GP-01661   1MB2   C   77",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3914"
+            },
+            {
+              "number": 3,
+              "mastering_code": "T-2505GP-01661   1MB4   C   77",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3914"
+            },
+            {
+              "number": 4,
+              "mastering_code": "T-2505GP-01661   1MB9   C   8Y",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3905"
+            },
+            {
+              "number": 5,
+              "mastering_code": "T-2505GP-01661   1MM1   C   77",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3902"
+            },
+            {
+              "number": 6,
+              "mastering_code": "T-2505GP-01661   3MM1   C   8Z",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 39A4"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Langrisser IV (Japan) (1M, 3M)",
+              "name": "Langrisser IV"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "en",
+          "text": "Ancient times, people had battle in order to survive. Their battle for an affluent Kingdom became a legend. The legend is known as...\n\nLangrisser IV is a strategy RPG set on the Yeless Continent two centuries after the events of Langrisser II, when the legend of the holy sword has faded and the kingdoms are at odds once again. The aging wizard Gizlof, hungry for eternal life and conquest, raids Gotahl Village to seize the Sage's Crystal and carries off Randius' sister Rachel. Randius escapes and sets out to rescue her and stop Gizlof.\n\nLead your commanders and the mercenary troops under their command across overhead battle maps, then watch the clashes play out in combat scenes. A new turn system decides when each unit gets to act. Your answers to a questionnaire at the start shape how Randius grows, and the choices you make along the way lead the story down the Light, Chaos or Independence path, each with its own allies, enemies and ending.\n\n- Story told across numbered scenarios\n- Commanders lead hired mercenary units\n- Class growth with hidden classes\n- Three story paths\n- Special Package edition"
+        }
+      ]
+    },
+    {
+      "label": "Genteiban",
+      "content": "final",
+      "distribution": "edition",
+      "revision": "1.005",
+      "id": "T-2505G",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ラングリッサーⅣ"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-2505G"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Nippon Computer Systems"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1997-06-24 10:23:51.00 +05:00",
+            "modification": "1997-06-24 10:23:51.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "09:08:64",
+              "sectors": 41164,
+              "size": 96817728,
+              "crc32": "74cd685c",
+              "md5": "399c41e0a05cc80255cbde4d780f1632",
+              "sha1": "31b3f3efe7d37d9172da5034019dfcacb9a01193"
+            },
+            {
+              "number": 2,
+              "type": "Data/Mode 2",
+              "pregap": "00:03:00",
+              "length": "33:26:36",
+              "sectors": 150486,
+              "size": 353943072,
+              "crc32": "86cb7b8b",
+              "md5": "2a1db44fb7ca2f2ce979dc53b42bd51c",
+              "sha1": "74de68f58caf427575c3b12053941907e885e47e"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:12:58",
+              "sectors": 9958,
+              "size": 23421216,
+              "crc32": "0fd36b38",
+              "md5": "c2579e33b0a6cac8be80ba27b71e3fa9",
+              "sha1": "b43c4796d1ef567c7c667d47f1f86d57b6c56466"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:00:23",
+              "sectors": 13523,
+              "size": 31806096,
+              "crc32": "f5ce067d",
+              "md5": "450530a404e784e70fcc34f5c1bb8e86",
+              "sha1": "1fd18becb082b0a760cc7ccc34d1666063758741"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:16:30",
+              "sectors": 14730,
+              "size": 34644960,
+              "crc32": "a6e70062",
+              "md5": "11ffcb2a3b7dd76a5c189dce127f6180",
+              "sha1": "be0f3e32b7bd1267c52d2251f57e4a544ff65372"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:41:63",
+              "sectors": 21138,
+              "size": 49716576,
+              "crc32": "5b59e310",
+              "md5": "53183a38e717038353f1f29e7796c2fa",
+              "sha1": "1f5387d475cfabc0e88bb330afa7f470ab01232d"
+            }
+          ],
+          "total": {
+            "length": "55:46:49",
+            "sectors": 250999,
+            "size": 590349648,
+            "crc32": "9a35df58"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-2505GP-01661   1M4   C   77   9",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3926"
+            },
+            {
+              "number": 2,
+              "mastering_code": "T-2505GP-01661   1MB2   C   77",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3914"
+            },
+            {
+              "number": 3,
+              "mastering_code": "T-2505GP-01661   1MB4   C   77",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3914"
+            },
+            {
+              "number": 4,
+              "mastering_code": "T-2505GP-01661   1MB9   C   8Y",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3905"
+            },
+            {
+              "number": 5,
+              "mastering_code": "T-2505GP-01661   1MM1   C   77",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3902"
+            },
+            {
+              "number": 6,
+              "mastering_code": "T-2505GP-01661   3MM1   C   8Z",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 39A4"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Langrisser IV (Japan) (1M, 3M)",
+              "name": "Langrisser IV"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Langrisser Tribute",
+      "content": "final",
+      "distribution": "compilation",
+      "revision": "1.005",
+      "id": "T-2505G",
+      "regions": [
+        "jp"
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-2505G"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1997-06-24 10:23:51.00 +05:00",
+            "modification": "1997-06-24 10:23:51.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "09:08:64",
+              "sectors": 41164,
+              "size": 96817728,
+              "crc32": "74cd685c",
+              "md5": "399c41e0a05cc80255cbde4d780f1632",
+              "sha1": "31b3f3efe7d37d9172da5034019dfcacb9a01193"
+            },
+            {
+              "number": 2,
+              "type": "Data/Mode 2",
+              "pregap": "00:03:00",
+              "length": "33:26:36",
+              "sectors": 150486,
+              "size": 353943072,
+              "crc32": "86cb7b8b",
+              "md5": "2a1db44fb7ca2f2ce979dc53b42bd51c",
+              "sha1": "74de68f58caf427575c3b12053941907e885e47e"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:12:58",
+              "sectors": 9958,
+              "size": 23421216,
+              "crc32": "0fd36b38",
+              "md5": "c2579e33b0a6cac8be80ba27b71e3fa9",
+              "sha1": "b43c4796d1ef567c7c667d47f1f86d57b6c56466"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:00:23",
+              "sectors": 13523,
+              "size": 31806096,
+              "crc32": "f5ce067d",
+              "md5": "450530a404e784e70fcc34f5c1bb8e86",
+              "sha1": "1fd18becb082b0a760cc7ccc34d1666063758741"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:16:30",
+              "sectors": 14730,
+              "size": 34644960,
+              "crc32": "a6e70062",
+              "md5": "11ffcb2a3b7dd76a5c189dce127f6180",
+              "sha1": "be0f3e32b7bd1267c52d2251f57e4a544ff65372"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:41:63",
+              "sectors": 21138,
+              "size": 49716576,
+              "crc32": "5b59e310",
+              "md5": "53183a38e717038353f1f29e7796c2fa",
+              "sha1": "1f5387d475cfabc0e88bb330afa7f470ab01232d"
+            }
+          ],
+          "total": {
+            "length": "55:46:49",
+            "sectors": 250999,
+            "size": 590349648,
+            "crc32": "9a35df58"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-2505GP-01661   1M4   C   77   9",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3926"
+            },
+            {
+              "number": 2,
+              "mastering_code": "T-2505GP-01661   1MB2   C   77",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3914"
+            },
+            {
+              "number": 3,
+              "mastering_code": "T-2505GP-01661   1MB4   C   77",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3914"
+            },
+            {
+              "number": 4,
+              "mastering_code": "T-2505GP-01661   1MB9   C   8Y",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3905"
+            },
+            {
+              "number": 5,
+              "mastering_code": "T-2505GP-01661   1MM1   C   77",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3902"
+            },
+            {
+              "number": 6,
+              "mastering_code": "T-2505GP-01661   3MM1   C   8Z",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 39A4"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Langrisser IV (Japan) (1M, 3M)",
+              "name": "Langrisser IV"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Satakore",
+      "content": "final",
+      "distribution": "rerelease",
+      "revision": "1.005",
+      "id": "T-2505G",
+      "regions": [
+        "jp"
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-2512G"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1998-07-30"
+        }
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1997-06-24 10:23:51.00 +05:00",
+            "modification": "1997-06-24 10:23:51.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "09:08:64",
+              "sectors": 41164,
+              "size": 96817728,
+              "crc32": "74cd685c",
+              "md5": "399c41e0a05cc80255cbde4d780f1632",
+              "sha1": "31b3f3efe7d37d9172da5034019dfcacb9a01193"
+            },
+            {
+              "number": 2,
+              "type": "Data/Mode 2",
+              "pregap": "00:03:00",
+              "length": "33:26:36",
+              "sectors": 150486,
+              "size": 353943072,
+              "crc32": "86cb7b8b",
+              "md5": "2a1db44fb7ca2f2ce979dc53b42bd51c",
+              "sha1": "74de68f58caf427575c3b12053941907e885e47e"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:12:58",
+              "sectors": 9958,
+              "size": 23421216,
+              "crc32": "0fd36b38",
+              "md5": "c2579e33b0a6cac8be80ba27b71e3fa9",
+              "sha1": "b43c4796d1ef567c7c667d47f1f86d57b6c56466"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:00:23",
+              "sectors": 13523,
+              "size": 31806096,
+              "crc32": "f5ce067d",
+              "md5": "450530a404e784e70fcc34f5c1bb8e86",
+              "sha1": "1fd18becb082b0a760cc7ccc34d1666063758741"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:16:30",
+              "sectors": 14730,
+              "size": 34644960,
+              "crc32": "a6e70062",
+              "md5": "11ffcb2a3b7dd76a5c189dce127f6180",
+              "sha1": "be0f3e32b7bd1267c52d2251f57e4a544ff65372"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:41:63",
+              "sectors": 21138,
+              "size": 49716576,
+              "crc32": "5b59e310",
+              "md5": "53183a38e717038353f1f29e7796c2fa",
+              "sha1": "1f5387d475cfabc0e88bb330afa7f470ab01232d"
+            }
+          ],
+          "total": {
+            "length": "55:46:49",
+            "sectors": 250999,
+            "size": 590349648,
+            "crc32": "9a35df58"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-2505GP-01661   1M4   C   77   9",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3926"
+            },
+            {
+              "number": 2,
+              "mastering_code": "T-2505GP-01661   1MB2   C   77",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3914"
+            },
+            {
+              "number": 3,
+              "mastering_code": "T-2505GP-01661   1MB4   C   77",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3914"
+            },
+            {
+              "number": 4,
+              "mastering_code": "T-2505GP-01661   1MB9   C   8Y",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3905"
+            },
+            {
+              "number": 5,
+              "mastering_code": "T-2505GP-01661   1MM1   C   77",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3902"
+            },
+            {
+              "number": 6,
+              "mastering_code": "T-2505GP-01661   3MM1   C   8Z",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 39A4"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Langrisser IV (Japan) (1M, 3M)",
+              "name": "Langrisser IV"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1039 @@
+{
+  "title": "The House of the Dead",
+  "category": "Games",
+  "developer": "Tantalus Interactive",
+  "genres": [
+    "Horror",
+    "Shooter"
+  ],
+  "max_players": 2,
+  "cooperative": true,
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "M"
+    },
+    {
+      "system": "Sega",
+      "rating": "V"
+    },
+    {
+      "system": "ELSPA",
+      "rating": "11+"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 1.5
+        },
+        {
+          "category": "Sound",
+          "score": 3
+        },
+        {
+          "category": "Control",
+          "score": 4.5
+        },
+        {
+          "category": "FunFactor",
+          "score": 3
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6.5
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 5
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        }
+      ]
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 7
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.6587
+        }
+      ]
+    },
+    {
+      "source": "SSM JP",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 9
+        },
+        {
+          "score": 9
+        }
+      ]
+    },
+    {
+      "source": "SSM UK",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 96
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 80
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "MK-81802",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "81802"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1998-05-06"
+        }
+      ],
+      "barcodes": [
+        "0 10086 81802 4"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "volume_label": "HOUSE_OF_THE_DEAD",
+          "pvd": {
+            "creation": "1998-03-19 10:36:01.00 +05:00",
+            "modification": "1998-03-19 10:36:01.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "07:40:33",
+              "sectors": 34533,
+              "size": 81221616,
+              "crc32": "243e4728",
+              "md5": "c44b61857aebb3a0d080fbf227522b9a",
+              "sha1": "ba28731cbcc6ce140f675841d46ae8b2a1c8f48b"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:05:70",
+              "sectors": 4945,
+              "size": 11630640,
+              "crc32": "f4905cdc",
+              "md5": "ed5130232f889d7d5db7bbc0f2cd5e00",
+              "sha1": "01039dc7e22f2e509d321af3055f68dc8189d9a4"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "05:06:54",
+              "sectors": 23004,
+              "size": 54105408,
+              "crc32": "3bb9e022",
+              "md5": "ef0d2d2a1017e282243039f9d9c033bd",
+              "sha1": "e1dce36818f7d5b1370b1151f3fbecbe0616f32f"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:36:74",
+              "sectors": 20774,
+              "size": 48860448,
+              "crc32": "1225718c",
+              "md5": "e84326286864b88ac863612b525276ca",
+              "sha1": "7a05746ad6bb16daeb27c39e3d90a37597fee4a6"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:39:02",
+              "sectors": 20927,
+              "size": 49220304,
+              "crc32": "3263ea63",
+              "md5": "82700f99038f658fa8c55f8c997db7a4",
+              "sha1": "cbbc9a09cc1f8e6acff89fe9c209bc6548ade274"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:42:10",
+              "sectors": 21160,
+              "size": 49768320,
+              "crc32": "d5de3570",
+              "md5": "8d21d5ad43d0c99b000e324298feab40",
+              "sha1": "d2adf86835ce5341e2822bd0f2afe8da272cd1a9"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:40:22",
+              "sectors": 21022,
+              "size": 49443744,
+              "crc32": "90207649",
+              "md5": "0d47414ba951034f737c5db2017ec9d3",
+              "sha1": "b94903cfe34d0a86171e9b53a9d1153ca375be79"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:37:42",
+              "sectors": 20817,
+              "size": 48961584,
+              "crc32": "7b3e658a",
+              "md5": "4aec42ced39ce80ff088e5b6c861d1f4",
+              "sha1": "d8b72444285495a778aef351ed9ca20e1442b6c5"
+            },
+            {
+              "number": 9,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:08:59",
+              "sectors": 659,
+              "size": 1549968,
+              "crc32": "d1b29818",
+              "md5": "d105851ae00d8c317ab47057a74a306c",
+              "sha1": "ac9736f129db2bfb9702030e6cb07ceea69e6dba"
+            },
+            {
+              "number": 10,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:10:47",
+              "sectors": 797,
+              "size": 1874544,
+              "crc32": "363ac95b",
+              "md5": "9a322daef5ff3b7095d92c3c12dec56f",
+              "sha1": "2474fba248e4228a4c8797c1148d6e76f782a95e"
+            },
+            {
+              "number": 11,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:28:22",
+              "sectors": 6622,
+              "size": 15574944,
+              "crc32": "ff7c0986",
+              "md5": "ea4892190e69d291a3c92edae3d278fb",
+              "sha1": "e375b3f24a94697963359bc9bd2ea274a0a2095d"
+            },
+            {
+              "number": 12,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:06:42",
+              "sectors": 9492,
+              "size": 22325184,
+              "crc32": "01de046f",
+              "md5": "3c027d2a6f42bde2e8b7542d32841d15",
+              "sha1": "a77fad9375cbae8c65e11c3e16e8962d278b5a8f"
+            }
+          ],
+          "total": {
+            "length": "41:03:27",
+            "sectors": 184752,
+            "size": 434536704,
+            "crc32": "c114e53d"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "*6S*   81802   B",
+              "mastering_sid": "IFPI L434",
+              "toolstamp": "A2",
+              "mould_sid": "IFPI 7453, IFPI 7493"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "House of the Dead, The (USA)",
+              "name": "The House of the Dead"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "They're Dead They Just Don't Know It Yet\n\nYour job: play teacher using strategically placed rounds of hot lead. The arcade monster hit has risen on Sega Saturn. Load your trusty 12 gauge and dissect every rotting zombie, beefed-up cadaver and killer monkey experiment that stumbles your way. Just don't miss; these maggot-ridden mummies haven't had a good meal in years.\n\n- A faithful conversion of the arcade original - dangling intestine for dangling intestine.\n- Staggering \"graphic\" realism - rotting flesh actually rips apart with each round.\n- Exclusive gameplay modes not found in the arcade - try Saturn Mode or Boss Mode.\n- 4 chapters with branching storylines. Have a new massacre for breakfast, lunch and dinner.\n- Blow away more than 11 types of hideous enemies."
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.003",
+      "id": "GS-9173",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ザ・ハウス・オブ・ザ・デッド"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "GS-9173"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1998-03-26"
+        }
+      ],
+      "barcodes": [
+        "4 974365 091736"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "07:10:01",
+              "sectors": 32251,
+              "size": 75854352,
+              "crc32": "cbc54214",
+              "md5": "978aed97313f610d7f9c2628652dd462",
+              "sha1": "599fa039a87035017348bf9969ee274865b10b35"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:05:71",
+              "sectors": 4946,
+              "size": 11632992,
+              "crc32": "130abfff",
+              "md5": "0b3e4413b0e43cfde7f6cbd1e2335f54",
+              "sha1": "65974848dcc62a7402c670b105421e24f1a45dc0"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "05:06:54",
+              "sectors": 23004,
+              "size": 54105408,
+              "crc32": "8a11a1ac",
+              "md5": "4e111d72c0df9e8d7b793c4b7e9d95ed",
+              "sha1": "edd94c8fa48c68c12218878170fde767515e9f42"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "04:36:74",
+              "sectors": 20774,
+              "size": 48860448,
+              "crc32": "c8a4e85f",
+              "md5": "57056b644ea3ff217956b2a5ecedc7f1",
+              "sha1": "5631232cb2a70678e0fa8ef617149589f4861d67"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "04:39:02",
+              "sectors": 20927,
+              "size": 49220304,
+              "crc32": "d88093eb",
+              "md5": "7764c1578efe08adff2dd566c8be425a",
+              "sha1": "8ba4ea981f40b9343faa05bc336eaa7db343a775"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "04:42:10",
+              "sectors": 21160,
+              "size": 49768320,
+              "crc32": "2772edf2",
+              "md5": "38c5a4252d78171b2c57c3a045275368",
+              "sha1": "0436fe70b0ebc33176ccd1abbb89989638b6ab27"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "04:40:22",
+              "sectors": 21022,
+              "size": 49443744,
+              "crc32": "cb640692",
+              "md5": "26d178f132985b7c1e25e0b6741c30e5",
+              "sha1": "3d93c75b1b4aa7ed61cf4db45be984a7a1e1a08f"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "04:37:42",
+              "sectors": 20817,
+              "size": 48961584,
+              "crc32": "e4008a86",
+              "md5": "1ae2ee635360a53fe20402825d878c80",
+              "sha1": "6f9f067c7028074ee3ce571d1fc5e541db268536"
+            },
+            {
+              "number": 9,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:08:59",
+              "sectors": 659,
+              "size": 1549968,
+              "crc32": "bf3a8e47",
+              "md5": "69a64dedebdcd1bde942e70d70cdd3dc",
+              "sha1": "bb55d560c3d668dbe92d5351ee6a0eb8de53e61a"
+            },
+            {
+              "number": 10,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:10:47",
+              "sectors": 797,
+              "size": 1874544,
+              "crc32": "51f1941a",
+              "md5": "9f98c20f5bd96b9ddf08c8250731a960",
+              "sha1": "ffd48dd78d56e7c5168b91bb32d73a35bb165930"
+            },
+            {
+              "number": 11,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "01:28:22",
+              "sectors": 6622,
+              "size": 15574944,
+              "crc32": "4e5159d0",
+              "md5": "0fd6548d8840570b98bec2afecbfd50b",
+              "sha1": "d1027a1ad271da5103f2e6d191612e125ef15842"
+            },
+            {
+              "number": 12,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "02:06:41",
+              "sectors": 9491,
+              "size": 22322832,
+              "crc32": "9c38c59f",
+              "md5": "598e884ff9bad75236ba45ea04d50ca9",
+              "sha1": "5a21e5a0c144fd3990a61fcd5702d4d895086232"
+            }
+          ],
+          "total": {
+            "length": "40:32:70",
+            "sectors": 182470,
+            "size": 429169440,
+            "crc32": "303e4a37"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "GS-9173P-02224-P2K   V",
+              "mastering_sid": "IFPI L237",
+              "toolstamp": "11, 12",
+              "mould_sid": "IFPI 4011"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "House of the Dead, The (Japan)",
+              "name": "The House of the Dead"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "遺伝子研究所で起きた謎の失踪事件。そして不気味な館に潜入した特殊工作員が見たものとは？\n\nアーケードの恐怖を完全移植した“アーケードモード”・・・プレイヤーを選べる“サターンモード”・・・対ボス戦のタイムを競う“ボスモード”・・・3つのモードが恐怖の世界へ誘う。\n\nプレイヤーの行動で展開が変わる“ストーリー分岐システム”を採用。プレイする度、新しい恐怖が待っている。"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "A mysterious disappearance at a genetics research institute. And what did the special agents who infiltrated the eerie mansion see?\n\n\"Arcade Mode,\" a complete port of the arcade terror... \"Saturn Mode,\" where you can choose your player... \"Boss Mode,\" where you race the clock against the bosses... Three modes invite you into a world of terror.\n\nFeatures a \"story branching system\" in which the story changes with the player's actions. New terror awaits every time you play."
+        }
+      ]
+    },
+    {
+      "label": "Satakore",
+      "content": "final",
+      "distribution": "rerelease",
+      "revision": "1.003",
+      "id": "GS-9173",
+      "regions": [
+        "jp"
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "GS-9207"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1999-03-11"
+        }
+      ],
+      "barcodes": [
+        "4 974365 092078"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "07:10:00",
+              "sectors": 32250,
+              "size": 75852000,
+              "crc32": "a0e35d40",
+              "md5": "7ffc2270a3997e05fd4c0cbd42ae0a70",
+              "sha1": "aab5644e5ec5aa6d319a3fcb0a011577ca792aad"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:05:71",
+              "sectors": 4946,
+              "size": 11632992,
+              "crc32": "130abfff",
+              "md5": "0b3e4413b0e43cfde7f6cbd1e2335f54",
+              "sha1": "65974848dcc62a7402c670b105421e24f1a45dc0"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "05:06:54",
+              "sectors": 23004,
+              "size": 54105408,
+              "crc32": "8a11a1ac",
+              "md5": "4e111d72c0df9e8d7b793c4b7e9d95ed",
+              "sha1": "edd94c8fa48c68c12218878170fde767515e9f42"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "04:36:74",
+              "sectors": 20774,
+              "size": 48860448,
+              "crc32": "c8a4e85f",
+              "md5": "57056b644ea3ff217956b2a5ecedc7f1",
+              "sha1": "5631232cb2a70678e0fa8ef617149589f4861d67"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "04:39:02",
+              "sectors": 20927,
+              "size": 49220304,
+              "crc32": "d88093eb",
+              "md5": "7764c1578efe08adff2dd566c8be425a",
+              "sha1": "8ba4ea981f40b9343faa05bc336eaa7db343a775"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "04:42:10",
+              "sectors": 21160,
+              "size": 49768320,
+              "crc32": "2772edf2",
+              "md5": "38c5a4252d78171b2c57c3a045275368",
+              "sha1": "0436fe70b0ebc33176ccd1abbb89989638b6ab27"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "04:40:22",
+              "sectors": 21022,
+              "size": 49443744,
+              "crc32": "cb640692",
+              "md5": "26d178f132985b7c1e25e0b6741c30e5",
+              "sha1": "3d93c75b1b4aa7ed61cf4db45be984a7a1e1a08f"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "04:37:42",
+              "sectors": 20817,
+              "size": 48961584,
+              "crc32": "e4008a86",
+              "md5": "1ae2ee635360a53fe20402825d878c80",
+              "sha1": "6f9f067c7028074ee3ce571d1fc5e541db268536"
+            },
+            {
+              "number": 9,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:08:59",
+              "sectors": 659,
+              "size": 1549968,
+              "crc32": "bf3a8e47",
+              "md5": "69a64dedebdcd1bde942e70d70cdd3dc",
+              "sha1": "bb55d560c3d668dbe92d5351ee6a0eb8de53e61a"
+            },
+            {
+              "number": 10,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "00:10:47",
+              "sectors": 797,
+              "size": 1874544,
+              "crc32": "51f1941a",
+              "md5": "9f98c20f5bd96b9ddf08c8250731a960",
+              "sha1": "ffd48dd78d56e7c5168b91bb32d73a35bb165930"
+            },
+            {
+              "number": 11,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "01:28:22",
+              "sectors": 6622,
+              "size": 15574944,
+              "crc32": "4e5159d0",
+              "md5": "0fd6548d8840570b98bec2afecbfd50b",
+              "sha1": "d1027a1ad271da5103f2e6d191612e125ef15842"
+            },
+            {
+              "number": 12,
+              "type": "Audio",
+              "pregap": "00:01:74",
+              "length": "02:06:41",
+              "sectors": 9491,
+              "size": 22322832,
+              "crc32": "9c38c59f",
+              "md5": "598e884ff9bad75236ba45ea04d50ca9",
+              "sha1": "5a21e5a0c144fd3990a61fcd5702d4d895086232"
+            }
+          ],
+          "total": {
+            "length": "40:32:69",
+            "sectors": 182469,
+            "size": 429167088,
+            "crc32": "5d991d7d"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "GS-9173P-02224A-P1C",
+              "mastering_sid": "IFPI L231",
+              "toolstamp": "12",
+              "mould_sid": "IFPI 4011"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "House of the Dead, The (Japan) (Rev A)",
+              "name": "The House of the Dead"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Taikenban",
+      "content": "demo",
+      "distribution": "not_for_sale",
+      "id": "6106861",
+      "id_use": "own",
+      "regions": [
+        "jp"
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "610-6861"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1997-12-29",
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "volume_label": "HOUSE_OF_THE_DEAD",
+          "pvd": {
+            "creation": "1998-01-05 15:01:23.00 +05:00",
+            "modification": "1998-01-05 15:01:23.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "01:54:56",
+              "sectors": 8606,
+              "size": 20241312,
+              "crc32": "47ac68ec",
+              "md5": "6ef9de0fd721308d2c45bca3799d0c2f",
+              "sha1": "87225369d84e16d170319a92fc28ad33544c2b87"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:08:01",
+              "sectors": 601,
+              "size": 1413552,
+              "crc32": "5af76f8c",
+              "md5": "5fedd4a8361a9c6ca005b5d48a38ca68",
+              "sha1": "db9145b3f24a83bcb28a93889001c778d7ab656a"
+            }
+          ],
+          "total": {
+            "length": "02:02:57",
+            "sectors": 9207,
+            "size": 21654864,
+            "crc32": "025b1332"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "610-6861P-02128-P1C   V",
+              "mastering_sid": "IFPI L231",
+              "toolstamp": "11, 12",
+              "mould_sid": "IFPI4011"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "House of the Dead, The (Japan) (Demo)",
+              "name": "The House of the Dead"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.001",
+      "id": "MK81307-50",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "MK81307-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1998-04-06"
+        }
+      ],
+      "barcodes": [
+        "4 974365 818029"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "07:40:39",
+              "sectors": 34539,
+              "size": 81235728,
+              "crc32": "2247bdae",
+              "md5": "11d0f427c8849b83cd610e063f70835f",
+              "sha1": "6fdca1e2f72b22593fef710d64ce6ebed93b5301"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:05:70",
+              "sectors": 4945,
+              "size": 11630640,
+              "crc32": "add6a4c8",
+              "md5": "de0ff37ece137965617a4b52e75f768e",
+              "sha1": "1a7c0555c69e3eb1ca19e8e500d8752115beb556"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "05:06:54",
+              "sectors": 23004,
+              "size": 54105408,
+              "crc32": "6c55f66f",
+              "md5": "e37823b22224e59fd411af09cab99152",
+              "sha1": "e65a1d9bfd0da347b5ba4be30c79c63ef36a9c72"
+            },
+            {
+              "number": 4,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:36:74",
+              "sectors": 20774,
+              "size": 48860448,
+              "crc32": "4b6dcb59",
+              "md5": "1863d23613155bf15bcf97a64b30cab8",
+              "sha1": "96dec7fb8519012fdd059a7a4e29c710504e82c6"
+            },
+            {
+              "number": 5,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:39:02",
+              "sectors": 20927,
+              "size": 49220304,
+              "crc32": "93e5238b",
+              "md5": "0ccda4e4c5c5be79ac5e8a03f37779a0",
+              "sha1": "b5ec397d330b00a41bbea48792247f14811b1b4b"
+            },
+            {
+              "number": 6,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:42:10",
+              "sectors": 21160,
+              "size": 49768320,
+              "crc32": "f018a337",
+              "md5": "46782cec5ac5e19fa97559266b0936de",
+              "sha1": "146aadd0992a96079f7ceffbd3b0e329c1be74f3"
+            },
+            {
+              "number": 7,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:40:22",
+              "sectors": 21022,
+              "size": 49443744,
+              "crc32": "5617f431",
+              "md5": "ffb35c83beef2f2f8d7b9ef1d197c5af",
+              "sha1": "b29a76d1ff2dee58b2784cd5975398c8cfdfb72b"
+            },
+            {
+              "number": 8,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "04:37:42",
+              "sectors": 20817,
+              "size": 48961584,
+              "crc32": "922dcc9e",
+              "md5": "cb91ff36b3b608b3846411740c7ead16",
+              "sha1": "42f3241c18dc539347e03107bead861a6b8101c8"
+            },
+            {
+              "number": 9,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:08:59",
+              "sectors": 659,
+              "size": 1549968,
+              "crc32": "9466e1bd",
+              "md5": "e620aed91f406146e732168dce594a01",
+              "sha1": "dc6ed9d64ac69da86c73f7a94a04529a8c852606"
+            },
+            {
+              "number": 10,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:10:47",
+              "sectors": 797,
+              "size": 1874544,
+              "crc32": "58204bbd",
+              "md5": "e75d466fdb4754ccd734649d65244b33",
+              "sha1": "c16ce0f56569a0e5c5fe1eeb51157df439efca2c"
+            },
+            {
+              "number": 11,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:28:22",
+              "sectors": 6622,
+              "size": 15574944,
+              "crc32": "66820af2",
+              "md5": "c707c67cdcdf9832be1a0f3dbc2dbc79",
+              "sha1": "c46733a183a514e90467ba401ede91b90633b9fe"
+            },
+            {
+              "number": 12,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "02:06:42",
+              "sectors": 9492,
+              "size": 22325184,
+              "crc32": "a1be2156",
+              "md5": "07246a8c9efe300f336b666e5ac3a338",
+              "sha1": "a2596e49db58e559f024feddb88f7ae9798d3883"
+            }
+          ],
+          "total": {
+            "length": "41:03:33",
+            "sectors": 184758,
+            "size": 434550816,
+            "crc32": "a42c5cc4"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "MK-81802E-0020 A"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "House of the Dead, The (Europe)",
+              "name": "The House of the Dead"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "The smash hit Sega arcade game comes to the Saturn in all its gory glory. The House of the Dead offers all the thrills and spills for both one and two players. Not for the faint-hearted only those with nerves of steel and lightning reflexes will survive. Frightfully good..... Don't go into the house alone!"
+        }
+      ]
+    }
+  ]
+}

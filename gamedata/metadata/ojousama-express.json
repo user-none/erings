@@ -1,0 +1,246 @@
+{
+  "title": "Ojousama Express",
+  "category": "Games",
+  "developer": "Relief Ace",
+  "genres": [
+    "Adventure"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "All"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.6304
+        }
+      ]
+    },
+    {
+      "source": "SSM JP",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 7
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.005",
+      "id": "T-27803G",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "お嬢様特急"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-27803G"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Media Works"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1998-07-30"
+        }
+      ],
+      "barcodes": [
+        "4 942330 608319"
+      ],
+      "disc_count": 2,
+      "media": [
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "12:33:66",
+              "sectors": 56541,
+              "size": 132984432,
+              "crc32": "82c54956",
+              "md5": "72d50231fcc2febcb6be08a0a9d2643a",
+              "sha1": "2b6ae29f5e93c23c7551048d5227e36390ce74f5"
+            },
+            {
+              "number": 2,
+              "type": "Data/Mode 2",
+              "pregap": "00:03:00",
+              "length": "44:47:66",
+              "sectors": 201591,
+              "size": 474142032,
+              "crc32": "784412a9",
+              "md5": "31e578c735ce5bc8b90028f5ecf8efbb",
+              "sha1": "b0b49c2007a19ae868bbc4be7a34dd802a420802"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:13:18",
+              "sectors": 14493,
+              "size": 34087536,
+              "crc32": "e063da43",
+              "md5": "3d82754c5aa492838e7547dc10b3b4e8",
+              "sha1": "f30d9eaa9b38ccefcf995b2d4a691c7692dcbaa4"
+            }
+          ],
+          "total": {
+            "length": "60:35:00",
+            "sectors": 272625,
+            "size": 641214000,
+            "crc32": "584e1059"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-27803GP-02315   1M1   C   87",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3913"
+            },
+            {
+              "number": 2,
+              "mastering_code": "T-27803GP-02315   1M3   C   87",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3913"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Ojousama Express (Japan) (Disc 1)",
+              "name": "Ojousama Express (Disc 1)"
+            }
+          ]
+        },
+        {
+          "disc_number": 2,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "12:33:66",
+              "sectors": 56541,
+              "size": 132984432,
+              "crc32": "208f7d31",
+              "md5": "597d39388ea8c230adcbbce1d345f457",
+              "sha1": "df61d131789fd0cb89e30db3792293dd232f4786"
+            },
+            {
+              "number": 2,
+              "type": "Data/Mode 2",
+              "pregap": "00:03:00",
+              "length": "45:00:19",
+              "sectors": 202519,
+              "size": 476324688,
+              "crc32": "0247c609",
+              "md5": "eb91f298929a7eacdbddd0619886e39a",
+              "sha1": "a60f884417d2f741e1e6f304b989562906f53274"
+            },
+            {
+              "number": 3,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "03:13:18",
+              "sectors": 14493,
+              "size": 34087536,
+              "crc32": "e063da43",
+              "md5": "3d82754c5aa492838e7547dc10b3b4e8",
+              "sha1": "f30d9eaa9b38ccefcf995b2d4a691c7692dcbaa4"
+            }
+          ],
+          "total": {
+            "length": "60:47:28",
+            "sectors": 273553,
+            "size": 643396656,
+            "crc32": "1d4cd6e4"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-27803GP-02316   1M3   C   87",
+              "mastering_sid": "IFPI L223",
+              "mould_sid": "IFPI 3913, IFPI 3926"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Ojousama Express (Japan) (Disc 2)",
+              "name": "Ojousama Express (Disc 2)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "出会い、ときめき　そして別れ\nたくさんの想いをいっぱいに詰め込んだ超豪華特急ヴェガの旅を始めよう！\n\n●魅力的な13人の美少女が登場\n●マルチプル・デュアル・システム搭載\n●驚異のフルヴォイス＆フルスクリーン\n●カット数、約2000枚の高画質ビジュアル\n●ハイクォリティ・アニメーションが挿入されるイベントでは感動も倍増"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Meetings, heart-pounding moments, and then farewells. Let's begin a journey on the super-luxury express Vega, packed full of countless feelings!\n\n- 13 charming beautiful girls appear\n- Features the Multiple Dual System\n- Amazing full voice & full screen\n- High-quality visuals with about 2,000 images\n- Events with high-quality animation inserted double the emotion"
+        }
+      ]
+    }
+  ]
+}

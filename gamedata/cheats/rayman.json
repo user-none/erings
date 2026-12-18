@@ -1,0 +1,52 @@
+{
+  "master_codes": [
+    {
+      "ids": [
+        "T-17701G"
+      ],
+      "code": "F6000914 C305\nB6002800 0000"
+    },
+    {
+      "ids": [
+        "T-17701H"
+      ],
+      "code": "F6000924 C305\nB6002800 0000"
+    }
+  ],
+  "sets": [
+    {
+      "ids": [
+        "T-17701G"
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Lives",
+          "code": "160A6D20 0003"
+        },
+        {
+          "name": "99 Orbs Collected",
+          "code": "160A6D26 0063"
+        },
+        {
+          "name": "Unlimited Health",
+          "code": "160A6D24 0002\n160A6D90 0200"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-17701H"
+      ],
+      "action_replay": [
+        {
+          "name": "Unlimited Lives",
+          "code": "160A6800 0063"
+        },
+        {
+          "name": "Unlimited Health",
+          "code": "160A6870 0200"
+        }
+      ]
+    }
+  ]
+}

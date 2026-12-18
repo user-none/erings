@@ -1,0 +1,425 @@
+{
+  "title": "WarCraft II: The Dark Saga",
+  "category": "Games",
+  "developer": "Climax Group",
+  "genres": [
+    "Strategy"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "T"
+    },
+    {
+      "system": "ELSPA",
+      "rating": "11+"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 3
+        },
+        {
+          "category": "Sound",
+          "score": 3.5
+        },
+        {
+          "category": "Control",
+          "score": 3
+        },
+        {
+          "category": "FunFactor",
+          "score": 4
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.5
+        },
+        {
+          "score": 8.5
+        },
+        {
+          "score": 8.5
+        },
+        {
+          "score": 8.5
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 7
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        }
+      ]
+    },
+    {
+      "source": "SSM UK",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 91
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 85
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "T-5023H",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-5023H"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Electronic Arts"
+        }
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1997-08-20"
+        }
+      ],
+      "barcodes": [
+        "0 14633 07796 4"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1997-07-23 14:37:12.00 +05:00",
+            "modification": "1997-07-23 14:37:12.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "58:18:16",
+              "sectors": 262366,
+              "size": 617084832,
+              "crc32": "6c5f7fa0",
+              "md5": "634edb3622c00b75f55bbcf8d377420e",
+              "sha1": "7401eed90fa01795266ef68beb306cc31c9747af"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:37:73",
+              "sectors": 7348,
+              "size": 17282496,
+              "crc32": "67938a59",
+              "md5": "b86c588e28c5498a85ac20701315d704",
+              "sha1": "8902823e1ec4fba6e7188dd66fe09ca43cd1b9b4"
+            }
+          ],
+          "total": {
+            "length": "59:56:14",
+            "sectors": 269714,
+            "size": 634367328,
+            "crc32": "7fdab7b8"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T5023H P1H",
+              "mastering_sid": "IFPI L239",
+              "toolstamp": "11",
+              "mould_sid": "IFPI 4111"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "WarCraft II - The Dark Saga (USA)",
+              "name": "WarCraft II: The Dark Saga"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Command Your Forces in the Struggle for the Domination of Azeroth.\n\nPrepare for War\n\n- Intuitive Interface\n- 52 Missions: Includes Tides of Darkness and The Dark Portal Expansion Pack\n- Over 90 Custom Maps\n- Tough AI Counters Your Every Move"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "T-10623G",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ウォークラフトⅡ ～ダーク・サーガ～"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-10623G"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Electronic Arts Victor"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1997-11-27"
+        }
+      ],
+      "barcodes": [
+        "4 938833 004710"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1997-10-22 20:03:56.00 +05:00",
+            "modification": "1997-10-22 20:03:56.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "46:08:68",
+              "sectors": 207668,
+              "size": 488435136,
+              "crc32": "dda5240c",
+              "md5": "b24ce0569f6986a9cb9fdc62f3c4e29c",
+              "sha1": "924deb40306e6c406625727d9027637306c4bf16"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:37:72",
+              "sectors": 7347,
+              "size": 17280144,
+              "crc32": "d8d617e9",
+              "md5": "5594f2e6fff0b8b8c6a93d23c16a9149",
+              "sha1": "c5909a9c5761b8fc96f0bbeadf1c7f1c42e76770"
+            }
+          ],
+          "total": {
+            "length": "47:46:65",
+            "sectors": 215015,
+            "size": 505715280,
+            "crc32": "75402686"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-10623G-P1K   V",
+              "mastering_sid": "IFPI L237",
+              "toolstamp": "11",
+              "mould_sid": "IFPI4011"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "WarCraft II - The Dark Saga (Japan)",
+              "name": "WarCraft II: The Dark Saga"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "野望と因縁が渦巻く戦乱の世。\n人間VSオーク族の果てしなき戦いはさらに激しさを増していく・・・。\n\nナイトの称号を与えられた歴戦の勇士ローサーは、アゼロス軍を率いてオーク族と激戦を繰り広げたが、強力な軍隊で攻め入るオーク族を叩くには至らず、指導者ラーネ王の命を奪われ、祖国アゼロス王国を不毛の地にされてしまう。その後代理君主として兵を率いるローサーは同盟国の司令官となり、亡き王と戦死した同胞たちの仇を討つべく、オーク族への復讐を誓い、新たな戦乱へと身を投じていく。壮大なストーリーで展開するウォー・シミュレーションゲームの決定版！"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "An age of war swirling with ambition and fate. The endless war of Humans vs. the Orcs grows ever fiercer...\n\nThe veteran warrior Lothar, granted the title of Knight, led the army of Azeroth in fierce battles against the Orcs, but could not beat back the Orcs invading with their powerful army. His leader, King Llane, was killed, and his homeland, the Kingdom of Azeroth, was laid waste. Afterward, Lothar, leading the troops as regent, becomes commander of the allied nations and, vowing revenge on the Orcs to avenge his fallen king and comrades killed in battle, throws himself into a new war. The definitive war simulation game, unfolding with an epic story!"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "T-5023H-50",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "T-5023H-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Electronic Arts"
+        }
+      ],
+      "languages": [
+        "en",
+        "fr",
+        "de",
+        "it",
+        "es"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1997-07"
+        }
+      ],
+      "barcodes": [
+        "5 030935 013344"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "volume_label": "WARCRAFT2SATURN",
+          "pvd": {
+            "creation": "1997-07-23 15:49:11.00 +05:00",
+            "modification": "1997-07-23 15:49:11.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "58:18:16",
+              "sectors": 262366,
+              "size": 617084832,
+              "crc32": "b16e6ace",
+              "md5": "2bbd6d89d8a486e0500621f5be1ae26c",
+              "sha1": "a2be36b6ba964d3746f63a2a8aaef406f81b979d"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "01:37:72",
+              "sectors": 7347,
+              "size": 17280144,
+              "crc32": "d8d617e9",
+              "md5": "5594f2e6fff0b8b8c6a93d23c16a9149",
+              "sha1": "c5909a9c5761b8fc96f0bbeadf1c7f1c42e76770"
+            }
+          ],
+          "total": {
+            "length": "59:56:13",
+            "sectors": 269713,
+            "size": 634364976,
+            "crc32": "6c54e7db"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-5023H P11116   A   12345"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "WarCraft II - The Dark Saga (Europe) (En,Fr,De,Es,It)",
+              "name": "WarCraft II: The Dark Saga"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "Command Your Forces in the Struggle for the Domination of Azeroth.\n\n- Battle over land, sea and air\n- 52 missions: Includes Tides of Darkness and The Dark Portal expansion pack"
+        }
+      ]
+    }
+  ]
+}

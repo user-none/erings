@@ -1,0 +1,175 @@
+{
+  "title": "The Tower",
+  "category": "Games",
+  "developer": "OPeNBooK",
+  "genres": [
+    "Construction and Management Simulation"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "All"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 8
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.8515
+        }
+      ]
+    },
+    {
+      "source": "SSM JP",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 8
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "T-21601G",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ザ・タワー"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-21601G"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "OPeNBooK"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1996-03-01"
+        }
+      ],
+      "barcodes": [
+        "4 946522 370121"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1996-11-11 00:00:00.00 +09:00",
+            "modification": "1996-01-29 14:32:34.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "46:24:04",
+              "sectors": 208804,
+              "size": 491107008,
+              "crc32": "a38c520c",
+              "md5": "2fc20196314a2d7c34cabd5df61f36d1",
+              "sha1": "df69921edff93630f8b050f77f73d7db95af229c"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:10:00",
+              "sectors": 750,
+              "size": 1764000,
+              "crc32": "82437320",
+              "md5": "e03343a8c9f1853d8af2f154b67e2dac",
+              "sha1": "8fd42dae3a71212cb64eb8eb2c7c4c8b037ebfbe"
+            }
+          ],
+          "total": {
+            "length": "46:34:04",
+            "sectors": 209554,
+            "size": 492871008,
+            "crc32": "39979d64"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-21601GP-00682-P1K   V",
+              "mastering_sid": "IFPI L237",
+              "toolstamp": "11",
+              "mould_sid": "IFPI4011"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Tower, The (Japan)",
+              "name": "The Tower"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "変貌をとげるビル。オーナーはあなたです！\n\nあなたの使命はビルの規模を拡大し、グレードを上げていくこと。ビルを最上級にするのも廃虚にするのもすべてあなた次第です。\n\n主役はあなたのビルの住人たち\n\nあなたの創ったビルに訪れる住人たちは「待たされる」ことを嫌います。ビル拡大のポイントはエレベーターのきめ細かな管理にあるのです。"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "A building that keeps transforming. You are the owner!\n\nYour mission is to expand the scale of the building and raise its grade. Whether you make it a top-class building or let it fall to ruin is entirely up to you.\n\nThe stars are your building's tenants\n\nThe tenants who come to the building you created hate being \"kept waiting\". The key to expanding your building lies in carefully managing the elevators."
+        }
+      ]
+    }
+  ]
+}

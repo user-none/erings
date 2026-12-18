@@ -1,0 +1,669 @@
+{
+  "title": "Soviet Strike",
+  "category": "Games",
+  "developer": "Tiburon Entertainment",
+  "genres": [
+    "Flight Simulator",
+    "Shooter"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "T"
+    },
+    {
+      "system": "ELSPA",
+      "rating": "11+"
+    },
+    {
+      "system": "Sega",
+      "rating": "All"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4.5
+        },
+        {
+          "category": "Sound",
+          "score": 5
+        },
+        {
+          "category": "Control",
+          "score": 4.5
+        },
+        {
+          "category": "FunFactor",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "source": "SSM UK",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 90
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 78
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 90
+        }
+      ]
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 5
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.0909
+        }
+      ]
+    },
+    {
+      "source": "SSM JP",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 8
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "T-5013H",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "T-5013H-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Electronic Arts"
+        },
+        {
+          "region": "de",
+          "name": "Electronic Arts"
+        },
+        {
+          "region": "fr",
+          "name": "Electronic Arts"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1997-02-21"
+        }
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1997-01-09 16:26:27.00 +05:00",
+            "modification": "1997-01-09 16:26:27.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "62:30:27",
+              "sectors": 281277,
+              "size": 661563504,
+              "crc32": "eacdbc12",
+              "md5": "01675a6c0d838358301289ffdca4873d",
+              "sha1": "456e3d73f4c95ed774bd0b4da8083d03f4ef8ea8"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:07:50",
+              "sectors": 575,
+              "size": 1352400,
+              "crc32": "d7c9dd7a",
+              "md5": "857dfc817707a21a48227307de04663b",
+              "sha1": "2ed5017f5e135f19b053af31e5cdc0d5d68928e9"
+            }
+          ],
+          "total": {
+            "length": "62:38:02",
+            "sectors": 281852,
+            "size": 662915904,
+            "crc32": "0c7fd526"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T5013H50 P2H18"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Soviet Strike (Europe)",
+              "name": "Soviet Strike"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "T-5013H",
+      "regions": [
+        "fr"
+      ],
+      "product_numbers": [
+        {
+          "region": "fr",
+          "number": "T-5013H-09"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Electronic Arts"
+        },
+        {
+          "region": "fr",
+          "name": "Electronic Arts"
+        }
+      ],
+      "languages": [
+        "fr"
+      ],
+      "release_dates": [
+        {
+          "region": "fr",
+          "date": "1997"
+        }
+      ],
+      "barcodes": [
+        "5 030931 010743"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "volume_label": "SOVIETSTRIKE",
+          "pvd": {
+            "creation": "1997-01-09 20:40:00.00 +05:00",
+            "modification": "1997-01-09 20:40:00.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "62:28:60",
+              "sectors": 281160,
+              "size": 661288320,
+              "crc32": "2855bb05",
+              "md5": "a5fee5197c42620557b0f5dadd335710",
+              "sha1": "9202a7cc69f60e2d6bfdcbb2f077165c44c35b46"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:07:50",
+              "sectors": 575,
+              "size": 1352400,
+              "crc32": "03fa9e38",
+              "md5": "735bcf9a9f86a923ba083ee478e2cdd8",
+              "sha1": "23fe2f8344b3e870ac044d65b6f5943facefbd1a"
+            }
+          ],
+          "total": {
+            "length": "62:36:35",
+            "sectors": 281735,
+            "size": 662640720,
+            "crc32": "15d20ca5"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T5013H09 P1H",
+              "mastering_sid": "IFPI L238",
+              "toolstamp": "11",
+              "mould_sid": "IFPI4111"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Soviet Strike (France)",
+              "name": "Soviet Strike"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "T-5013H",
+      "regions": [
+        "de"
+      ],
+      "product_numbers": [
+        {
+          "region": "de",
+          "number": "T-5013H-18"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Electronic Arts"
+        },
+        {
+          "region": "de",
+          "name": "Electronic Arts"
+        }
+      ],
+      "languages": [
+        "de"
+      ],
+      "release_dates": [
+        {
+          "region": "de",
+          "date": "1997"
+        }
+      ],
+      "barcodes": [
+        "5 030932 010742"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "62:26:66",
+              "sectors": 281016,
+              "size": 660949632,
+              "crc32": "c9ee0a9a",
+              "md5": "679c617921ce950b2ad0cfdf24f4be22",
+              "sha1": "db439bea450c9fc20dc3a5511bf22ed76700263d"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:07:50",
+              "sectors": 575,
+              "size": 1352400,
+              "crc32": "a1796fbe",
+              "md5": "ad1aa14cad51fa98dd1becb9b770c05f",
+              "sha1": "82f40f7dbc3e223b3402b7a2b5128950208d1c34"
+            }
+          ],
+          "total": {
+            "length": "62:34:41",
+            "sectors": 281591,
+            "size": 662302032,
+            "crc32": "3ce4a45d"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T5013H18 P2H",
+              "mastering_sid": "IFPI L238",
+              "toolstamp": "13",
+              "mould_sid": "IFPI 4111"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Soviet Strike (Germany)",
+              "name": "Soviet Strike"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "T-5013H",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-5013H"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Electronic Arts"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1997-02-12"
+        }
+      ],
+      "barcodes": [
+        "0 14633 07612 7"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "volume_label": "SOVIETSTRIKE",
+          "pvd": {
+            "creation": "1997-01-09 14:19:36.00 +05:00",
+            "modification": "1997-01-09 14:19:36.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "62:30:27",
+              "sectors": 281277,
+              "size": 661563504,
+              "crc32": "2ec4fae9",
+              "md5": "f1b1c64bcbaffa9eac9706533dacb434",
+              "sha1": "309a20b6042b978c9e8f8b017415d4c9227f5328"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:07:50",
+              "sectors": 575,
+              "size": 1352400,
+              "crc32": "f614a2cc",
+              "md5": "472f76f7167a84201109ac89715ad7ef",
+              "sha1": "f4f7220a97e982dde2e5ce2e4290e2d2844da2a0"
+            }
+          ],
+          "total": {
+            "length": "62:38:02",
+            "sectors": 281852,
+            "size": 662915904,
+            "crc32": "b964d278"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "SATURNT5013H P1H",
+              "mastering_sid": "IFPI L238",
+              "toolstamp": "11, 12",
+              "mould_sid": "IFPI4111"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Soviet Strike (USA)",
+              "name": "Soviet Strike"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "We're looking at a Worst Case Scenario. An ex-KGB general is about to put some heat into the cold war - the Red Army is up for grabs and he's got his eye on it.\n\nLet's stop this while it's still a rumor.\n\nIf we fail, we're looking at war - and that doesn't happen on my clock.\n\nNew for the Sega Saturn\n- 2 all new weapons: Anti-armor Missile, Twin 40mm Autocannon\n- Multiple difficulty levels\n\nFeatures\n- State-of-the-art 3-D engine - photo-realistic digitized terrain and artillery\n- 3-D models based on actual artillery and transport vehicles\n- Light up the screen with hellfires, hydras, and the flaming debris of your enemies\n- More than just a shooter - manage fuel, ammo and armor resources\n- Living battlefield - Enemy troops and convoys react to specific situations"
+        }
+      ]
+    },
+    {
+      "label": "Preview",
+      "content": "demo",
+      "distribution": "not_for_sale",
+      "id": "T-99901G",
+      "id_use": "placeholder",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "languages": [
+        "en",
+        "de",
+        "fr"
+      ],
+      "build_date": "1995-04-18",
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "pvd": {
+            "creation": "1996-08-30 10:26:18.00 +12:00",
+            "modification": "1996-08-30 10:26:18.00 +12:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "57:14:01",
+              "sectors": 257551,
+              "size": 605759952,
+              "crc32": "2f943a11",
+              "md5": "872343ff0c64cfe079d21cbd12cdb0a3",
+              "sha1": "2c9620da3c0faafe5955cf12586e35bbf1df7e69"
+            }
+          ],
+          "rings": [
+            {
+              "number": 1
+            },
+            {
+              "number": 1,
+              "additional_mould_text": "6188 2036 1558   74Min"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Soviet Strike (USA, Europe) (Beta) (1996-08-30)",
+              "name": "Soviet Strike"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "1.000",
+      "id": "T-10621G",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ソビエト・ストライク"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-10621G"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Electronic Arts Victor"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1997-09-18"
+        }
+      ],
+      "barcodes": [
+        "4 938833 004581"
+      ],
+      "disc_count": 1,
+      "media": [
+        {
+          "disc_number": 1,
+          "volume_label": "SOVIETSTRIKE",
+          "pvd": {
+            "creation": "1997-07-07 19:10:38.00 +05:00",
+            "modification": "1997-07-07 19:10:38.00 +05:00"
+          },
+          "tracks": [
+            {
+              "number": 1,
+              "type": "Data/Mode 1",
+              "pregap": "00:00:00",
+              "length": "62:19:64",
+              "sectors": 280489,
+              "size": 659710128,
+              "crc32": "82514da1",
+              "md5": "4436886711e34f3f4a8678300d9a01ed",
+              "sha1": "824c5d02a3606dd49b9bea5b855470554f4799f0"
+            },
+            {
+              "number": 2,
+              "type": "Audio",
+              "pregap": "00:02:00",
+              "length": "00:07:49",
+              "sectors": 574,
+              "size": 1350048,
+              "crc32": "8f8b51ba",
+              "md5": "4d23af3716916b5c28c7c4f7d9e252db",
+              "sha1": "0184b52528043e5c3859e5a4ea3c5fafda2e3616"
+            }
+          ],
+          "total": {
+            "length": "62:27:38",
+            "sectors": 281063,
+            "size": 661060176,
+            "crc32": "f3f7f1aa"
+          },
+          "rings": [
+            {
+              "number": 1,
+              "mastering_code": "T-10621G-P1K   V",
+              "mastering_sid": "IFPI L237",
+              "toolstamp": "11",
+              "mould_sid": "IFPI 4011, IFPI4011"
+            }
+          ],
+          "preservation_names": [
+            {
+              "project": "Redump",
+              "filename": "Soviet Strike (Japan)",
+              "name": "Soviet Strike"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "歴史の闇に、埋もれた狂気。\n\n軍事大国の崩壊は、恐るべき野望の引き金となった。\n\nクリミア海峡、トランシルバニア、モスクワ…。最新鋭ヘリを駆り、極秘ミッションを遂行する。冷戦の悪夢は、再び繰り返されるのか—。\n\n●シューティングにシミュレーション要素を加え、独特の世界観を構築。\n●揺れ動く世界情勢を背景にした、臨場感あふれる戦場を演出。\n●地形、兵器の構造を精密に表現。360度、自在にヘリコプターを操作。\n●逃走、増援、情報……、登場人物の思惑で、秒刻みで変化する戦況。"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Madness buried in the darkness of history.\n\nThe collapse of a military superpower became the trigger for a terrifying ambition.\n\nThe Strait of Crimea, Transylvania, Moscow... Pilot a state-of-the-art helicopter and carry out top-secret missions. Will the nightmare of the Cold War be repeated once again -\n\n- Adds simulation elements to shooting, building a unique world.\n- Creates realistic battlefields set against a shifting world situation.\n- Terrain and weapon structures depicted in precise detail. Fly your helicopter freely through 360 degrees.\n- Escapes, reinforcements, intelligence... the battle situation changes by the second according to the characters' schemes."
+        }
+      ]
+    }
+  ]
+}
