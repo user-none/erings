@@ -726,14 +726,19 @@ func (v *VDP2) checkerRows(first, native *lineRecord, prev *checkerPrev, y int) 
 // nbgCheckerOrigin is the origin of native NBG row p (checkerOrigin):
 // mapped at zoom 1 on both axes and in the row's line zoom, without
 // mosaic, outside double-density interlace (whose field rows step two
-// source rows), and, with vertical cell scroll, when every column's
-// offset has the same parity, so the columns keep one checker.
+// source rows), and, with vertical cell scroll, for a cell-mode screen
+// when every column's offset has the same parity, so the columns keep
+// one checker, and never for a bitmap, whose detection reads one
+// bitmap row for the whole row (CheckerNBGBitmap).
 func nbgCheckerOrigin(vram *compute.VDP2VRAM, p *screen.NBGParams, lsmd3 bool) checkerOrigin {
 	if lsmd3 || p.IncXFP != 0x100 || p.IncYFP != 0x100 || p.LineIncXFP != 0x100 || p.MosaicH > 1 || p.MosaicV > 1 {
 		return checkerOrigin{}
 	}
 	o := checkerOrigin{mapped: true, sx: p.LineScrollXFP >> 8, sy: p.BaseSyFP >> 8}
 	if p.Screen.Bitmap {
+		if p.VCSCEnabled {
+			return checkerOrigin{}
+		}
 		o.sy, o.wrap = p.BmpSy, max(p.Screen.BmpHeight, 1)
 		return o
 	}

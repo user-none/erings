@@ -728,49 +728,115 @@ func TestCheckerDetectionScrollKept(t *testing.T) {
 	}
 }
 
-// TestCheckerDetectionBitmap holds detection on a 512 by 256 16-color
-// NBG0 bitmap to the rule with the bitmap wrapping on both axes, a
-// checker block across its wrap corner.
+// TestCheckerDetectionBitmap holds detection on a 512 by 256 NBG0
+// bitmap, 16-color and 16.7M-color, to the rule with the bitmap
+// wrapping on both axes, a checker block across its wrap corner: the
+// column wraps to the width in every color mode (PDF Sec 4 Bit Map
+// Size).
 func TestCheckerDetectionBitmap(t *testing.T) {
 	s := newChkScene()
+	// The block's quarters sit at the bitmap's four corners, cells
+	// taken around its 64 by 32 cells.
 	for q := range 4 {
-		cx, cy := 62+2*(q&1), 30+(q&2)
+		cx, cy := (62+2*(q&1))&63, (30+(q&2))&31
 		s.put(cx, cy, cx+2, cy+2, chkCell{ch: chkP0})
 	}
-	// The bitmap is palette 0 with every opaque dot color 0xB.
+	// Every opaque dot is one color: palette 0 color 0xB, or RGB red 0xB.
 	op := func(x, y int) (bool, uint32) {
 		o, _ := s.dot(x&511, y&255)
 		return o, 0xB
 	}
-	const base = 3 * 0x20000
-	for shift := uint32(0); shift <= 2; shift++ {
-		t.Run(fmt.Sprintf("shift %d", shift), func(t *testing.T) {
-			v := benchVDP2()
-			for y := range 256 {
-				for x := 0; x < 512; x += 2 {
-					var b byte
-					if o, _ := op(x, y); o {
-						b |= 0xB0
-					}
-					if o, _ := op(x+1, y); o {
-						b |= 0x0B
-					}
-					v.WriteVRAM(base+uint32(y*256+x/2), b)
+	write16 := func(v *VDP2) {
+		const base = 3 * 0x20000
+		for y := range 256 {
+			for x := 0; x < 512; x += 2 {
+				var b byte
+				if o, _ := op(x, y); o {
+					b |= 0xB0
 				}
+				if o, _ := op(x+1, y); o {
+					b |= 0x0B
+				}
+				v.WriteVRAM(base+uint32(y*256+x/2), b)
 			}
-			benchRegOr(v, vdp2BGON, 0x0001)
-			benchReg(v, vdp2CHCTLA, 0x0002)
-			benchReg(v, vdp2BMPNA, 0x0000)
-			benchReg(v, vdp2MPOFN, 0x0003)
-			benchRegOr(v, vdp2PRINA, 7)
-			sx, sy := 512-160, 256-112
-			benchReg(v, vdp2SCXIN0, uint16(sx))
-			benchReg(v, vdp2SCYIN0, uint16(sy))
-			res := chkRender(t, v, shift, true, 0)
-			if pattern, holes := chkMatch(t, res, 0, op, func(x, y int) (int, int) { return x + sx, y + sy }); pattern == 0 || holes == 0 {
-				t.Fatalf("%d pattern dots and %d holes flagged, want both", pattern, holes)
+		}
+	}
+	write32 := func(v *VDP2) {
+		for y := range 256 {
+			for x := range 512 {
+				var w0, w1 uint16
+				if o, _ := op(x, y); o {
+					w0, w1 = 0x8000, 0x000B
+				}
+				a := uint32(y*512+x) * 4
+				v.WriteVRAM16(a, w0)
+				v.WriteVRAM16(a+2, w1)
 			}
-		})
+		}
+	}
+	modes := []struct {
+		name   string
+		chctla uint16
+		mpofn  uint16
+		write  func(v *VDP2)
+	}{
+		{"16-color", 0x0002, 0x0003, write16},
+		{"16.7M-color", 0x0042, 0x0000, write32},
+	}
+	for _, m := range modes {
+		for shift := uint32(0); shift <= 2; shift++ {
+			t.Run(fmt.Sprintf("%s shift %d", m.name, shift), func(t *testing.T) {
+				v := benchVDP2()
+				m.write(v)
+				benchRegOr(v, vdp2BGON, 0x0001)
+				benchReg(v, vdp2CHCTLA, m.chctla)
+				benchReg(v, vdp2BMPNA, 0x0000)
+				benchReg(v, vdp2MPOFN, m.mpofn)
+				benchRegOr(v, vdp2PRINA, 7)
+				sx, sy := 512-160, 256-112
+				benchReg(v, vdp2SCXIN0, uint16(sx))
+				benchReg(v, vdp2SCYIN0, uint16(sy))
+				res := chkRender(t, v, shift, true, 0)
+				if pattern, holes := chkMatch(t, res, 0, op, func(x, y int) (int, int) { return x + sx, y + sy }); pattern == 0 || holes == 0 {
+					t.Fatalf("%d pattern dots and %d holes flagged, want both", pattern, holes)
+				}
+			})
+		}
+	}
+}
+
+// TestCheckerDetectionBitmapCellScrollOff holds detection off on every
+// row of a 16-color NBG0 bitmap with vertical cell scroll, even with
+// every column's offset 0: bitmap detection reads one bitmap row for
+// the whole row, which the per-column offsets do not keep.
+func TestCheckerDetectionBitmapCellScrollOff(t *testing.T) {
+	s := newChkScene()
+	s.put(62, 30, 64, 32, chkCell{ch: chkP0})
+	const base = 3 * 0x20000
+	v := benchVDP2()
+	for y := range 256 {
+		for x := 0; x < 512; x += 2 {
+			var b byte
+			if o, _ := s.dot(x, y); o {
+				b |= 0xB0
+			}
+			if o, _ := s.dot(x+1, y); o {
+				b |= 0x0B
+			}
+			v.WriteVRAM(base+uint32(y*256+x/2), b)
+		}
+	}
+	benchRegOr(v, vdp2BGON, 0x0001)
+	benchReg(v, vdp2CHCTLA, 0x0002)
+	benchReg(v, vdp2BMPNA, 0x0000)
+	benchReg(v, vdp2MPOFN, 0x0003)
+	benchRegOr(v, vdp2PRINA, 7)
+	chkCellScroll(v, func(int) int { return 0 })
+	res := chkRender(t, v, 1, true, 0)
+	for y, row := range res.flags {
+		if row != nil {
+			t.Fatalf("row %d: detection on, want off", y)
+		}
 	}
 }
 

@@ -2848,6 +2848,119 @@ func TestVerticalCellScroll(t *testing.T) {
 	}
 }
 
+// TestVerticalCellScrollBitmap verifies vertical cell scroll on a
+// bitmap NBG0 (PDF Sec 5.3: selectable in 8-dot units in bitmap
+// format), with the line scroll Y and cell values added in fixed
+// point before the integer row is taken: a line value of 0.75 plus a
+// cell value of 0.25 reads row 1, plus 0.125 still reads row 0.
+func TestVerticalCellScrollBitmap(t *testing.T) {
+	v := newTestVDP2()
+
+	// NBG0 bitmap, 256-color, 512x256 at VRAM 0
+	v.regs[vdp2BGON] = 0x0001
+	v.regs[vdp2CHCTLA] = 0x0012
+	v.regs[vdp2PRINA] = 0x0001
+
+	// Bitmap row 0 = color 5 (red), row 1 = color 10 (green)
+	for x := 0; x < 32; x++ {
+		v.vram[x] = 5
+		v.vram[512+x] = 10
+	}
+	v.cram[5*2] = 0x00
+	v.cram[5*2+1] = 0x1F
+	v.cram[10*2] = 0x03
+	v.cram[10*2+1] = 0xE0
+
+	// VCSC and line scroll Y, one entry per line
+	v.regs[vdp2SCRCTL] = 0x0005
+
+	// VCSC table at VRAM 0x30000: column 0 = 0, column 1 = 0.25,
+	// column 2 = 0.125 (fraction in bits 15:8 of the second word)
+	v.regs[vdp2VCSTAU] = 0x0001
+	v.regs[vdp2VCSTAL] = 0x8000
+	v.vram[0x30006] = 0x40
+	v.vram[0x3000A] = 0x20
+
+	// Line scroll table at VRAM 0x30100: line 0 vertical value = 0.75
+	v.regs[vdp2LSTA0U] = 0x0001
+	v.regs[vdp2LSTA0L] = 0x8080
+	v.vram[0x30102] = 0xC0
+
+	buf := make([]uint32, testFrameDots)
+	renderTestNBG(v, 0, buf)
+
+	for _, c := range []struct {
+		x     int
+		green bool
+	}{{0, false}, {8, true}, {16, false}} {
+		px := buf[c.x]
+		r, g := uint8(screen.ColorR(px)), uint8(screen.ColorG(px))
+		if c.green && (g != 248 || r != 0) {
+			t.Errorf("px(%d,0) R=%d G=%d, want green (row 1)", c.x, r, g)
+		}
+		if !c.green && (r != 248 || g != 0) {
+			t.Errorf("px(%d,0) R=%d G=%d, want red (row 0)", c.x, r, g)
+		}
+	}
+}
+
+// TestVerticalCellScrollBitmap16M verifies a 16.7M-color bitmap NBG0
+// wraps its column to the 512-dot width (PDF Sec 4 Bit Map Size) and
+// steps its row by vertical cell scroll where the column wraps, the
+// continuous-address layout of Tech Bulletin 14: scroll X 504 reads
+// dots 504-511 of row 0 in column 0, and column 1 wraps to dot 0 with
+// a line value of 0.5 plus a cell value of 0.5 reading row 1.
+func TestVerticalCellScrollBitmap16M(t *testing.T) {
+	v := newTestVDP2()
+
+	// NBG0 bitmap, 16.7M color, 512x256 at VRAM 0
+	v.regs[vdp2BGON] = 0x0001
+	v.regs[vdp2CHCTLA] = 0x0042
+	v.regs[vdp2PRINA] = 0x0001
+	v.regs[vdp2SCXIN0] = 504
+
+	// 32-bit dots: word 0 = opaque bit 15 | B, word 1 = G<<8 | R
+	put := func(x, y int, w0, w1 uint16) {
+		a := (y*512 + x) * 4
+		v.vram[a], v.vram[a+1] = uint8(w0>>8), uint8(w0)
+		v.vram[a+2], v.vram[a+3] = uint8(w1>>8), uint8(w1)
+	}
+	for x := 0; x < 8; x++ {
+		put(504+x, 0, 0x8000, 0x00FF) // row 0 end: red
+		put(x, 0, 0x80FF, 0x0000)     // row 0 start: blue
+		put(x, 1, 0x8000, 0xFF00)     // row 1 start: green
+		put(x, 2, 0x8000, 0xFFFF)     // row 2 start: yellow
+	}
+
+	// VCSC and line scroll Y, one entry per line
+	v.regs[vdp2SCRCTL] = 0x0005
+
+	// VCSC table at VRAM 0x30000: column 0 = 0, column 1 = 0.5
+	v.regs[vdp2VCSTAU] = 0x0001
+	v.regs[vdp2VCSTAL] = 0x8000
+	v.vram[0x30006] = 0x80
+
+	// Line scroll table at VRAM 0x30100: line 0 vertical value = 0.5
+	v.regs[vdp2LSTA0U] = 0x0001
+	v.regs[vdp2LSTA0L] = 0x8080
+	v.vram[0x30102] = 0x80
+
+	buf := make([]uint32, testFrameDots)
+	renderTestNBG(v, 0, buf)
+
+	for _, c := range []struct {
+		x       int
+		r, g, b uint8
+		name    string
+	}{{0, 255, 0, 0, "red (row 0 dot 504)"}, {8, 0, 255, 0, "green (row 1 dot 0)"}} {
+		px := buf[c.x]
+		r, g, b := uint8(screen.ColorR(px)), uint8(screen.ColorG(px)), uint8(screen.ColorB(px))
+		if r != c.r || g != c.g || b != c.b {
+			t.Errorf("px(%d,0) RGB=%d,%d,%d, want %s", c.x, r, g, b, c.name)
+		}
+	}
+}
+
 // TestVerticalCellScrollDecodeStride verifies decodeNBGConfig produces the
 // correct VCSC stride and address per PDF Sec 5.3 Figure 5.8.
 func TestVerticalCellScrollDecodeStride(t *testing.T) {

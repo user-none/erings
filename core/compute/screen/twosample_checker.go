@@ -554,14 +554,11 @@ func checkerCellLoad(vram *compute.VDP2VRAM, s *ScreenParams, cell *checkerCell,
 
 // nbgBitmapOpaque reports whether source dot (sx, sy) of a bitmap-mode
 // normal scroll screen's row is opaque, wrapped as the span wraps it:
-// the column to the bitmap's width except in the 16.7M-color mode,
-// which reads linearly, and the row to its height, both powers of two;
-// and its color.
+// the column to the bitmap's width and the row to its height, both
+// powers of two; and its color.
 func nbgBitmapOpaque(vram *compute.VDP2VRAM, p *NBGParams, sx, sy int32) (bool, uint32) {
 	bmpW := p.Screen.BmpWidth
-	if p.Screen.ColorMode != 4 {
-		sx &= bmpW - 1
-	}
+	sx &= bmpW - 1
 	sy &= p.Screen.BmpHeight - 1
 	return bitmapDotOpaque(vram, &p.Screen, p.MapOffset*0x20000, uint32(sy*bmpW+sx))
 }

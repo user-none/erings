@@ -41,8 +41,8 @@ type NBGParams struct {
 	// Row values from ResolveNBGLine.
 	LineScrollXFP int32 // row scroll X (bitmap: wrapped to 11 bits)
 	LineIncXFP    int32
-	BaseSyFP      int32 // cell: row source Y before the per-column vertical cell scroll
-	BmpSy         int32 // bitmap: source row after the height wrap
+	BaseSyFP      int32 // row source Y before the per-column vertical cell scroll
+	BmpSy         int32 // bitmap: source row after the height wrap, without vertical cell scroll
 
 	// Row constants from ResolveNBGLine, so a span call starts with
 	// loads rather than derivations (the software schedule calls a
@@ -137,9 +137,9 @@ func ResolveNBGLine(vram *compute.VDP2VRAM, p *NBGParams) {
 	if p.MosaicV == 0 && (!p.LineScrollY || yAdvance < p.LineInterval-1) {
 		syFP += p.SubRow * p.IncYFP
 	}
+	p.BaseSyFP = syFP
 	if !p.Screen.Bitmap {
 		p.LineScrollXFP = (p.ScrollXFP + lsxDelta) << shift
-		p.BaseSyFP = syFP
 		return
 	}
 	xInt := (p.ScrollXFP >> 8) + (lsxDelta >> 8)
@@ -297,14 +297,19 @@ func NBGCellSpan(vram *compute.VDP2VRAM, pal *compute.Palette, out compute.Layer
 }
 
 // NBGBitmapSpan renders dots [x0, x1) of the row of a bitmap-mode
-// normal scroll screen into the layer buffer. The 16.7M-color bitmap
-// reads linearly without the width wrap so line-scroll stride
-// compensation lands pixels where the game placed them.
+// normal scroll screen into the layer buffer. The column wraps to the
+// bitmap's width in every color mode (PDF Sec 4 Bit Map Size). With
+// vertical cell scroll each 8-dot column's table value is added to the
+// row's source Y in fixed point before the integer row is taken (PDF
+// Sec 5.3), so the fractions of the line and cell values carry
+// together: a bitmap packed at continuous addresses steps to its next
+// row mid-line where its column wraps (Tech Bulletin 14).
 func NBGBitmapSpan(vram *compute.VDP2VRAM, pal *compute.Palette, out compute.Layer, p *NBGParams, x0, x1 int32) {
 	base := p.MapOffset * 0x20000
 	row := uint32(p.Y * p.Width)
 	sy := p.BmpSy
-	bmpW := p.Screen.BmpWidth
+	bmpW, bmpH := p.Screen.BmpWidth, p.Screen.BmpHeight
+	shift := p.Screen.ScaleShift
 	cramMode, cramOffset, transpOff := p.Screen.CRAMMode, p.Screen.CRAMOffset, p.Screen.TranspOff
 	expand := p.Screen.ExpandColor
 	palette := p.Screen.BmpPalette
@@ -316,12 +321,18 @@ func NBGBitmapSpan(vram *compute.VDP2VRAM, pal *compute.Palette, out compute.Lay
 		if p.MosaicH > 0 {
 			ex = (x / p.MosaicH) * p.MosaicH
 		}
-		sx := nbgSourceX(p, ex, fracBits)
-		if p.Screen.ColorMode != 4 {
-			sx %= bmpW
-			if sx < 0 {
-				sx += bmpW
+		if p.VCSCEnabled {
+			sy = (p.BaseSyFP + nbgCellScrollY(vram, p, ex, shift)) >> fracBits
+			if bmpH > 0 {
+				sy %= bmpH
+				if sy < 0 {
+					sy += bmpH
+				}
 			}
+		}
+		sx := nbgSourceX(p, ex, fracBits) % bmpW
+		if sx < 0 {
+			sx += bmpW
 		}
 		dot := uint32(sy*bmpW + sx)
 		var rgb, dotColor uint32
