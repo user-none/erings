@@ -42,13 +42,15 @@ const (
 	// erings) with a "state is from a newer version" error. Raised
 	// when fields are added; older files simply lack the new fields,
 	// which read as zero values on load.
-	stateVersion = uint32(6)
+	stateVersion = uint32(7)
 
 	// stateMinVersion is the oldest state-file version Deserialize
 	// accepts. A file below it is rejected with a distinct "state is
 	// too old" error. Raised only when a format change drops
-	// compatibility with older files entirely.
-	stateMinVersion = uint32(6)
+	// compatibility with older files entirely. Version 7 holds the
+	// go-chip-m68k tagged state (its version 2), which rejects the
+	// fixed-layout M68K blob of earlier files.
+	stateMinVersion = uint32(7)
 
 	stateTagLen = 16
 )
@@ -1337,6 +1339,12 @@ func (r *fieldReader) fail(format string, args ...any) {
 	}
 }
 
+// blob returns an external module's state field without a size check:
+// the module checks its own blob. A missing field returns nil.
+func (r *fieldReader) blob(name string) []byte {
+	return r.take(name, -1)
+}
+
 // take returns a field's data, requiring exactly want bytes (want < 0
 // accepts any size). A missing field returns nil without error: the
 // file predates the field and the value is skipped (getters read it
@@ -2077,17 +2085,21 @@ func decodeSCSPMisc(e *Emulator, r *fieldReader) func() {
 	}
 }
 
-// decodeM68K validates the blob size in the decode phase; the chip's
-// own format validation runs in the apply phase and its error is
-// surfaced through errOut.
-func decodeM68K(e *Emulator, r *fieldReader, errOut *error) func() {
-	blob := r.take("blob", m68k.SerializeSize)
+// decodeM68K has the chip check the blob in the decode phase, so a bad
+// blob is rejected before anything is restored.
+func decodeM68K(e *Emulator, r *fieldReader) func() {
+	blob := r.blob("blob")
+	if r.err == nil {
+		if err := m68k.ValidateState(blob); err != nil {
+			r.fail("%v", err)
+		}
+	}
 	return func() {
 		buf := make([]byte, len(blob))
 		copy(buf, blob)
-		if err := e.scsp.M68KDeserialize(buf); err != nil && *errOut == nil {
-			*errOut = fmt.Errorf("savestate: chunk %s: %w", tagM68K, err)
-		}
+		// ValidateState accepts exactly the blobs Deserialize accepts,
+		// so this cannot fail.
+		_ = e.scsp.M68KDeserialize(buf)
 	}
 }
 
@@ -2967,13 +2979,9 @@ func decodeEmu(e *Emulator, r *fieldReader) func() {
 //
 // Validation is strict and runs before any mutation: header gates
 // (version window, BIOS hash, gameID, CRC), framing, exact chunk and
-// field sets, and range checks on every value used as an index after
-// restore. Most errors are caught in this pre-mutation phase, but an
-// m68k blob whose internal format check fails is detected during apply,
-// after other chunks have been restored. On any error the emulator may
-// be left partially modified and is in an inconsistent state: the
-// caller must not continue running it and should discard it or reload a
-// known-good state.
+// field sets, range checks on every value used as an index after
+// restore, and the m68k chip's check of its blob. On an error the
+// emulator is unchanged.
 func (e *Emulator) Deserialize(data []byte) error {
 	pos := 0
 	if len(data) < len(stateMagic)+4+1 {
@@ -3034,7 +3042,6 @@ func (e *Emulator) Deserialize(data []byte) error {
 	}
 
 	var mState, sState sh2.State
-	var m68kErr error
 	decoders := []struct {
 		tag string
 		dec func(*fieldReader) func()
@@ -3060,7 +3067,7 @@ func (e *Emulator) Deserialize(data []byte) error {
 		{tagSCSPDSP, func(r *fieldReader) func() { return decodeSCSPDSP(e, r) }},
 		{tagSCSPTimers, func(r *fieldReader) func() { return decodeSCSPTimers(e, r) }},
 		{tagSCSPMisc, func(r *fieldReader) func() { return decodeSCSPMisc(e, r) }},
-		{tagM68K, func(r *fieldReader) func() { return decodeM68K(e, r, &m68kErr) }},
+		{tagM68K, func(r *fieldReader) func() { return decodeM68K(e, r) }},
 		{tagVDP1Regs, func(r *fieldReader) func() { return decodeVDP1Regs(e, r) }},
 		{tagVDP1Resume, func(r *fieldReader) func() { return decodeVDP1Resume(e, r) }},
 		{tagVDP2State, func(r *fieldReader) func() { return decodeVDP2State(e, r) }},
@@ -3099,9 +3106,6 @@ func (e *Emulator) Deserialize(data []byte) error {
 
 	for _, apply := range appliers {
 		apply()
-	}
-	if m68kErr != nil {
-		return m68kErr
 	}
 
 	// Rebuild the SKIP-DERIVED caches that are otherwise refreshed by

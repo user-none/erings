@@ -1702,17 +1702,14 @@ func (s *SCSP) WriteRAM32(addr uint32, val uint32) {
 	s.ram[addr+3] = uint8(val)
 }
 
-// M68KSerialize returns the sound CPU's full register/state block as
-// produced by m68k.CPU.Serialize (D0-D7, A0-A7, PC, SR, USP, SSP, prevPC,
-// etc.). Used by the memory dump to inspect 68K state.
+// M68KSerialize returns the sound CPU's state as produced by
+// m68k.CPU.Serialize, for the save state.
 func (s *SCSP) M68KSerialize() []byte {
-	buf := make([]byte, m68k.SerializeSize)
-	s.m68k.Serialize(buf)
-	return buf
+	return s.m68k.Serialize()
 }
 
-// M68KDeserialize restores the sound CPU from a block produced by
-// M68KSerialize. The chip validates size and format version itself.
+// M68KDeserialize restores the sound CPU from a blob produced by
+// M68KSerialize. The chip checks the blob itself.
 func (s *SCSP) M68KDeserialize(buf []byte) error {
 	return s.m68k.Deserialize(buf)
 }
