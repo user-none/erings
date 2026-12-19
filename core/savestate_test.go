@@ -796,9 +796,8 @@ func TestDeserializeOldStateSkipsMissingFields(t *testing.T) {
 			m.playMode, m.vidPaused, m.vidFrozen)
 	}
 
-	// The CD filesystem cache, the bus timing state, and the MINIT/SINIT
-	// flags were added to CD_STATE, BUS_MISC, and EMU after the first
-	// version-6 states were written.
+	// Missing fields in CD_STATE, BUS_MISC, and EMU read as zero over
+	// filled live state.
 	e = NewEmulator()
 	fillEmulatorState(e)
 	old = rebuildState(t, e, stateMinVersion, func(chunks map[string]map[string][]byte) {
@@ -831,42 +830,6 @@ func TestDeserializeOldStateSkipsMissingFields(t *testing.T) {
 	}
 	if e2.minitPending.Load() || e2.sinitPending.Load() {
 		t.Errorf("skipped MINIT/SINIT pending not cleared")
-	}
-}
-
-// TestDeserializeOldStateDrawOpFBHeight verifies a state written
-// before the draw op carried its frame buffer height and scale shift:
-// the restored op's height is its buffer's rows in its format, and
-// its scale shift is native.
-func TestDeserializeOldStateDrawOpFBHeight(t *testing.T) {
-	for _, c := range []struct {
-		width  int32
-		is8bpp bool
-		want   int32
-	}{
-		{512, false, 256},
-		{1024, true, 256},
-		{512, true, 512},
-	} {
-		e := NewEmulator()
-		p := &e.vdp1.cmd.op.Pixel
-		p.FBWidth, p.Is8bpp, p.FBHeight, p.ScaleShift = c.width, c.is8bpp, 99, 2
-		old := rebuildState(t, e, stateMinVersion, func(chunks map[string]map[string][]byte) {
-			for _, name := range []string{"draw.op.pixel.fbHeight", "draw.op.pixel.scaleShift"} {
-				if _, ok := chunks[tagVDP1Resume][name]; !ok {
-					t.Fatalf("field %s.%s not found", tagVDP1Resume, name)
-				}
-				delete(chunks[tagVDP1Resume], name)
-			}
-		})
-		e2 := NewEmulator()
-		if err := e2.Deserialize(old); err != nil {
-			t.Fatalf("Deserialize state without the fields: %v", err)
-		}
-		got := e2.vdp1.cmd.op.Pixel
-		if got.FBHeight != c.want || got.ScaleShift != 0 {
-			t.Errorf("width %d 8bpp %v: FBHeight %d scale shift %d, want %d and 0", c.width, c.is8bpp, got.FBHeight, got.ScaleShift, c.want)
-		}
 	}
 }
 

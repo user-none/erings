@@ -1529,13 +1529,6 @@ func (r *fieldReader) flags(name string, n int) []bool {
 func (r *fieldReader) drawOp(prefix string) draw.DrawOp {
 	var op draw.DrawOp
 	op.Kind = r.u32(prefix + ".kind")
-	// lineBase, seq, line, and buffer were written through version
-	// 7 and the op no longer carries them; a leftover unread field is
-	// an error, so they are read and discarded.
-	r.u32(prefix + ".lineBase")
-	r.u32(prefix + ".seq")
-	r.u32(prefix + ".line")
-	r.u32(prefix + ".buffer")
 	op.Addr = r.u32(prefix + ".addr")
 	p := &op.Pixel
 	p.CC = r.u32(prefix + ".pixel.cc")
@@ -1552,17 +1545,7 @@ func (r *fieldReader) drawOp(prefix string) draw.DrawOp {
 	p.DILOdd = r.u32(prefix + ".pixel.dilOdd")
 	p.Is8bpp = r.u32(prefix+".pixel.is8bpp") != 0
 	p.FBWidth = r.i32(prefix + ".pixel.fbWidth")
-	if _, ok := r.fields[prefix+".pixel.fbHeight"]; ok {
-		p.FBHeight = r.i32(prefix + ".pixel.fbHeight")
-	} else if p.FBWidth > 0 {
-		// Through version 7 the op carried no height: its buffer's
-		// rows are the buffer's bytes over a row's bytes.
-		rowBytes := p.FBWidth * 2
-		if p.Is8bpp {
-			rowBytes = p.FBWidth
-		}
-		p.FBHeight = int32(vdp1FBSize) / rowBytes
-	}
+	p.FBHeight = r.i32(prefix + ".pixel.fbHeight")
 	p.ScaleShift = r.u32(prefix + ".pixel.scaleShift")
 	op.CharAddr = r.u32(prefix + ".charAddr")
 	op.CharW = r.i32(prefix + ".charW")
@@ -1583,13 +1566,7 @@ func (r *fieldReader) spriteRow(prefix string) draw.SpriteRow {
 		SrcReadX: r.i32(prefix + ".srcReadX"),
 	}
 	st.EC.Count = r.i32(prefix + ".endCodes")
-	if _, ok := r.fields[prefix+".prevSrcX"]; ok {
-		// Through version 7: the source column of the last end code
-		// counted, -1 before the first; the counter keeps it plus one.
-		st.EC.Last = r.i32(prefix+".prevSrcX") + 1
-	} else {
-		st.EC.Last = r.i32(prefix + ".lastEndColumn")
-	}
+	st.EC.Last = r.i32(prefix + ".lastEndColumn")
 	return st
 }
 
@@ -1813,15 +1790,7 @@ func decodeSH2Core(r *fieldReader, st *sh2.State) {
 	st.DMAC.DMAOR = r.u16("dmac.dmaor")
 	copy(st.DMAC.DRCR[:], r.take("dmac.drcr", 2))
 	st.DMAC.NextCh = r.iRange("dmac.nextCh", 0, 1)
-	switch d := r.take("dmac.completesAt", -1); len(d) {
-	case 16:
-		st.DMAC.CompletesAt[0] = binary.BigEndian.Uint64(d)
-		st.DMAC.CompletesAt[1] = binary.BigEndian.Uint64(d[8:])
-	case 0:
-		// Field absent: no transfer in progress on either channel.
-	default:
-		r.fail("field dmac.completesAt size %d, want 16", len(d))
-	}
+	copy(st.DMAC.CompletesAt[:], r.u64s("dmac.completesAt", 2))
 
 	st.WDT.WTCSR = r.u8("wdt.wtcsr")
 	st.WDT.WTCNT = r.u8("wdt.wtcnt")
@@ -2713,12 +2682,7 @@ func decodeCDMpeg(e *Emulator, r *fieldReader) func() {
 	if len(audEsTail) > 1<<20 {
 		r.fail("field audEsTail size %d invalid", len(audEsTail))
 	}
-	// A missing content time must read as -1 (unknown), not as the
-	// zero-bits time 0.0: the alignment falls back to the PES capture.
-	audResume := -1.0
-	if d := r.take("audResumePTS", 8); d != nil {
-		audResume = math.Float64frombits(binary.BigEndian.Uint64(d))
-	}
+	audResume := math.Float64frombits(r.u64("audResumePTS"))
 
 	// Latch: per slot u32 w, u32 h, w*h pixels. prod/cons/mailbox slot
 	// must be a permutation of {0,1,2} (the latch ownership invariant;
