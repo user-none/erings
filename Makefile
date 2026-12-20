@@ -1,4 +1,4 @@
-.PHONY: all clean desktop windows macos appimage icons dxil
+.PHONY: all clean desktop windows macos appimage icons dxil zips test-compressed-embeds
 
 # Output directories
 BUILD_DIR := build
@@ -30,6 +30,13 @@ LINUXDEPLOY ?= linuxdeploy
 DXC ?= dxc
 DXIL_DIR := internal/hostgpu/dx12/dxil
 HLSL_DIR := $(BUILD_DIR)/hlsl
+
+# Info-ZIP zip, which writes the zip archives of the embedded game data
+# sets. Release builds embed the archives in place of the files (the
+# compressed_embeds build tag); go run and go test embed the files.
+ZIP ?= zip
+GAMEDATA_DIR := gamedata
+COMPRESSED_TAGS := -tags compressed_embeds
 
 # Version stamped into the binary with -ldflags. Supplied on the command line
 # (make ... VERSION=...) so CI can stamp the same value it uses for artifact
@@ -72,8 +79,21 @@ APPIMAGE = $(BUILD_DIR)/$(APPIMAGE_NAME)
 all: desktop
 
 # Build the desktop binary
-desktop:
-	go build -ldflags "$(VERSION_LDFLAGS) $(UPDATE_KEYS_LDFLAGS)" -o $(BUILD_DIR)/erings ./cmd/desktop/
+desktop: zips
+	go build $(COMPRESSED_TAGS) -ldflags "$(VERSION_LDFLAGS) $(UPDATE_KEYS_LDFLAGS)" -o $(BUILD_DIR)/erings ./cmd/desktop/
+
+# Write the zip archive of each embedded game data set: every file of the
+# set's directory under its bare name, with no directory entries. Each
+# archive is removed first, since zip adds to an existing one, and is
+# rebuilt on every run, so a file removed from a set never stays in it.
+zips:
+	rm -f $(GAMEDATA_DIR)/metadata.zip $(GAMEDATA_DIR)/cheats.zip
+	cd $(GAMEDATA_DIR)/metadata && $(ZIP) -q -9 -r -X -D ../metadata.zip .
+	cd $(GAMEDATA_DIR)/cheats && $(ZIP) -q -9 -r -X -D ../cheats.zip .
+
+# Test the game data package with the archives release builds embed.
+test-compressed-embeds: zips
+	go test $(COMPRESSED_TAGS) ./$(GAMEDATA_DIR)/
 
 # Compile the compute packages to signed DXIL for the DX12 backend. The
 # HLSL sources go under the build tree and the blobs into the directory
@@ -83,12 +103,12 @@ dxil:
 
 # Build the Windows desktop binary as a GUI subsystem app so no console
 # window is opened when it runs, with the dxil embedded.
-windows: dxil
-	go build -ldflags '-H=windowsgui -s -w -extldflags "-static -lpthread" $(VERSION_LDFLAGS) $(UPDATE_KEYS_LDFLAGS)' -o $(BUILD_DIR)/erings.exe ./cmd/desktop/
+windows: dxil zips
+	go build $(COMPRESSED_TAGS) -ldflags '-H=windowsgui -s -w -extldflags "-static -lpthread" $(VERSION_LDFLAGS) $(UPDATE_KEYS_LDFLAGS)' -o $(BUILD_DIR)/erings.exe ./cmd/desktop/
 
 # Build a Linux AppImage.
-appimage:
-	go build -ldflags "-s -w $(VERSION_LDFLAGS) $(UPDATE_KEYS_LDFLAGS)" -o $(BUILD_DIR)/erings ./cmd/desktop/
+appimage: zips
+	go build $(COMPRESSED_TAGS) -ldflags "-s -w $(VERSION_LDFLAGS) $(UPDATE_KEYS_LDFLAGS)" -o $(BUILD_DIR)/erings ./cmd/desktop/
 	@rm -rf $(APPDIR)
 	APPIMAGE_EXTRACT_AND_RUN=1 ARCH=$(APPIMAGE_ARCH) OUTPUT=$(APPIMAGE_NAME) $(LINUXDEPLOY) \
 		--appdir $(APPDIR) \
@@ -101,8 +121,8 @@ appimage:
 	@echo "Created $(APPIMAGE)"
 
 # Build macOS .app bundle.
-macos: icons
-	go build -ldflags "-s -w $(VERSION_LDFLAGS) $(UPDATE_KEYS_LDFLAGS)" -o $(BUILD_DIR)/erings ./cmd/desktop/
+macos: icons zips
+	go build $(COMPRESSED_TAGS) -ldflags "-s -w $(VERSION_LDFLAGS) $(UPDATE_KEYS_LDFLAGS)" -o $(BUILD_DIR)/erings ./cmd/desktop/
 	@echo "Creating $(APP_NAME).app bundle..."
 	@mkdir -p "$(APP_BUNDLE)/Contents/MacOS"
 	@mkdir -p "$(APP_BUNDLE)/Contents/Resources"
@@ -147,3 +167,4 @@ $(BUILD_DIR):
 
 clean:
 	rm -rf $(BUILD_DIR)
+	rm -f $(GAMEDATA_DIR)/metadata.zip $(GAMEDATA_DIR)/cheats.zip

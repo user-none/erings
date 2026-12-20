@@ -7,6 +7,7 @@ package main
 
 import (
 	_ "embed"
+	"io/fs"
 	"log"
 	"strings"
 
@@ -45,6 +46,19 @@ func main() {
 	core.WarmGPU()
 	factory := &adapter.Factory{}
 
+	metadata, err := gamedata.Metadata()
+	if err != nil {
+		log.Fatalf("game metadata: %v", err)
+	}
+	cheats, err := gamedata.Cheats()
+	if err != nil {
+		log.Fatalf("game cheats: %v", err)
+	}
+	rumbles, err := fs.Sub(gamedata.Rumbles, "rumbles")
+	if err != nil {
+		log.Fatalf("game rumble files: %v", err)
+	}
+
 	emu := desktop.Emulator{
 		Name:                       erings.Name,
 		Version:                    erings.Version,
@@ -64,9 +78,9 @@ func main() {
 			URL:  "https://artwork.erings.dev/",
 			Keys: artworkKeys,
 		},
-		Metadata: gamedata.MetadataSource{},
-		Cheats:   gamedata.CheatsSource{},
-		Rumble:   gamedata.RumbleSource{},
+		Metadata: metadata,
+		Cheats:   cheats,
+		Rumble:   rumbles,
 	}
 
 	if err := desktop.Run(factory, emu); err != nil {

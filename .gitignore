@@ -33,6 +33,9 @@ go.work.sum
 # build dirs
 build
 
+# Game data archives, built by make for release builds
+gamedata/*.zip
+
 # System
 .DS_Store
 *.swp

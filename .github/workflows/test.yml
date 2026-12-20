@@ -35,6 +35,9 @@ jobs:
       - name: Test
         run: go test -timeout 60m ./...
 
+      - name: Test compressed embeds
+        run: make test-compressed-embeds
+
   rumble:
     name: Validate rumble files
     runs-on: ubuntu-latest
@@ -93,8 +96,8 @@ jobs:
           check-latest: true
           cache: true
 
-      - name: Install make
-        run: choco install make
+      - name: Install make and zip
+        run: choco install make zip
 
       - name: Install DirectX Shader Compiler
         shell: bash
@@ -109,6 +112,10 @@ jobs:
       - name: Compile shaders
         shell: bash
         run: make dxil
+
+      - name: Test compressed embeds
+        shell: bash
+        run: make test-compressed-embeds
 
       - name: Vet
         shell: bash

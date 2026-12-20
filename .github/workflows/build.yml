@@ -91,9 +91,9 @@ jobs:
           # The AppImage is a single file and is the release asset as is
           make appimage VERSION="$VERSION" APPIMAGE_ARCH="$APPIMAGE_ARCH" UPDATE_KEYS="$UPDATE_KEYS"
 
-      - name: Install make (Windows)
+      - name: Install make and zip (Windows)
         if: runner.os == 'Windows'
-        run: choco install make
+        run: choco install make zip
 
       - name: Install DirectX Shader Compiler (Windows)
         if: runner.os == 'Windows'
