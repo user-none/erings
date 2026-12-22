@@ -176,6 +176,11 @@ func (e *Emulator) RunFrame() {
 		e.master.NMIRequest()
 	}
 
+	// Apply the frontend input stored by SetInput / SetAnalog, once per
+	// frame, so the setters' call order does not matter and the trigger
+	// thresholds are sampled once per frame.
+	e.applyInput()
+
 	// Prepare audio mix buffer for this frame (stereo interleaved)
 	// ~735 samples NTSC, ~882 PAL, plus margin. * 2 for stereo.
 	scsp.ResetMixBuffer(900 * 2)

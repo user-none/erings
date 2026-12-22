@@ -59,6 +59,7 @@ func (f *Factory) SystemInfo() coreif.SystemInfo {
 		SampleRate:       44100,
 		Buttons:          saturnButtons(),
 		Players:          2,
+		Analog:           coreif.AnalogInfo{Sticks: 1, Triggers: []int{btnL, btnR}},
 		Disc:             true,
 		BigEndianMemory:  true,
 		CoreName:         erings.CoreName,
@@ -231,6 +232,21 @@ func (e *emulator) SetInput(player int, buttons uint32) { e.emu.SetInput(player,
 func (e *emulator) SetOption(key string, value string)  { e.emu.SetOption(key, value) }
 func (e *emulator) SetRom(data []byte)                  {} // Saturn is disc-only
 func (e *emulator) Close()                              { e.emu.Close() }
+
+// SetAnalog implements coreif.AnalogInputReceiver. Stick 0 and the L / R
+// trigger values (the order of SystemInfo.Analog.Triggers) drive the
+// Multi Controller; stick 1 is not used.
+func (e *emulator) SetAnalog(player int, state coreif.AnalogState) {
+	s := state.Sticks[0]
+	e.emu.SetAnalog(player, core.AnalogState{
+		StickX:       s.X,
+		StickY:       s.Y,
+		StickPresent: s.Present,
+		StickDpad:    state.StickDpad,
+		TriggerL:     state.Triggers[0],
+		TriggerR:     state.Triggers[1],
+	})
+}
 
 // Start starts the core, which selects the renderer option's
 // renderer after every option is applied, so it opens at the chosen

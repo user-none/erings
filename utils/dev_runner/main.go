@@ -72,6 +72,7 @@ func main() {
 	debugServerPort := flag.Int("debug-server-port", 5000, "Debug server TCP port.")
 	p1Pad := flag.String("p1-pad", "0", "Gamepad index for player 1, or \"none\". Keyboard is always player 1.")
 	p2Pad := flag.String("p2-pad", "1", "Gamepad index for player 2, or \"none\".")
+	analog := flag.Bool("analog", false, "Send the left stick and the L/R triggers as analog input. A game that lists E in its IP header sees a 3D pad in analog mode.")
 	renderer := flag.String("renderer", core.RendererNames()[0], "Renderer, in any case: one of "+strings.Join(core.RendererNames(), ", ")+". A graphics API that cannot initialize exits.")
 	upscale := flag.String("upscale", "1x", "Internal resolution: 1x (native), 2x, 4x, 8x, or 16x.")
 	deinterlace := flag.Bool("deinterlace", false, "Deinterlace: remove comb artifacts in interlaced games.")
@@ -287,6 +288,7 @@ func main() {
 		keyMap:      buildKeyMap(),
 		padMap:      buildPadMap(),
 		padAssign:   padAssign,
+		analog:      *analog,
 		dumpDir:     *dumpDir,
 		recorder:    recorder,
 		player:      player,

@@ -93,6 +93,17 @@ type Emulator struct {
 	// support stays simple.
 	ipImage []byte
 
+	// analogPeripheral records whether the disc's IP header lists the
+	// Multi Controller ('E') as a compatible peripheral. Set by SetDisc.
+	// A port presents the 3D pad in analog mode only for such a disc
+	// and only while the frontend sends a stick (see applyInput).
+	analogPeripheral bool
+
+	// Per-player input from the frontend. SetInput and SetAnalog only
+	// store; RunFrame applies both to the SMPC once at its start.
+	inputButtons [2]uint32
+	inputAnalog  [2]AnalogState
+
 	// Per-goroutine progress counters, reset by RunFrame before the
 	// workers are kicked (both are parked at that point). Units are the
 	// publisher's own: masterCycles and secondaryCycles count system
@@ -274,11 +285,13 @@ func (e *Emulator) systemReset() {
 func (e *Emulator) SetDisc(d DiscReader) {
 	e.cdblock.SetDisc(d)
 	e.ipImage = nil
+	e.analogPeripheral = false
 	e.bus.ramCartID = ramCartID4MB
 	if d == nil {
 		return
 	}
 	e.ipImage = readIPImage(d)
+	e.analogPeripheral = ipHasPeripheral(e.ipImage, 'E')
 	e.applyRAMCartOverride()
 	e.autoDetectRegion()
 }
@@ -366,12 +379,49 @@ func (e *Emulator) PixelAspectRatio() float64 {
 	return (4.0 / 3.0) * float64(h) / float64(w)
 }
 
-// SetInput maps active-high button bits to SMPC active-low pad data.
+// SetInput stores the player's active-high button bits. RunFrame applies
+// them to the SMPC at its start (see applyInput).
 func (e *Emulator) SetInput(player int, buttons uint32) {
 	if player < 0 || player > 1 {
 		return
 	}
+	e.inputButtons[player] = buttons
+}
 
+// SetAnalog stores the player's analog state. RunFrame applies it to the
+// SMPC at its start (see applyInput).
+func (e *Emulator) SetAnalog(player int, state AnalogState) {
+	if player < 0 || player > 1 {
+		return
+	}
+	e.inputAnalog[player] = state
+}
+
+// applyInput rebuilds each port's SMPC data from the stored buttons and
+// analog state. A port presents the 3D pad in analog mode when the disc
+// lists 'E' and the frontend sends a stick; otherwise it presents the
+// standard pad, with the stick's d-pad bits ORed into the buttons.
+func (e *Emulator) applyInput() {
+	for port := 0; port < 2; port++ {
+		a := &e.inputAnalog[port]
+		buttons := e.inputButtons[port]
+		analogMode := e.analogPeripheral && a.StickPresent
+		if !analogMode {
+			buttons |= a.StickDpad
+		}
+		e.smpc.SetPadData(port, padData(buttons))
+		if !analogMode {
+			e.smpc.SetAnalogData(port, false, 0, 0, 0, 0)
+			continue
+		}
+		x, y := clampStick(a.StickX, a.StickY)
+		e.smpc.SetAnalogData(port, true, stickToAxis(x), stickToAxis(y),
+			triggerToByte(a.TriggerR), triggerToByte(a.TriggerL))
+	}
+}
+
+// padData maps active-high button bits to SMPC active-low pad data.
+func padData(buttons uint32) uint16 {
 	// Start with all released (active-low: 1 = released).
 	// Byte 2 bits 2-0 are unused and must be 1.
 	var b1, b2 uint8
@@ -421,7 +471,7 @@ func (e *Emulator) SetInput(player int, buttons uint32) {
 		b1 &^= 1 << 3 // Start
 	}
 
-	e.smpc.SetPadData(player, uint16(b1)<<8|uint16(b2))
+	return uint16(b1)<<8 | uint16(b2)
 }
 
 // GetAudioSamples returns the audio sample buffer for the current frame.

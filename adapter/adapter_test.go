@@ -86,6 +86,27 @@ func TestTriggerDefaultPad(t *testing.T) {
 	}
 }
 
+// TestAnalogInput checks that the adapter declares one stick with L and R
+// as the analog triggers, and accepts analog input.
+func TestAnalogInput(t *testing.T) {
+	info := (&Factory{}).SystemInfo().Analog
+	if info.Sticks != 1 {
+		t.Errorf("Analog.Sticks = %d, want 1", info.Sticks)
+	}
+	if len(info.Triggers) != 2 || info.Triggers[0] != btnL || info.Triggers[1] != btnR {
+		t.Errorf("Analog.Triggers = %v, want [%d %d]", info.Triggers, btnL, btnR)
+	}
+
+	emu := (&Factory{}).CreateEmulator()
+	defer emu.Close()
+	recv, ok := emu.(coreif.AnalogInputReceiver)
+	if !ok {
+		t.Fatal("emulator does not implement coreif.AnalogInputReceiver")
+	}
+	recv.SetAnalog(0, coreif.AnalogState{})
+	recv.SetAnalog(5, coreif.AnalogState{}) // out of range: ignored
+}
+
 func TestDiscInfo(t *testing.T) {
 	f := &Factory{}
 

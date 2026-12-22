@@ -53,8 +53,23 @@ Total IP size: $1000-$8000 (4-32 KB), specified in System ID at offset $E0.
 
 Area symbols: J=Japan, T=Asia NTSC, U=North America, E=Europe PAL
 
-Peripheral codes: J=Control Pad, A=Analog, M=Mouse, K=Keyboard,
-S=Steering, T=Multitap
+Peripheral codes (TB40, TB43):
+
+| Code | Peripheral |
+|------|------------|
+| J | Control Pad |
+| A | Analog Controller (Mission Stick) |
+| M | Mouse |
+| K | Keyboard |
+| S | Steering Wheel (Arcade Racer) |
+| T | Multitap (6Player) |
+| G | Gun (Virtua Gun / Stunner) |
+| C | Saturn-to-Saturn cable |
+| P | MPEG |
+| F | FDD |
+| D | Modem |
+| X | XBAND |
+| E | Multi Controller (3D pad) |
 
 ### Memory Layout During Boot
 

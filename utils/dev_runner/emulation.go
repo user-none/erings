@@ -102,9 +102,10 @@ func (g *game) emulationLoop() {
 			nextDeadline = time.Now()
 		}
 
-		buttons := g.sharedInput.read()
+		buttons, analog := g.sharedInput.read()
 		for player := 0; player < maxPlayers; player++ {
 			g.emu.SetInput(player, buttons[player])
+			g.emu.SetAnalog(player, analog[player])
 		}
 
 		// A pending debug-server frame step runs frames while the pause

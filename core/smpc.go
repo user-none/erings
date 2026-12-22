@@ -81,6 +81,12 @@ type SMPC struct {
 
 	padState [2]uint16 // Active-low button data per port (0xFFFF = all released)
 
+	// Multi Controller analog mode per port (see analogpad.go). Input,
+	// like padState, and not in the save state. ltrg/rtrg are the TB43
+	// threshold states for LTRG/RTRG, reset to off while the port is not
+	// in analog mode.
+	analog [2]analogPort
+
 	sshEnabled bool // Slave SH-2 enabled (SSHON/SSHOFF)
 
 	// pendingOps is the in-order queue of SMPC operations awaiting
@@ -573,41 +579,82 @@ func (s *SMPC) SetPadData(port int, data uint16) {
 	}
 }
 
-// PadData returns the current active-low 16-bit pad button state for
-// port 0 or 1. Used by HLE BIOS PER_* services to fabricate
-// peripheral records without going through the full SMPC INTBACK
-// sequence. Returns $FFFF (all released) for out-of-range ports.
-func (s *SMPC) PadData(port int) uint16 {
-	if port >= 0 && port < 2 {
-		return s.padState[port]
-	}
-	return 0xFFFF
+// analogPort is one port's Multi Controller analog mode state.
+type analogPort struct {
+	active         bool
+	ax, ay, ar, al uint8
+	ltrg, rtrg     bool
 }
 
-// collectPeripheralData populates OREGs with Saturn digital pad data.
-// For each port not in 0-byte mode, writes:
-//   - Port status (0xF1: direct connect, 1 connector)
-//   - Peripheral ID (0x02: digital device, 2 data bytes)
-//   - Button data byte 1 (upper 8 bits of padState)
-//   - Button data byte 2 (lower 8 bits of padState)
+// SetAnalogData sets the Multi Controller analog mode state for the
+// given port (0 or 1). With active true the port reports peripheral ID
+// $16 with the given axis and trigger bytes, and LTRG/RTRG follow the
+// TB43 thresholds on al/ar. With active false the port reports the
+// standard pad and the threshold state is reset to off.
+func (s *SMPC) SetAnalogData(port int, active bool, ax, ay, ar, al uint8) {
+	if port < 0 || port >= 2 {
+		return
+	}
+	a := &s.analog[port]
+	if !active {
+		*a = analogPort{}
+		return
+	}
+	a.active = true
+	a.ax, a.ay, a.ar, a.al = ax, ay, ar, al
+	a.ltrg = trgState(a.ltrg, al)
+	a.rtrg = trgState(a.rtrg, ar)
+}
+
+// writePortRecord writes the port's peripheral record into the OREGs at
+// idx and returns the index after it:
+//   - Standard pad: port status $F1 (direct connect, 1 connector), ID
+//     $02, then the 2 button bytes from padState.
+//   - Multi Controller analog mode: $F1, ID $16, the 2 button bytes with
+//     L/R taken from the threshold state, then AX, AY, AR, AL.
+func (s *SMPC) writePortRecord(idx int, port int) int {
+	b1 := uint8(s.padState[port] >> 8)
+	b2 := uint8(s.padState[port])
+	a := &s.analog[port]
+	s.oreg[idx] = 0xF1 // multitap=F, connectors=1
+	if !a.active {
+		s.oreg[idx+1] = 0x02
+		s.oreg[idx+2] = b1
+		s.oreg[idx+3] = b2
+		return idx + 4
+	}
+	// Active low: clear R (bit 7) and L (bit 3) when their TRG is on.
+	b2 |= 0x88
+	if a.rtrg {
+		b2 &^= 0x80
+	}
+	if a.ltrg {
+		b2 &^= 0x08
+	}
+	s.oreg[idx+1] = 0x16
+	s.oreg[idx+2] = b1
+	s.oreg[idx+3] = b2
+	s.oreg[idx+4] = a.ax
+	s.oreg[idx+5] = a.ay
+	s.oreg[idx+6] = a.ar
+	s.oreg[idx+7] = a.al
+	return idx + 8
+}
+
+// collectPeripheralData populates OREGs with one peripheral record per
+// port not in 0-byte mode (see writePortRecord). Two analog ports use 16
+// OREG bytes, so the response always completes in one INTBACK.
 func (s *SMPC) collectPeripheralData() {
 	idx := 0
 
 	// Port 1 data (omitted if 0-byte mode)
 	if s.intbackP1MD != 3 {
-		s.oreg[idx] = 0xF1 // multitap=F, connectors=1
-		s.oreg[idx+1] = 0x02
-		s.oreg[idx+2] = uint8(s.padState[0] >> 8)
-		s.oreg[idx+3] = uint8(s.padState[0])
-		idx += 4
+		idx = s.writePortRecord(idx, 0)
 	}
 
 	// Port 2 data (omitted if 0-byte mode)
 	if s.intbackP2MD != 3 {
-		s.oreg[idx] = 0xF1 // multitap=F, connectors=1
-		s.oreg[idx+1] = 0x02
-		s.oreg[idx+2] = uint8(s.padState[1] >> 8)
-		s.oreg[idx+3] = uint8(s.padState[1])
+		s.writePortRecord(idx, 1)
 	}
 
 	// Peripheral data SR format (p66)

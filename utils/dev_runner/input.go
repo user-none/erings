@@ -10,6 +10,7 @@ import (
 	"sync"
 
 	"github.com/hajimehoshi/ebiten/v2"
+	"github.com/user-none/erings/core"
 )
 
 // Saturn button bit positions (d-pad bits 0-3).
@@ -90,51 +91,58 @@ func padForPlayer(pa padAssignment, gamepadIDs []ebiten.GamepadID, player int) (
 	return gamepadIDs[idx], true
 }
 
+// sharedInput carries each player's buttons and analog state from the
+// ebiten goroutine to the emulation loop. Both are set and read under
+// one lock so a frame never pairs the buttons of one poll with the
+// analog state of the next.
 type sharedInput struct {
 	mu      sync.Mutex
 	buttons [maxPlayers]uint32
+	analog  [maxPlayers]core.AnalogState
 }
 
-func (si *sharedInput) set(player int, buttons uint32) {
+func (si *sharedInput) set(player int, buttons uint32, analog core.AnalogState) {
 	if player < 0 || player >= maxPlayers {
 		return
 	}
 	si.mu.Lock()
 	si.buttons[player] = buttons
+	si.analog[player] = analog
 	si.mu.Unlock()
 }
 
-func (si *sharedInput) read() [maxPlayers]uint32 {
+func (si *sharedInput) read() ([maxPlayers]uint32, [maxPlayers]core.AnalogState) {
 	si.mu.Lock()
-	result := si.buttons
+	buttons, analog := si.buttons, si.analog
 	si.mu.Unlock()
-	return result
+	return buttons, analog
 }
 
-func pollAnalogStick(buttons *uint32, padMap map[int]ebiten.StandardGamepadButton, gamepadID ebiten.GamepadID) {
-	axisX := ebiten.StandardGamepadAxisValue(gamepadID, ebiten.StandardGamepadAxisLeftStickHorizontal)
-	axisY := ebiten.StandardGamepadAxisValue(gamepadID, ebiten.StandardGamepadAxisLeftStickVertical)
-
+// stickDpadBits returns the button bits the d-pad directions are mapped
+// to, for a left stick position past the 0.25 threshold.
+func stickDpadBits(padMap map[int]ebiten.StandardGamepadButton, x, y float64) uint32 {
+	var bits uint32
 	for bitID, padBtn := range padMap {
 		switch padBtn {
 		case ebiten.StandardGamepadButtonLeftLeft:
-			if axisX < -0.25 {
-				*buttons |= 1 << uint(bitID)
+			if x < -0.25 {
+				bits |= 1 << uint(bitID)
 			}
 		case ebiten.StandardGamepadButtonLeftRight:
-			if axisX > 0.25 {
-				*buttons |= 1 << uint(bitID)
+			if x > 0.25 {
+				bits |= 1 << uint(bitID)
 			}
 		case ebiten.StandardGamepadButtonLeftTop:
-			if axisY < -0.25 {
-				*buttons |= 1 << uint(bitID)
+			if y < -0.25 {
+				bits |= 1 << uint(bitID)
 			}
 		case ebiten.StandardGamepadButtonLeftBottom:
-			if axisY > 0.25 {
-				*buttons |= 1 << uint(bitID)
+			if y > 0.25 {
+				bits |= 1 << uint(bitID)
 			}
 		}
 	}
+	return bits
 }
 
 func buildKeyMap() map[int]ebiten.Key {
@@ -179,6 +187,7 @@ func (g *game) pollInputToShared() {
 
 	for player := 0; player < maxPlayers; player++ {
 		var buttons uint32
+		var analog core.AnalogState
 		if player == 0 {
 			for bitID, key := range g.keyMap {
 				if ebiten.IsKeyPressed(key) {
@@ -192,10 +201,39 @@ func (g *game) pollInputToShared() {
 					buttons |= 1 << uint(bitID)
 				}
 			}
-			pollAnalogStick(&buttons, g.padMap, id)
+			x := ebiten.StandardGamepadAxisValue(id, ebiten.StandardGamepadAxisLeftStickHorizontal)
+			y := ebiten.StandardGamepadAxisValue(id, ebiten.StandardGamepadAxisLeftStickVertical)
+			if g.analog {
+				analog = core.AnalogState{
+					StickX:       float32(x),
+					StickY:       float32(y),
+					StickPresent: true,
+					StickDpad:    stickDpadBits(g.padMap, x, y),
+					TriggerL:     g.triggerValue(id, player, btnL),
+					TriggerR:     g.triggerValue(id, player, btnR),
+				}
+			} else {
+				buttons |= stickDpadBits(g.padMap, x, y)
+			}
 		}
-		g.sharedInput.set(player, buttons)
+		g.sharedInput.set(player, buttons, analog)
 	}
+}
+
+// triggerValue returns the analog value (0..1) of the pad button mapped to
+// the Saturn button bit. For player 1, a held mapped key gives 1.0, and the
+// larger of the two is used.
+func (g *game) triggerValue(id ebiten.GamepadID, player int, bit int) float32 {
+	var v float64
+	if padBtn, ok := g.padMap[bit]; ok {
+		v = ebiten.StandardGamepadButtonValue(id, padBtn)
+	}
+	if player == 0 {
+		if key, ok := g.keyMap[bit]; ok && ebiten.IsKeyPressed(key) {
+			v = 1
+		}
+	}
+	return float32(v)
 }
 
 // logPadAssignment prints the resolved pad-to-player mapping whenever

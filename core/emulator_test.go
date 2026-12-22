@@ -261,8 +261,11 @@ func TestEmulatorSetInputBounds(t *testing.T) {
 func TestEmulatorSetInputMapping(t *testing.T) {
 	e := NewEmulator()
 
+	// SetInput only stores; applyInput (RunFrame's first step) applies.
+
 	// All buttons released: pad data should be 0xFFFF (all active-low bits set)
 	e.SetInput(0, 0)
+	e.applyInput()
 	pad := e.smpc.padState[0]
 	if pad != 0xFFFF {
 		t.Errorf("all released: pad = 0x%04X, want 0xFFFF", pad)
@@ -270,6 +273,7 @@ func TestEmulatorSetInputMapping(t *testing.T) {
 
 	// Press Up (bit 0) -> b1 bit 4 cleared
 	e.SetInput(0, 1<<0)
+	e.applyInput()
 	pad = e.smpc.padState[0]
 	if pad&(1<<12) != 0 {
 		t.Errorf("Up pressed: b1 bit 4 should be clear, pad = 0x%04X", pad)
@@ -277,9 +281,158 @@ func TestEmulatorSetInputMapping(t *testing.T) {
 
 	// Press Start (bit 12) -> b1 bit 3 cleared
 	e.SetInput(0, 1<<12)
+	e.applyInput()
 	pad = e.smpc.padState[0]
 	if pad&(1<<11) != 0 {
 		t.Errorf("Start pressed: b1 bit 3 should be clear, pad = 0x%04X", pad)
+	}
+}
+
+// TestEmulatorAnalogPeripheralFromDisc checks that SetDisc enables the 3D
+// pad only for a disc whose IP lists 'E', and that detaching clears it.
+func TestEmulatorAnalogPeripheralFromDisc(t *testing.T) {
+	e := NewEmulator()
+	disc := makeRegionDisc('U')
+	copy(disc.sector[16+ipPeripheralOffset:], "JE")
+	e.SetDisc(disc)
+	if !e.analogPeripheral {
+		t.Error("disc listing E: analogPeripheral false")
+	}
+
+	e.SetDisc(makeRegionDisc('U'))
+	if e.analogPeripheral {
+		t.Error("disc without E: analogPeripheral true")
+	}
+
+	e.SetDisc(disc)
+	e.SetDisc(nil)
+	if e.analogPeripheral {
+		t.Error("detached disc: analogPeripheral true")
+	}
+}
+
+// collectPort1 runs a peripheral INTBACK and returns port 1's record ID
+// and button bytes.
+func collectPort1(e *Emulator) (id, b1, b2 uint8) {
+	smpcINTBACKPeripheral(e.smpc, 0, 3)
+	return e.smpc.oreg[1], e.smpc.oreg[2], e.smpc.oreg[3]
+}
+
+func TestEmulatorAnalogNoEStickAsDpad(t *testing.T) {
+	e := NewEmulator()
+	// Real d-pad Down, stick pushed Up and to Start (a d-pad direction
+	// bound to Start).
+	e.SetInput(0, 1<<1)
+	e.SetAnalog(0, AnalogState{StickPresent: true, StickY: -1, StickDpad: 1<<0 | 1<<12})
+	e.applyInput()
+
+	id, b1, _ := collectPort1(e)
+	if id != 0x02 {
+		t.Fatalf("no E: ID = 0x%02X, want 0x02", id)
+	}
+	if b1&(1<<4) != 0 {
+		t.Errorf("stick Up not in the d-pad bits, b1 = 0x%02X", b1)
+	}
+	if b1&(1<<5) != 0 {
+		t.Errorf("real d-pad Down lost, b1 = 0x%02X", b1)
+	}
+	if b1&(1<<3) != 0 {
+		t.Errorf("StickDpad Start not pressed, b1 = 0x%02X", b1)
+	}
+}
+
+func TestEmulatorAnalogWithE(t *testing.T) {
+	e := NewEmulator()
+	e.analogPeripheral = true
+	e.SetInput(0, 1<<1) // real d-pad Down
+	e.SetAnalog(0, AnalogState{
+		StickPresent: true, StickX: 1, StickY: -1, StickDpad: 1<<0 | 1<<3,
+		TriggerL: 1, TriggerR: 0,
+	})
+	e.applyInput()
+
+	smpcINTBACKPeripheral(e.smpc, 0, 3)
+	o := e.smpc.oreg
+	if o[1] != 0x16 {
+		t.Fatalf("E with stick: ID = 0x%02X, want 0x16", o[1])
+	}
+	if o[2]&(1<<4) == 0 || o[2]&(1<<7) == 0 {
+		t.Errorf("StickDpad leaked into the analog record's d-pad bits, b1 = 0x%02X", o[2])
+	}
+	if o[2]&(1<<5) != 0 {
+		t.Errorf("real d-pad Down lost, b1 = 0x%02X", o[2])
+	}
+	// (1, -1) is clamped onto the circle: the 45 degree diagonal.
+	if o[4] != 0xDA || o[5] != 0x25 {
+		t.Errorf("AX, AY = 0x%02X, 0x%02X, want 0xDA, 0x25", o[4], o[5])
+	}
+	if o[6] != 0 || o[7] != 255 {
+		t.Errorf("AR, AL = %d, %d, want 0, 255", o[6], o[7])
+	}
+	if o[3]&0x08 != 0 || o[3]&0x80 == 0 {
+		t.Errorf("L should be on and R off, b2 = 0x%02X", o[3])
+	}
+}
+
+func TestEmulatorAnalogEWithoutStick(t *testing.T) {
+	e := NewEmulator()
+	e.analogPeripheral = true
+	e.SetInput(0, 1<<10) // L from the buttons
+	e.SetAnalog(0, AnalogState{TriggerL: 0})
+	e.applyInput()
+
+	id, _, b2 := collectPort1(e)
+	if id != 0x02 {
+		t.Fatalf("E without stick: ID = 0x%02X, want 0x02", id)
+	}
+	// Standard pad: L comes from SetInput, trigger values are ignored.
+	if b2&0x08 != 0 {
+		t.Errorf("L from SetInput not pressed, b2 = 0x%02X", b2)
+	}
+}
+
+func TestEmulatorAnalogStandardPadIgnoresTriggers(t *testing.T) {
+	e := NewEmulator()
+	// No E: the stick is present but the port is a standard pad, so L/R
+	// come from SetInput and the trigger values are ignored.
+	e.SetInput(0, 0)
+	e.SetAnalog(0, AnalogState{StickPresent: true, TriggerL: 1, TriggerR: 1})
+	e.applyInput()
+
+	_, _, b2 := collectPort1(e)
+	if b2&0x88 != 0x88 {
+		t.Errorf("trigger values pressed L/R on a standard pad, b2 = 0x%02X", b2)
+	}
+}
+
+func TestEmulatorAnalogSetterOrder(t *testing.T) {
+	state := AnalogState{StickPresent: true, StickX: -0.5, StickY: 0.25, TriggerR: 0.75}
+
+	a := NewEmulator()
+	a.analogPeripheral = true
+	a.SetInput(0, 1<<4)
+	a.SetAnalog(0, state)
+	a.applyInput()
+
+	b := NewEmulator()
+	b.analogPeripheral = true
+	b.SetAnalog(0, state)
+	b.SetInput(0, 1<<4)
+	b.applyInput()
+
+	smpcINTBACKPeripheral(a.smpc, 0, 3)
+	smpcINTBACKPeripheral(b.smpc, 0, 3)
+	if a.smpc.oreg != b.smpc.oreg {
+		t.Errorf("setter order changed the port data:\n%X\n%X", a.smpc.oreg[:8], b.smpc.oreg[:8])
+	}
+}
+
+func TestEmulatorSetAnalogBounds(t *testing.T) {
+	e := NewEmulator()
+	e.SetAnalog(-1, AnalogState{StickPresent: true})
+	e.SetAnalog(2, AnalogState{StickPresent: true})
+	if e.inputAnalog[0].StickPresent || e.inputAnalog[1].StickPresent {
+		t.Error("out-of-range player changed the analog state")
 	}
 }
 

@@ -34,6 +34,11 @@ type game struct {
 	padAssign  padAssignment
 	lastPadLog string
 
+	// analog (from -analog) sends each assigned pad's left stick and L/R
+	// triggers as analog input instead of ORing the stick into the d-pad
+	// bits. Read only by the ebiten goroutine.
+	analog bool
+
 	// paused, when true, makes emulationLoop skip RunFrame and queue
 	// one frame of silence so the audio ring stays fed and oto does not
 	// underrun.

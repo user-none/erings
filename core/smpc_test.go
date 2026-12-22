@@ -1702,3 +1702,138 @@ func TestSMPCContinueINTBACKNoFlags(t *testing.T) {
 		t.Errorf("sr changed on neutral IREG0 write: 0x%02X, want 0xAA", s.sr)
 	}
 }
+
+// --- Multi Controller (3D pad) analog mode ---
+
+// checkOREG compares OREG bytes from start against want.
+func checkOREG(t *testing.T, s *SMPC, start int, want []uint8) {
+	t.Helper()
+	for i, w := range want {
+		if got := s.oreg[start+i]; got != w {
+			t.Errorf("oreg[%d] = 0x%02X, want 0x%02X", start+i, got, w)
+		}
+	}
+}
+
+func TestSMPCAnalogRecord(t *testing.T) {
+	s := NewSMPC()
+	s.SetPadData(0, 0xEFFF) // Up pressed (byte1 bit4 = 0)
+	s.SetAnalogData(0, true, 0x10, 0x20, 0x30, 0x40)
+
+	smpcINTBACKPeripheral(s, 0, 0)
+
+	// Port 1: status, ID $16, buttons, AX, AY, AR, AL. AR/AL below 85
+	// leave R and L released.
+	checkOREG(t, s, 0, []uint8{0xF1, 0x16, 0xEF, 0xFF, 0x10, 0x20, 0x30, 0x40})
+	// Port 2 follows the 8-byte record as a standard pad.
+	checkOREG(t, s, 8, []uint8{0xF1, 0x02, 0xFF, 0xFF})
+	if s.intbackActive {
+		t.Error("intbackActive set; the response should complete in one INTBACK")
+	}
+}
+
+func TestSMPCAnalogTriggersFromThresholds(t *testing.T) {
+	s := NewSMPC()
+	// L pressed in the button data (byte2 bit3 = 0) but AL is 0, and R
+	// released in the button data but AR is past the on threshold: the
+	// analog record takes L/R from the thresholds only.
+	s.SetPadData(0, 0xFFF7)
+	s.SetAnalogData(0, true, 0x80, 0x80, 200, 0)
+
+	smpcINTBACKPeripheral(s, 0, 0)
+
+	checkOREG(t, s, 0, []uint8{0xF1, 0x16, 0xFF, 0x7F, 0x80, 0x80, 200, 0})
+}
+
+func TestSMPCAnalogThresholdHysteresis(t *testing.T) {
+	s := NewSMPC()
+	s.SetAnalogData(0, true, 0x80, 0x80, 0, 200) // AL past on: L on
+	s.SetAnalogData(0, true, 0x80, 0x80, 0, 120) // between: L stays on
+	smpcINTBACKPeripheral(s, 0, 3)
+	if s.oreg[3]&0x08 != 0 {
+		t.Errorf("AL 200 then 120: L released, byte2 = 0x%02X", s.oreg[3])
+	}
+
+	s.SetAnalogData(0, true, 0x80, 0x80, 0, 80) // below off: L off
+	s.SetAnalogData(0, true, 0x80, 0x80, 0, 120)
+	smpcINTBACKPeripheral(s, 0, 3)
+	if s.oreg[3]&0x08 == 0 {
+		t.Errorf("AL 80 then 120: L pressed, byte2 = 0x%02X", s.oreg[3])
+	}
+}
+
+func TestSMPCAnalogLeaveResetsThreshold(t *testing.T) {
+	s := NewSMPC()
+	s.SetAnalogData(0, true, 0x80, 0x80, 0, 200) // L on
+	s.SetAnalogData(0, false, 0, 0, 0, 0)        // port leaves analog mode
+	s.SetAnalogData(0, true, 0x80, 0x80, 0, 120) // returns between thresholds
+
+	smpcINTBACKPeripheral(s, 0, 3)
+
+	if s.oreg[1] != 0x16 {
+		t.Fatalf("oreg[1] = 0x%02X, want 0x16", s.oreg[1])
+	}
+	if s.oreg[3]&0x08 == 0 {
+		t.Errorf("stale L on carried into analog mode, byte2 = 0x%02X", s.oreg[3])
+	}
+}
+
+func TestSMPCAnalogInactiveIsStandardPad(t *testing.T) {
+	s := NewSMPC()
+	s.SetPadData(0, 0xFBFF)
+	s.SetAnalogData(0, true, 1, 2, 3, 4)
+	s.SetAnalogData(0, false, 0, 0, 0, 0)
+
+	smpcINTBACKPeripheral(s, 0, 0)
+
+	checkOREG(t, s, 0, []uint8{0xF1, 0x02, 0xFB, 0xFF, 0xF1, 0x02, 0xFF, 0xFF})
+}
+
+func TestSMPCAnalogMixedPorts(t *testing.T) {
+	s := NewSMPC()
+	s.SetPadData(0, 0xFBFF)
+	s.SetAnalogData(1, true, 0x00, 0xFF, 0, 0)
+
+	smpcINTBACKPeripheral(s, 0, 0)
+
+	checkOREG(t, s, 0, []uint8{0xF1, 0x02, 0xFB, 0xFF})
+	checkOREG(t, s, 4, []uint8{0xF1, 0x16, 0xFF, 0xFF, 0x00, 0xFF, 0, 0})
+}
+
+func TestSMPCAnalogBothPorts(t *testing.T) {
+	s := NewSMPC()
+	s.SetAnalogData(0, true, 0x01, 0x02, 0x03, 0x04)
+	s.SetAnalogData(1, true, 0x05, 0x06, 0x07, 0x08)
+
+	smpcINTBACKPeripheral(s, 0, 0)
+
+	checkOREG(t, s, 0, []uint8{0xF1, 0x16, 0xFF, 0xFF, 0x01, 0x02, 0x03, 0x04})
+	checkOREG(t, s, 8, []uint8{0xF1, 0x16, 0xFF, 0xFF, 0x05, 0x06, 0x07, 0x08})
+	if s.intbackActive {
+		t.Error("intbackActive set; two analog ports should fit one INTBACK")
+	}
+}
+
+func TestSMPCAnalogZeroByteMode(t *testing.T) {
+	// Port 1 in 0-byte mode: port 2's analog record starts at OREG0.
+	s := NewSMPC()
+	s.SetAnalogData(0, true, 0x11, 0x22, 0x33, 0x44)
+	s.SetAnalogData(1, true, 0x55, 0x66, 0x77, 0x88)
+	smpcINTBACKPeripheral(s, 3, 0)
+	checkOREG(t, s, 0, []uint8{0xF1, 0x16, 0xFF, 0xFF, 0x55, 0x66, 0x77, 0x88})
+
+	// Port 2 in 0-byte mode: only port 1's record.
+	s = NewSMPC()
+	s.SetAnalogData(0, true, 0x11, 0x22, 0x33, 0x44)
+	smpcINTBACKPeripheral(s, 0, 3)
+	checkOREG(t, s, 0, []uint8{0xF1, 0x16, 0xFF, 0xFF, 0x11, 0x22, 0x33, 0x44})
+}
+
+func TestSMPCSetAnalogDataOutOfRange(t *testing.T) {
+	s := NewSMPC()
+	s.SetAnalogData(-1, true, 1, 2, 3, 4)
+	s.SetAnalogData(2, true, 1, 2, 3, 4)
+	if s.analog[0].active || s.analog[1].active {
+		t.Error("out-of-range port changed analog state")
+	}
+}
