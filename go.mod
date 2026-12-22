@@ -12,7 +12,7 @@ require (
 	github.com/user-none/eblitui/coreif v0.12.0
 	github.com/user-none/eblitui/desktop v0.10.0
 	github.com/user-none/eblitui/romloader v0.6.0
-	github.com/user-none/eblitui/rumble v1.1.0
+	github.com/user-none/eblitui/rumble v1.1.1
 	github.com/user-none/go-chip-m68k v0.2.0
 	golang.design/x/clipboard v0.11.0
 	golang.org/x/image v0.49.0
