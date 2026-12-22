@@ -66,6 +66,26 @@ func makeSaturnSector0(serial, deviceInfo, title string) []byte {
 	return data
 }
 
+// TestTriggerDefaultPad checks that Saturn L and R default to the
+// front bottom (trigger) buttons by the names the desktop accepts.
+func TestTriggerDefaultPad(t *testing.T) {
+	want := map[string]string{"L": "L2", "R": "R2"}
+	found := 0
+	for _, btn := range (&Factory{}).SystemInfo().Buttons {
+		pad, ok := want[btn.Name]
+		if !ok {
+			continue
+		}
+		found++
+		if btn.DefaultPad != pad {
+			t.Errorf("button %s: DefaultPad = %q, want %q", btn.Name, btn.DefaultPad, pad)
+		}
+	}
+	if found != len(want) {
+		t.Errorf("found %d of %d trigger buttons", found, len(want))
+	}
+}
+
 func TestDiscInfo(t *testing.T) {
 	f := &Factory{}
 
