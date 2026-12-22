@@ -100,8 +100,8 @@ func main() {
 	if err != nil {
 		log.Fatalf("failed to load replay file %q: %v", replayPath, err)
 	}
-	if rf.Version != replay.Version {
-		log.Printf("Warning: replay file version %d, tool expects %d", rf.Version, replay.Version)
+	if !rf.Supported() {
+		log.Printf("Warning: replay file version %d is newer than this tool reads (%d)", rf.Version, replay.Version)
 	}
 	rawID := readGameID(disc)
 	if rf.DiscID != "" && rawID != "" && rf.DiscID != rawID {
@@ -204,12 +204,14 @@ func main() {
 		frameTimeSum = 0
 	}
 	for {
-		p1, p2, active := player.Next()
+		rec, active := player.Next()
 		if !active {
 			break
 		}
-		emu.SetInput(0, p1)
-		emu.SetInput(1, p2)
+		for p := 0; p < replay.Players; p++ {
+			emu.SetInput(p, rec.Buttons[p])
+			emu.SetAnalog(p, rec.Analog[p])
+		}
 		runStart := time.Now()
 		emu.RunFrame()
 		runDur := time.Since(runStart)

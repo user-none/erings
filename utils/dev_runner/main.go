@@ -193,8 +193,8 @@ func main() {
 		if err != nil {
 			log.Fatalf("failed to load replay file %q: %v", *replayPath, err)
 		}
-		if rf.Version != replay.Version {
-			log.Printf("Warning: replay file version %d, tool expects %d", rf.Version, replay.Version)
+		if !rf.Supported() {
+			log.Printf("Warning: replay file version %d is newer than this tool reads (%d)", rf.Version, replay.Version)
 		}
 		if id := readGameID(disc); rf.DiscID != "" && id != "" && rf.DiscID != id {
 			log.Printf("Warning: replay disc %q does not match loaded disc %q", rf.DiscID, id)

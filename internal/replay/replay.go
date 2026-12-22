@@ -8,19 +8,39 @@ package replay
 
 import (
 	"encoding/json"
+	"math"
 	"os"
 	"sync"
+
+	"github.com/user-none/erings/core"
 )
 
-// Version is the replay file format version.
-const Version = 1
+// Version is the replay file format version. Version 2 added analog
+// input; a version 1 file has none and loads unchanged.
+const Version = 2
+
+// Players is the number of players a replay records.
+const Players = 2
+
+// Analog is one player's analog input in the file: the values passed to
+// core.Emulator.SetAnalog with a stick present. A player that sends no
+// analog input has no Analog in the event.
+type Analog struct {
+	X    float32 `json:"x"`
+	Y    float32 `json:"y"`
+	Dpad uint32  `json:"dpad,omitempty"`
+	L    float32 `json:"l,omitempty"`
+	R    float32 `json:"r,omitempty"`
+}
 
 // InputEvent is a controller-state change at a given frame. The state
 // holds until the next event, so a held input is a single entry.
 type InputEvent struct {
-	F  int    `json:"f"`
-	P1 uint32 `json:"p1"`
-	P2 uint32 `json:"p2"`
+	F  int     `json:"f"`
+	P1 uint32  `json:"p1"`
+	P2 uint32  `json:"p2"`
+	A1 *Analog `json:"a1,omitempty"`
+	A2 *Analog `json:"a2,omitempty"`
 }
 
 // File is the full replay document.
@@ -32,6 +52,67 @@ type File struct {
 	Screenshots []int        `json:"screenshots"`
 }
 
+// Supported reports whether the file's format version is one this
+// package reads: any version up to Version.
+func (f *File) Supported() bool {
+	return f.Version <= Version
+}
+
+// Frame is the input applied to one frame: each player's buttons, as
+// passed to core.Emulator.SetInput, and analog state, as passed to
+// core.Emulator.SetAnalog.
+type Frame struct {
+	Buttons [Players]uint32
+	Analog  [Players]core.AnalogState
+}
+
+// toAnalog returns the file form of a player's analog state, nil when
+// the player sends no stick. Without a stick the core ignores the rest
+// of the state, so nothing else is recorded. JSON cannot hold NaN or
+// infinity, so non-finite values are recorded as the core applies them:
+// a non-finite stick axis centers the stick and a non-finite trigger
+// is 0.
+func toAnalog(s core.AnalogState) *Analog {
+	if !s.StickPresent {
+		return nil
+	}
+	a := &Analog{X: s.StickX, Y: s.StickY, Dpad: s.StickDpad, L: finite(s.TriggerL), R: finite(s.TriggerR)}
+	if finite(a.X) != a.X || finite(a.Y) != a.Y {
+		a.X, a.Y = 0, 0
+	}
+	return a
+}
+
+// finite returns v, or 0 when v is NaN or infinite.
+func finite(v float32) float32 {
+	f := float64(v)
+	if math.IsNaN(f) || math.IsInf(f, 0) {
+		return 0
+	}
+	return v
+}
+
+// coreAnalog returns the analog state for a player's file form; nil gives
+// the zero state (no stick).
+func coreAnalog(a *Analog) core.AnalogState {
+	if a == nil {
+		return core.AnalogState{}
+	}
+	return core.AnalogState{
+		StickX: a.X, StickY: a.Y, StickPresent: true,
+		StickDpad: a.Dpad, TriggerL: a.L, TriggerR: a.R,
+	}
+}
+
+// normalize returns the frame as it is recorded: a player's analog state
+// without a stick is the zero state.
+func normalize(fr Frame) Frame {
+	for i := range fr.Analog {
+		fr.Analog[i] = coreAnalog(toAnalog(fr.Analog[i]))
+	}
+	return fr
+}
+
 // Recorder accumulates input change-events and screenshot markers while a
 // session plays, then writes them to a replay file. All indices are frame
 // counts, incremented once per recorded frame.
@@ -39,8 +120,7 @@ type Recorder struct {
 	mu          sync.Mutex
 	frame       int
 	started     bool
-	lastP1      uint32
-	lastP2      uint32
+	last        Frame
 	input       []InputEvent
 	screenshots []int
 }
@@ -54,12 +134,18 @@ func NewRecorder() *Recorder {
 // the frame counter. An event is appended only when the state differs
 // from the previous frame, plus always on the first frame so the baseline
 // state is captured at frame 0.
-func (r *Recorder) RecordFrame(p1, p2 uint32) {
+func (r *Recorder) RecordFrame(fr Frame) {
+	fr = normalize(fr)
 	r.mu.Lock()
-	if !r.started || p1 != r.lastP1 || p2 != r.lastP2 {
-		r.input = append(r.input, InputEvent{F: r.frame, P1: p1, P2: p2})
-		r.lastP1 = p1
-		r.lastP2 = p2
+	if !r.started || fr != r.last {
+		r.input = append(r.input, InputEvent{
+			F:  r.frame,
+			P1: fr.Buttons[0],
+			P2: fr.Buttons[1],
+			A1: toAnalog(fr.Analog[0]),
+			A2: toAnalog(fr.Analog[1]),
+		})
+		r.last = fr
 		r.started = true
 	}
 	r.frame++
@@ -126,8 +212,7 @@ type Player struct {
 	screenshots map[int]bool
 	cursor      int
 	frame       int
-	p1          uint32
-	p2          uint32
+	cur         Frame
 }
 
 // NewPlayer returns a Player positioned at frame 0 for the given file.
@@ -146,19 +231,22 @@ func (p *Player) Frames() int {
 
 // Next returns the recorded input for the next frame and advances the
 // player. It must be called once per frame in order. active is false once
-// the recorded frame count is exhausted, at which point p1/p2 are zero and
-// the caller should fall back to live input only.
-func (p *Player) Next() (p1, p2 uint32, active bool) {
+// the recorded frame count is exhausted, at which point the frame is zero
+// and the caller should fall back to live input only.
+func (p *Player) Next() (fr Frame, active bool) {
 	if p.frame >= p.frames {
-		return 0, 0, false
+		return Frame{}, false
 	}
 	for p.cursor < len(p.input) && p.input[p.cursor].F <= p.frame {
-		p.p1 = p.input[p.cursor].P1
-		p.p2 = p.input[p.cursor].P2
+		e := &p.input[p.cursor]
+		p.cur = Frame{
+			Buttons: [Players]uint32{e.P1, e.P2},
+			Analog:  [Players]core.AnalogState{coreAnalog(e.A1), coreAnalog(e.A2)},
+		}
 		p.cursor++
 	}
 	p.frame++
-	return p.p1, p.p2, true
+	return p.cur, true
 }
 
 // ShouldScreenshot reports whether the frame most recently produced by Next

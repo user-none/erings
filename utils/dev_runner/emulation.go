@@ -8,6 +8,8 @@ import (
 	"math"
 	"sync"
 	"time"
+
+	"github.com/user-none/erings/internal/replay"
 )
 
 // Timer-pacing controller gains. The producer runs on an absolute-deadline
@@ -126,17 +128,22 @@ func (g *game) emulationLoop() {
 				g.sharedMotors.set(nil)
 			}
 		} else {
-			// Mix recorded replay input with the live input read above
-			// (bitwise OR), then re-apply, so the user can still press
-			// buttons during playback. Advancing the player here, in the
-			// non-paused branch, keeps it aligned with the RunFrame count
-			// the file was recorded against.
+			// Mix recorded replay input with the live input read above,
+			// then re-apply, so the user can still press buttons during
+			// playback: buttons are ORed, and a player's recorded analog
+			// state replaces the live one when it has a stick. Advancing
+			// the player here, in the non-paused branch, keeps it aligned
+			// with the RunFrame count the file was recorded against.
 			if g.player != nil {
-				if rp1, rp2, active := g.player.Next(); active {
-					buttons[0] |= rp1
-					buttons[1] |= rp2
-					g.emu.SetInput(0, buttons[0])
-					g.emu.SetInput(1, buttons[1])
+				if rec, active := g.player.Next(); active {
+					for player := 0; player < maxPlayers; player++ {
+						buttons[player] |= rec.Buttons[player]
+						if rec.Analog[player].StickPresent {
+							analog[player] = rec.Analog[player]
+						}
+						g.emu.SetInput(player, buttons[player])
+						g.emu.SetAnalog(player, analog[player])
+					}
 				} else if !g.replayDone {
 					g.replayDone = true
 					fmt.Printf("[REPLAY] playback complete (%d frames)\n", g.player.Frames())
@@ -153,12 +160,13 @@ func (g *game) emulationLoop() {
 				fmt.Printf("[RENDER] frame %d: GPU renderer failed, now software: %v\n", g.emuFrame, err)
 			}
 
-			// Record the input applied to this frame. buttons is the
-			// snapshot read above and fed to SetInput, so it is exactly
-			// this frame's input. Recording only here (non-paused) keeps
-			// the recorded timeline a pure RunFrame count.
+			// Record the input applied to this frame. buttons and analog
+			// are the snapshot read above and fed to SetInput and
+			// SetAnalog, so they are exactly this frame's input. Recording
+			// only here (non-paused) keeps the recorded timeline a pure
+			// RunFrame count.
 			if g.recorder != nil {
-				g.recorder.RecordFrame(buttons[0], buttons[1])
+				g.recorder.RecordFrame(replay.Frame{Buttons: buttons, Analog: analog})
 			}
 			if runDur < frameTimeMin {
 				frameTimeMin = runDur
