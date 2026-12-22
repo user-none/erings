@@ -44,7 +44,8 @@ have fun playing some amazing classic games.
 - Cheats
 - NTSC and PAL regions
 - A 4MB extended RAM cartridge
-- Two player digital controllers with per controller configuration profiles
+- Two player controllers with per controller configuration profiles
+- 3D Control Pad (Multi Controller) analog stick and triggers, for games that support it, with a controller profile set to Left analog
 - Internal backup RAM (console saves) persists between sessions
 - Save states
 - MPEG card
@@ -111,6 +112,10 @@ All builds are put into the `./build` directory.
 ## UI Controls
 
 Game controls (D-pad, buttons) are configured in the UI's input settings.
+A controller profile's Sticks setting chooses whether the left stick acts
+as the D-pad (the default) or as the 3D Control Pad's analog stick. A game
+that does not support the 3D Control Pad always sees a standard pad, with
+the stick working as the D-pad.
 
 | Key | Action |
 |-----|--------|
