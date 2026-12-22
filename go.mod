@@ -7,16 +7,16 @@ require (
 	github.com/ebitengine/purego v0.11.3
 	github.com/ebitenui/ebitenui v0.7.3
 	github.com/gen2brain/mpeg v0.7.0
-	github.com/hajimehoshi/ebiten/v2 v2.10.6
-	github.com/klauspost/compress v1.20.5
-	github.com/user-none/eblitui/coreif v0.11.0
-	github.com/user-none/eblitui/desktop v0.9.0
-	github.com/user-none/eblitui/romloader v0.5.0
-	github.com/user-none/eblitui/rumble v1.0.1
-	github.com/user-none/go-chip-m68k v0.1.2
+	github.com/hajimehoshi/ebiten/v2 v2.10.7
+	github.com/klauspost/compress v1.21.0
+	github.com/user-none/eblitui/coreif v0.12.0
+	github.com/user-none/eblitui/desktop v0.10.0
+	github.com/user-none/eblitui/romloader v0.6.0
+	github.com/user-none/eblitui/rumble v1.1.0
+	github.com/user-none/go-chip-m68k v0.2.0
 	golang.design/x/clipboard v0.11.0
-	golang.org/x/image v0.48.0
-	golang.org/x/sys v0.50.0
+	golang.org/x/image v0.49.0
+	golang.org/x/sys v0.51.0
 )
 
 require (
@@ -31,7 +31,7 @@ require (
 	github.com/hashicorp/golang-lru/v2 v2.0.7 // indirect
 	github.com/jfreymuth/pulse v0.1.3 // indirect
 	github.com/nwaples/rardecode/v2 v2.4.6 // indirect
-	github.com/pierrec/lz4/v4 v4.1.35 // indirect
+	github.com/pierrec/lz4/v4 v4.2.0 // indirect
 	github.com/spf13/afero v1.16.1 // indirect
 	github.com/srwiley/rasterx v0.0.0-20261128054241-78f2104be592 // indirect
 	github.com/stangelandcl/ppmd v0.1.1 // indirect
@@ -39,9 +39,9 @@ require (
 	github.com/user-none/go-rcheevos v0.2.0 // indirect
 	go4.org v0.0.0-20261028031214-ed6929a230fe // indirect
 	golang.design/x/x11 v0.2.0 // indirect
-	golang.org/x/exp v0.0.0-20261204195416-b0c589a68986 // indirect
-	golang.org/x/exp/shiny v0.0.0-20261204195416-b0c589a68986 // indirect
-	golang.org/x/mobile v0.0.0-20261202152028-1141fba19917 // indirect
+	golang.org/x/exp v0.0.0-20261221221335-b60be12c2001 // indirect
+	golang.org/x/exp/shiny v0.0.0-20261221221335-b60be12c2001 // indirect
+	golang.org/x/mobile v0.0.0-20261210021432-8278c22f72ca // indirect
 	golang.org/x/sync v0.25.0 // indirect
-	golang.org/x/text v0.44.0 // indirect
+	golang.org/x/text v0.45.0 // indirect
 )
