@@ -115,7 +115,7 @@ them to be fixed anytime soon.
 
 ## Internal Development Tools
 
-The internal development tools - the `debug` launcher, the `disasm`
+The internal development tools - the `debug` launcher, the `sh2disasm`
 disassembler, and the `extract_bioslibs` BIOS extractor - are documented in
 `utils/README.md`.
 

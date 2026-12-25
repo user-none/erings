@@ -219,3 +219,101 @@ func TestDisassembleLinesPoolBoundaryOK(t *testing.T) {
 		t.Errorf("end-of-file .data.l not rendered: %v", lines)
 	}
 }
+
+func TestParseHexAddr(t *testing.T) {
+	tests := []struct {
+		in      string
+		want    uint32
+		wantErr bool
+	}{
+		{in: "1000", want: 0x1000},
+		{in: "$1000", want: 0x1000},
+		{in: "0x1000", want: 0x1000},
+		{in: "0XfF00", want: 0xFF00},
+		{in: "FFFFFFFF", want: 0xFFFFFFFF},
+		{in: "100000000", wantErr: true},
+		{in: "", wantErr: true},
+		{in: "$", wantErr: true},
+		{in: "xyz", wantErr: true},
+		{in: "12zz", wantErr: true},
+		{in: "0x12zz", wantErr: true},
+		{in: "12 34", wantErr: true},
+		{in: " 12", wantErr: true},
+		{in: "-1", wantErr: true},
+		{in: "1_000", wantErr: true},
+		{in: "0x0X12", wantErr: true},
+	}
+	for _, tc := range tests {
+		t.Run(tc.in, func(t *testing.T) {
+			got, err := parseHexAddr(tc.in)
+			if (err != nil) != tc.wantErr {
+				t.Fatalf("error = %v, wantErr %v", err, tc.wantErr)
+			}
+			if got != tc.want {
+				t.Errorf("got 0x%X, want 0x%X", got, tc.want)
+			}
+		})
+	}
+}
+
+func TestCheckFileSize(t *testing.T) {
+	tests := []struct {
+		name    string
+		size    uint64
+		wantErr bool
+	}{
+		{"empty", 0, true},
+		{"odd", 3, true},
+		{"one word", 2, false},
+		{"largest", 1<<32 - 2, false},
+		{"over the limit", 1<<32 + 4, true},
+		{"wraps to 0 in 32 bits", 1 << 32, true},
+		{"wraps to 2 in 32 bits", 1<<32 + 2, true},
+	}
+	for _, tc := range tests {
+		t.Run(tc.name, func(t *testing.T) {
+			if err := checkFileSize(tc.size); (err != nil) != tc.wantErr {
+				t.Errorf("error = %v, wantErr %v", err, tc.wantErr)
+			}
+		})
+	}
+}
+
+// TestDisassembleLinesPoolAddressWrap covers PC-relative loads in a delay slot
+// whose resolved target is within a few bytes of the top of the 32-bit address
+// space: the end of the pool word wraps past 0, which must not pass the bounds
+// check.
+func TestDisassembleLinesPoolAddressWrap(t *testing.T) {
+	tests := []struct {
+		name string
+		slot [2]byte
+		low  byte // low byte of the JSR target 0xFFFFFFxx
+		want string
+	}{
+		{"MOV.L", [2]byte{0xD3, 0x00}, 0xFA, "MOV.L @(H'FFFFFFFC),R3"},
+		{"MOV.W", [2]byte{0x93, 0x00}, 0xFC, "MOV.W @(H'FFFFFFFE),R3"},
+	}
+	for _, tc := range tests {
+		t.Run(tc.name, func(t *testing.T) {
+			data := []byte{
+				0xD1, 0x01, // 0x00 MOV.L @(1,PC),R1 -> pool 0x08
+				0x41, 0x0B, // 0x02 JSR @R1
+				tc.slot[0], tc.slot[1], // 0x04 load in delay slot
+				0x00, 0x09, // 0x06 NOP
+				0xFF, 0xFF, // 0x08 .data.l high
+				0xFF, tc.low, // 0x0A .data.l low
+			}
+			var buf bytes.Buffer
+			if err := disassembleLines(&buf, data, 0, 0, 6); err != nil {
+				t.Fatalf("disassembleLines: %v", err)
+			}
+			lines := strings.Split(strings.TrimRight(buf.String(), "\n"), "\n")
+			if len(lines) != 6 {
+				t.Fatalf("got %d lines, want 6: %v", len(lines), lines)
+			}
+			if !strings.Contains(lines[2], tc.want) {
+				t.Errorf("slot load: got %q, want it to contain %q", lines[2], tc.want)
+			}
+		})
+	}
+}

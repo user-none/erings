@@ -1,34 +1,57 @@
 // Copyright 2026 The erings Authors
 // SPDX-License-Identifier: GPL-3.0-or-later
 
+// Command sh2disasm disassembles SH-1 / SH-2 code from a flat binary file.
 package main
 
 import (
 	"bufio"
 	"encoding/binary"
+	"errors"
 	"flag"
 	"fmt"
 	"io"
+	"math"
 	"os"
+	"strconv"
 	"strings"
 
 	"github.com/user-none/erings/core/sh2"
 )
 
+// parseHexAddr parses a 32-bit hex address with an optional $, 0x or 0X
+// prefix. The whole string must be valid.
 func parseHexAddr(s string) (uint32, error) {
-	s = strings.TrimPrefix(s, "$")
-	s = strings.TrimPrefix(s, "0x")
-	s = strings.TrimPrefix(s, "0X")
+	digits := s
+	for _, prefix := range []string{"$", "0x", "0X"} {
+		if rest, ok := strings.CutPrefix(s, prefix); ok {
+			digits = rest
+			break
+		}
+	}
 
-	var addr uint64
-	_, err := fmt.Sscanf(s, "%x", &addr)
+	addr, err := strconv.ParseUint(digits, 16, 32)
+	if errors.Is(err, strconv.ErrRange) {
+		return 0, fmt.Errorf("address out of 32-bit range: %s", s)
+	}
 	if err != nil {
 		return 0, fmt.Errorf("invalid hex address: %s", s)
 	}
-	if addr > 0xFFFFFFFF {
-		return 0, fmt.Errorf("address out of 32-bit range: %s", s)
-	}
 	return uint32(addr), nil
+}
+
+// checkFileSize rejects a file that is empty, not word-aligned, or too
+// large for its size to fit in 32 bits.
+func checkFileSize(size uint64) error {
+	switch {
+	case size == 0:
+		return errors.New("file is empty")
+	case size%2 != 0:
+		return fmt.Errorf("file size must be even (SH2 instructions are 16-bit), got %d bytes", size)
+	case size > math.MaxUint32:
+		return fmt.Errorf("file size does not fit in 32 bits: %d bytes", size)
+	}
+	return nil
 }
 
 // dataEntry describes a constant pool word referenced by a PC-relative load.
@@ -144,7 +167,7 @@ func disassembleLines(w io.Writer, data []byte, baseAddr, startAddr uint32, n in
 						text = fmt.Sprintf("MOV.W @(%d,PC),R%d   ; PC-rel base unknown", disp, rn)
 					}
 				}
-				if seed && target >= baseAddr && target-baseAddr+2 <= fileSize {
+				if seed && target >= baseAddr && uint64(target-baseAddr)+2 <= uint64(fileSize) {
 					pool[target] = dataEntry{size: 2}
 				}
 			case op&0xF000 == 0xD000:
@@ -163,7 +186,9 @@ func disassembleLines(w io.Writer, data []byte, baseAddr, startAddr uint32, n in
 						lastLoad[rn].valid = false
 					}
 				}
-				if seed && target >= baseAddr && target-baseAddr+4 <= fileSize {
+				// 64-bit math so a target near the top of the address space
+				// cannot wrap the range check.
+				if seed && target >= baseAddr && uint64(target-baseAddr)+4 <= uint64(fileSize) {
 					pool[target] = dataEntry{size: 4}
 					// Second half of the 32-bit value.
 					pool[target+2] = dataEntry{size: 0}
@@ -220,15 +245,11 @@ func main() {
 		fmt.Fprintf(os.Stderr, "error reading file: %v\n", err)
 		os.Exit(1)
 	}
+	if err := checkFileSize(uint64(len(data))); err != nil {
+		fmt.Fprintf(os.Stderr, "error: %v\n", err)
+		os.Exit(1)
+	}
 	fileSize := uint32(len(data))
-	if fileSize == 0 {
-		fmt.Fprintf(os.Stderr, "error: file is empty\n")
-		os.Exit(1)
-	}
-	if fileSize%2 != 0 {
-		fmt.Fprintf(os.Stderr, "error: file size must be even (SH2 instructions are 16-bit), got %d bytes\n", fileSize)
-		os.Exit(1)
-	}
 
 	baseAddr, err := parseHexAddr(*baseStr)
 	if err != nil {

@@ -4,11 +4,10 @@ Command-line tools for development and for working with the emulator's
 data. Each tool is a self-contained `main` package in its own subdirectory.
 Run them with `go run ./utils/<tool>` or build with `go build ./utils/<tool>`.
 
-`disasm`, `m68kdisasm`, `extract_bioslibs`, and `statedump` use only the
-standard library (plus the in-tree `core/sh2` disassembler for `disasm`,
-the `go-chip-m68k` disassembler for `m68kdisasm`, and the S2 decompressor
-for `statedump`). `dev_runner` is the development game runner and links
-the emulator core and its UI dependencies, so it needs a display to
+`sh2disasm`, `extract_bioslibs`, and `statedump` use only the standard
+library (plus the in-tree `core/sh2` disassembler for `sh2disasm` and the
+S2 decompressor for `statedump`). `dev_runner` is the development game
+runner and links the emulator core and its UI dependencies, so it needs a display to
 run. `debugger` is the GUI client for `dev_runner`'s debug server; it
 needs a display but does not link the emulator core. `capture` links
 the emulator core but is fully headless (no display or audio), so it
@@ -273,7 +272,7 @@ Example:
 go run ./utils/statedump state-0.state exploded
 ```
 
-## disasm
+## sh2disasm
 
 An SH-1 / SH-2 disassembler. It decodes a raw binary as SH-2 instructions
 and prints one formatted line per instruction. Constant-pool words behind
@@ -297,47 +296,13 @@ Examples:
 
 ```
 # 20 instructions at BIOS offset $1A18
-go run ./utils/disasm -file BIOS_USA.bin -base 0 -addr 0x1A18
+go run ./utils/sh2disasm -file BIOS_USA.bin -base 0 -addr 0x1A18
 
 # whole file from offset 0
-go run ./utils/disasm -file body.bin -addr 0 -all
+go run ./utils/sh2disasm -file body.bin -addr 0 -all
 ```
 
 Note: the input length must be even (instructions are 16-bit).
-
-## m68kdisasm
-
-An MC68000 disassembler built on the `go-chip-m68k` package's
-`Disassemble`. It decodes a raw binary in Motorola syntax and prints one
-formatted line per instruction: address, raw instruction words, text.
-Instructions are variable length (2-10 bytes), so `-count` counts
-instructions and the sweep advances by each instruction's decoded length.
-Opcodes the execution core treats as illegal print as `DC.W $xxxx`, branch
-targets and PC-relative operands are resolved to absolute addresses, and
-an instruction truncated by the end of the file is rendered as `DC.W`
-lines, one per remaining word.
-
-Flags (same interface as `disasm`):
-
-| Flag | Default | Meaning |
-|------|---------|---------|
-| `-file` | (required) | Path to the binary to disassemble |
-| `-base` | `0` | Hex base address the file is mapped at; the base plus the file size must stay within the 68000's 24-bit address space |
-| `-addr` | (required unless `-all`) | Hex start address (`$`, `0x`, or bare hex) |
-| `-count` | `20` | Number of instructions to disassemble |
-| `-all` | false | Disassemble from `-addr` to end of file |
-
-Examples:
-
-```
-# 30 instructions at the sound driver reset entry
-go run ./utils/m68kdisasm -file bios_sounddrv.bin -addr 0x1000 -count 30
-
-# whole file from offset 0
-go run ./utils/m68kdisasm -file body.bin -addr 0 -all
-```
-
-Note: the input length must be even (instructions are word-aligned).
 
 ## extract_bioslibs
 
